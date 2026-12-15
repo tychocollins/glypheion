@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Civilization Archive | GLYPHEION</title>
-  <meta name="description" content="Detailed epigraphic profile, writing system anatomy, decipherment history, and permutation-gated GLYPHEION findings for Bronze Age Aegean civilizations.">
+  <meta name="description" content="Explore the art, story, writing system, decipherment history, and plain-English GLYPHEION findings for Bronze Age Minoan Crete and Mycenaean Greece.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.glypheion.com/civilizations">
   <meta property="og:title" content="Bronze Age Civilization Profile | GLYPHEION">
-  <meta property="og:description" content="Script structure, knowns vs. unknowns, decipherment timeline, and empirical GLYPHEION findings.">
-  <meta property="og:image" content="https://www.glypheion.com/img/civ/minoan_knossos.jpg">
+  <meta property="og:description" content="Frescoes, human stories, writing systems, and mathematical findings from Bronze Age Crete and Mycenae.">
+  <meta property="og:image" content="https://www.glypheion.com/img/civ/minoan_bull_leaping.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://www.glypheion.com/img/civ/minoan_knossos.jpg">
+  <meta name="twitter:image" content="https://www.glypheion.com/img/civ/minoan_bull_leaping.jpg">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
@@ -35,11 +35,23 @@
     <article id="civ-root" class="civ-detail-wrap"></article>
   </main>
 
+  <dialog id="art-lightbox" aria-label="Artwork detail viewer">
+    <div class="lightbox-head">
+      <strong id="lb-title" style="font-size:0.95rem;color:var(--text)"></strong>
+      <button type="button" class="lightbox-close" id="lb-close" aria-label="Close artwork viewer">Close ×</button>
+    </div>
+    <div class="lightbox-body">
+      <img id="lb-img" src="" alt="">
+      <p id="lb-caption" class="lightbox-caption"></p>
+      <div id="lb-credit" class="lightbox-credit"></div>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <div class="footer-grid">
       <div>
         <div class="brand" style="margin-block-end:0.45rem"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</div>
-        <p class="footer-note">Reading 3,500-year-old clay tablets with computer vision and permutation math.</p>
+        <p class="footer-note">Reading 3,500-year-old clay tablets with computer vision and math, not AI guessing.</p>
         <p class="footer-credits">Corpora: lineara.xyz · linearb.xyz · SigLA · MIT NeuroDecipher · CHIC · kaphtor.</p>
         <div class="footer-links-row">
           <a href="https://github.com/tychocollins/glypheion" target="_blank" rel="noopener">Open-Source Code (GitHub ↗)</a>
@@ -92,43 +104,51 @@
       const barWidth = (pct(civ.span_bce[1]) - pct(civ.span_bce[0])).toFixed(1);
       const barColor = civ.status_tone === "emerald" ? "var(--emerald)" : "var(--rose)";
 
-      // Stylized dark-HUD Aegean Sea SVG map (Mainland Peloponnese/Boeotia + Crete + Cyclades)
+      // Dark-HUD Aegean Sea SVG map (expanded 320x225 canvas with offset leader lines so labels never collide)
       const pinColor = civ.status_tone === "emerald" ? "#34d399" : "#fb7185";
-      const pinsSvg = civ.map_pins.map((p) => `
-        <g>
-          <circle cx="${p.x}" cy="${p.y}" r="${p.primary ? 6.5 : 4.5}" fill="${pinColor}" fill-opacity="0.24"/>
-          <circle cx="${p.x}" cy="${p.y}" r="${p.primary ? 3.2 : 2.3}" fill="${pinColor}" stroke="#070b12" stroke-width="1"/>
-          <text x="${p.x + (p.x > 200 ? -6 : 6)}" y="${p.y + (p.label === "Phaistos" ? 9 : 3)}"
-                text-anchor="${p.x > 200 ? "end" : "start"}"
-                fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="8.5" font-weight="${p.primary ? "700" : "500"}">${esc(p.label)}</text>
-        </g>
-      `).join("");
+      const pinsSvg = civ.map_pins.map((p) => {
+        const lx = p.lx ?? (p.x + 8);
+        const ly = p.ly ?? (p.y + 3);
+        const align = p.align || "start";
+        const lineEndX = align === "end" ? lx + 3 : (align === "start" ? lx - 3 : lx);
+        const lineEndY = ly > p.y ? ly - 8 : (ly < p.y ? ly + 3 : ly - 2);
+        return `
+          <g>
+            <line x1="${p.x}" y1="${p.y}" x2="${lineEndX}" y2="${lineEndY}"
+                  stroke="${pinColor}" stroke-opacity="0.62" stroke-width="0.95" stroke-dasharray="2.2 2"/>
+            <circle cx="${p.x}" cy="${p.y}" r="${p.primary ? 6.2 : 4.2}" fill="${pinColor}" fill-opacity="0.22"/>
+            <circle cx="${p.x}" cy="${p.y}" r="${p.primary ? 3.1 : 2.3}" fill="${pinColor}" stroke="#070b12" stroke-width="1"/>
+            <text x="${lx}" y="${ly}" text-anchor="${align}"
+                  fill="#f1f5f9" font-family="ui-monospace, monospace"
+                  font-size="${p.primary ? "9.2" : "8.4"}" font-weight="${p.primary ? "700" : "500"}">${esc(p.label)}</text>
+          </g>
+        `;
+      }).join("");
 
       const mapSvg = `
-        <svg class="civ-map-svg" viewBox="0 0 280 210" role="img" aria-label="Map of Bronze Age Aegean sites for ${esc(civ.name)}">
-          <rect width="280" height="210" rx="10" fill="#070d18"/>
-          <!-- Coordinate grid -->
+        <svg class="civ-map-svg" viewBox="0 0 320 225" role="img" aria-label="Map of Bronze Age Aegean sites for ${esc(civ.name)}">
+          <rect width="320" height="225" rx="10" fill="#070d18"/>
           <g stroke="rgba(56,189,248,0.08)" stroke-width="0.7">
-            <line x1="70" y1="0" x2="70" y2="210"/><line x1="140" y1="0" x2="140" y2="210"/><line x1="210" y1="0" x2="210" y2="210"/>
-            <line x1="0" y1="70" x2="280" y2="70"/><line x1="0" y1="140" x2="280" y2="140"/>
+            <line x1="80" y1="0" x2="80" y2="225"/><line x1="160" y1="0" x2="160" y2="225"/><line x1="240" y1="0" x2="240" y2="225"/>
+            <line x1="0" y1="75" x2="320" y2="75"/><line x1="0" y1="150" x2="320" y2="150"/>
           </g>
           <!-- Stylized Mainland Greece / Peloponnese -->
           <path d="M22,12 L138,12 L145,42 L130,68 L142,88 L125,97 L108,95 L122,112 L116,134 L103,146 L94,136 L86,149 L76,138 L71,116 L84,96 L60,82 L32,68 Z"
                 fill="#132036" stroke="#294063" stroke-width="1.2"/>
-          <!-- Euboea & Attica hint -->
+          <!-- Euboea & Attica -->
           <path d="M132,74 L152,96 L142,102 L126,88 Z" fill="#132036" stroke="#294063" stroke-width="1"/>
-          <!-- Cyclades & Thera dots -->
+          <!-- Cyclades & Thera -->
           <g fill="#223757">
-            <circle cx="164" cy="112" r="3"/><circle cx="176" cy="122" r="3.5"/><circle cx="184" cy="138" r="2.8"/>
-            <circle cx="155" cy="130" r="2.5"/><circle cx="195" cy="128" r="2.6"/>
+            <circle cx="166" cy="110" r="3"/><circle cx="179" cy="120" r="3.4"/><circle cx="187" cy="134" r="2.8"/>
+            <circle cx="157" cy="126" r="2.5"/><circle cx="198" cy="124" r="2.5"/>
           </g>
-          <!-- Anatolia coast (east edge) -->
-          <path d="M242,20 L278,16 L278,150 L252,144 L244,116 L256,88 L240,62 Z"
+          <!-- Anatolia coast -->
+          <path d="M262,18 L318,14 L318,148 L272,142 L264,114 L276,86 L260,60 Z"
                 fill="#0f192b" stroke="#223552" stroke-width="1"/>
-          <!-- Crete silhouette -->
-          <path d="M126,169 Q142,162 162,168 Q186,165 212,172 Q232,174 240,180 Q222,188 192,186 Q158,187 132,182 Z"
-                fill="#162842" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.3"/>
-          <text x="148" y="152" fill="rgba(148,163,184,0.55)" font-family="ui-monospace, monospace" font-size="7.5" letter-spacing="1.4">AEGEAN SEA</text>
+          <!-- Crete -->
+          <path d="M126,169 Q142,162 162,168 Q186,165 212,172 Q232,174 242,180 Q222,188 192,186 Q158,187 132,182 Z"
+                fill="#162842" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="1.35"/>
+          <text x="192" y="102" fill="rgba(148,163,184,0.48)" font-family="ui-monospace, monospace" font-size="7.5" letter-spacing="1.4">AEGEAN SEA</text>
           ${pinsSvg}
         </svg>
       `;
@@ -143,13 +163,71 @@
         .map((s) => `<span class="proof-pill ${s.status === "DECIPHERED" ? "emerald" : "rose"}">${esc(s.name)} · ${esc(s.status)}</span>`)
         .join("");
 
+      // Narrative chapters ("The Story")
+      const storyHtml = (civ.story_chapters || []).map((ch, idx) => {
+        const paras = ch.body.map((p) => `<p>${esc(p)}</p>`).join("");
+        const im = ch.image;
+        const figHtml = im ? `
+          <figure class="story-figure ${im.is_cutout ? "is-cutout" : ""}">
+            <button type="button" class="art-zoom-trigger"
+              data-src="${esc(im.src)}"
+              data-title="${esc(im.title)}"
+              data-caption="${esc(im.caption)}"
+              data-author="${esc(im.author)}"
+              data-license="${esc(im.license)}"
+              data-url="${esc(im.source_url)}">
+              <img src="${esc(im.src)}" alt="${esc(im.alt)}" loading="lazy">
+              <span class="zoom-badge">Inspect ↗</span>
+            </button>
+            <figcaption>
+              <strong>${esc(im.title)}</strong>
+              <p>${esc(im.caption)}</p>
+              <span class="art-credit">Credit: <a href="${esc(im.source_url)}" target="_blank" rel="noopener">${esc(im.author)} (${esc(im.license)})</a></span>
+            </figcaption>
+          </figure>
+        ` : "";
+        return `
+          <div class="story-chapter ${idx % 2 === 1 ? "is-alt" : ""}">
+            <div class="story-text">
+              <span class="story-ch-label">${esc(ch.label)}</span>
+              <h3>${esc(ch.title)}</h3>
+              ${paras}
+            </div>
+            ${figHtml}
+          </div>
+        `;
+      }).join("");
+
+      // Horizontal museum gallery strip
+      const galleryCardsHtml = (civ.gallery || []).map((g) => `
+        <article class="civ-gallery-card">
+          <button type="button" class="art-zoom-trigger civ-gallery-img-btn"
+            data-src="${esc(g.src)}"
+            data-title="${esc(g.title)}"
+            data-caption="${esc(g.note)}"
+            data-author="${esc(g.author)}"
+            data-license="${esc(g.license)}"
+            data-url="${esc(g.source_url)}">
+            <img src="${esc(g.src)}" alt="${esc(g.title)}" loading="lazy">
+            <span class="zoom-badge">Zoom ↗</span>
+          </button>
+          <div class="civ-gallery-body">
+            <h3>${esc(g.title)}</h3>
+            <p>${esc(g.note)}</p>
+            <div class="art-credit">
+              <a href="${esc(g.source_url)}" target="_blank" rel="noopener">${esc(g.author)} (${esc(g.license)})</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
       const sampleSignsHtml = civ.script_specs.sample_signs
         .map((sg) => `
           <div class="sample-sign-card">
             <div class="sample-sign-glyph">${esc(sg.glyph)}</div>
             <div>
               <div class="mono" style="color:var(--cyan);font-weight:700;font-size:0.86rem">${esc(sg.reading)}</div>
-              <div style="color:var(--muted);font-size:0.77rem;line-height:1.35">${esc(sg.note)}</div>
+              <div style="color:var(--muted);font-size:0.78rem;line-height:1.4">${esc(sg.note)}</div>
             </div>
           </div>
         `).join("");
@@ -171,11 +249,12 @@
         <a class="finding-row-card" href="${esc(f.href)}">
           <div class="finding-row-head">
             <span class="${verdictPillClass(f.verdict)}">${esc(f.verdict)}</span>
-            <span class="mono" style="font-size:0.74rem;color:var(--cyan)">${esc(f.metric)}</span>
+            <span class="mono" style="font-size:0.73rem;color:var(--cyan)">${esc(f.metric)}</span>
           </div>
           <h3>${esc(f.title)}</h3>
-          <p>${esc(f.detail)}</p>
-          <span class="portal-cta" style="font-size:0.80rem">Inspect Evidence →</span>
+          <p class="finding-meaning"><strong>What this means:</strong> ${esc(f.what_it_means)}</p>
+          <p class="finding-stat-detail">${esc(f.detail)}</p>
+          <span class="portal-cta" style="font-size:0.80rem">See the Proof -></span>
         </a>
       `).join("");
 
@@ -188,10 +267,10 @@
           <a href="/civilizations">← Back to Civilizations</a> <span>·</span> <span>${esc(civ.name)}</span>
         </nav>
 
-        <!-- HERO IMAGE WITH CREDIT -->
+        <!-- FULL-BLEED FRESCO HERO WITH HONEST CREDIT -->
         <section class="civ-hero-block">
           <div class="civ-hero-img-wrap">
-            <img src="${esc(civ.hero_image)}" alt="${esc(civ.hero_alt)}">
+            <img src="${esc(civ.hero_image)}" alt="${esc(civ.hero_alt)}" style="object-position:${esc(civ.hero_position || "center center")}">
             <div class="civ-hero-overlay">
               <div class="proof-row" style="margin-bottom:0.55rem">
                 <span class="proof-pill ${esc(civ.status_tone)}">${esc(civ.status)}</span>
@@ -207,12 +286,12 @@
           </div>
         </section>
 
-        <!-- TIMELINE BAR + AEGEAN MAP PIN -->
+        <!-- TIMELINE BAR + AEGEAN MAP WITH LEADER LINES -->
         <section class="civ-geo-time-grid">
           <div class="civ-panel">
-            <p class="eyebrow">Bronze Age Chronology</p>
-            <h2 style="font-size:1.15rem;margin-bottom:0.5rem">Timeline: ${esc(civ.dates)}</h2>
-            <p style="color:var(--muted);font-size:0.88rem;margin:0 0 1rem">${esc(civ.tagline)}</p>
+            <p class="eyebrow">When &amp; Where</p>
+            <h2 style="font-size:1.18rem;margin-bottom:0.45rem">${esc(civ.dates)}</h2>
+            <p style="color:#cbd5e1;font-size:0.93rem;margin:0 0 1.05rem;line-height:1.55">${esc(civ.tagline)}</p>
             <div class="timeline-track-wrap" aria-label="Bronze Age Aegean timeline from 2000 to 1100 BCE">
               <div class="timeline-track">
                 <div class="timeline-bar-fill" style="left:${barLeft}%;width:${barWidth}%;background:${barColor}"></div>
@@ -225,29 +304,53 @@
                 <span>1100 BCE</span>
               </div>
             </div>
-            <div class="proof-row" style="margin-top:0.9rem">${scriptsBadges}</div>
+            <div class="proof-row" style="margin-top:0.95rem">${scriptsBadges}</div>
           </div>
 
-          <div class="civ-panel" style="padding:0.85rem">
+          <div class="civ-panel" style="padding:0.75rem">
             ${mapSvg}
           </div>
         </section>
 
+        <!-- THE STORY (NARRATIVE CHAPTERS + INLINE ARTWORK) -->
+        <section class="civ-section-block">
+          <p class="eyebrow">The Human Story</p>
+          <h2>The Story of ${esc(civ.name)}</h2>
+          <p class="sub-lead" style="margin-bottom:1.6rem">${esc(civ.story_intro)}</p>
+          <div class="story-chapters">${storyHtml}</div>
+        </section>
+
+        <!-- HORIZONTAL MUSEUM GALLERY STRIP -->
+        <section class="civ-section-block">
+          <div class="civ-gallery-head">
+            <div>
+              <p class="eyebrow">Museum Gallery</p>
+              <h2>${esc(civ.gallery_title)}</h2>
+              <p class="sub-lead" style="margin-bottom:0">${esc(civ.gallery_subtitle)}</p>
+            </div>
+            <div class="civ-gallery-nav" aria-label="Scroll gallery">
+              <button type="button" class="gallery-arrow" id="gal-prev" aria-label="Scroll gallery left">←</button>
+              <button type="button" class="gallery-arrow" id="gal-next" aria-label="Scroll gallery right">→</button>
+            </div>
+          </div>
+          <div id="civ-gallery-strip" class="civ-gallery-strip">${galleryCardsHtml}</div>
+        </section>
+
         <!-- THE SCRIPT -->
         <section class="civ-section-block">
-          <p class="eyebrow">Writing System Anatomy</p>
+          <p class="eyebrow">How They Wrote</p>
           <h2>The Script</h2>
           <div class="script-specs-grid">
             <div class="wm-stat">
-              <div class="wm-stat-label">Sign Inventory</div>
+              <div class="wm-stat-label">Number of Signs</div>
               <div class="civ-spec-val">${esc(civ.script_specs.sign_count)}</div>
             </div>
             <div class="wm-stat">
-              <div class="wm-stat-label">Writing Direction</div>
+              <div class="wm-stat-label">Reading Direction</div>
               <div class="civ-spec-val">${esc(civ.script_specs.writing_direction)}</div>
             </div>
             <div class="wm-stat">
-              <div class="wm-stat-label">Surviving Corpus</div>
+              <div class="wm-stat-label">What Survives</div>
               <div class="civ-spec-val">${esc(civ.script_specs.corpus_size)}</div>
             </div>
           </div>
@@ -256,15 +359,15 @@
 
         <!-- WHAT WE KNOW VS. WHAT'S UNKNOWN -->
         <section class="civ-section-block">
-          <p class="eyebrow">Conservative Epigraphic Boundary</p>
-          <h2>What We Know vs. What Remains Unknown</h2>
+          <p class="eyebrow">Evidence &amp; Open Questions</p>
+          <h2>What We Know vs. What's Still Unknown</h2>
           <div class="known-unknown-grid">
             <div class="ku-col known">
-              <span class="proof-pill emerald" style="margin-bottom:0.6rem">What Is Established</span>
+              <span class="proof-pill emerald" style="margin-bottom:0.6rem">What We Know</span>
               <ul>${knownHtml}</ul>
             </div>
             <div class="ku-col unknown">
-              <span class="proof-pill rose" style="margin-bottom:0.6rem">What Remains Unknown</span>
+              <span class="proof-pill rose" style="margin-bottom:0.6rem">What's Still Unknown</span>
               <ul>${unknownHtml}</ul>
             </div>
           </div>
@@ -272,17 +375,17 @@
 
         <!-- DECIPHERMENT HISTORY -->
         <section class="civ-section-block">
-          <p class="eyebrow">Milestones</p>
+          <p class="eyebrow">Key Turning Points</p>
           <h2>Decipherment History</h2>
           <div class="history-list">${historyHtml}</div>
         </section>
 
         <!-- GLYPHEION FINDINGS -->
         <section class="civ-section-block">
-          <p class="eyebrow">Empirical Results · Permutation-Gated</p>
-          <h2>GLYPHEION Findings on ${esc(civ.name)}</h2>
-          <p class="sub-lead" style="margin-bottom:1.1rem">
-            Every result below comes directly from our zero-LLM computational pipeline and carries an explicit <strong>CONFIRMED</strong>, <strong>SUGGESTIVE</strong>, or <strong>NULL</strong> label.
+          <p class="eyebrow">The Numbers · Tested Against Random Shuffles</p>
+          <h2>What GLYPHEION Found on ${esc(civ.name)}</h2>
+          <p class="sub-lead" style="margin-bottom:1.15rem">
+            Now that you know the history, here is what our math actually proved and what it ruled out. Every card starts with a plain-English takeaway, followed by the exact statistical check.
           </p>
           <div class="findings-grid">${findingsHtml}</div>
 
@@ -292,9 +395,44 @@
         ${otherCiv ? `
         <nav class="article-pager" aria-label="Switch civilization">
           <a href="/civilizations">← All Civilizations</a>
-          <a href="/civ?id=${encodeURIComponent(otherCiv.id)}">Compare: ${esc(otherCiv.name)} (${esc(otherCiv.status)}) →</a>
+          <a href="/civ?id=${encodeURIComponent(otherCiv.id)}">Next Civilization: ${esc(otherCiv.name)} (${esc(otherCiv.status)}) -></a>
         </nav>` : ""}
       `;
+
+      // Wire horizontal gallery strip arrows
+      const strip = document.getElementById("civ-gallery-strip");
+      const prevBtn = document.getElementById("gal-prev");
+      const nextBtn = document.getElementById("gal-next");
+      if (strip && prevBtn && nextBtn) {
+        prevBtn.addEventListener("click", () => strip.scrollBy({ left: -340, behavior: "smooth" }));
+        nextBtn.addEventListener("click", () => strip.scrollBy({ left: 340, behavior: "smooth" }));
+      }
+
+      // Wire native artwork lightbox dialog
+      const dialog = document.getElementById("art-lightbox");
+      const lbImg = document.getElementById("lb-img");
+      const lbTitle = document.getElementById("lb-title");
+      const lbCaption = document.getElementById("lb-caption");
+      const lbCredit = document.getElementById("lb-credit");
+      const lbClose = document.getElementById("lb-close");
+
+      if (dialog && lbImg && lbTitle && lbCaption && lbCredit) {
+        root.querySelectorAll(".art-zoom-trigger").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            lbImg.src = btn.dataset.src || "";
+            lbImg.alt = btn.dataset.title || "";
+            lbTitle.textContent = btn.dataset.title || "";
+            lbCaption.textContent = btn.dataset.caption || "";
+            const url = btn.dataset.url || "#";
+            lbCredit.innerHTML = `Credit: <a href="${esc(url)}" target="_blank" rel="noopener">${esc(btn.dataset.author)} (${esc(btn.dataset.license)})</a>`;
+            dialog.showModal();
+          });
+        });
+        if (lbClose) lbClose.addEventListener("click", () => dialog.close());
+        dialog.addEventListener("click", (e) => {
+          if (e.target === dialog) dialog.close();
+        });
+      }
     })();
   </script>
 </body>

@@ -1773,9 +1773,9 @@ dialog#word-modal::backdrop {
 .civ-hero-img-wrap {
   position: relative;
   width: 100%;
-  aspect-ratio: 21 / 9;
-  min-block-size: 260px;
-  max-block-size: 420px;
+  aspect-ratio: 21 / 9.5;
+  min-block-size: 310px;
+  max-block-size: 460px;
   overflow: hidden;
   background: #070d18;
 }
@@ -2060,7 +2060,352 @@ dialog#word-modal::backdrop {
   font-size: 0.87rem;
   color: var(--muted);
   line-height: 1.5;
+}
+
+.finding-meaning {
+  color: #e2e8f0 !important;
+  font-size: 0.92rem !important;
+  line-height: 1.52 !important;
+}
+
+.finding-meaning strong {
+  color: #ffffff;
+}
+
+.finding-stat-detail {
   flex: 1;
+  font-size: 0.82rem !important;
+  color: var(--muted) !important;
+  padding-block-start: 0.35rem;
+  border-block-start: 1px solid rgba(30, 43, 66, 0.7);
+}
+
+/* ============================================================================
+   THE STORY (EDITORIAL NARRATIVE CHAPTERS) & HORIZONTAL MUSEUM GALLERY STRIP
+   ============================================================================ */
+.story-chapters {
+  display: grid;
+  gap: 2.1rem;
+}
+
+.story-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 1.75rem;
+  align-items: center;
+  background: rgba(14, 21, 37, 0.56);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.45rem 1.55rem;
+}
+
+.story-chapter.is-alt .story-text {
+  order: 2;
+}
+
+.story-chapter.is-alt .story-figure {
+  order: 1;
+}
+
+@media (max-width: 860px) {
+  .story-chapter {
+    grid-template-columns: 1fr;
+    gap: 1.15rem;
+    padding: 1.15rem;
+  }
+  .story-chapter.is-alt .story-text,
+  .story-chapter.is-alt .story-figure {
+    order: initial;
+  }
+}
+
+.story-ch-label {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin-block-end: 0.35rem;
+}
+
+.story-text h3 {
+  font-size: 1.32rem;
+  line-height: 1.22;
+  color: #f8fafc;
+  margin-block: 0 0.75rem;
+}
+
+.story-text p {
+  margin: 0 0 0.85rem;
+  color: #d6e0ee;
+  font-size: 0.97rem;
+  line-height: 1.68;
+}
+
+.story-text p:last-child {
+  margin-block-end: 0;
+}
+
+.story-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  border: 1px solid var(--border-hi);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.art-zoom-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #070b12;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.story-figure .art-zoom-trigger img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.32s ease;
+}
+
+.story-figure.is-cutout .art-zoom-trigger {
+  background: radial-gradient(circle at 50% 50%, #131f34 0%, #070b12 75%);
+  padding: 1rem;
+}
+
+.story-figure.is-cutout .art-zoom-trigger img {
+  object-fit: contain;
+  aspect-ratio: 4 / 3;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.85));
+}
+
+.art-zoom-trigger:hover img {
+  transform: scale(1.03);
+}
+
+.zoom-badge {
+  position: absolute;
+  inset-block-end: 0.55rem;
+  inset-inline-end: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  background: rgba(7, 11, 18, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  padding: 0.18rem 0.48rem;
+  border-radius: 6px;
+  backdrop-filter: blur(6px);
+}
+
+.story-figure figcaption {
+  padding: 0.85rem 1rem 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.story-figure figcaption strong {
+  font-size: 0.88rem;
+  color: #f1f5f9;
+}
+
+.story-figure figcaption p {
+  margin: 0;
+  font-size: 0.80rem;
+  line-height: 1.48;
+  color: var(--muted);
+}
+
+.art-credit {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: rgba(148, 163, 184, 0.82);
+}
+
+.art-credit a {
+  color: var(--cyan);
+}
+
+/* Horizontal Museum Gallery Strip */
+.civ-gallery-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-block-end: 1.15rem;
+}
+
+.civ-gallery-nav {
+  display: flex;
+  gap: 0.45rem;
+  flex-shrink: 0;
+}
+
+.gallery-arrow {
+  inline-size: 38px;
+  block-size: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--border-hi);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.gallery-arrow:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: var(--surface-2);
+}
+
+.civ-gallery-strip {
+  display: flex;
+  gap: 1.05rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-block-end: 0.75rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.civ-gallery-card {
+  flex: 0 0 315px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.18s ease;
+}
+
+.civ-gallery-card:hover {
+  border-color: var(--border-hi);
+}
+
+.civ-gallery-img-btn img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10.5;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.3s ease;
+}
+
+.civ-gallery-body {
+  padding: 0.95rem 1.05rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  flex: 1;
+}
+
+.civ-gallery-body h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  color: #f8fafc;
+}
+
+.civ-gallery-body p {
+  margin: 0;
+  font-size: 0.81rem;
+  color: var(--muted);
+  line-height: 1.48;
+  flex: 1;
+}
+
+/* Native Artwork Lightbox Dialog */
+dialog#art-lightbox {
+  padding: 0;
+  border: 1px solid var(--border-hi);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  inline-size: min(94vw, 900px);
+  max-block-size: 92vh;
+  margin: auto;
+  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.78);
+}
+
+dialog#art-lightbox[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog#art-lightbox::backdrop {
+  background: rgba(4, 7, 13, 0.86);
+  backdrop-filter: blur(6px);
+}
+
+.lightbox-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.15rem;
+  background: var(--surface-2);
+  border-block-end: 1px solid var(--border);
+}
+
+.lightbox-close {
+  border: 1px solid var(--border-hi);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  padding: 0.34rem 0.72rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.lightbox-body {
+  padding: 1rem 1.15rem 1.2rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.lightbox-body img {
+  display: block;
+  width: 100%;
+  max-height: 64vh;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #070b12;
+}
+
+.lightbox-caption {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+.lightbox-credit {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
 }
 
 .civ-explore-bar {
@@ -2185,6 +2530,14 @@ dialog#word-modal::backdrop {
 
   .civ-explore-bar .inspector-btn {
     width: 100%;
+  }
+
+  .civ-gallery-nav {
+    display: none;
+  }
+
+  .civ-gallery-card {
+    flex: 0 0 82vw;
   }
 
   main {
