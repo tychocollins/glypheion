@@ -1032,6 +1032,150 @@ h3 {
   margin-block-end: 1.35rem;
 }
 
+/* Big Clickable Script / Language Portal Panels (/discoveries) */
+.script-panel {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  color: inherit;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.script-panel:hover {
+  border-color: var(--cyan);
+  transform: translateY(-2px);
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.48);
+  text-decoration: none;
+}
+
+.script-panel-primary {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  align-items: stretch;
+  margin-block-end: 1.35rem;
+  border-color: rgba(56, 189, 248, 0.36);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42);
+}
+
+.script-panel-media {
+  background: #070b12;
+  border-inline-end: 1px solid var(--border);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.script-panel-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-block-size: 295px;
+  transition: transform 0.35s ease;
+}
+
+.script-panel:hover .script-panel-media img,
+.script-panel:hover .script-panel-thumb {
+  transform: scale(1.025);
+}
+
+.script-panel-thumb-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #070b12;
+  border-block-end: 1px solid var(--border);
+}
+
+.script-panel-thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.script-panel-body {
+  padding: 1.5rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.62rem;
+  flex: 1;
+}
+
+.script-panel-sub {
+  font-size: 0.73rem;
+  color: var(--cyan);
+  letter-spacing: 0.03em;
+}
+
+.script-panel-body h2 {
+  font-size: clamp(1.65rem, 2.6vw, 2.15rem);
+  margin: 0;
+  color: #f8fafc;
+}
+
+.script-panel-body h3 {
+  font-size: 1.32rem;
+  margin: 0;
+  color: #f8fafc;
+}
+
+.script-panel-body p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.56;
+}
+
+.script-stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-block: 0.2rem 0.3rem;
+}
+
+.script-stat-chip {
+  font-size: 0.71rem;
+  color: #dbeafe;
+  background: rgba(7, 11, 18, 0.8);
+  border: 1px solid var(--border-hi);
+  padding: 0.22rem 0.56rem;
+  border-radius: 7px;
+}
+
+.script-panel-cta {
+  margin-block-start: auto;
+  padding-block-start: 0.25rem;
+  font-size: 0.88rem;
+}
+
+.script-secondary-grid,
+.featured-pair-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+@media (max-width: 900px) {
+  .script-panel-primary {
+    grid-template-columns: 1fr;
+  }
+  .script-panel-media {
+    border-inline-end: none;
+    border-block-end: 1px solid var(--border);
+  }
+  .script-secondary-grid,
+  .featured-pair-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Decipherment Progress Tracker (Placed Below Featured Articles) */
 .progress-tracker {
   background: rgba(14, 21, 37, 0.72);

@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Discoveries | GLYPHEION</title>
-  <meta name="description" content="Four flagship findings and method proofs from GLYPHEION's zero-LLM analysis of Linear A and Linear B, plus live decipherment progress and supporting Lab Notebook studies.">
+  <meta name="description" content="Explore GLYPHEION's script-by-script decipherment hubs: Linear A (primary undeciphered corpus), Linear B (blind validation control), and Cretan Hieroglyphic & future scripts.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.glypheion.com/discoveries">
-  <meta property="og:title" content="Discoveries &amp; Decipherment Progress | GLYPHEION">
-  <meta property="og:description" content="Balancing Tablet HT 13, testing 6 candidate languages, proving our blind Greek control, and mapping what it will take to read Linear A.">
+  <meta property="og:title" content="Discoveries by Script | GLYPHEION">
+  <meta property="og:description" content="Choose a Bronze Age script to inspect its own progress meter, verified findings, and blind controls.">
   <meta property="og:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Discoveries &amp; Decipherment Progress | GLYPHEION">
-  <meta name="twitter:description" content="Four rigorous findings and proofs from Bronze Age clay tablets, with zero AI guessing.">
+  <meta name="twitter:title" content="Discoveries by Script | GLYPHEION">
+  <meta name="twitter:description" content="Linear A, Linear B (blind control), and Cretan Hieroglyphic, each with its own scoped progress meter and test-gated results.">
   <meta name="twitter:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -35,28 +35,22 @@
 
   <main id="main">
     <section class="section disc-page-section">
-      <p class="eyebrow">Living Decipherment Log · Test-Gated</p>
-      <h1>What math has verified inside Bronze Age clay</h1>
+      <p class="eyebrow">Discoveries by Script · Test-Gated Archives</p>
+      <h1>Choose a script to explore its discoveries</h1>
       <p class="sub-lead disc-sub-lead">
-        A card joins this page only after passing our permutation and holdout checks. Every claim is capped strictly by its <strong>CONFIRMED</strong>, <strong>SUGGESTIVE</strong>, <strong>NULL</strong>, or <strong>METHOD</strong> badge.
+        Each ancient writing system has its own dedicated hub, progress meter, and findings so counts never mix across languages. Start with <strong>Linear A</strong>, inspect our blind <strong>Linear B</strong> proof of method, or track upcoming scripts.
       </p>
 
-      <!-- 1. FOUR FEATURED ARTICLE CARDS (HT 13 LEAD + 3-CARD ROW) -->
-      <div id="disc-lead-slot"></div>
-      <div id="disc-featured-grid" class="featured-trio-grid"></div>
+      <!-- BIG CLICKABLE SCRIPT PANELS (RENDERED FROM /discoveries.js) -->
+      <div id="script-primary-slot"></div>
+      <div id="script-secondary-grid" class="script-secondary-grid"></div>
 
-      <!-- 2. DECIPHERMENT PROGRESS PANEL (BELOW ARTICLES) -->
-      <section id="progress-tracker" class="progress-tracker" aria-label="Decipherment progress tracker"></section>
-
-      <!-- 3. COLLAPSED LAB NOTEBOOK BAR (NON-FEATURED ONLY) -->
-      <div id="disc-notebook-slot"></div>
-
-      <!-- 4. COMPACT TESTED & REJECTED LINK BAR -->
+      <!-- COMPACT TESTED & REJECTED LINK BAR -->
       <div id="rejected" class="rejected-bar">
         <div>
           <span class="proof-pill rose">Negative Controls</span>
           <strong>What we tested and rejected</strong>
-          <span class="rejected-bar-desc">Every hypothesis that failed our permutation or holdout gate (candidate families, mystery signs, CHIC lookalikes, vowel harmony) is logged openly with exact p-values.</span>
+          <span class="rejected-bar-desc">Every hypothesis that failed our permutation or holdout gate across all scripts is logged openly with exact p-values.</span>
         </div>
         <a class="inspector-btn secondary" href="/rejected">View What We Tested &amp; Rejected -></a>
       </div>
@@ -94,9 +88,8 @@
   <script src="/app.js"></script>
   <script>
     (() => {
-      const items = window.GLYPHEION_DISCOVERIES || [];
-      const base = window.GLYPHEION_PROGRESS_BASE || {};
-      if (!items.length) return;
+      const scripts = window.GLYPHEION_SCRIPTS || [];
+      if (!scripts.length) return;
 
       const esc = (s) => String(s ?? "")
         .replaceAll("&", "&amp;")
@@ -104,210 +97,54 @@
         .replaceAll(">", "&gt;")
         .replaceAll('"', "&quot;");
 
-      const statusTone = (st) => {
-        if (st === "CONFIRMED") return "emerald";
-        if (st === "SUGGESTIVE") return "amber";
-        if (st === "METHOD") return "cyan";
-        return "rose";
-      };
+      const primary = scripts.find((s) => s.primary) || scripts[0];
+      const secondary = scripts.filter((s) => s.id !== primary.id);
 
-      const isNewEntry = (dateStr) => {
-        if (!dateStr) return false;
-        const d = new Date(`${dateStr}T00:00:00Z`);
-        if (Number.isNaN(d.getTime())) return false;
-        const diffDays = (Date.now() - d.getTime()) / (1000 * 60 * 60 * 24);
-        return diffDays >= -2 && diffDays <= 30;
-      };
+      const renderHighlights = (arr) =>
+        (arr || []).map((h) => `<span class="script-stat-chip mono">${esc(h)}</span>`).join("");
 
-      // Helper: build pills for featured cards (max one NEW badge per featured card)
-      const renderFeaturedPills = (it) => {
-        const label = it.status_label || it.status;
-        const pills = [`<span class="proof-pill ${statusTone(it.status)}">${esc(label)}</span>`];
-        if (isNewEntry(it.date)) {
-          pills.push(`<span class="new-badge">NEW</span>`);
-        }
-        if (it.extra_pill) {
-          pills.push(`<span class="proof-pill amber">${esc(it.extra_pill)}</span>`);
-        }
-        return pills.join("");
-      };
-
-      // Special carved-glyph card media when a CONFIRMED word or sign decipherment is added
-      const renderCardMedia = (it, isLead) => {
-        if (it.status === "CONFIRMED" && (it.kind === "word" || it.kind === "sign") && it.glyphs) {
-          const tabletsHtml = (it.tablets || []).map((t) => `<span class="glyph-tablet-chip">${esc(t)}</span>`).join("");
-          return `
-            <div class="glyph-decipher-stage">
-              <div class="glyph-decipher-chars" aria-label="Linear A glyphs">${esc(it.glyphs)}</div>
-              <div class="glyph-decipher-reading mono">${esc(it.reading || "")}</div>
-              <div class="glyph-decipher-meaning">"${esc(it.meaning || "")}"</div>
-              ${tabletsHtml ? `<div class="glyph-tablet-row">${tabletsHtml}</div>` : ""}
+      const primarySlot = document.getElementById("script-primary-slot");
+      if (primarySlot && primary) {
+        primarySlot.innerHTML = `
+          <a class="script-panel script-panel-primary" href="${esc(primary.href)}">
+            <div class="script-panel-media">
+              <img src="${esc(primary.image)}" alt="${esc(primary.image_alt)}">
             </div>
-          `;
-        }
-        if (isLead) {
-          return `
-            <div class="discovery-lead-media">
-              <img src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}">
-            </div>
-          `;
-        }
-        return `<img class="discovery-thumb" src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}" loading="lazy">`;
-      };
-
-      // 1. Render 4 Featured Cards (HT 13 Lead + 3-Card Row)
-      const leadItem = items.find((it) => it.featured && it.lead) || items[0];
-      const featuredItems = items.filter((it) => it.featured && it.id !== leadItem.id);
-      const notebookItems = items.filter((it) => !it.featured);
-
-      const leadSlot = document.getElementById("disc-lead-slot");
-      if (leadSlot && leadItem) {
-        leadSlot.innerHTML = `
-          <a class="discovery-card discovery-lead-card" href="${esc(leadItem.evidence_link)}">
-            ${renderCardMedia(leadItem, true)}
-            <div class="discovery-card-body discovery-lead-body">
-              <div class="proof-row">${renderFeaturedPills(leadItem)}</div>
-              <h2>${esc(leadItem.title)}</h2>
-              <p>${esc(leadItem.summary)}</p>
-              <p class="why-matters"><strong>Why it matters:</strong> ${esc(leadItem.why_it_matters)}</p>
-              <div class="disc-card-foot">
-                <span class="portal-cta">${esc(leadItem.cta || "Read Evidence ->")}</span>
-                <span class="mono" style="font-size:0.71rem;color:var(--muted)">${esc(leadItem.stats)}</span>
+            <div class="script-panel-body">
+              <div class="proof-row">
+                <span class="proof-pill ${esc(primary.status_tone)}">${esc(primary.status)}</span>
+                <span class="proof-pill cyan">${esc(primary.role)}</span>
               </div>
+              <div class="script-panel-sub mono">${esc(primary.subtitle)}</div>
+              <h2>${esc(primary.name)}</h2>
+              <p>${esc(primary.summary)}</p>
+              <div class="script-stat-row">${renderHighlights(primary.highlights)}</div>
+              <span class="portal-cta script-panel-cta">${esc(primary.cta)}</span>
             </div>
           </a>
         `;
       }
 
-      const featGrid = document.getElementById("disc-featured-grid");
-      if (featGrid) {
-        featGrid.innerHTML = featuredItems.map((it) => `
-          <a class="discovery-card ${it.kind === "word" || it.kind === "sign" ? "is-glyph-card" : ""}" href="${esc(it.evidence_link)}">
-            ${renderCardMedia(it, false)}
-            <div class="discovery-card-body">
-              <div class="proof-row">${renderFeaturedPills(it)}</div>
-              <h3>${esc(it.title)}</h3>
-              <p>${esc(it.summary)}</p>
-              <p class="why-matters"><strong>Why it matters:</strong> ${esc(it.why_it_matters)}</p>
-              <span class="portal-cta">${esc(it.cta || "Read Evidence ->")}</span>
+      const secGrid = document.getElementById("script-secondary-grid");
+      if (secGrid) {
+        secGrid.innerHTML = secondary.map((s) => `
+          <a class="script-panel" href="${esc(s.href)}">
+            <div class="script-panel-thumb-wrap">
+              <img class="script-panel-thumb" src="${esc(s.image)}" alt="${esc(s.image_alt)}" loading="lazy">
+            </div>
+            <div class="script-panel-body">
+              <div class="proof-row">
+                <span class="proof-pill ${esc(s.status_tone)}">${esc(s.status)}</span>
+                <span class="proof-pill cyan">${esc(s.role)}</span>
+              </div>
+              <div class="script-panel-sub mono">${esc(s.subtitle)}</div>
+              <h3>${esc(s.name)}</h3>
+              <p>${esc(s.summary)}</p>
+              <div class="script-stat-row">${renderHighlights(s.highlights)}</div>
+              <span class="portal-cta script-panel-cta">${esc(s.cta)}</span>
             </div>
           </a>
         `).join("");
-      }
-
-      // 2. Render Decipherment Progress Panel (computed from data, below articles)
-      const wordSet = new Set(base.confirmed_words || []);
-      const signSet = new Set(base.confirmed_signs || []);
-      const tabletSet = new Set(base.balanced_tablets || []);
-      const langSet = new Set(base.languages_tested || []);
-
-      items.forEach((it) => {
-        if (it.status === "CONFIRMED" && it.kind === "word" && it.reading) wordSet.add(it.reading);
-        if (it.status === "CONFIRMED" && it.kind === "sign" && it.reading) signSet.add(it.reading);
-        if (it.status === "CONFIRMED" && Array.isArray(it.balanced_tablet_ids)) {
-          it.balanced_tablet_ids.forEach((t) => tabletSet.add(t));
-        }
-        if (it.status === "NULL" && Array.isArray(it.languages_tested)) {
-          it.languages_tested.forEach((l) => langSet.add(l));
-        }
-      });
-
-      const barMetrics = [
-        {
-          label: "Words with known meaning",
-          count: wordSet.size,
-          total: base.total_clean_words || 944,
-          unit: "clean words",
-          tone: "cyan",
-          how: "Counts Linear A words anchored by exact accounting roles (KU-RO, PO-TO-KU-RO, KI-RO), verified Cretan place names (Phaistos, Ida, Dikte, Kydonia), or physical vessel drawings on HT 31."
-        },
-        {
-          label: "Signs with confirmed values",
-          count: signSet.size,
-          total: base.total_core_signs || 92,
-          unit: "core signs",
-          tone: "emerald",
-          how: "Counts non-syllabic signs whose values are confirmed by ledger equations (10 fraction signs like J = 1/2 and B = 1/5) or unambiguous commodity pictures (wine, grain, oil, figs, people)."
-        },
-        {
-          label: "Tablets fully balanced",
-          count: tabletSet.size,
-          total: base.total_kuro_tablets || 35,
-          unit: "KU-RO ledgers",
-          tone: "amber",
-          how: "Counts Linear A KU-RO ('total') tablets whose entries either sum cleanly intact (7 tablets) or resolve uniquely through exact rational algebra on damaged edges (11 tablets, including HT 13)."
-        }
-      ];
-
-      const langHow = "Counts candidate Bronze Age language families evaluated through our pre-registered 20% holdout and semantic-slot checks (Hattic, Hurrian, Hittite/Luwian, NW Semitic, Egyptian, Pre-Greek). None matched above decoys; power audit is still pending, so none are closed permanently.";
-
-      const trackerEl = document.getElementById("progress-tracker");
-      if (trackerEl) {
-        const barCardsHtml = barMetrics.map((m) => {
-          const pct = Math.min(100, Math.max(2.2, (m.count / m.total) * 100)).toFixed(1);
-          const displayPct = ((m.count / m.total) * 100).toFixed(1);
-          return `
-            <div class="prog-metric">
-              <div class="prog-metric-head">
-                <span class="prog-metric-label">${esc(m.label)}</span>
-                <span class="prog-metric-num mono"><strong>${m.count}</strong> / ${m.total}</span>
-              </div>
-              <div class="prog-bar-track" role="progressbar" aria-valuenow="${m.count}" aria-valuemin="0" aria-valuemax="${m.total}" aria-label="${esc(m.label)}">
-                <div class="prog-bar-fill tone-${m.tone}" style="width:${pct}%"></div>
-              </div>
-              <div class="prog-metric-foot">
-                <span class="prog-metric-sub mono">${displayPct}% of ${m.total} ${esc(m.unit)}</span>
-                <span class="how-tip" tabindex="0">How we count<span class="how-tip-box" role="tooltip">${esc(m.how)}</span></span>
-              </div>
-            </div>
-          `;
-        }).join("");
-
-        const langCardHtml = `
-          <div class="prog-metric prog-metric-count">
-            <div class="prog-metric-head">
-              <span class="prog-metric-label">Languages tested · none matched yet</span>
-            </div>
-            <div class="prog-count-val mono"><strong>${langSet.size} tested</strong></div>
-            <div class="prog-metric-foot">
-              <span class="prog-metric-sub mono">Power audit pending</span>
-              <span class="how-tip" tabindex="0">How we count<span class="how-tip-box" role="tooltip">${esc(langHow)}</span></span>
-            </div>
-          </div>
-        `;
-
-        trackerEl.innerHTML = `
-          <div class="prog-header">
-            <span class="eyebrow" style="margin:0">Decipherment Progress</span>
-            <span class="mono" style="font-size:0.71rem;color:var(--muted)">Computed live from verified records in discoveries.js</span>
-          </div>
-          <div class="prog-grid">${barCardsHtml}${langCardHtml}</div>
-        `;
-      }
-
-      // 3. Render Collapsed Single-Bar Lab Notebook (non-featured items ONLY, no dates, no NEW badges)
-      const nbSlot = document.getElementById("disc-notebook-slot");
-      if (nbSlot && notebookItems.length) {
-        const rowsHtml = notebookItems.map((it) => `
-          <a class="lab-row" href="${esc(it.evidence_link)}">
-            <span class="proof-pill ${statusTone(it.status)} lab-badge">${esc(it.status_label || it.status)}</span>
-            <div class="lab-row-text">
-              <strong>${esc(it.title)}</strong>
-              <span>${esc(it.summary)}</span>
-            </div>
-            <span class="lab-row-link">${esc(it.cta || "Read note ->")}</span>
-          </a>
-        `).join("");
-
-        nbSlot.innerHTML = `
-          <details class="lab-notebook">
-            <summary class="lab-notebook-summary">
-              <span class="lab-notebook-bar-text"><strong>Lab Notebook</strong> · ${notebookItems.length} supporting studies</span>
-              <span class="lab-notebook-expand mono">Expand</span>
-            </summary>
-            <div class="lab-notebook-list">${rowsHtml}</div>
-          </details>
-        `;
       }
     })();
   </script>

@@ -1,15 +1,77 @@
 /* GATE: Only add CONFIRMED or clearly labeled SUGGESTIVE results that passed the pipeline's permutation and holdout gates.
-   Every entry in window.GLYPHEION_DISCOVERIES renders automatically on /discoveries (featured cards or collapsed Lab Notebook).
-   Adding a CONFIRMED entry with kind: "word" or kind: "sign" (plus glyphs, reading, meaning, tablets) renders the special
-   carved-glyph decipherment card and increments the live Decipherment Progress tracker automatically. */
+   Every entry in window.GLYPHEION_DISCOVERIES is scoped by `script` ("linear-a", "linear-b", "cretan-hieroglyphic")
+   so each script hub (/discoveries/linear-a, /discoveries/linear-b, /discoveries/cretan-hieroglyphic) renders its own
+   strictly scoped progress meter and discoveries without mixing counts across scripts. */
+
+window.GLYPHEION_SCRIPTS = [
+  {
+    id: "linear-a",
+    name: "Linear A",
+    subtitle: "Minoan Crete · c. 1800 to 1450 BCE",
+    role: "PRIMARY CORPUS",
+    status: "UNDECIPHERED",
+    status_tone: "rose",
+    href: "/discoveries/linear-a",
+    image: "/assets/ht13_tablet_decoded_overlay.png",
+    image_alt: "Tablet HT 13 wine receipt computer vision and algebra overlay",
+    summary: "Our flagship undeciphered script. Click in to inspect the strictly Linear A progress meter, the exact HT 13 wine-receipt proof, our pre-registered test of six candidate languages, what it will take to read the full archive, and supporting Lab Notebook studies.",
+    highlights: [
+      "1,721 inscriptions",
+      "12 / 944 known meanings",
+      "18 / 35 balanced KU-RO ledgers",
+      "6 languages tested (none matched yet)"
+    ],
+    cta: "Open Linear A Hub ->",
+    primary: true
+  },
+  {
+    id: "linear-b",
+    name: "Linear B",
+    subtitle: "Mycenaean Greece & Knossos · c. 1450 to 1200 BCE",
+    role: "BLIND VALIDATION CONTROL",
+    status: "DECIPHERED (1952)",
+    status_tone: "emerald",
+    href: "/discoveries/linear-b",
+    image: "/assets/linear_b_validation_grid.png",
+    image_alt: "Blind Linear B validation control scorecard",
+    summary: "Our strict proof of method. Before trusting any claim on unread Linear A, we wipe every Greek letter off 5,832 Linear B tablets and force our blind solvers to recover Ventris's vowel grid and ancient Greek cognates from scratch.",
+    highlights: [
+      "5,832 tablets",
+      "71.4% blind vowel grid (+13.44σ)",
+      "91.8% blind Greek cognates (+58.52σ)"
+    ],
+    cta: "Open Linear B Control Hub ->",
+    primary: false
+  },
+  {
+    id: "cretan-hieroglyphic",
+    name: "Cretan Hieroglyphic & Future Scripts",
+    subtitle: "Early Minoan Crete (CHIC) & Upcoming Multi-Script Runs",
+    role: "SISTER SCRIPT + ROADMAP",
+    status: "UNDECIPHERED",
+    status_tone: "amber",
+    href: "/discoveries/cretan-hieroglyphic",
+    image: "/assets/minoan_bedrock_synthesis.png",
+    image_alt: "Multi-script analysis chart including Cretan Hieroglyphic CHIC bridge testing",
+    summary: "Crete's earlier pictorial script (331 seals and clay bars from the CHIC archive) plus our roadmap for Cypro-Minoan and Proto-Elamite. Every new script gets its own dedicated hub once it passes our permutation and holdout gates.",
+    highlights: [
+      "331 CHIC records",
+      "Linear A lookalike bridge: NULL (p = 0.365)",
+      "Next: Cypro-Minoan & Proto-Elamite"
+    ],
+    cta: "Open CHIC & Roadmap Hub ->",
+    primary: false
+  }
+];
 
 window.GLYPHEION_PROGRESS_BASE = {
+  script: "linear-a",
   total_clean_words: 944,
   total_core_signs: 92,
   total_kuro_tablets: 35,
   total_languages_tested: 6,
 
-  // Words with established meaning, place identity, or picture-labeled vessel identity
+  // Linear A words with established meaning, place identity, or picture-labeled vessel identity
   confirmed_words: [
     "KU-RO",
     "PO-TO-KU-RO",
@@ -25,7 +87,7 @@ window.GLYPHEION_PROGRESS_BASE = {
     "SU-PA3-RA"
   ],
 
-  // Non-syllabic signs with algebraically solved fraction values (metrics/linear_a_accounting.json)
+  // Linear A non-syllabic signs with algebraically solved fraction values (metrics/linear_a_accounting.json)
   // or unambiguous commodity picture meanings
   confirmed_signs: [
     "J (1/2)",
@@ -45,7 +107,7 @@ window.GLYPHEION_PROGRESS_BASE = {
     "VIR (people)"
   ],
 
-  // 7 intact exact-sum + 11 uniquely solved damaged KU-RO tablets (metrics/linear_a_accounting.json)
+  // 7 intact exact-sum + 11 uniquely solved damaged Linear A KU-RO tablets (metrics/linear_a_accounting.json)
   balanced_tablets: [
     "HT 9b",
     "HT 11b",
@@ -67,7 +129,7 @@ window.GLYPHEION_PROGRESS_BASE = {
     "HT 127b"
   ],
 
-  // Candidate Bronze Age families evaluated on pre-registered 20% holdout & semantic-slot checks (Phase 9)
+  // Candidate Bronze Age families evaluated on Linear A pre-registered 20% holdout & semantic-slot checks (Phase 9)
   languages_tested: [
     "Hattic",
     "Hurrian",
@@ -81,6 +143,7 @@ window.GLYPHEION_PROGRESS_BASE = {
 window.GLYPHEION_DISCOVERIES = [
   {
     id: "ht13-wine-ledger",
+    script: "linear-a",
     date: "2026-12-10",
     title: "Balancing a 3,500-year-old wine receipt",
     status: "CONFIRMED",
@@ -96,6 +159,7 @@ window.GLYPHEION_DISCOVERIES = [
   },
   {
     id: "no-language-match",
+    script: "linear-a",
     date: "2026-12-15",
     title: "No known language matches Linear A",
     status: "NULL",
@@ -110,22 +174,8 @@ window.GLYPHEION_DISCOVERIES = [
     stats: "0/6 families pass holdout + slot check (p_holm = 1.00)"
   },
   {
-    id: "blind-linear-b",
-    date: "2026-12-08",
-    title: "How we know the method works",
-    status: "METHOD",
-    status_label: "METHOD VALIDATION",
-    featured: true,
-    image: "/assets/linear_b_validation_grid.png",
-    image_alt: "Blind Linear B validation control scorecard",
-    summary: "Not a discovery about Minoan, but our proof of method: after wiping every Greek sound off 5,832 Linear B tablets, our blind solvers recovered 71.4% of Ventris's vowel chart (+13.44 sigma) and 91.8% of Greek cognates (+58.52 sigma).",
-    why_it_matters: "Passing a blind exam on solved Greek is what makes our roadmap limits and null results on unread Linear A trustworthy.",
-    evidence_link: "/discoveries/blind-linear-b",
-    cta: "See Proof of Method ->",
-    stats: "71.4% vowel grid (+13.44σ) · 91.8% cognates (+58.52σ)"
-  },
-  {
     id: "rosetta-limit",
+    script: "linear-a",
     date: "2026-12-14",
     title: "What it will take to read Linear A",
     status: "CONFIRMED",
@@ -140,6 +190,7 @@ window.GLYPHEION_DISCOVERIES = [
   },
   {
     id: "mountain-prayers",
+    script: "linear-a",
     date: "2026-12-12",
     title: "Stone altars & grammar",
     status: "CONFIRMED",
@@ -154,6 +205,7 @@ window.GLYPHEION_DISCOVERIES = [
   },
   {
     id: "trade-cups-vs-isolate",
+    script: "linear-a",
     date: "2026-12-12",
     title: "Some cup names may be trade loanwords",
     status: "SUGGESTIVE",
@@ -168,6 +220,7 @@ window.GLYPHEION_DISCOVERIES = [
   },
   {
     id: "palace-economy",
+    script: "linear-a",
     date: "2026-12-11",
     title: "Cretan cities & rations",
     status: "CONFIRMED",
@@ -179,24 +232,22 @@ window.GLYPHEION_DISCOVERIES = [
     evidence_link: "/discoveries/palace-economy",
     cta: "Read note ->",
     stats: "13 shared Cretan anchors (+8.72σ) · 2:1 GRA:OLE (p = 0.003)"
+  },
+  {
+    id: "blind-linear-b",
+    script: "linear-b",
+    date: "2026-12-08",
+    title: "How we know the method works",
+    status: "METHOD",
+    status_label: "METHOD VALIDATION",
+    featured: true,
+    lead: true,
+    image: "/assets/linear_b_validation_grid.png",
+    image_alt: "Blind Linear B validation control scorecard",
+    summary: "Not a discovery about Minoan, but our proof of method: after wiping every Greek sound off 5,832 Linear B tablets, our blind solvers recovered 71.4% of Ventris's vowel chart (+13.44 sigma) and 91.8% of Greek cognates (+58.52 sigma).",
+    why_it_matters: "Passing a blind exam on solved Greek is what makes our roadmap targets and null results on unread Linear A trustworthy.",
+    evidence_link: "/discoveries/blind-linear-b",
+    cta: "See Proof of Method ->",
+    stats: "71.4% vowel grid (+13.44σ) · 91.8% cognates (+58.52σ)"
   }
 ];
-
-/* Example schema for future CONFIRMED word or sign decipherments (auto-renders special glyph card):
-  {
-    id: "word-example",
-    date: "2027-01-10",
-    kind: "word",               // or "sign"
-    glyphs: "𐘯𐘁",              // rendered in large carved Linear A display typography
-    reading: "KU-RO",
-    meaning: "Total",
-    tablets: ["HT 13", "HT 104", "HT 122a"],
-    title: "Confirmed reading of ...",
-    status: "CONFIRMED",
-    featured: true,
-    summary: "...",
-    why_it_matters: "...",
-    evidence_link: "/discoveries/...",
-    stats: "..."
-  }
-*/
