@@ -32,6 +32,7 @@
   </header>
 
   <main id="main">
+    <nav id="civ-chapter-rail" class="civ-rail" aria-label="Chapter navigation"></nav>
     <article id="civ-root" class="civ-detail-wrap"></article>
   </main>
 
@@ -187,7 +188,7 @@
           </figure>
         ` : "";
         return `
-          <div class="story-chapter ${idx % 2 === 1 ? "is-alt" : ""}">
+          <div id="civ-ch-${idx + 1}" class="story-chapter ${idx % 2 === 1 ? "is-alt" : ""}">
             <div class="story-text">
               <span class="story-ch-label">${esc(ch.label)}</span>
               <h3>${esc(ch.title)}</h3>
@@ -268,7 +269,7 @@
         </nav>
 
         <!-- FULL-BLEED FRESCO HERO WITH HONEST CREDIT -->
-        <section class="civ-hero-block">
+        <section id="civ-overview" class="civ-hero-block">
           <div class="civ-hero-img-wrap">
             <img src="${esc(civ.hero_image)}" alt="${esc(civ.hero_alt)}" style="object-position:${esc(civ.hero_position || "center center")}">
             <div class="civ-hero-overlay">
@@ -321,7 +322,7 @@
         </section>
 
         <!-- HORIZONTAL MUSEUM GALLERY STRIP -->
-        <section class="civ-section-block">
+        <section id="civ-gallery" class="civ-section-block">
           <div class="civ-gallery-head">
             <div>
               <p class="eyebrow">Museum Gallery</p>
@@ -337,7 +338,7 @@
         </section>
 
         <!-- THE SCRIPT -->
-        <section class="civ-section-block">
+        <section id="civ-script" class="civ-section-block">
           <p class="eyebrow">How They Wrote</p>
           <h2>The Script</h2>
           <div class="script-specs-grid">
@@ -358,7 +359,7 @@
         </section>
 
         <!-- WHAT WE KNOW VS. WHAT'S UNKNOWN -->
-        <section class="civ-section-block">
+        <section id="civ-known" class="civ-section-block">
           <p class="eyebrow">Evidence &amp; Open Questions</p>
           <h2>What We Know vs. What's Still Unknown</h2>
           <div class="known-unknown-grid">
@@ -374,14 +375,14 @@
         </section>
 
         <!-- DECIPHERMENT HISTORY -->
-        <section class="civ-section-block">
+        <section id="civ-history" class="civ-section-block">
           <p class="eyebrow">Key Turning Points</p>
           <h2>Decipherment History</h2>
           <div class="history-list">${historyHtml}</div>
         </section>
 
         <!-- GLYPHEION FINDINGS -->
-        <section class="civ-section-block">
+        <section id="civ-findings" class="civ-section-block">
           <p class="eyebrow">The Numbers · Tested Against Random Shuffles</p>
           <h2>What GLYPHEION Found on ${esc(civ.name)}</h2>
           <p class="sub-lead" style="margin-bottom:1.15rem">
@@ -398,6 +399,77 @@
           <a href="/civ?id=${encodeURIComponent(otherCiv.id)}">Next Civilization: ${esc(otherCiv.name)} (${esc(otherCiv.status)}) -></a>
         </nav>` : ""}
       `;
+
+      // Build quiet left-edge chapter navigation rail & live scroll-spy
+      const rail = document.getElementById("civ-chapter-rail");
+      if (rail) {
+        const shortLabel = (title) => {
+          const words = String(title || "").split(/\s+/);
+          const trimmed = words.slice(0, 3).join(" ");
+          return trimmed.length > 22 ? trimmed.slice(0, 21) + "..." : trimmed;
+        };
+        const stops = [
+          { id: "civ-overview", label: "Overview", isCh: false },
+          ...(civ.story_chapters || []).map((ch, i) => ({
+            id: `civ-ch-${i + 1}`,
+            label: `0${i + 1} · ${shortLabel(ch.title)}`,
+            full: `${ch.label}: ${ch.title}`,
+            isCh: true
+          })),
+          { id: "civ-gallery", label: "Gallery", isCh: false },
+          { id: "civ-script", label: "The Script", isCh: false },
+          { id: "civ-known", label: "Known / Unknown", isCh: false },
+          { id: "civ-history", label: "History", isCh: false },
+          { id: "civ-findings", label: "Findings", isCh: false }
+        ];
+
+        rail.innerHTML = `<div class="civ-rail-track"></div>` + stops.map((s, idx) => `
+          <a class="civ-rail-item ${s.isCh ? "is-chapter" : ""} ${idx === 0 ? "is-active" : ""}"
+             href="#${s.id}" data-target="${s.id}" title="${esc(s.full || s.label)}">
+            <span class="civ-rail-dot" aria-hidden="true"></span>
+            <span class="civ-rail-label">${esc(s.label)}</span>
+          </a>
+        `).join("");
+
+        const links = Array.from(rail.querySelectorAll(".civ-rail-item"));
+        const setActive = (activeId) => {
+          links.forEach((a) => {
+            const on = a.dataset.target === activeId;
+            a.classList.toggle("is-active", on);
+            if (on) a.setAttribute("aria-current", "location");
+            else a.removeAttribute("aria-current");
+          });
+        };
+
+        links.forEach((a) => {
+          a.addEventListener("click", (e) => {
+            const target = document.getElementById(a.dataset.target);
+            if (!target) return;
+            e.preventDefault();
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+            setActive(a.dataset.target);
+          });
+        });
+
+        const targets = stops.map((s) => document.getElementById(s.id)).filter(Boolean);
+        let ticking = false;
+        const updateOnScroll = () => {
+          ticking = false;
+          const y = window.scrollY + window.innerHeight * 0.30;
+          let current = targets[0]?.id || "civ-overview";
+          for (const el of targets) {
+            if (el.offsetTop <= y) current = el.id;
+          }
+          setActive(current);
+        };
+        window.addEventListener("scroll", () => {
+          if (!ticking) {
+            ticking = true;
+            requestAnimationFrame(updateOnScroll);
+          }
+        }, { passive: true });
+        updateOnScroll();
+      }
 
       // Wire horizontal gallery strip arrows
       const strip = document.getElementById("civ-gallery-strip");

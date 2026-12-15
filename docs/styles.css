@@ -1946,6 +1946,132 @@ dialog#word-modal::backdrop {
   gap: 1.75rem;
 }
 
+.civ-detail-wrap [id^="civ-"] {
+  scroll-margin-top: 78px;
+}
+
+/* Quiet Left-Edge Chapter Navigation Rail (Desktop Gutter Only) */
+.civ-rail {
+  position: fixed;
+  inset-inline-start: 18px;
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  z-index: 24;
+  display: flex;
+  flex-direction: column;
+  gap: 0.36rem;
+  max-inline-size: 158px;
+  opacity: 0.36;
+  transition: opacity 0.24s ease;
+}
+
+.civ-rail:hover,
+.civ-rail:focus-within {
+  opacity: 0.96;
+}
+
+.civ-rail-track {
+  position: absolute;
+  inset-inline-start: 4px;
+  inset-block: 9px;
+  inline-size: 1px;
+  background: linear-gradient(180deg, transparent, rgba(148, 163, 184, 0.32) 12%, rgba(148, 163, 184, 0.32) 88%, transparent);
+  pointer-events: none;
+}
+
+.civ-rail-item {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.16rem 0.25rem 0.16rem 0;
+  color: rgba(148, 163, 184, 0.78);
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  transition: color 0.18s ease, transform 0.18s ease;
+}
+
+.civ-rail-item.is-chapter {
+  font-size: 0.65rem;
+  color: rgba(148, 163, 184, 0.64);
+}
+
+.civ-rail-dot {
+  position: relative;
+  z-index: 1;
+  inline-size: 9px;
+  block-size: 9px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: #0e1726;
+  border: 1.5px solid rgba(148, 163, 184, 0.45);
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.civ-rail-item.is-chapter .civ-rail-dot {
+  inline-size: 7px;
+  block-size: 7px;
+  margin-inline-start: 1px;
+}
+
+.civ-rail-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.civ-rail-item:hover {
+  color: #f1f5f9;
+  text-decoration: none;
+}
+
+.civ-rail-item:hover .civ-rail-dot {
+  border-color: var(--cyan);
+  background: rgba(56, 189, 248, 0.28);
+}
+
+.civ-rail-item.is-active {
+  color: #f8fafc;
+}
+
+.civ-rail-item.is-active .civ-rail-dot {
+  background: var(--cyan);
+  border-color: var(--cyan);
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.65);
+  transform: scale(1.15);
+}
+
+/* On mid-size laptops (1180px - 1390px), keep a super-slim dot-only rail that expands labels on hover */
+@media (max-width: 1390px) and (min-width: 1160px) {
+  .civ-rail {
+    inset-inline-start: 12px;
+    max-inline-size: none;
+  }
+  .civ-rail-label {
+    opacity: 0;
+    pointer-events: none;
+    background: rgba(7, 11, 18, 0.92);
+    border: 1px solid var(--border-hi);
+    padding: 0.14rem 0.45rem;
+    border-radius: 6px;
+    transition: opacity 0.16s ease;
+  }
+  .civ-rail:hover .civ-rail-label,
+  .civ-rail:focus-within .civ-rail-label {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 1159px) {
+  .civ-rail {
+    display: none;
+  }
+}
+
 .civ-hero-block {
   border: 1px solid var(--border);
   border-radius: 16px;
