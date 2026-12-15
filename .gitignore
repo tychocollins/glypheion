@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Cached external corpora & large artifacts
+data/raw/
+data/processed/
+data/models/
+*.parquet
+.DS_Store
+.vercel/

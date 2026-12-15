@@ -1,0 +1,1386 @@
+{
+  "corpus_summary": {
+    "intact_word_types": 4847,
+    "intact_word_tokens": 12782,
+    "blind_sign_inventory": 70
+  },
+  "summary": {
+    "gate_passed": true,
+    "pure_vowel_precision_at_5": 0.8,
+    "pure_vowel_p_value": 0.000999,
+    "kober_productive_triplets": 190,
+    "kober_bridge_consonant_precision": 0.2368,
+    "kober_suffix_consonant_precision": 0.6895,
+    "consonant_pair_precision_at_15": 0.6,
+    "consonant_pair_precision_at_25": 0.52,
+    "consonant_pair_p_value": 0.000999,
+    "vowel_column_accuracy": 0.7143,
+    "vowel_column_p_value": 0.000999,
+    "vowel_column_z_score": 13.44,
+    "grid_row_consonant_precision": 0.2626,
+    "suffix_entropy_p_value": 0.000999,
+    "n_permutations": 1000,
+    "mit_neurodecipher_vowel_acc": 0.6774,
+    "mit_neurodecipher_z_score": 11.14,
+    "mit_neurodecipher_p_value": 0.000999
+  },
+  "mit_neurodecipher_benchmark": {
+    "dataset": "MIT CSAIL NeuroDecipher (linear_b-greek.cog)",
+    "cognate_rows_loaded": 919,
+    "blind_words_evaluated": 899,
+    "blind_sign_inventory": 62,
+    "gate_passed": true,
+    "pure_vowel_precision_at_5": 0.6,
+    "pure_vowel_p_value": 0.010989,
+    "vowel_column_accuracy": 0.6774,
+    "vowel_column_z_score": 11.14,
+    "vowel_column_p_value": 0.000999,
+    "consonant_pair_precision_at_15": 0.5333,
+    "consonant_pair_precision_at_25": 0.44,
+    "consonant_pair_p_value": 0.000999,
+    "greek_cognate_edge_vowel_match": 0.5901,
+    "n_permutations": 1000
+  },
+  "evaluation": {
+    "pure_vowel_precision_at_5": 0.8,
+    "pure_vowel_hits": [
+      {
+        "blind_id": "SIGN_042",
+        "true_sign": "au",
+        "is_pure_vowel": true
+      },
+      {
+        "blind_id": "SIGN_029",
+        "true_sign": "a3",
+        "is_pure_vowel": true
+      },
+      {
+        "blind_id": "SIGN_058",
+        "true_sign": "a",
+        "is_pure_vowel": true
+      },
+      {
+        "blind_id": "SIGN_045",
+        "true_sign": "e",
+        "is_pure_vowel": true
+      },
+      {
+        "blind_id": "SIGN_056",
+        "true_sign": "ku",
+        "is_pure_vowel": false
+      }
+    ],
+    "kober_productive_triplets": 190,
+    "kober_bridge_consonant_precision": 0.2368,
+    "kober_suffix_consonant_precision": 0.6895,
+    "sample_discovered_triplets": [
+      {
+        "stem_real": "e-re-pa",
+        "words_real": [
+          "e-re-pa-ta",
+          "e-re-pa-te-ja",
+          "e-re-pa-te-jo"
+        ],
+        "bridge_pair_real": [
+          "ta",
+          "te"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "a-ko",
+        "words_real": [
+          "a-ko-ro",
+          "a-ko-ra-ja",
+          "a-ko-ra-jo"
+        ],
+        "bridge_pair_real": [
+          "ro",
+          "ra"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "e-re-pa",
+        "words_real": [
+          "e-re-pa-to",
+          "e-re-pa-te-ja",
+          "e-re-pa-te-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "te"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "e-qe",
+        "words_real": [
+          "e-qe-ta",
+          "e-qe-si-ja",
+          "e-qe-si-jo"
+        ],
+        "bridge_pair_real": [
+          "ta",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "tu-ri",
+        "words_real": [
+          "tu-ri-ta",
+          "tu-ri-si-ja",
+          "tu-ri-si-jo"
+        ],
+        "bridge_pair_real": [
+          "ta",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "e-ti",
+        "words_real": [
+          "e-ti-we",
+          "e-ti-wa-ja",
+          "e-ti-wa-jo"
+        ],
+        "bridge_pair_real": [
+          "we",
+          "wa"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "pa-i",
+        "words_real": [
+          "pa-i-to",
+          "pa-i-ti-ja",
+          "pa-i-ti-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "ti"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "ru-ki",
+        "words_real": [
+          "ru-ki-to",
+          "ru-ki-ti-ja",
+          "ru-ki-ti-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "ti"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "ti-ri",
+        "words_real": [
+          "ti-ri-to",
+          "ti-ri-ti-ja",
+          "ti-ri-ti-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "ti"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "a-mi-ni",
+        "words_real": [
+          "a-mi-ni-so",
+          "a-mi-ni-si-ja",
+          "a-mi-ni-si-jo"
+        ],
+        "bridge_pair_real": [
+          "so",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "mi-ni",
+        "words_real": [
+          "mi-ni-so",
+          "mi-ni-si-ja",
+          "mi-ni-si-jo"
+        ],
+        "bridge_pair_real": [
+          "so",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "ko-no",
+        "words_real": [
+          "ko-no-so",
+          "ko-no-si-ja",
+          "ko-no-si-jo"
+        ],
+        "bridge_pair_real": [
+          "so",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "tu-ri",
+        "words_real": [
+          "tu-ri-so",
+          "tu-ri-si-ja",
+          "tu-ri-si-jo"
+        ],
+        "bridge_pair_real": [
+          "so",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": true,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "mi-ni",
+        "words_real": [
+          "mi-ni-to",
+          "mi-ni-si-ja",
+          "mi-ni-si-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "ta-ra",
+        "words_real": [
+          "ta-ra-to",
+          "ta-ra-si-ja",
+          "ta-ra-si-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "ko-ri",
+        "words_real": [
+          "ko-ri-to",
+          "ko-ri-si-ja",
+          "ko-ri-si-jo"
+        ],
+        "bridge_pair_real": [
+          "to",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "mi-ni",
+        "words_real": [
+          "mi-ni-jo",
+          "mi-ni-si-ja",
+          "mi-ni-si-jo"
+        ],
+        "bridge_pair_real": [
+          "jo",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "ta-ra",
+        "words_real": [
+          "ta-ra-jo",
+          "ta-ra-si-ja",
+          "ta-ra-si-jo"
+        ],
+        "bridge_pair_real": [
+          "jo",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "tu-ri",
+        "words_real": [
+          "tu-ri-jo",
+          "tu-ri-si-ja",
+          "tu-ri-si-jo"
+        ],
+        "bridge_pair_real": [
+          "jo",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      },
+      {
+        "stem_real": "qe-ra",
+        "words_real": [
+          "qe-ra-jo",
+          "qe-ra-si-ja",
+          "qe-ra-si-jo"
+        ],
+        "bridge_pair_real": [
+          "jo",
+          "si"
+        ],
+        "suffix_pair_real": [
+          "ja",
+          "jo"
+        ],
+        "bridge_shares_consonant": false,
+        "suffix_shares_consonant": true,
+        "paradigm_support": 74
+      }
+    ],
+    "consonant_pair_precision_at_15": 0.6,
+    "consonant_pair_precision_at_25": 0.52,
+    "consonant_pair_precision_at_40": 0.425,
+    "top_consonant_pairs": [
+      {
+        "blind_pair": [
+          "SIGN_065",
+          "SIGN_062"
+        ],
+        "real_pair": [
+          "jo",
+          "ja"
+        ],
+        "same_consonant": true,
+        "score": 3.9283
+      },
+      {
+        "blind_pair": [
+          "SIGN_006",
+          "SIGN_025"
+        ],
+        "real_pair": [
+          "u",
+          "we"
+        ],
+        "same_consonant": false,
+        "score": 3.2835
+      },
+      {
+        "blind_pair": [
+          "SIGN_046",
+          "SIGN_050"
+        ],
+        "real_pair": [
+          "ta",
+          "te"
+        ],
+        "same_consonant": true,
+        "score": 2.6234
+      },
+      {
+        "blind_pair": [
+          "SIGN_046",
+          "SIGN_041"
+        ],
+        "real_pair": [
+          "ta",
+          "to"
+        ],
+        "same_consonant": true,
+        "score": 2.5579
+      },
+      {
+        "blind_pair": [
+          "SIGN_059",
+          "SIGN_016"
+        ],
+        "real_pair": [
+          "ri",
+          "ra2"
+        ],
+        "same_consonant": true,
+        "score": 2.2131
+      },
+      {
+        "blind_pair": [
+          "SIGN_025",
+          "SIGN_001"
+        ],
+        "real_pair": [
+          "we",
+          "wa"
+        ],
+        "same_consonant": true,
+        "score": 2.2079
+      },
+      {
+        "blind_pair": [
+          "SIGN_067",
+          "SIGN_025"
+        ],
+        "real_pair": [
+          "wo",
+          "we"
+        ],
+        "same_consonant": true,
+        "score": 2.1916
+      },
+      {
+        "blind_pair": [
+          "SIGN_006",
+          "SIGN_067"
+        ],
+        "real_pair": [
+          "u",
+          "wo"
+        ],
+        "same_consonant": false,
+        "score": 2.0684
+      },
+      {
+        "blind_pair": [
+          "SIGN_023",
+          "SIGN_064"
+        ],
+        "real_pair": [
+          "ro",
+          "ra"
+        ],
+        "same_consonant": true,
+        "score": 2.0346
+      },
+      {
+        "blind_pair": [
+          "SIGN_023",
+          "SIGN_041"
+        ],
+        "real_pair": [
+          "ro",
+          "to"
+        ],
+        "same_consonant": false,
+        "score": 1.9983
+      },
+      {
+        "blind_pair": [
+          "SIGN_041",
+          "SIGN_050"
+        ],
+        "real_pair": [
+          "to",
+          "te"
+        ],
+        "same_consonant": true,
+        "score": 1.9479
+      },
+      {
+        "blind_pair": [
+          "SIGN_067",
+          "SIGN_022"
+        ],
+        "real_pair": [
+          "wo",
+          "no"
+        ],
+        "same_consonant": false,
+        "score": 1.9305
+      },
+      {
+        "blind_pair": [
+          "SIGN_046",
+          "SIGN_023"
+        ],
+        "real_pair": [
+          "ta",
+          "ro"
+        ],
+        "same_consonant": false,
+        "score": 1.8141
+      },
+      {
+        "blind_pair": [
+          "SIGN_041",
+          "SIGN_015"
+        ],
+        "real_pair": [
+          "to",
+          "ti"
+        ],
+        "same_consonant": true,
+        "score": 1.7769
+      },
+      {
+        "blind_pair": [
+          "SIGN_065",
+          "SIGN_016"
+        ],
+        "real_pair": [
+          "jo",
+          "ra2"
+        ],
+        "same_consonant": false,
+        "score": 1.7316
+      },
+      {
+        "blind_pair": [
+          "SIGN_062",
+          "SIGN_025"
+        ],
+        "real_pair": [
+          "ja",
+          "we"
+        ],
+        "same_consonant": false,
+        "score": 1.7275
+      },
+      {
+        "blind_pair": [
+          "SIGN_063",
+          "SIGN_004"
+        ],
+        "real_pair": [
+          "si",
+          "so"
+        ],
+        "same_consonant": true,
+        "score": 1.7184
+      },
+      {
+        "blind_pair": [
+          "SIGN_041",
+          "SIGN_038"
+        ],
+        "real_pair": [
+          "to",
+          "o"
+        ],
+        "same_consonant": false,
+        "score": 1.7174
+      },
+      {
+        "blind_pair": [
+          "SIGN_065",
+          "SIGN_059"
+        ],
+        "real_pair": [
+          "jo",
+          "ri"
+        ],
+        "same_consonant": false,
+        "score": 1.6856
+      },
+      {
+        "blind_pair": [
+          "SIGN_046",
+          "SIGN_063"
+        ],
+        "real_pair": [
+          "ta",
+          "si"
+        ],
+        "same_consonant": false,
+        "score": 1.6851
+      },
+      {
+        "blind_pair": [
+          "SIGN_023",
+          "SIGN_054"
+        ],
+        "real_pair": [
+          "ro",
+          "re"
+        ],
+        "same_consonant": true,
+        "score": 1.6661
+      },
+      {
+        "blind_pair": [
+          "SIGN_025",
+          "SIGN_069"
+        ],
+        "real_pair": [
+          "we",
+          "wi"
+        ],
+        "same_consonant": true,
+        "score": 1.6657
+      },
+      {
+        "blind_pair": [
+          "SIGN_065",
+          "SIGN_066"
+        ],
+        "real_pair": [
+          "jo",
+          "je"
+        ],
+        "same_consonant": true,
+        "score": 1.6566
+      },
+      {
+        "blind_pair": [
+          "SIGN_006",
+          "SIGN_069"
+        ],
+        "real_pair": [
+          "u",
+          "wi"
+        ],
+        "same_consonant": false,
+        "score": 1.6479
+      },
+      {
+        "blind_pair": [
+          "SIGN_046",
+          "SIGN_064"
+        ],
+        "real_pair": [
+          "ta",
+          "ra"
+        ],
+        "same_consonant": false,
+        "score": 1.6415
+      },
+      {
+        "blind_pair": [
+          "SIGN_065",
+          "SIGN_063"
+        ],
+        "real_pair": [
+          "jo",
+          "si"
+        ],
+        "same_consonant": false,
+        "score": 1.6128
+      },
+      {
+        "blind_pair": [
+          "SIGN_062",
+          "SIGN_006"
+        ],
+        "real_pair": [
+          "ja",
+          "u"
+        ],
+        "same_consonant": false,
+        "score": 1.6064
+      },
+      {
+        "blind_pair": [
+          "SIGN_046",
+          "SIGN_008"
+        ],
+        "real_pair": [
+          "ta",
+          "ne"
+        ],
+        "same_consonant": false,
+        "score": 1.6022
+      },
+      {
+        "blind_pair": [
+          "SIGN_023",
+          "SIGN_059"
+        ],
+        "real_pair": [
+          "ro",
+          "ri"
+        ],
+        "same_consonant": true,
+        "score": 1.587
+      },
+      {
+        "blind_pair": [
+          "SIGN_023",
+          "SIGN_015"
+        ],
+        "real_pair": [
+          "ro",
+          "ti"
+        ],
+        "same_consonant": false,
+        "score": 1.5749
+      }
+    ],
+    "vowel_column_accuracy": 0.7143,
+    "vowel_column_mapping": {
+      "0": "i",
+      "1": "o",
+      "2": "e",
+      "3": "u",
+      "4": "a"
+    },
+    "vowel_confusion_matrix": [
+      [
+        12,
+        1,
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        11,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        11,
+        0
+      ],
+      [
+        5,
+        1,
+        0,
+        1,
+        6
+      ]
+    ],
+    "vowel_labels": [
+      "a",
+      "e",
+      "i",
+      "o",
+      "u"
+    ],
+    "grid_row_consonant_precision": 0.2626,
+    "decoded_grid_rows": [
+      {
+        "o": {
+          "blind_id": "SIGN_010",
+          "true_sign": "do",
+          "true_consonant": "d",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_045",
+          "true_sign": "e",
+          "true_consonant": "V",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_042",
+          "true_sign": "au",
+          "true_consonant": "V",
+          "true_vowel": "u"
+        },
+        "a": {
+          "blind_id": "SIGN_058",
+          "true_sign": "a",
+          "true_consonant": "V",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_048",
+          "true_sign": "di",
+          "true_consonant": "d",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_065",
+          "true_sign": "jo",
+          "true_consonant": "j",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_066",
+          "true_sign": "je",
+          "true_consonant": "j",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_028",
+          "true_sign": "ru",
+          "true_consonant": "r",
+          "true_vowel": "u"
+        },
+        "a": {
+          "blind_id": "SIGN_062",
+          "true_sign": "ja",
+          "true_consonant": "j",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_069",
+          "true_sign": "wi",
+          "true_consonant": "w",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_025",
+          "true_sign": "we",
+          "true_consonant": "w",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_027",
+          "true_sign": "su",
+          "true_consonant": "s",
+          "true_vowel": "u"
+        },
+        "a": {
+          "blind_id": "SIGN_006",
+          "true_sign": "u",
+          "true_consonant": "V",
+          "true_vowel": "u"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_051",
+          "true_sign": "i",
+          "true_consonant": "V",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_046",
+          "true_sign": "ta",
+          "true_consonant": "t",
+          "true_vowel": "a"
+        },
+        "e": {
+          "blind_id": "SIGN_050",
+          "true_sign": "te",
+          "true_consonant": "t",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_019",
+          "true_sign": "a2",
+          "true_consonant": "V",
+          "true_vowel": "a"
+        },
+        "a": {
+          "blind_id": "SIGN_039",
+          "true_sign": "sa",
+          "true_consonant": "s",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_059",
+          "true_sign": "ri",
+          "true_consonant": "r",
+          "true_vowel": "i"
+        },
+        "a": {
+          "blind_id": "SIGN_016",
+          "true_sign": "ra2",
+          "true_consonant": "r",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_055",
+          "true_sign": "mi",
+          "true_consonant": "m",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_023",
+          "true_sign": "ro",
+          "true_consonant": "r",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_054",
+          "true_sign": "re",
+          "true_consonant": "r",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_061",
+          "true_sign": "ra3",
+          "true_consonant": "r",
+          "true_vowel": "a"
+        },
+        "a": {
+          "blind_id": "SIGN_064",
+          "true_sign": "ra",
+          "true_consonant": "r",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_015",
+          "true_sign": "ti",
+          "true_consonant": "t",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_041",
+          "true_sign": "to",
+          "true_consonant": "t",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_033",
+          "true_sign": "pe",
+          "true_consonant": "p",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_057",
+          "true_sign": "po",
+          "true_consonant": "p",
+          "true_vowel": "o"
+        },
+        "a": {
+          "blind_id": "SIGN_038",
+          "true_sign": "o",
+          "true_consonant": "V",
+          "true_vowel": "o"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_063",
+          "true_sign": "si",
+          "true_consonant": "s",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_004",
+          "true_sign": "so",
+          "true_consonant": "s",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_014",
+          "true_sign": "zo",
+          "true_consonant": "z",
+          "true_vowel": "o"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_012",
+          "true_sign": "ki",
+          "true_consonant": "k",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_009",
+          "true_sign": "ko",
+          "true_consonant": "k",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_052",
+          "true_sign": "se",
+          "true_consonant": "s",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_013",
+          "true_sign": "pu",
+          "true_consonant": "p",
+          "true_vowel": "u"
+        },
+        "a": {
+          "blind_id": "SIGN_036",
+          "true_sign": "ka",
+          "true_consonant": "k",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_022",
+          "true_sign": "no",
+          "true_consonant": "n",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_047",
+          "true_sign": "ze",
+          "true_consonant": "z",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_011",
+          "true_sign": "tu",
+          "true_consonant": "t",
+          "true_vowel": "u"
+        },
+        "a": {
+          "blind_id": "SIGN_032",
+          "true_sign": "na",
+          "true_consonant": "n",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_024",
+          "true_sign": "ni",
+          "true_consonant": "n",
+          "true_vowel": "i"
+        },
+        "o": {
+          "blind_id": "SIGN_043",
+          "true_sign": "pi",
+          "true_consonant": "p",
+          "true_vowel": "i"
+        },
+        "e": {
+          "blind_id": "SIGN_008",
+          "true_sign": "ne",
+          "true_consonant": "n",
+          "true_vowel": "e"
+        },
+        "u": {
+          "blind_id": "SIGN_029",
+          "true_sign": "a3",
+          "true_consonant": "V",
+          "true_vowel": "a"
+        },
+        "a": {
+          "blind_id": "SIGN_026",
+          "true_sign": "ma",
+          "true_consonant": "m",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_017",
+          "true_sign": "qo",
+          "true_consonant": "q",
+          "true_vowel": "o"
+        },
+        "e": {
+          "blind_id": "SIGN_040",
+          "true_sign": "ke",
+          "true_consonant": "k",
+          "true_vowel": "e"
+        },
+        "a": {
+          "blind_id": "SIGN_020",
+          "true_sign": "me",
+          "true_consonant": "m",
+          "true_vowel": "e"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_007",
+          "true_sign": "qe",
+          "true_consonant": "q",
+          "true_vowel": "e"
+        },
+        "e": {
+          "blind_id": "SIGN_018",
+          "true_sign": "de",
+          "true_consonant": "d",
+          "true_vowel": "e"
+        },
+        "a": {
+          "blind_id": "SIGN_005",
+          "true_sign": "da",
+          "true_consonant": "d",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_067",
+          "true_sign": "wo",
+          "true_consonant": "w",
+          "true_vowel": "o"
+        },
+        "u": {
+          "blind_id": "SIGN_035",
+          "true_sign": "qa",
+          "true_consonant": "q",
+          "true_vowel": "a"
+        },
+        "a": {
+          "blind_id": "SIGN_001",
+          "true_sign": "wa",
+          "true_consonant": "w",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "i": {
+          "blind_id": "SIGN_053",
+          "true_sign": "qi",
+          "true_consonant": "q",
+          "true_vowel": "i"
+        },
+        "e": {
+          "blind_id": "SIGN_031",
+          "true_sign": "nu",
+          "true_consonant": "n",
+          "true_vowel": "u"
+        },
+        "u": {
+          "blind_id": "SIGN_021",
+          "true_sign": "za",
+          "true_consonant": "z",
+          "true_vowel": "a"
+        },
+        "a": {
+          "blind_id": "SIGN_044",
+          "true_sign": "nwa",
+          "true_consonant": "nw",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_034",
+          "true_sign": "mo",
+          "true_consonant": "m",
+          "true_vowel": "o"
+        },
+        "a": {
+          "blind_id": "SIGN_003",
+          "true_sign": "pa",
+          "true_consonant": "p",
+          "true_vowel": "a"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_030",
+          "true_sign": "ta2",
+          "true_consonant": "t",
+          "true_vowel": "a"
+        },
+        "a": {
+          "blind_id": "SIGN_070",
+          "true_sign": "du",
+          "true_consonant": "d",
+          "true_vowel": "u"
+        }
+      },
+      {
+        "a": {
+          "blind_id": "SIGN_056",
+          "true_sign": "ku",
+          "true_consonant": "k",
+          "true_vowel": "u"
+        }
+      },
+      {
+        "e": {
+          "blind_id": "SIGN_049",
+          "true_sign": "pu2",
+          "true_consonant": "p",
+          "true_vowel": "u"
+        }
+      },
+      {
+        "u": {
+          "blind_id": "SIGN_002",
+          "true_sign": "mu",
+          "true_consonant": "m",
+          "true_vowel": "u"
+        }
+      },
+      {
+        "o": {
+          "blind_id": "SIGN_060",
+          "true_sign": "ro2",
+          "true_consonant": "r",
+          "true_vowel": "o"
+        }
+      },
+      {
+        "e": {
+          "blind_id": "SIGN_068",
+          "true_sign": "pte",
+          "true_consonant": "pt",
+          "true_vowel": "e"
+        }
+      },
+      {
+        "u": {
+          "blind_id": "SIGN_037",
+          "true_sign": "dwe",
+          "true_consonant": "dw",
+          "true_vowel": "e"
+        }
+      }
+    ]
+  },
+  "permutation_gate": {
+    "n_permutations": 1000,
+    "vowel_column_accuracy": {
+      "observed": 0.7143,
+      "null_mean": 0.3182,
+      "null_std": 0.0295,
+      "z_score": 13.44,
+      "p_value": 0.000999,
+      "passed_p_001": true
+    },
+    "consonant_pair_precision_at_25": {
+      "observed": 0.52,
+      "null_mean": 0.0616,
+      "null_std": 0.0473,
+      "z_score": 9.69,
+      "p_value": 0.000999,
+      "passed_p_001": true
+    },
+    "pure_vowel_precision_at_5": {
+      "observed": 0.8,
+      "null_mean": 0.1148,
+      "null_std": 0.1395,
+      "z_score": 4.91,
+      "p_value": 0.000999,
+      "passed_p_001": true
+    },
+    "suffix_concentration_entropy": {
+      "observed_bits": 5.1271,
+      "null_mean_bits": 5.7121,
+      "null_std_bits": 0.0105,
+      "z_score": -55.81,
+      "p_value": 0.000999,
+      "passed_p_001": true
+    },
+    "stem_suffix_mi_types_bits": 3.9609,
+    "strong_consonant_pairs_found": 746,
+    "gate_passed": true
+  },
+  "artifacts": {
+    "confusion_heatmap": "metrics/linear_b_confusion_heatmap.png"
+  }
+}

@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "glypheion"
+version = "0.1.0"
+description = "Strictly empirical computational decipherment and tablet-vision engine for Aegean scripts (Linear B & Linear A)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "pandas>=2.2",
+    "pyarrow>=17.0",
+    "scikit-learn>=1.5",
+    "opencv-python-headless>=4.10",
+    "pillow>=10.4",
+    "matplotlib>=3.9",
+    "typer>=0.12",
+    "rich>=13.8",
+    "requests>=2.32",
+]
+
+[project.optional-dependencies]
+dl = [
+    "torch>=2.5",
+    "torchvision>=0.20",
+]
+umap = [
+    "umap-learn>=0.5.7",
+]
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.7",
+]
+
+[project.scripts]
+glypheion = "glypheion.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["glypheion"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
