@@ -616,5 +616,24 @@ def cmd_report(
         console.print(f"  ✓ {fpath.resolve()}")
 
 
+@app.command("cognate")
+def cognate_cmd(
+    n_shuffles: int = typer.Option(1000, "--n-shuffles", help="Permutation shuffles per null distribution."),
+    seed: int = typer.Option(20261215, "--seed", help="Deterministic RNG seed for pre-registration & splits."),
+) -> None:
+    """Run Phase 9 pre-registered MCF-EM cognate decipherment (Linear B control + 8 Linear A lexicons)."""
+    from glypheion.engine.cognate_decipher import (
+        format_plain_text_report,
+        run_full_cognate_decipherment_pipeline,
+    )
+    from glypheion.viz.cognate_dashboard import render_cognate_decipher_dashboard
+
+    report = run_full_cognate_decipherment_pipeline(n_null_shuffles=n_shuffles, seed=seed)
+    console.print(format_plain_text_report(report))
+    if report.get("status") == "COMPLETED":
+        dash_path = render_cognate_decipher_dashboard()
+        console.print(f"[bold green]Dashboard rendered:[/bold green] {dash_path.resolve()}")
+
+
 if __name__ == "__main__":
     app()
