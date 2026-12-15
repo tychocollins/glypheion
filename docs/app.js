@@ -282,7 +282,7 @@
       renderInspector(id);
     }
 
-    // Subtle 3D Micro-Tilt (+/- 2deg) + RTI Raking-Light Cursor Spotlight
+    // Smooth RTI Raking-Light Cursor Spotlight (Zero 3D Wobble / Zero Hover Glitch!)
     if (opticalLeftEl && tiltWrapEl && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
       opticalLeftEl.addEventListener("pointermove", (e) => {
         if (e.pointerType !== "mouse") return;
@@ -290,21 +290,13 @@
         if (!rect.width || !rect.height) return;
         const nx = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
         const ny = Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height));
-        const tiltY = (nx - 0.5) * 4.0; // +/- 2.0deg max
-        const tiltX = (0.5 - ny) * 4.0; // +/- 2.0deg max
-        tiltWrapEl.style.setProperty("--tilt-x", `${tiltX.toFixed(2)}deg`);
-        tiltWrapEl.style.setProperty("--tilt-y", `${tiltY.toFixed(2)}deg`);
         tiltWrapEl.style.setProperty("--rti-x", `${(nx * 100).toFixed(1)}%`);
         tiltWrapEl.style.setProperty("--rti-y", `${(ny * 100).toFixed(1)}%`);
-        tiltWrapEl.style.setProperty("--rti-opacity", "1");
-        updateLeaderBeam();
+        tiltWrapEl.style.setProperty("--rti-opacity", "0.85");
       });
 
       opticalLeftEl.addEventListener("pointerleave", () => {
-        tiltWrapEl.style.setProperty("--tilt-x", "0deg");
-        tiltWrapEl.style.setProperty("--tilt-y", "0deg");
         tiltWrapEl.style.setProperty("--rti-opacity", "0");
-        requestAnimationFrame(updateLeaderBeam);
       });
     }
 

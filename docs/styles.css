@@ -341,9 +341,9 @@ h3 {
 .clay-stage {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.62fr) minmax(320px, 395px);
+  grid-template-columns: minmax(0, 1.55fr) minmax(320px, 400px);
   gap: 1.5rem;
-  align-items: center;
+  align-items: start;
 }
 
 @media (max-width: 960px) {
@@ -376,9 +376,8 @@ h3 {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  padding: 0.45rem 1.5rem 0.65rem;
-  min-block-size: min(69vh, 615px);
+  justify-content: flex-start;
+  padding: 0.15rem 1.25rem 0.5rem;
   isolation: isolate;
 }
 
@@ -393,18 +392,18 @@ h3 {
     linear-gradient(to right, rgba(56, 189, 248, 0.048) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(56, 189, 248, 0.048) 1px, transparent 1px);
   background-size: 26px 26px;
-  -webkit-mask-image: radial-gradient(ellipse 76% 78% at 50% 52%, #000 44%, transparent 100%);
-  mask-image: radial-gradient(ellipse 76% 78% at 50% 52%, #000 44%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 78% 82% at 50% 52%, #000 46%, transparent 100%);
+  mask-image: radial-gradient(ellipse 78% 82% at 50% 52%, #000 46%, transparent 100%);
 }
 
 /* Soft Ambient Radial Glow Recessed Behind the Clay Stone */
 .optical-stage-left::after {
   content: "";
   position: absolute;
-  inset: 6% 14%;
+  inset: 6% 10%;
   z-index: -1;
   pointer-events: none;
-  background: radial-gradient(ellipse 58% 62% at 50% 52%, rgba(56, 189, 248, 0.10), rgba(251, 191, 36, 0.04) 48%, transparent 74%);
+  background: radial-gradient(ellipse 60% 64% at 50% 52%, rgba(56, 189, 248, 0.10), rgba(251, 191, 36, 0.04) 48%, transparent 74%);
   filter: blur(22px);
 }
 
@@ -416,7 +415,7 @@ h3 {
   align-items: center;
   justify-content: space-between;
   gap: 0.6rem;
-  margin-block-end: 0.55rem;
+  margin-block-end: 0.65rem;
   z-index: 4;
 }
 
@@ -431,7 +430,7 @@ h3 {
 .optical-ruler-left {
   position: absolute;
   inset-inline-start: 0.15rem;
-  inset-block: 3.6rem 1.8rem;
+  inset-block: 3.1rem 1.2rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -485,9 +484,8 @@ h3 {
   box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.42);
 }
 
-/* Physical 3D Micro-Tilt Container & RTI Raking-Light Sheen */
+/* Rock-Steady Physical Clay Stage & RTI Raking-Light Sheen (Zero Hover Wobble!) */
 .tablet-perspective {
-  perspective: 1100px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -499,23 +497,11 @@ h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  max-block-size: min(63vh, 575px);
-  transform-style: preserve-3d;
-  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
-  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .tablet-svg-wrap {
-    transform: none !important;
-    transition: none !important;
-  }
 }
 
 .tablet-svg {
   display: block;
-  height: min(63vh, 575px);
+  height: min(76vh, 720px);
   width: auto;
   max-width: 100%;
   user-select: none;
@@ -527,13 +513,12 @@ h3 {
 
 @media (max-width: 960px) {
   .optical-stage-left {
-    min-block-size: auto;
     padding: 0.25rem 0.25rem 0.5rem;
   }
   .tablet-svg {
     height: auto;
-    max-height: 62vh;
-    width: min(88vw, 370px);
+    max-height: 70vh;
+    width: min(90vw, 410px);
   }
 }
 
@@ -629,7 +614,7 @@ h3 {
   stroke-width: 3.0;
 }
 
-/* Right 38%: Compact Floating Frosted-Glass Telemetry HUD */
+/* Right 38%: Compact Floating Frosted-Glass Telemetry HUD (Aligned Lower, Level With Clay!) */
 .inspector-col {
   position: relative;
   z-index: 8;
@@ -638,12 +623,14 @@ h3 {
   max-inline-size: 400px;
   inline-size: 100%;
   justify-self: end;
+  padding-block-start: 3.1rem;
 }
 
 @media (max-width: 960px) {
   .inspector-col {
     max-inline-size: none;
     justify-self: stretch;
+    padding-block-start: 0;
   }
 }
 
@@ -654,7 +641,9 @@ h3 {
   border: 1px solid rgba(56, 189, 248, 0.28);
   border-radius: 14px;
   padding: 1rem 1.1rem;
-  display: grid;
+  min-block-size: 372px;
+  display: flex;
+  flex-direction: column;
   gap: 0.72rem;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
@@ -1311,7 +1300,7 @@ dialog#lightbox::backdrop { background: rgba(4, 7, 13, 0.85); backdrop-filter: b
   display: flex;
   flex-wrap: wrap;
   gap: 0.45rem;
-  margin-block-start: 0.2rem;
+  margin-block-start: auto;
   padding-block-start: 0.65rem;
   border-block-start: 1px solid rgba(56, 189, 248, 0.16);
 }
