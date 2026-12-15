@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>05 · The Rosetta Ceiling (~239k Symbols) — GLYPHEION</title>
+  <meta name="description" content="Downsampling 5,832 solved Linear B tablets down to Linear A’s surviving 5,948 symbols proves why even known Greek loses all Kober triplets at Linear A’s size—and why ~239,000 symbols are needed without a Rosetta Stone.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.glypheion.com/discoveries/rosetta-ceiling">
+  <meta property="og:title" content="05 · Why 5,948 Surviving Symbols Hit a Hard Math Wall — GLYPHEION">
+  <meta property="og:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="../index.html"><span class="brand-dot" aria-hidden="true"></span>GLYPHEION</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="index.html" aria-current="page">Discoveries</a>
+        <a href="../tablets.html">Tablets</a>
+        <a href="../lexicon.html">100 Words</a>
+        <a href="../rejected.html">What Failed &amp; Data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article-wrap">
+    <section class="section">
+      <div class="breadcrumb"><a href="index.html">Discoveries</a> / 05 · The Rosetta Limit</div>
+      <span class="proof-pill violet" style="margin-bottom:0.65rem">R² = 0.976 Scaling Law · 0.0 Clues at 5,948 Symbols · 40.2× Deficit</span>
+      <h1>The Rosetta Limit: Why 5,948 surviving symbols hit a hard mathematical wall</h1>
+
+      <div class="article-body">
+        <p>If our blind solver can recover 71.4% of Linear B’s vowel grid without knowing a word of Greek, why can’t any computer—human or AI—translate every word of Linear A today? Because of a brutal information-theoretic shortage of clay.</p>
+        <p>Only <strong>5,948 tokens</strong> of Linear A survive on Earth (less than a tenth of Linear B’s 60,929 tokens). To measure exactly what that shortage does, we randomly shrank our 5,832 deciphered Greek Linear B tablets down across seven corpus sizes—all the way down to Linear A’s exact surviving token count—and ran the blind solver at every step.</p>
+        <p>The result is a crystal-clear scaling law (<strong><code>R² = 0.976</code></strong>): at Linear A’s surviving size, even <em>known Greek</em> crashes from 71.4% down to <strong>49.0%</strong> blind accuracy, and Alice Kober’s word-ending inflectional triplets collapse from <strong>190 down to 0.0</strong> (they only ignite above ~10,000 tokens). Crossing 85% blind syllabary lock without a bilingual Rosetta Stone requires roughly <strong>239,376 tokens—about 40× more Linear A than archaeologists have found so far</strong> (or ~23,000 full-length Knossos-style clay tablets).</p>
+      </div>
+
+      <button type="button" class="figure-btn" data-lightbox-src="../assets/minoan_bedrock_synthesis.png" data-lightbox-title="Empirical Shannon Decipherability Ceiling (Panel D)">
+        <img src="../assets/minoan_bedrock_synthesis.png" alt="Panel D showing empirical Linear B downsampling curve where Kober triplets sit at zero at Linear A's 5,948-token red line and cross 85 percent around 239,376 tokens." width="1800" height="1060">
+        <span class="figure-caption">
+          <span>Panel D (bottom-right): Cyan line = blind accuracy; amber dotted line = Kober triplets igniting only past 10,000 tokens</span>
+          <span class="zoom-badge">[Click to Zoom]</span>
+        </span>
+      </button>
+
+      <aside class="proof-box">
+        <h2>Empirical Linear B Downsampling Curve (5 Replicates per Scale)</h2>
+        <ul>
+          <li><strong>250 tablets (2,505 tokens):</strong> <code>42.2% ± 7.2%</code> blind accuracy · <code>0.0</code> Kober triplets.</li>
+          <li><strong>Linear A Token-Matched (569 LB tablets ≈ 5,815 tokens vs. LA’s 5,948):</strong> <code>49.0% ± 3.8%</code> blind accuracy · <strong><code>0.0</code> Kober triplets</strong>.</li>
+          <li><strong>1,000 tablets (10,310 tokens):</strong> <code>51.9% ± 6.1%</code> · <code>2.8</code> Kober triplets (phase transition begins).</li>
+          <li><strong>3,000 tablets (31,213 tokens):</strong> <code>65.9% ± 4.6%</code> · <code>77.8</code> Kober triplets.</li>
+          <li><strong>Full Linear B (5,832 tablets, 60,929 tokens):</strong> <code>71.4%</code> · <code>190.0</code> Kober triplets.</li>
+          <li><strong>Fitted Scaling Law:</strong> <code>Acc(T) = -0.3576 + 0.2245 · log10(T)</code> (<code>R² = 0.9756</code>) → <code>85%</code> blind lock at <code>239,376</code> tokens (<code>40.2×</code> surviving Linear A).</li>
+        </ul>
+      </aside>
+
+      <nav class="page-nav" aria-label="Discovery pagination">
+        <a href="palace-economy.html">
+          <span class="page-nav-dir">← Previous</span>
+          <span class="page-nav-title">04 · Palace Ledgers &amp; Cretan Cities</span>
+        </a>
+        <a href="../tablets.html">
+          <span class="page-nav-dir">Explore Artifacts →</span>
+          <span class="page-nav-title">Inspect 4 Decoded Works</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <dialog id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <h1 id="lightbox-title">Figure Preview</h1>
+      <form method="dialog"><button type="submit" class="lightbox-close" autofocus>Close (Esc)</button></form>
+    </div>
+    <div class="lightbox-body"><img id="lightbox-img" src="" alt=""></div>
+  </dialog>
+
+  <script src="../app.js"></script>
+</body>
+</html>

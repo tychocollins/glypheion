@@ -2076,5 +2076,361 @@ window.GLYPHEION_DATA = {
         }
       ]
     }
-  ]
+  ],
+  "ht13_stage": {
+    "photo": {
+      "src": "assets/ht13_photo_dark.jpg",
+      "width": 425,
+      "height": 659
+    },
+    "facsimile": {
+      "src": "assets/ht13_facsimile_dark.png",
+      "width": 377,
+      "height": 632
+    },
+    "hotspots": [
+      {
+        "id": "ka-u-de-ta",
+        "word": "KA-U-DE-TA",
+        "syllables": "KA · U · DE · TA",
+        "qty_label": "HEADER",
+        "sum_term": null,
+        "status": "header",
+        "badge": "Palace Ration Header",
+        "summary": "Opens the wine receipt. Our accounting-physics model groups KA-U-DE-TA right next to SA-RA₂—the palace word used for handing out standardized rations.",
+        "proof": "Accounting Physics Cluster: Standardized Ration Disbursement (p = 0.0050)",
+        "links": [
+          "HT 13 (Hagia Triada, Scribe 8)",
+          "Paired with commodity WINE (VIN) and tax tag TE"
+        ],
+        "photo_rects": [
+          {
+            "x": 35,
+            "y": 2,
+            "w": 285,
+            "h": 124
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 36,
+            "y": 0,
+            "w": 284,
+            "h": 120
+          }
+        ]
+      },
+      {
+        "id": "vin",
+        "word": "VIN",
+        "syllables": "VIN (Wine Ideogram)",
+        "qty_label": "COMMODITY",
+        "sum_term": null,
+        "status": "header",
+        "badge": "Wine Ideogram",
+        "summary": "The ancient Minoan picture-sign for WINE (*131a)—inherited directly into Greek Linear B a century later. Tells us every number on this tablet measures jars/units of wine.",
+        "proof": "Shared Aegean logogram AB *131a (Linear A & Linear B)",
+        "links": [
+          "Governs all 6 recipient totals (130 ½ units total)",
+          "Also appears on HT 27, HT 28, HT 114, HT 121"
+        ],
+        "photo_rects": [
+          {
+            "x": 5,
+            "y": 79,
+            "w": 91,
+            "h": 101
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 17,
+            "y": 75,
+            "w": 76,
+            "h": 94
+          }
+        ]
+      },
+      {
+        "id": "te",
+        "word": "TE",
+        "syllables": "TE (Transaction Tag)",
+        "qty_label": "TAG",
+        "sum_term": null,
+        "status": "header",
+        "badge": "Assessment / Tax Tag",
+        "summary": "A high-frequency single-sign administrative marker appearing on 55 tablets across Crete—opening bulk tax and assessment records.",
+        "proof": "55 tablets across Crete · Bulk Assessment / Tax cluster (82% tablet-initial)",
+        "links": [
+          "HT 13",
+          "HT 14",
+          "HT 107",
+          "HT 116a",
+          "Arkhanes & Knossos"
+        ],
+        "photo_rects": [
+          {
+            "x": 98,
+            "y": 80,
+            "w": 61,
+            "h": 109
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 89,
+            "y": 83,
+            "w": 67,
+            "h": 102
+          }
+        ]
+      },
+      {
+        "id": "re-za",
+        "word": "RE-ZA",
+        "syllables": "RE · ZA · 5 [chipped ½?]",
+        "qty_label": "5 (SOLVED!)",
+        "sum_term": 0,
+        "status": "solved",
+        "badge": "Chipped Clay Mystery Solved",
+        "summary": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Both GORILA and SigLA flag the trailing ½ scratch on a broken corner—and algebra proves RE-ZA must be integer 5 (the fraction J cancels out!). RE-ZA also owes 6 figs on palace debt tablet HT 88.",
+        "proof": "x(RE-ZA) = (130+J) − (125+J) = 5.0 · Linked to HT 88 KI-RO fig debt",
+        "links": [
+          "HT 88 (KI-RO fig debt: 6)",
+          "KH 86 (Khania)",
+          "Word family: RE-ZA / DU-RE-ZA / KI-RE-ZA"
+        ],
+        "photo_rects": [
+          {
+            "x": 150,
+            "y": 80,
+            "w": 189,
+            "h": 132
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 164,
+            "y": 84,
+            "w": 190,
+            "h": 122
+          }
+        ]
+      },
+      {
+        "id": "te-tu",
+        "word": "TE-TU",
+        "syllables": "TE · TU · 56",
+        "qty_label": "56",
+        "sum_term": 1,
+        "status": "intact",
+        "badge": "Largest Allocation (43%)",
+        "summary": "Receives 56 units of wine—nearly half the entire receipt. The exact same name shows up on two other Hagia Triada ledgers (HT 7a and HT 85b), marking TE-TU as a recurring palace official.",
+        "proof": "Multi-Department Official · 3 Hagia Triada tablets (total recorded qty 58)",
+        "links": [
+          "HT 13 (Wine: 56)",
+          "HT 7a",
+          "HT 85b"
+        ],
+        "photo_rects": [
+          {
+            "x": 0,
+            "y": 164,
+            "w": 241,
+            "h": 108
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 0,
+            "y": 150,
+            "w": 245,
+            "h": 105
+          }
+        ]
+      },
+      {
+        "id": "te-ki",
+        "word": "TE-KI",
+        "syllables": "TE · KI · 27 ½",
+        "qty_label": "27 ½",
+        "sum_term": 2,
+        "status": "intact",
+        "badge": "Intact Fraction (J = ½)",
+        "summary": "Carries the only intact ½ fraction symbol among the six accounts (proven algebraically as J = ½ from tablet HT 104, where 2J = 1)—matching the ½ in the 130 ½ total. Co-occurs with DA-SI-*118 on tablet HT 122a.",
+        "proof": "27 + J where J = 1/2 (HT 104: 2J = 1) · Clique with DA-SI-*118 on HT 122a",
+        "links": [
+          "HT 13 (Wine: 27 ½)",
+          "HT 122a (Total Ledger)"
+        ],
+        "photo_rects": [
+          {
+            "x": 224,
+            "y": 170,
+            "w": 121,
+            "h": 121
+          },
+          {
+            "x": 0,
+            "y": 229,
+            "w": 150,
+            "h": 126
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 234,
+            "y": 171,
+            "w": 112,
+            "h": 118
+          },
+          {
+            "x": 0,
+            "y": 236,
+            "w": 145,
+            "h": 98
+          }
+        ]
+      },
+      {
+        "id": "ku-zu-ni",
+        "word": "KU-ZU-NI",
+        "syllables": "KU · ZU · NI · 18",
+        "qty_label": "18",
+        "sum_term": 3,
+        "status": "bridge",
+        "badge": "Port City: Kydonia",
+        "summary": "Matches the ancient Cretan port city Kydonia (modern Chania in western Crete), spelled KU-DO-NI-JA on 11+ later Linear B tablets from Knossos. Also appears paired with DA-SI-*118 on Hagia Triada tablet HT 85a.",
+        "proof": "Knossos Bridge: KU-ZU-NI ↔ KU-DO-NI-JA (11 KN) · ZU→DO & u→o shift",
+        "links": [
+          "HT 13 (Wine: 18)",
+          "HT 85a (with DA-SI-*118)",
+          "Word family: KU-ZU-NI / KU-ZU-NA / PI-KU-ZU"
+        ],
+        "photo_rects": [
+          {
+            "x": 135,
+            "y": 248,
+            "w": 240,
+            "h": 127
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 137,
+            "y": 237,
+            "w": 242,
+            "h": 131
+          }
+        ]
+      },
+      {
+        "id": "da-si-118",
+        "word": "DA-SI-*118",
+        "syllables": "DA · SI · *118 · 19",
+        "qty_label": "19",
+        "sum_term": 4,
+        "status": "mystery",
+        "badge": "Contains Unread Sign *118",
+        "summary": "A major Hagia Triada collector appearing on 4 palace tablets alongside both KU-ZU-NI (HT 85a) and TE-KI (HT 122a). Its third sign (*118) is undeciphered—because no sound guess beat random chance (p = 0.768), GLYPHEION refuses to invent one.",
+        "proof": "4 Hagia Triada tablets · Wildcard *118 rejected by FWER gate (p = 0.768 [NULL])",
+        "links": [
+          "HT 13 (Wine: 19)",
+          "HT 85a (with KU-ZU-NI)",
+          "HT 99b",
+          "HT 122a (with TE-KI)"
+        ],
+        "photo_rects": [
+          {
+            "x": 4,
+            "y": 336,
+            "w": 271,
+            "h": 121
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 3,
+            "y": 318,
+            "w": 274,
+            "h": 118
+          }
+        ]
+      },
+      {
+        "id": "i-du-ne-si",
+        "word": "I-DU-NE-SI",
+        "syllables": "I · DU · NE · SI · 5",
+        "qty_label": "5",
+        "sum_term": 5,
+        "status": "intact",
+        "badge": "Inflected Minoan Name",
+        "summary": "Receives 5 units of wine. Carries the productive Minoan suffix -SI (the same grammatical ending used on sacred mountain-altar verbs) and shares the I-DU- root with other Cretan names.",
+        "proof": "Productive -SI suffix · I-DU- stem family (I-DU-TI, I-DU-WI)",
+        "links": [
+          "HT 13 (Wine: 5)",
+          "Stem family: I-DU-TI, I-DU-WI, I-DU-MA-I"
+        ],
+        "photo_rects": [
+          {
+            "x": 260,
+            "y": 342,
+            "w": 128,
+            "h": 120
+          },
+          {
+            "x": 5,
+            "y": 411,
+            "w": 168,
+            "h": 102
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 267,
+            "y": 339,
+            "w": 109,
+            "h": 115
+          },
+          {
+            "x": 6,
+            "y": 399,
+            "w": 166,
+            "h": 101
+          }
+        ]
+      },
+      {
+        "id": "ku-ro",
+        "word": "KU-RO",
+        "syllables": "KU · RO · 130 ½",
+        "qty_label": "130 ½ (TOTAL)",
+        "sum_term": "total",
+        "status": "total",
+        "badge": "Exact Balanced Sum",
+        "summary": "The proven Minoan word for “Total,” verified algebraically across 35 accounting tablets. Once RE-ZA’s chipped corner is solved as 5, every drop of wine balances cleanly to 130 ½.",
+        "proof": "5 + 56 + 27.5 + 18 + 19 + 5 = 130.5 (exact residual = 0)",
+        "links": [
+          "35+ KU-RO tablets across Crete",
+          "Compound: PO-TO-KU-RO (“Grand Total”) on HT 122b & HT 131b"
+        ],
+        "photo_rects": [
+          {
+            "x": 15,
+            "y": 471,
+            "w": 244,
+            "h": 135
+          }
+        ],
+        "facsimile_rects": [
+          {
+            "x": 18,
+            "y": 484,
+            "w": 259,
+            "h": 111
+          }
+        ]
+      }
+    ]
+  }
 };
