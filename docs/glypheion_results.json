@@ -1,0 +1,5018 @@
+{
+  "metadata": {
+    "project": "GLYPHEION",
+    "version": "1.0.0",
+    "zero_llm_rule": true,
+    "corpora": {
+      "linear_a_inscriptions": 1721,
+      "linear_a_tokens": 5948,
+      "linear_b_inscriptions": 5832,
+      "linear_b_tokens": 60929,
+      "chic_inscriptions": 331,
+      "mit_neurodecipher_cognates": 919
+    }
+  },
+  "phase2_blind_linear_b": {
+    "mwenge_linear_b": {
+      "gate_passed": true,
+      "pure_vowel_precision_at_5": 0.8,
+      "pure_vowel_p_value": 0.000999,
+      "kober_productive_triplets": 190,
+      "kober_bridge_consonant_precision": 0.2368,
+      "kober_suffix_consonant_precision": 0.6895,
+      "consonant_pair_precision_at_15": 0.6,
+      "consonant_pair_precision_at_25": 0.52,
+      "consonant_pair_p_value": 0.000999,
+      "vowel_column_accuracy": 0.7143,
+      "vowel_column_p_value": 0.000999,
+      "vowel_column_z_score": 13.44,
+      "grid_row_consonant_precision": 0.2626,
+      "suffix_entropy_p_value": 0.000999,
+      "n_permutations": 1000,
+      "mit_neurodecipher_vowel_acc": 0.6774,
+      "mit_neurodecipher_z_score": 11.14,
+      "mit_neurodecipher_p_value": 0.000999
+    },
+    "mit_neurodecipher": {
+      "dataset": "MIT CSAIL NeuroDecipher (linear_b-greek.cog)",
+      "cognate_rows_loaded": 919,
+      "blind_words_evaluated": 899,
+      "blind_sign_inventory": 62,
+      "gate_passed": true,
+      "pure_vowel_precision_at_5": 0.6,
+      "pure_vowel_p_value": 0.010989,
+      "vowel_column_accuracy": 0.6774,
+      "vowel_column_z_score": 11.14,
+      "vowel_column_p_value": 0.000999,
+      "consonant_pair_precision_at_15": 0.5333,
+      "consonant_pair_precision_at_25": 0.44,
+      "consonant_pair_p_value": 0.000999,
+      "greek_cognate_edge_vowel_match": 0.5901,
+      "n_permutations": 1000
+    }
+  },
+  "phase3_inpainting_summary": {
+    "model_type": "bidirectional_transformer+markov_ensemble",
+    "vocab_signs": 164,
+    "train_tablets": 1462,
+    "held_out_tablets": 259,
+    "held_out_masked_signs": 998,
+    "sigla_documents_matched": 746,
+    "sigla_uncertain_or_erased_masked": 71,
+    "frequency_baseline_top1": 0.0371,
+    "frequency_baseline_top5": 0.1974,
+    "held_out_top1_accuracy": 0.1884,
+    "held_out_top5_accuracy": 0.4329,
+    "markov_top1_accuracy": 0.1884,
+    "markov_top5_accuracy": 0.4409,
+    "transformer_top1_accuracy": 0.0772,
+    "transformer_top5_accuracy": 0.2004,
+    "held_out_perplexity": 44.83,
+    "expected_calibration_error": 0.1089,
+    "broken_lacuna_slots_restored": 507,
+    "physical_lacuna_slots": 443,
+    "sigla_uncertain_slots": 64
+  },
+  "phase3_accounting_ht13": null,
+  "phase5_cretan_bridge_summary": null,
+  "phase6_deep_decipher_summary": {
+    "libation_msa": {
+      "total_ritual_votive_inscriptions": 196,
+      "za_stone_libation_tables": 59,
+      "aligned_formula_inscriptions": 68,
+      "multi_slot_formula_inscriptions": 18,
+      "order_concordance_observed": 1.0,
+      "order_concordance_null_mean": 0.5023,
+      "order_concordance_z_score": 6.76,
+      "order_concordance_p_value": 0.0005,
+      "n_permutations": 2000
+    },
+    "typology_invariants": {
+      "prefix_to_suffix_ratio": 0.765,
+      "prefix_productivity": 267,
+      "suffix_productivity": 349,
+      "vowel_harmony_mi_bits": 0.0182,
+      "vowel_harmony_null_mean_bits": 0.015,
+      "vowel_harmony_z_score": 0.6,
+      "vowel_harmony_p_value": 0.249875,
+      "same_vowel_transition_rate": 0.2304,
+      "same_vowel_null_mean": 0.2659,
+      "vowel_transition_matrix_5x5": [
+        [
+          110,
+          91,
+          72,
+          11,
+          53
+        ],
+        [
+          31,
+          16,
+          27,
+          4,
+          16
+        ],
+        [
+          95,
+          37,
+          38,
+          6,
+          27
+        ],
+        [
+          10,
+          8,
+          8,
+          0,
+          4
+        ],
+        [
+          53,
+          28,
+          33,
+          4,
+          21
+        ]
+      ],
+      "vowel_labels": [
+        "A",
+        "E",
+        "I",
+        "O",
+        "U"
+      ],
+      "cv_reduplication_rate": 0.0413,
+      "cv_reduplication_null_mean": 0.0456,
+      "cv_reduplication_z_score": -0.64,
+      "cv_reduplication_p_value": 0.767616,
+      "reduplication_examples": [
+        "*301-*301",
+        "*312-TE-TE",
+        "A-DI-KI-TE-TE",
+        "A-SA-SA-*802-ME",
+        "A-SA-SA-RA",
+        "A-SA-SA-RA-ME",
+        "DA-DA",
+        "DI-DI",
+        "DI-DI-KA-SE",
+        "DI-DI-KO-RA-ME-TA2",
+        "DI-DI-ZA-KE",
+        "I-DA-DA",
+        "I-TI-TI-KU-NI",
+        "JA-DI-KI-TE-TE-*307-PU2-RE",
+        "JA-DI-KI-TE-TE-DU-PU2-RE"
+      ],
+      "mean_word_len_all": 3.068,
+      "var_word_len_all": 1.754,
+      "mean_word_len_admin": 2.98,
+      "mean_word_len_za_ritual": 3.776,
+      "pure_vowel_onset_rate": 0.2246,
+      "final_vowel_entropy_norm": 0.8897,
+      "final_vowel_distribution": {
+        "A": 0.3649,
+        "E": 0.2234,
+        "I": 0.2316,
+        "O": 0.0304,
+        "U": 0.1497
+      },
+      "zipf_exponent": 0.4316,
+      "type_token_ratio": 0.729
+    },
+    "typology_rankings": [
+      {
+        "language": "Hattic",
+        "family": "Isolate (Anatolia)",
+        "euclidean_distance": 1.9911,
+        "cosine_similarity": 0.5256,
+        "prefix_suffix_ratio_ref": 0.85,
+        "compatibility": "high_typological_fit",
+        "notes": "Heavy prefixing + suffixing template morphology; non-harmonic"
+      },
+      {
+        "language": "Northwest Semitic (Ugaritic)",
+        "family": "Afroasiatic (Semitic)",
+        "euclidean_distance": 2.157,
+        "cosine_similarity": 0.3602,
+        "prefix_suffix_ratio_ref": 0.6,
+        "compatibility": "moderate_fit",
+        "notes": "Prefix + suffix verbal templates; triconsonantal roots; non-harmonic"
+      },
+      {
+        "language": "Egyptian",
+        "family": "Afroasiatic (Egyptian)",
+        "euclidean_distance": 2.3778,
+        "cosine_similarity": 0.3343,
+        "prefix_suffix_ratio_ref": 0.45,
+        "compatibility": "moderate_fit",
+        "notes": "Mixed prefix/suffix morphology with notable root reduplication"
+      },
+      {
+        "language": "Sumerian",
+        "family": "Isolate (Mesopotamia)",
+        "euclidean_distance": 3.5398,
+        "cosine_similarity": 0.2075,
+        "prefix_suffix_ratio_ref": 0.75,
+        "compatibility": "structurally_incompatible",
+        "notes": "Heavy verbal prefix chains + nominal suffixes; high reduplication; mild harmony"
+      },
+      {
+        "language": "Anatolian (Luwian)",
+        "family": "Indo-European (Anatolian)",
+        "euclidean_distance": 3.8058,
+        "cosine_similarity": -0.4469,
+        "prefix_suffix_ratio_ref": 0.12,
+        "compatibility": "structurally_incompatible",
+        "notes": "Overwhelmingly suffixing with Wackernagel clitic chains; near-zero prefixes"
+      },
+      {
+        "language": "Anatolian (Hittite)",
+        "family": "Indo-European (Anatolian)",
+        "euclidean_distance": 4.4058,
+        "cosine_similarity": -0.5016,
+        "prefix_suffix_ratio_ref": 0.1,
+        "compatibility": "structurally_incompatible",
+        "notes": "Strongly suffixing fusional IE; almost no nominal/verbal prefixes"
+      },
+      {
+        "language": "Mycenaean Greek (Linear B matched)",
+        "family": "Indo-European (Greek — Empirical Bootstrap)",
+        "euclidean_distance": 4.6622,
+        "cosine_similarity": -0.2636,
+        "prefix_suffix_ratio_ref": 0.823,
+        "compatibility": "structurally_incompatible",
+        "notes": "Directly measured from 30 matched N=1721 Linear B bootstraps"
+      },
+      {
+        "language": "Hurrian",
+        "family": "Hurro-Urartian",
+        "euclidean_distance": 5.0428,
+        "cosine_similarity": -0.4345,
+        "prefix_suffix_ratio_ref": 0.04,
+        "compatibility": "structurally_incompatible",
+        "notes": "Strictly suffixing ergative agglutinative (virtually zero prefixes); long words"
+      }
+    ]
+  },
+  "phase7_non_toponym_audit": {
+    "n_permutations": 2000,
+    "pure_non_toponym_count": 29,
+    "toponym_sanctuary_count": 3,
+    "pure_non_toponym_results": [
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 29,
+        "observed_mean": 0.4802,
+        "null_mean": 0.4235,
+        "z_score": 2.3,
+        "p_value": 0.015492,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KU-RO",
+            "category": "totals",
+            "ref_root": "kuri",
+            "ref_gloss": "portion/deficit (Hurr.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "KI-RO",
+            "category": "totals",
+            "ref_root": "kuri",
+            "ref_gloss": "portion/deficit (Hurr.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.8075
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 29,
+        "observed_mean": 0.4601,
+        "null_mean": 0.4253,
+        "z_score": 1.41,
+        "p_value": 0.081459,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "KU-RO",
+            "category": "totals",
+            "ref_root": "kuru",
+            "ref_gloss": "hostile/shortfall (Hitt.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapi",
+            "ref_gloss": "bowl (Anat.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "KI-RO",
+            "category": "totals",
+            "ref_root": "kuru",
+            "ref_gloss": "hostile/shortfall (Hitt.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "huppar",
+            "ref_gloss": "bowl/terrine (Hitt.)",
+            "similarity": 0.6667
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 29,
+        "observed_mean": 0.5162,
+        "null_mean": 0.4781,
+        "z_score": 1.27,
+        "p_value": 0.112944,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "saaru",
+            "ref_gloss": "barley (Sem.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KU-RO",
+            "category": "totals",
+            "ref_root": "kullu",
+            "ref_gloss": "all/total (Ug. kl)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KI-RO",
+            "category": "totals",
+            "ref_root": "gira",
+            "ref_gloss": "deficit/reduction (Sem. gr)",
+            "similarity": 0.9244
+          }
+        ]
+      },
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 29,
+        "observed_mean": 0.4108,
+        "null_mean": 0.3895,
+        "z_score": 1.15,
+        "p_value": 0.125437,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "patane",
+            "ref_gloss": "flat dish/bowl (Beekes)",
+            "similarity": 0.7583
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.7225
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "krithe",
+            "ref_gloss": "barley (Pre-Greek)",
+            "similarity": 0.6538
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "depas",
+            "ref_gloss": "goblet/cup (Beekes)",
+            "similarity": 0.5695
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 29,
+        "observed_mean": 0.3411,
+        "null_mean": 0.3333,
+        "z_score": 0.32,
+        "p_value": 0.396802,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.6025
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "KA-PA",
+            "category": "figs",
+            "ref_root": "dab",
+            "ref_gloss": "fig (Eg. d3b)",
+            "similarity": 0.5
+          }
+        ]
+      }
+    ],
+    "toponym_sanctuary_results": [
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 3,
+        "observed_mean": 0.6084,
+        "null_mean": 0.3091,
+        "z_score": 2.98,
+        "p_value": 0.010495,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "ida",
+            "ref_gloss": "Mt. Ida (Pre-Greek)",
+            "similarity": 1.0
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte (Pre-Greek)",
+            "similarity": 0.6434
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "britomartis",
+            "ref_gloss": "Cretan goddess (Pre-Greek)",
+            "similarity": 0.1818
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 3,
+        "observed_mean": 0.3238,
+        "null_mean": 0.3039,
+        "z_score": 0.49,
+        "p_value": 0.31934,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "handawat",
+            "ref_gloss": "king/lord (Luw.)",
+            "similarity": 0.3794
+          },
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "santas",
+            "ref_gloss": "Luwian deity",
+            "similarity": 0.3371
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "santas",
+            "ref_gloss": "Luwian deity",
+            "similarity": 0.255
+          }
+        ]
+      },
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 3,
+        "observed_mean": 0.3075,
+        "null_mean": 0.2953,
+        "z_score": 0.19,
+        "p_value": 0.347326,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king (Hurr.)",
+            "similarity": 0.3698
+          },
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "hebat",
+            "ref_gloss": "Goddess Hebat (Hurr.)",
+            "similarity": 0.3095
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "hebat",
+            "ref_gloss": "Goddess Hebat (Hurr.)",
+            "similarity": 0.2431
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 3,
+        "observed_mean": 0.4035,
+        "null_mean": 0.3752,
+        "z_score": 0.44,
+        "p_value": 0.397301,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "asiratu",
+            "ref_gloss": "Asherah (Ug. atrt)",
+            "similarity": 0.4495
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "asiratu",
+            "ref_gloss": "Asherah (Ug. atrt)",
+            "similarity": 0.4184
+          },
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "asiratu",
+            "ref_gloss": "Asherah (Ug. atrt)",
+            "similarity": 0.3425
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 3,
+        "observed_mean": 0.2515,
+        "null_mean": 0.3084,
+        "z_score": -1.23,
+        "p_value": 0.87906,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "netjer",
+            "ref_gloss": "god (Eg. ntr)",
+            "similarity": 0.2867
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "heqa",
+            "ref_gloss": "ruler (Eg. hq3)",
+            "similarity": 0.2431
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "seba",
+            "ref_gloss": "offering/star",
+            "similarity": 0.2248
+          }
+        ]
+      }
+    ],
+    "pregreek_audit_summary": {
+      "pure_vocab_z": 1.15,
+      "pure_vocab_p": 0.125437,
+      "pure_vocab_passed_p05": false,
+      "pure_vocab_passed_p01": false,
+      "toponym_z": 2.98,
+      "toponym_p": 0.010495,
+      "toponym_passed_p01": false
+    }
+  },
+  "phase7_functional_headers": {
+    "headers_analyzed": 31,
+    "n_clusters": 4,
+    "silhouette_score": 0.2832,
+    "null_silhouette_mean": 0.169,
+    "cluster_z_score": 3.44,
+    "cluster_p_value": 0.004995,
+    "n_permutations_cluster": 1000,
+    "ht13_ka_u_de_ta_class": "Standardized Ration Disbursement"
+  },
+  "phase7_mdl_grammar": {
+    "unique_words": 944,
+    "flat_description_length_bits": 23663.02,
+    "mdl_description_length_bits": 23387.98,
+    "mdl_compression_gain_bits": 275.04,
+    "mdl_compression_pct": 1.16,
+    "null_gain_mean_bits": 86.18,
+    "null_gain_std_bits": 31.97,
+    "mdl_z_score": 5.91,
+    "mdl_p_value": 0.000999,
+    "n_permutations": 1000,
+    "induced_multi_form_paradigms": 118,
+    "words_covered_by_paradigms": 265,
+    "active_prefixes": [
+      "A",
+      "DA",
+      "DU",
+      "I",
+      "JA",
+      "KA",
+      "KI",
+      "KU",
+      "PA",
+      "PI",
+      "QA",
+      "QE",
+      "RI",
+      "SI",
+      "TU"
+    ],
+    "active_suffixes": [
+      "JA",
+      "JU",
+      "MA",
+      "ME",
+      "MI",
+      "MI-NA",
+      "NA",
+      "NE",
+      "NI",
+      "RA",
+      "RE",
+      "RO",
+      "RU",
+      "SE",
+      "SI",
+      "TA",
+      "TE",
+      "TI"
+    ]
+  },
+  "phase7_phonetic_recalibration": {
+    "back_vowel_merger_test": {
+      "la_final_o_rate": 0.0304,
+      "la_final_u_rate": 0.1497,
+      "lb_final_o_rate": 0.4786,
+      "lb_final_u_rate": 0.0332,
+      "la_all_positions_o_rate": 0.0292,
+      "lb_all_positions_o_rate": 0.3119,
+      "final_o_deficit_gap": 0.4482,
+      "p_value": 0.0005
+    },
+    "loocv_recalibration": {
+      "n_calibration_anchors": 16,
+      "naive_total_log_likelihood": -100.455,
+      "recalibrated_total_log_likelihood": -85.319,
+      "delta_log_likelihood": 15.137,
+      "anchors_improved": 12,
+      "loocv_p_value": 0.050475,
+      "anchor_details": [
+        {
+          "la_word": "PA-I-TO",
+          "target": "PA-I-TO",
+          "evidence": "Tier-1 Knossos exact (47 KN: Phaistos)",
+          "naive_ll": -1.688,
+          "recalibrated_ll": -1.044,
+          "delta_ll": 0.644
+        },
+        {
+          "la_word": "SE-TO-I-JA",
+          "target": "SE-TO-I-JA",
+          "evidence": "Tier-1 Knossos exact (17 KN)",
+          "naive_ll": -2.305,
+          "recalibrated_ll": -1.909,
+          "delta_ll": 0.395
+        },
+        {
+          "la_word": "SU-KI-RI-TA",
+          "target": "SU-KI-RI-TA",
+          "evidence": "Tier-1 Knossos exact (6 KN: Sybrita)",
+          "naive_ll": -2.305,
+          "recalibrated_ll": -1.577,
+          "delta_ll": 0.727
+        },
+        {
+          "la_word": "KU-ZU-NI",
+          "target": "KU-DO-NI",
+          "evidence": "Tier-2 Knossos bridge (11 KN: Kydonia)",
+          "naive_ll": -8.109,
+          "recalibrated_ll": -9.198,
+          "delta_ll": -1.09
+        },
+        {
+          "la_word": "A-RA-NA-RE",
+          "target": "A-RA-NA-RO",
+          "evidence": "Tier-2 Knossos bridge (HT 1 <-> KN)",
+          "naive_ll": -4.919,
+          "recalibrated_ll": -4.918,
+          "delta_ll": 0.001
+        },
+        {
+          "la_word": "SI-DA-RO",
+          "target": "SI-TA-RO",
+          "evidence": "Tier-2 Knossos bridge (3 KN)",
+          "naive_ll": -5.439,
+          "recalibrated_ll": -3.978,
+          "delta_ll": 1.461
+        },
+        {
+          "la_word": "KI-RI-TA2",
+          "target": "KI-RI-TA",
+          "evidence": "Tier-2 Knossos & Pre-Greek krithe (2 KN)",
+          "naive_ll": -5.439,
+          "recalibrated_ll": -3.328,
+          "delta_ll": 2.111
+        },
+        {
+          "la_word": "U-NA-KA",
+          "target": "WA-NA-KA",
+          "evidence": "Tier-2 Knossos bridge (wanax)",
+          "naive_ll": -8.109,
+          "recalibrated_ll": -5.288,
+          "delta_ll": 2.82
+        },
+        {
+          "la_word": "I-DA-A",
+          "target": "I-DA-A",
+          "evidence": "Pre-Greek Mt. Ida (sim=1.00)",
+          "naive_ll": -1.688,
+          "recalibrated_ll": -1.447,
+          "delta_ll": 0.241
+        },
+        {
+          "la_word": "JA-DI-KI-TU",
+          "target": "I-DI-KI-TE",
+          "evidence": "Pre-Greek Mt. Dikte / A-DI-KI-TE",
+          "naive_ll": -11.493,
+          "recalibrated_ll": -12.761,
+          "delta_ll": -1.268
+        },
+        {
+          "la_word": "PA-TA-QE",
+          "target": "PA-TA-NE",
+          "evidence": "HT 31 vessel <-> Pre-Greek patane",
+          "naive_ll": -5.439,
+          "recalibrated_ll": -8.544,
+          "delta_ll": -3.105
+        },
+        {
+          "la_word": "KA-RO-PA3",
+          "target": "KA-RA-BO",
+          "evidence": "HT 31 vessel <-> Pre-Greek karabos",
+          "naive_ll": -11.041,
+          "recalibrated_ll": -12.346,
+          "delta_ll": -1.305
+        },
+        {
+          "la_word": "SU-PU",
+          "target": "SA-PU",
+          "evidence": "HT 31 vessel <-> Aegean/Semitic sappu",
+          "naive_ll": -3.821,
+          "recalibrated_ll": -2.327,
+          "delta_ll": 1.494
+        },
+        {
+          "la_word": "KU-RO",
+          "target": "KU-LO",
+          "evidence": "Accounting total (l/r liquid)",
+          "naive_ll": -4.907,
+          "recalibrated_ll": -2.891,
+          "delta_ll": 2.016
+        },
+        {
+          "la_word": "QA-PA3",
+          "target": "KA-PU",
+          "evidence": "HT 31 vessel <-> Aegean/Hurrian kappu",
+          "naive_ll": -11.663,
+          "recalibrated_ll": -8.579,
+          "delta_ll": 3.084
+        },
+        {
+          "la_word": "SU-PA3-RA",
+          "target": "SA-PA-LA",
+          "evidence": "HT 31 vessel <-> sapli/bowl",
+          "naive_ll": -12.09,
+          "recalibrated_ll": -5.182,
+          "delta_ll": 6.908
+        }
+      ]
+    },
+    "vowel_shift_matrix": {
+      "A": {
+        "A": 0.852,
+        "E": 0.006,
+        "I": 0.047,
+        "O": 0.047,
+        "U": 0.047
+      },
+      "E": {
+        "A": 0.03,
+        "E": 0.728,
+        "I": 0.014,
+        "O": 0.197,
+        "U": 0.03
+      },
+      "I": {
+        "A": 0.013,
+        "E": 0.006,
+        "I": 0.955,
+        "O": 0.013,
+        "U": 0.013
+      },
+      "O": {
+        "A": 0.148,
+        "E": 0.023,
+        "I": 0.023,
+        "O": 0.796,
+        "U": 0.011
+      },
+      "U": {
+        "A": 0.265,
+        "E": 0.099,
+        "I": 0.015,
+        "O": 0.091,
+        "U": 0.53
+      }
+    },
+    "disputed_series_constraints": [
+      {
+        "series": "Back-Vowel o/u Neutralization",
+        "linear_a_evidence": "Word-final -o = 3.0% vs -u = 15.0% (LB -o = 47.9%, p = 0.0005)",
+        "inferred_minoan_value": "Single back vowel /u~o/ (3-to-4 vowel system a, i, u, [e]); Greek borrowed Minoan /u/ as /o/ (Kydonia, -ro)",
+        "calibration_pairs": [
+          "KU-ZU-NI ↔ KU-DO-NI-JA",
+          "JA-DI-KI-TU ↔ A-DI-KI-TE",
+          "A-RA-NA-RE ↔ A-RA-NA-RO"
+        ]
+      },
+      {
+        "series": "PA₃ (*56)",
+        "linear_a_evidence": "Alternates with labial stop [b/p] in Pre-Greek/Aegean vessels (KA-RO-PA3 ↔ karabos, QA-PA3 ↔ kappu, SU-PA3-RA ↔ sapli)",
+        "inferred_minoan_value": "Voiced / prenasalized labial [ba / mba / pʰa] (dropped by Mycenaean Greek except Cretan loanwords)",
+        "calibration_pairs": [
+          "KA-RO-PA3 ↔ karabos",
+          "QA-PA3 ↔ kappu",
+          "SU-PA3-RA ↔ sapli"
+        ]
+      },
+      {
+        "series": "ZU (*79) & Z-Series",
+        "linear_a_evidence": "Maps to dental/affricate [do/du] in Cretan toponym KU-ZU-NI ↔ KU-DO-NI-JA (11 Knossos tablets)",
+        "inferred_minoan_value": "Dental/palatal affricate [dzu / tsu / dʷo] neutralized to Greek /d/ in Kydonia",
+        "calibration_pairs": [
+          "KU-ZU-NI ↔ KU-DO-NI-JA (11 KN)",
+          "KU-ZU-NI ↔ KU-DO-NI-JO (2 KN)"
+        ]
+      },
+      {
+        "series": "TA₂ (*66)",
+        "linear_a_evidence": "Maps to dental/aspirated [tʰa / tʲa] in KI-RI-TA2 ↔ KI-RI-TA (Knossos) & Pre-Greek krithē (barley)",
+        "inferred_minoan_value": "Palatalized/aspirated coronal [tʲa / tʰa]",
+        "calibration_pairs": [
+          "KI-RI-TA2 ↔ KI-RI-TA (2 KN)",
+          "KI-RI-TA2 ↔ krithe"
+        ]
+      },
+      {
+        "series": "Liquid R/L Merger (RO/RA/RI)",
+        "linear_a_evidence": "Linear A R-signs map to both /r/ and /l/ in Aegean loans (KU-RO ↔ kullu, SU-PA3-RA ↔ sapli, KA-RO-PA3 ↔ karabos)",
+        "inferred_minoan_value": "Single alveolar liquid phoneme /l~r/ (inherited directly into Linear B orthography)",
+        "calibration_pairs": [
+          "KU-RO ↔ kullu",
+          "SU-PA3-RA ↔ sapli",
+          "KA-RO-PA3 ↔ karabos"
+        ]
+      }
+    ]
+  },
+  "phase8_wanderwort_vs_isolate_split": {
+    "n_permutations": 2000,
+    "trade_vessel_count": 16,
+    "vessel_only_count": 8,
+    "core_ritual_count": 16,
+    "trade_vessel_results": [
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 16,
+        "observed_mean": 0.5151,
+        "null_mean": 0.4605,
+        "z_score": 2.09,
+        "p_value": 0.005497,
+        "passed_p_005": false,
+        "passed_p_01": true,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.8075
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.619
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.6162
+          }
+        ]
+      },
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 16,
+        "observed_mean": 0.4673,
+        "null_mean": 0.428,
+        "z_score": 1.6,
+        "p_value": 0.055472,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "patane",
+            "ref_gloss": "flat dish/bowl (Beekes)",
+            "similarity": 0.7583
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.7225
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "depas",
+            "ref_gloss": "goblet/cup (Beekes)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "SA-RO",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Pooled Med. Wanderwort",
+        "anchors_tested": 16,
+        "observed_mean": 0.6505,
+        "null_mean": 0.625,
+        "z_score": 1.18,
+        "p_value": 0.114943,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.) [Northwest]",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.) [Hurrian]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp) [Northwest]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.) [Hurrian]",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.) [Hurrian]",
+            "similarity": 0.8075
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 16,
+        "observed_mean": 0.4679,
+        "null_mean": 0.4468,
+        "z_score": 0.93,
+        "p_value": 0.190905,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapi",
+            "ref_gloss": "bowl (Anat.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "huppar",
+            "ref_gloss": "bowl/terrine (Hitt.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "tapas",
+            "ref_gloss": "bowl/vessel (Luw.)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 16,
+        "observed_mean": 0.5216,
+        "null_mean": 0.5176,
+        "z_score": 0.11,
+        "p_value": 0.45977,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "qubu",
+            "ref_gloss": "cup/chalice (Ug. qb)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "qalla",
+            "ref_gloss": "jug/pot (Sem.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "PU-KO",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 16,
+        "observed_mean": 0.4073,
+        "null_mean": 0.4048,
+        "z_score": 0.07,
+        "p_value": 0.469265,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.6025
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "deseret",
+            "ref_gloss": "red jar (Eg. dsrt)",
+            "similarity": 0.4529
+          }
+        ]
+      }
+    ],
+    "vessel_only_results": [
+      {
+        "stratum": "Pooled Med. Wanderwort",
+        "anchors_tested": 8,
+        "observed_mean": 0.7891,
+        "null_mean": 0.6843,
+        "z_score": 2.14,
+        "p_value": 0.002499,
+        "passed_p_005": true,
+        "passed_p_01": true,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.) [Northwest]",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.) [Hurrian]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp) [Northwest]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.) [Hurrian]",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.) [Hurrian]",
+            "similarity": 0.8075
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 8,
+        "observed_mean": 0.6835,
+        "null_mean": 0.5262,
+        "z_score": 2.25,
+        "p_value": 0.013493,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "qubu",
+            "ref_gloss": "cup/chalice (Ug. qb)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "qalla",
+            "ref_gloss": "jug/pot (Sem.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "PU-KO",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 8,
+        "observed_mean": 0.5927,
+        "null_mean": 0.5177,
+        "z_score": 1.83,
+        "p_value": 0.025987,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapi",
+            "ref_gloss": "bowl (Anat.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "huppar",
+            "ref_gloss": "bowl/terrine (Hitt.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "tapas",
+            "ref_gloss": "bowl/vessel (Luw.)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 8,
+        "observed_mean": 0.5929,
+        "null_mean": 0.4965,
+        "z_score": 1.9,
+        "p_value": 0.029985,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.8075
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.619
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.6162
+          }
+        ]
+      },
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 8,
+        "observed_mean": 0.5264,
+        "null_mean": 0.463,
+        "z_score": 1.53,
+        "p_value": 0.068466,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "patane",
+            "ref_gloss": "flat dish/bowl (Beekes)",
+            "similarity": 0.7583
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.7225
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "depas",
+            "ref_gloss": "goblet/cup (Beekes)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.5314
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.4961
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 8,
+        "observed_mean": 0.512,
+        "null_mean": 0.4382,
+        "z_score": 0.96,
+        "p_value": 0.170415,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.6025
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "deseret",
+            "ref_gloss": "red jar (Eg. dsrt)",
+            "similarity": 0.4529
+          }
+        ]
+      }
+    ],
+    "core_ritual_results": [
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 16,
+        "observed_mean": 0.4136,
+        "null_mean": 0.3829,
+        "z_score": 1.11,
+        "p_value": 0.129935,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "ida",
+            "ref_gloss": "Mt. Ida sanctuary (Pre-Greek)",
+            "similarity": 1.0
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "krithe",
+            "ref_gloss": "barley (Pre-Greek)",
+            "similarity": 0.6538
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte sanctuary (Pre-Greek)",
+            "similarity": 0.6434
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte sanctuary (Pre-Greek)",
+            "similarity": 0.425
+          },
+          {
+            "la_word": "A-PA-RA-NE",
+            "category": "grain",
+            "ref_root": "kyparissos",
+            "ref_gloss": "cypress (Beekes)",
+            "similarity": 0.3731
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 16,
+        "observed_mean": 0.4255,
+        "null_mean": 0.4063,
+        "z_score": 1.07,
+        "p_value": 0.152924,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "kanta",
+            "ref_gloss": "wheat (Hitt.)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "A-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal)",
+            "similarity": 0.5917
+          },
+          {
+            "la_word": "MI-NU-TE",
+            "category": "grain",
+            "ref_root": "kanta",
+            "ref_gloss": "wheat (Hitt.)",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal)",
+            "similarity": 0.51
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal)",
+            "similarity": 0.51
+          }
+        ]
+      },
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 16,
+        "observed_mean": 0.3622,
+        "null_mean": 0.3628,
+        "z_score": -0.03,
+        "p_value": 0.543728,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "kade",
+            "ref_gloss": "barley/grain (Hurr.)",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king/lord (Hurrian)",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "turi",
+            "ref_gloss": "barley/flour (Hurr.)",
+            "similarity": 0.4862
+          },
+          {
+            "la_word": "A-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king/lord (Hurrian)",
+            "similarity": 0.4358
+          },
+          {
+            "la_word": "MI-NU-TE",
+            "category": "grain",
+            "ref_root": "kade",
+            "ref_gloss": "barley/grain (Hurr.)",
+            "similarity": 0.3746
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 16,
+        "observed_mean": 0.3696,
+        "null_mean": 0.3864,
+        "z_score": -0.72,
+        "p_value": 0.753623,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "saaru",
+            "ref_gloss": "barley (Sem.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "atrt",
+            "ref_gloss": "Asherah goddess (Ugaritic)",
+            "similarity": 0.4375
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "atrt",
+            "ref_gloss": "Asherah goddess (Ugaritic)",
+            "similarity": 0.4313
+          },
+          {
+            "la_word": "A-PA-RA-NE",
+            "category": "grain",
+            "ref_root": "daganu",
+            "ref_gloss": "grain (Ug. dgn)",
+            "similarity": 0.4211
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "hittatu",
+            "ref_gloss": "wheat (Ug. htt)",
+            "similarity": 0.4158
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 16,
+        "observed_mean": 0.3035,
+        "null_mean": 0.3174,
+        "z_score": -0.72,
+        "p_value": 0.792104,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "rdi",
+            "ref_gloss": "give/dedicate (Egyptian)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "rdi",
+            "ref_gloss": "give/dedicate (Egyptian)",
+            "similarity": 0.445
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "shema",
+            "ref_gloss": "Upper Eg. grain (Eg. sm)",
+            "similarity": 0.4195
+          },
+          {
+            "la_word": "U-NA-KA-NA-SI",
+            "category": "ritual",
+            "ref_root": "ankh",
+            "ref_gloss": "life (Egyptian)",
+            "similarity": 0.3747
+          },
+          {
+            "la_word": "A-SI-JA-KA",
+            "category": "grain",
+            "ref_root": "shema",
+            "ref_gloss": "Upper Eg. grain (Eg. sm)",
+            "similarity": 0.3425
+          }
+        ]
+      },
+      {
+        "stratum": "Pooled Med. Wanderwort",
+        "anchors_tested": 11,
+        "observed_mean": 0.5119,
+        "null_mean": 0.5119,
+        "z_score": -0.0,
+        "p_value": 1.0,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "ida",
+            "ref_gloss": "Mt. Ida sanctuary (Pre-Greek) [Pre-Greek]",
+            "similarity": 1.0
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte sanctuary (Pre-Greek) [Pre-Greek]",
+            "similarity": 0.6434
+          },
+          {
+            "la_word": "A-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal) [Anatolian]",
+            "similarity": 0.5917
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king/lord (Hurrian) [Hurrian]",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal) [Anatolian]",
+            "similarity": 0.51
+          }
+        ]
+      }
+    ],
+    "verdict": "WANDERWORT TRADE STRATUM DETECTED ON ISOLATE CORE: Trade/vessel terms pass p<0.01 (Hurrian z=+2.09σ, p=0.0055) while indigenous core/ritual words fail (best p=0.1299)."
+  },
+  "phase8_cretan_hieroglyphic_bridge": {
+    "corpus_summary": {
+      "chic_records_parsed": 331,
+      "archive_records": 147,
+      "seal_records": 184,
+      "archive_with_numerals": 56,
+      "total_sign_groups": 542,
+      "unique_sign_groups": 318,
+      "high_conf_homomorphs": 28,
+      "fully_mappable_unique_groups": 56,
+      "fully_mappable_ge3_groups": 25
+    },
+    "graphic_homomorph_continuity_test": {
+      "n_permutations": 2000,
+      "observed_exact_collisions": 4,
+      "null_exact_mean": 3.07,
+      "null_exact_std": 1.72,
+      "exact_z_score": 0.54,
+      "exact_p_value": 0.365317,
+      "observed_ge3_collisions": 0,
+      "null_ge3_mean": 0.04,
+      "ge3_z_score": -0.21,
+      "ge3_p_value": 1.0,
+      "stem_substring_hits": 8,
+      "top_collisions": [
+        {
+          "chic_sequence": "025-010",
+          "mapped_linear_a": "TE-RI",
+          "match_type": "exact_word",
+          "chic_attestations": 1,
+          "linear_a_attestations": 3,
+          "length": 2
+        },
+        {
+          "chic_sequence": "042-038",
+          "mapped_linear_a": "A-JA",
+          "match_type": "exact_word",
+          "chic_attestations": 4,
+          "linear_a_attestations": 3,
+          "length": 2
+        },
+        {
+          "chic_sequence": "019-095",
+          "mapped_linear_a": "SA-RA",
+          "match_type": "exact_word",
+          "chic_attestations": 1,
+          "linear_a_attestations": 2,
+          "length": 2
+        },
+        {
+          "chic_sequence": "019-034",
+          "mapped_linear_a": "SA-TA",
+          "match_type": "exact_word",
+          "chic_attestations": 1,
+          "linear_a_attestations": 1,
+          "length": 2
+        },
+        {
+          "chic_sequence": "008-070",
+          "mapped_linear_a": "I-RO",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "025-049",
+          "mapped_linear_a": "TE-TI",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "034-010",
+          "mapped_linear_a": "TA-RI",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "038-008",
+          "mapped_linear_a": "JA-I",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "042-019",
+          "mapped_linear_a": "A-SA",
+          "match_type": "stem_substring",
+          "chic_attestations": 13,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "042-070",
+          "mapped_linear_a": "A-RO",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "043-070",
+          "mapped_linear_a": "DA-RO",
+          "match_type": "stem_substring",
+          "chic_attestations": 2,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "049-049",
+          "mapped_linear_a": "TI-TI",
+          "match_type": "stem_substring",
+          "chic_attestations": 2,
+          "linear_a_attestations": 0,
+          "length": 2
+        }
+      ]
+    },
+    "top_chic_formulas": [
+      {
+        "chic_sequence": "044-049",
+        "attestations": 71,
+        "mapped_homomorphs": "CH044-TI",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "044-005",
+        "attestations": 37,
+        "mapped_homomorphs": "CH044-ZU",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "038-010-031",
+        "attestations": 24,
+        "mapped_homomorphs": "JA-RI-RE",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "038-010",
+        "attestations": 14,
+        "mapped_homomorphs": "JA-RI",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "042-019",
+        "attestations": 13,
+        "mapped_homomorphs": "A-SA",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "057-034-056",
+        "attestations": 9,
+        "mapped_homomorphs": "CH057-TA-CH056",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "036-092-031",
+        "attestations": 9,
+        "mapped_homomorphs": "CH036-RU-RE",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "036-092",
+        "attestations": 8,
+        "mapped_homomorphs": "CH036-RU",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "019-095-052",
+        "attestations": 8,
+        "mapped_homomorphs": "SA-RA-NE",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "042-054-061",
+        "attestations": 7,
+        "mapped_homomorphs": "A-CH054-CH061",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "046-044",
+        "attestations": 6,
+        "mapped_homomorphs": "CH046-CH044",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "042-038",
+        "attestations": 4,
+        "mapped_homomorphs": "A-JA",
+        "fully_mapped": true,
+        "in_linear_a": true
+      }
+    ],
+    "register_profiles": {
+      "CHIC_Seals": {
+        "token_groups": 312,
+        "unique_groups": 140,
+        "top5_formula_share": 0.4359,
+        "initial_entropy_bits": 4.017,
+        "medial_entropy_bits": 4.923,
+        "final_entropy_bits": 4.479,
+        "mean_word_len": 2.609
+      },
+      "CHIC_Archives_Bars": {
+        "token_groups": 230,
+        "unique_groups": 193,
+        "top5_formula_share": 0.1348,
+        "initial_entropy_bits": 5.297,
+        "medial_entropy_bits": 5.19,
+        "final_entropy_bits": 5.085,
+        "mean_word_len": 2.735
+      },
+      "LinearA_Admin": {
+        "token_groups": 610,
+        "unique_groups": 396,
+        "top5_formula_share": 0.1262,
+        "initial_entropy_bits": 4.854,
+        "medial_entropy_bits": 5.235,
+        "final_entropy_bits": 5.257,
+        "mean_word_len": 2.823
+      },
+      "LinearA_Za_Ritual": {
+        "token_groups": 129,
+        "unique_groups": 119,
+        "top5_formula_share": 0.1163,
+        "initial_entropy_bits": 4.375,
+        "medial_entropy_bits": 5.027,
+        "final_entropy_bits": 4.993,
+        "mean_word_len": 3.674
+      }
+    }
+  },
+  "phase8_hagia_triada_economy": {
+    "summary": {
+      "ht_admin_tablets": 199,
+      "multi_commodity_tablets": 31,
+      "kiro_deficit_tablets": 12,
+      "kiro_entities_traced_cross_tablet": 13,
+      "recurring_entities_classified": 74,
+      "regime_counts": {
+        "Deficit_Audit": 9,
+        "General_Admin": 130,
+        "Bulk_Assessment": 17,
+        "Total_Ledger": 21,
+        "Ration_Disbursement": 22
+      },
+      "role_counts": {
+        "Multi-Department Official / Collector": 20,
+        "Local Account Holder": 23,
+        "Net Payer / Toponymic Town": 11,
+        "Deficit Debtor (KI-RO Linked)": 10,
+        "Internal Ration Workshop / Recipient": 10
+      }
+    },
+    "kiro_deficit_resolutions": [
+      {
+        "entity": "SA-RU",
+        "kiro_tablets": [
+          "HT123+124a",
+          "HT94b"
+        ],
+        "kiro_total_qty": 17.0,
+        "cross_tablets": [
+          "HT86a",
+          "HT86b",
+          "HT95a",
+          "HT95b"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "cross_total_qty": 70.0,
+        "commodities": [
+          "GRA",
+          "OLIV"
+        ]
+      },
+      {
+        "entity": "KU-PA3-NU",
+        "kiro_tablets": [
+          "HT1",
+          "HT117a",
+          "HT88"
+        ],
+        "kiro_total_qty": 111.0,
+        "cross_tablets": [
+          "HT122a",
+          "HT3",
+          "HT49a"
+        ],
+        "cross_regimes": [
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "cross_total_qty": 6.0,
+        "commodities": [
+          "NI"
+        ]
+      },
+      {
+        "entity": "PA-JA-RE",
+        "kiro_tablets": [
+          "HT88"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT29",
+          "HT8b"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 3.12,
+        "commodities": [
+          "NI"
+        ]
+      },
+      {
+        "entity": "QE-RA2-U",
+        "kiro_tablets": [
+          "HT1"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT95a",
+          "HT95b"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 17.0,
+        "commodities": [
+          "GRA"
+        ]
+      },
+      {
+        "entity": "KA-NA",
+        "kiro_tablets": [
+          "HT123+124b"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT23a"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 0.33,
+        "commodities": [
+          "CYP"
+        ]
+      },
+      {
+        "entity": "KI-DA-RO",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT47a"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 5.0,
+        "commodities": []
+      },
+      {
+        "entity": "MA-KA-RI-TE",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT87"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": []
+      },
+      {
+        "entity": "MI-TU",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT135a"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": []
+      },
+      {
+        "entity": "PA-TA-NE",
+        "kiro_tablets": [
+          "HT94b"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT122a"
+        ],
+        "cross_regimes": [
+          "Total_Ledger"
+        ],
+        "cross_total_qty": 1.0,
+        "commodities": []
+      },
+      {
+        "entity": "PU-VIN",
+        "kiro_tablets": [
+          "HT123+124a"
+        ],
+        "kiro_total_qty": 31.5,
+        "cross_tablets": [
+          "HT14"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": [
+          "GRA",
+          "OLIV"
+        ]
+      },
+      {
+        "entity": "RE-ZA",
+        "kiro_tablets": [
+          "HT88"
+        ],
+        "kiro_total_qty": 6.0,
+        "cross_tablets": [
+          "HT13"
+        ],
+        "cross_regimes": [
+          "Ration_Disbursement"
+        ],
+        "cross_total_qty": 5.5,
+        "commodities": [
+          "NI",
+          "VIN"
+        ]
+      },
+      {
+        "entity": "U-*34-SI",
+        "kiro_tablets": [
+          "HT15"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT140"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": [
+          "GRA"
+        ]
+      },
+      {
+        "entity": "U-MI-NA-SI",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT28b"
+        ],
+        "cross_regimes": [
+          "Ration_Disbursement"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": [
+          "GRA",
+          "NI",
+          "VIN"
+        ]
+      }
+    ],
+    "commodity_ration_ratios": [
+      {
+        "commodity_pair": "GRA : OLE",
+        "tablets_paired": 9,
+        "median_ratio": 2.0,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.333,
+        "core_integer_parity_rate": 0.556,
+        "log_correlation_r": 0.866,
+        "z_score": 2.46,
+        "p_value": 0.002999,
+        "sample_tablets": [
+          {
+            "tablet": "HT101",
+            "GRA": 41.0,
+            "OLE": 10.0,
+            "ratio": 4.1
+          },
+          {
+            "tablet": "HT114a",
+            "GRA": 10.0,
+            "OLE": 7.0,
+            "ratio": 1.43
+          },
+          {
+            "tablet": "HT116a",
+            "GRA": 109.0,
+            "OLE": 5.0,
+            "ratio": 21.8
+          },
+          {
+            "tablet": "HT116b",
+            "GRA": 100.0,
+            "OLE": 17.0,
+            "ratio": 5.88
+          },
+          {
+            "tablet": "HT121",
+            "GRA": 5.0,
+            "OLE": 4.0,
+            "ratio": 1.25
+          },
+          {
+            "tablet": "HT125a",
+            "GRA": 2.0,
+            "OLE": 1.0,
+            "ratio": 2.0
+          }
+        ]
+      },
+      {
+        "commodity_pair": "GRA : NI",
+        "tablets_paired": 10,
+        "median_ratio": 2.5,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.5,
+        "core_integer_parity_rate": 0.3,
+        "log_correlation_r": 0.72,
+        "z_score": 2.2,
+        "p_value": 0.010995,
+        "sample_tablets": [
+          {
+            "tablet": "HT114a",
+            "GRA": 10.0,
+            "NI": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "HT121",
+            "GRA": 5.0,
+            "NI": 2.0,
+            "ratio": 2.5
+          },
+          {
+            "tablet": "HT129",
+            "GRA": 73.5,
+            "NI": 22.0,
+            "ratio": 3.34
+          },
+          {
+            "tablet": "HT131a",
+            "GRA": 58.0,
+            "NI": 62.0,
+            "ratio": 0.94
+          },
+          {
+            "tablet": "HT18",
+            "GRA": 10.0,
+            "NI": 10.0,
+            "ratio": 1.0
+          },
+          {
+            "tablet": "HT28a",
+            "GRA": 5.0,
+            "NI": 2.0,
+            "ratio": 2.5
+          }
+        ]
+      },
+      {
+        "commodity_pair": "NI : VIN",
+        "tablets_paired": 10,
+        "median_ratio": 0.8,
+        "dominant_integer_ratio": "2:3",
+        "dominant_ratio_fit_rate": 0.5,
+        "core_integer_parity_rate": 0.8,
+        "log_correlation_r": 0.676,
+        "z_score": 1.97,
+        "p_value": 0.02099,
+        "sample_tablets": [
+          {
+            "tablet": "HT100",
+            "NI": 2.0,
+            "VIN": 2.5,
+            "ratio": 0.8
+          },
+          {
+            "tablet": "HT114a",
+            "NI": 1.0,
+            "VIN": 1.0,
+            "ratio": 1.0
+          },
+          {
+            "tablet": "HT121",
+            "NI": 2.0,
+            "VIN": 3.0,
+            "ratio": 0.67
+          },
+          {
+            "tablet": "HT130",
+            "NI": 6.0,
+            "VIN": 3.0,
+            "ratio": 2.0
+          },
+          {
+            "tablet": "HT27a",
+            "NI": 10.33,
+            "VIN": 7.0,
+            "ratio": 1.48
+          },
+          {
+            "tablet": "HT28a",
+            "NI": 2.0,
+            "VIN": 3.0,
+            "ratio": 0.67
+          }
+        ]
+      },
+      {
+        "commodity_pair": "GRA : VIN",
+        "tablets_paired": 4,
+        "median_ratio": 1.667,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.75,
+        "core_integer_parity_rate": 0.75,
+        "log_correlation_r": 0.615,
+        "z_score": 1.09,
+        "p_value": 0.242879,
+        "sample_tablets": [
+          {
+            "tablet": "HT114a",
+            "GRA": 10.0,
+            "VIN": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "HT121",
+            "GRA": 5.0,
+            "VIN": 3.0,
+            "ratio": 1.67
+          },
+          {
+            "tablet": "HT28a",
+            "GRA": 5.0,
+            "VIN": 3.0,
+            "ratio": 1.67
+          },
+          {
+            "tablet": "HT28b",
+            "GRA": 20.0,
+            "VIN": 13.25,
+            "ratio": 1.51
+          }
+        ]
+      },
+      {
+        "commodity_pair": "CYP : VIN",
+        "tablets_paired": 7,
+        "median_ratio": 2.1,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.286,
+        "core_integer_parity_rate": 0.429,
+        "log_correlation_r": 0.299,
+        "z_score": 0.72,
+        "p_value": 0.247876,
+        "sample_tablets": [
+          {
+            "tablet": "HT100",
+            "CYP": 5.25,
+            "VIN": 2.5,
+            "ratio": 2.1
+          },
+          {
+            "tablet": "HT23a",
+            "CYP": 0.33,
+            "VIN": 10.0,
+            "ratio": 0.03
+          },
+          {
+            "tablet": "HT27a",
+            "CYP": 9.0,
+            "VIN": 7.0,
+            "ratio": 1.29
+          },
+          {
+            "tablet": "HT30",
+            "CYP": 22.5,
+            "VIN": 9.0,
+            "ratio": 2.5
+          },
+          {
+            "tablet": "HT35",
+            "CYP": 1.0,
+            "VIN": 0.2,
+            "ratio": 5.0
+          },
+          {
+            "tablet": "HT89",
+            "CYP": 2.75,
+            "VIN": 6.0,
+            "ratio": 0.46
+          }
+        ]
+      },
+      {
+        "commodity_pair": "GRA : OLIV",
+        "tablets_paired": 5,
+        "median_ratio": 32.8,
+        "dominant_integer_ratio": "3:1",
+        "dominant_ratio_fit_rate": 0.2,
+        "core_integer_parity_rate": 0.0,
+        "log_correlation_r": 0.058,
+        "z_score": 0.11,
+        "p_value": 0.673663,
+        "sample_tablets": [
+          {
+            "tablet": "HT101",
+            "GRA": 41.0,
+            "OLIV": 1.25,
+            "ratio": 32.8
+          },
+          {
+            "tablet": "HT116a",
+            "GRA": 109.0,
+            "OLIV": 3.0,
+            "ratio": 36.33
+          },
+          {
+            "tablet": "HT14",
+            "GRA": 75.0,
+            "OLIV": 27.0,
+            "ratio": 2.78
+          },
+          {
+            "tablet": "HT21",
+            "GRA": 161.0,
+            "OLIV": 1.25,
+            "ratio": 128.8
+          },
+          {
+            "tablet": "HT50a",
+            "GRA": 0.25,
+            "OLIV": 3.0,
+            "ratio": 0.08
+          }
+        ]
+      }
+    ],
+    "ht13_entity_roles": [
+      {
+        "entity": "DA-SI-*118",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 47.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT122a",
+          "HT13",
+          "HT85a",
+          "HT99b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "TE-TU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 58.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT7a",
+          "HT85b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "TE-KI",
+        "network_role": "Internal Ration Workshop / Recipient",
+        "tablet_count": 2,
+        "regimes": [
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 29.5,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT122a",
+          "HT13"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "KU-ZU-NI",
+        "network_role": "Net Payer / Toponymic Town",
+        "tablet_count": 2,
+        "regimes": [
+          "Bulk_Assessment",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 23.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT85a"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "RE-ZA",
+        "network_role": "Deficit Debtor (KI-RO Linked)",
+        "tablet_count": 2,
+        "regimes": [
+          "Bulk_Assessment",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 11.5,
+        "commodities": [
+          "NI",
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT88"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "I-DU-NE-SI",
+        "network_role": "Internal Ration Workshop / Recipient",
+        "tablet_count": 1,
+        "regimes": [
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 5.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "KA-U-DE-TA",
+        "network_role": "Internal Ration Workshop / Recipient",
+        "tablet_count": 1,
+        "regimes": [
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 0.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13"
+        ],
+        "in_ht13": true
+      }
+    ],
+    "top_palace_entities": [
+      {
+        "entity": "KU-PA3-NU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 6,
+        "regimes": [
+          "Bulk_Assessment",
+          "Deficit_Audit",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 117.0,
+        "commodities": [
+          "NI"
+        ],
+        "tablets": [
+          "HT1",
+          "HT117a",
+          "HT122a",
+          "HT3",
+          "HT49a",
+          "HT88"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "SA-RU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 6,
+        "regimes": [
+          "Bulk_Assessment",
+          "Deficit_Audit",
+          "General_Admin"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 87.0,
+        "commodities": [
+          "GRA",
+          "OLIV"
+        ],
+        "tablets": [
+          "HT123+124a",
+          "HT86a",
+          "HT86b",
+          "HT94b",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "MA-DI",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 5,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 27.0,
+        "commodities": [],
+        "tablets": [
+          "HT118",
+          "HT3",
+          "HT69",
+          "HT85b",
+          "HT97a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-RE",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 5,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 25.5,
+        "commodities": [],
+        "tablets": [
+          "HT10a",
+          "HT10b",
+          "HT122b",
+          "HT7a",
+          "HT85a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "KU-NI-SU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 5,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 20.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT10a",
+          "HT86a",
+          "HT86b",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-SI-*118",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 47.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT122a",
+          "HT13",
+          "HT85a",
+          "HT99b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "MI-NU-TE",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 46.0,
+        "commodities": [
+          "CYP",
+          "GRA"
+        ],
+        "tablets": [
+          "HT106",
+          "HT86a",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "*306-TU",
+        "network_role": "Local Account Holder",
+        "tablet_count": 4,
+        "regimes": [
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 21.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT119",
+          "HT122a",
+          "HT9a",
+          "HT9b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-RI-DA",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 21.0,
+        "commodities": [],
+        "tablets": [
+          "HT10a",
+          "HT122a",
+          "HT85a",
+          "HT93a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-ME",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 20.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT120",
+          "HT86a",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "SA-RO",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 15.5,
+        "commodities": [
+          "OLE",
+          "VIN"
+        ],
+        "tablets": [
+          "HT17",
+          "HT19",
+          "HT42+59",
+          "HT9a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "TA-NA-TI",
+        "network_role": "Local Account Holder",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 12.0,
+        "commodities": [],
+        "tablets": [
+          "HT10b",
+          "HT49a",
+          "HT7a",
+          "HT98a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DI-NA-U",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 9.12,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT16",
+          "HT25a",
+          "HT9a",
+          "HT9b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "QA-*310-I",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 6.13,
+        "commodities": [],
+        "tablets": [
+          "HT122a",
+          "HT85b",
+          "HT8a",
+          "HT8b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "KI-RE-TA-NA",
+        "network_role": "Local Account Holder",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 0.5,
+        "commodities": [],
+        "tablets": [
+          "HT108",
+          "HT120",
+          "HT2",
+          "HT8a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "JE-DI",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 0.0,
+        "commodities": [],
+        "tablets": [
+          "HT122b",
+          "HT140",
+          "HT36",
+          "HT8a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "TE-TU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 58.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT7a",
+          "HT85b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "DI-DE-RU",
+        "network_role": "Net Payer / Toponymic Town",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 40.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT86a",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "SA-MA",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 39.0,
+        "commodities": [],
+        "tablets": [
+          "HT10a",
+          "HT52a",
+          "HT6b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "QE-RA2-U",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "Deficit_Audit"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 17.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT1",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      }
+    ]
+  },
+  "phase8_shannon_decipherability_ceiling": {
+    "linear_a_empirical_budget": {
+      "inscriptions": 1721,
+      "total_tokens": 5948,
+      "tokens_per_inscription": 3.46,
+      "clean_word_attestations": 1295,
+      "entropy_profile": {
+        "unique_signs": 139,
+        "sign_occurrences": 3802,
+        "unigram_entropy_bits": 5.821,
+        "conditional_bigram_entropy_bits": 3.879,
+        "adjacent_mutual_info_bits": 1.843
+      }
+    },
+    "linear_b_full_reference": {
+      "inscriptions": 5832,
+      "total_tokens": 60929,
+      "tokens_per_inscription": 10.45,
+      "entropy_profile": {
+        "unique_signs": 73,
+        "sign_occurrences": 40973,
+        "unigram_entropy_bits": 5.625,
+        "conditional_bigram_entropy_bits": 4.244,
+        "adjacent_mutual_info_bits": 1.268
+      }
+    },
+    "downsampling_curve": [
+      {
+        "label": "250 tablets (~2.6k tok)",
+        "n_tablets": 250,
+        "mean_tokens": 2505,
+        "mean_unique_words": 342,
+        "mean_active_signs": 55,
+        "blind_vowel_accuracy_mean": 0.4223,
+        "blind_vowel_accuracy_std": 0.0716,
+        "kober_triplets_mean": 0.0,
+        "cons_p15_mean": 0.3467,
+        "replicates": 5
+      },
+      {
+        "label": "LA Token-Matched (569 tab ≈ 5,948 tok)",
+        "n_tablets": 569,
+        "mean_tokens": 5815,
+        "mean_unique_words": 791,
+        "mean_active_signs": 63,
+        "blind_vowel_accuracy_mean": 0.4897,
+        "blind_vowel_accuracy_std": 0.0382,
+        "kober_triplets_mean": 0.0,
+        "cons_p15_mean": 0.3467,
+        "replicates": 5
+      },
+      {
+        "label": "1,000 tablets (~10.4k tok)",
+        "n_tablets": 1000,
+        "mean_tokens": 10310,
+        "mean_unique_words": 1250,
+        "mean_active_signs": 65,
+        "blind_vowel_accuracy_mean": 0.5192,
+        "blind_vowel_accuracy_std": 0.0614,
+        "kober_triplets_mean": 2.8,
+        "cons_p15_mean": 0.56,
+        "replicates": 5
+      },
+      {
+        "label": "LA Tablet-Matched (1,721 tab ≈ 18.0k tok)",
+        "n_tablets": 1721,
+        "mean_tokens": 18295,
+        "mean_unique_words": 1976,
+        "mean_active_signs": 65,
+        "blind_vowel_accuracy_mean": 0.577,
+        "blind_vowel_accuracy_std": 0.0589,
+        "kober_triplets_mean": 9.6,
+        "cons_p15_mean": 0.5733,
+        "replicates": 5
+      },
+      {
+        "label": "3,000 tablets (~31.3k tok)",
+        "n_tablets": 3000,
+        "mean_tokens": 31213,
+        "mean_unique_words": 3030,
+        "mean_active_signs": 68,
+        "blind_vowel_accuracy_mean": 0.6591,
+        "blind_vowel_accuracy_std": 0.0457,
+        "kober_triplets_mean": 77.8,
+        "cons_p15_mean": 0.56,
+        "replicates": 5
+      },
+      {
+        "label": "4,500 tablets (~47.0k tok)",
+        "n_tablets": 4500,
+        "mean_tokens": 47170,
+        "mean_unique_words": 4037,
+        "mean_active_signs": 69,
+        "blind_vowel_accuracy_mean": 0.7136,
+        "blind_vowel_accuracy_std": 0.0653,
+        "kober_triplets_mean": 135.7,
+        "cons_p15_mean": 0.5555,
+        "replicates": 3
+      },
+      {
+        "label": "Full Linear B (5,832 tab ≈ 60,929 tok)",
+        "n_tablets": 5832,
+        "mean_tokens": 60929,
+        "mean_unique_words": 4847,
+        "mean_active_signs": 70,
+        "blind_vowel_accuracy_mean": 0.7143,
+        "blind_vowel_accuracy_std": 0.0,
+        "kober_triplets_mean": 190.0,
+        "cons_p15_mean": 0.6,
+        "replicates": 1
+      }
+    ],
+    "fitted_learning_law": {
+      "model": "Acc(T) = intercept + slope * log10(T)",
+      "intercept": -0.3576,
+      "slope_per_decade": 0.2245,
+      "r_squared": 0.9756,
+      "predicted_blind_acc_at_la_tokens": 0.4897,
+      "empirical_acc_at_la_tokens": 0.4897,
+      "empirical_triplets_at_la_tokens": 0.0,
+      "threshold_85_tokens": 239376,
+      "threshold_85_equivalent_la_tablets": 69261,
+      "additional_la_tablets_needed_for_85pct": 67540,
+      "corpus_deficit_multiplier": 40.2
+    }
+  },
+  "empirical_100_word_lexicon": [
+    {
+      "word": "KU-RO",
+      "functional_class": "Math Total / Deficit",
+      "tier": "Tier 1: Proven Mathematical",
+      "category": "math",
+      "attestations": 34,
+      "sites": [
+        "Hagia Triada",
+        "Phaistos",
+        "Zakros"
+      ],
+      "commodities": [
+        "*188",
+        "*21F",
+        "*21M",
+        "*22F",
+        "*301"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Proven mathematically as “Total” — equals the exact sum of lines on 35 clay ledgers"
+    },
+    {
+      "word": "KI-RO",
+      "functional_class": "Math Total / Deficit",
+      "tier": "Tier 1: Proven Mathematical",
+      "category": "math",
+      "attestations": 11,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*188",
+        "*23M",
+        "*301",
+        "*312",
+        "*86"
+      ],
+      "paradigm_root": "KI-RO",
+      "paradigm_forms": [
+        "KI-RO",
+        "A-KI-RO"
+      ],
+      "evidence": "Proven as “Deficit / Owed” — marks shortfalls across 13 palace accounts"
+    },
+    {
+      "word": "PO-TO-KU-RO",
+      "functional_class": "Math Total / Deficit",
+      "tier": "Tier 1: Proven Mathematical",
+      "category": "math",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*346",
+        "NI",
+        "OLIV"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "“Grand Total” — prefix PO-TO- attached to KU-RO on multi-page summary tablets (HT 122b, HT 131b)"
+    },
+    {
+      "word": "QA-PA3",
+      "functional_class": "Vessel Label (HT 31 Picture)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VAS"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written directly on vessel drawing *815 (qty 10) on HT 31; matches Med. trade vessel root kappu (Wanderwort p = 0.0025)"
+    },
+    {
+      "word": "SU-PU",
+      "functional_class": "Vessel Label (HT 31 Picture)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VAS"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written directly on tripod/bowl drawing *415-VS (qty 10) on HT 31; matches Med. vessel root sappu"
+    },
+    {
+      "word": "KA-RO-PA3",
+      "functional_class": "Vessel Label (HT 31 Picture)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VAS"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written directly on cup drawing *416-VS (qty 10) on HT 31; echoes Aegean vessel root karabos"
+    },
+    {
+      "word": "SU-PA3-RA",
+      "functional_class": "Vessel Label (HT 31 Picture)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VAS"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written directly on vessel drawing *815 (qty 300) on HT 31; echoes Hurrian/Aegean bowl sapli"
+    },
+    {
+      "word": "PA-TA-QE",
+      "functional_class": "Vessel Label (HT 31 Picture)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VAS"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written directly on vessel drawing *815 (qty 3,000) on HT 31; echoes Pre-Greek flat dish patane"
+    },
+    {
+      "word": "DA-RO-PA",
+      "functional_class": "Vessel Label (HT 31/38)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "CAP"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written beside a drawn vessel picture on Hagia Triada tablet HT 31 or HT 38"
+    },
+    {
+      "word": "PU-KO",
+      "functional_class": "Vessel Label (HT 31/38)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*815"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written beside a drawn vessel picture on Hagia Triada tablet HT 31 or HT 38"
+    },
+    {
+      "word": "TI-SA",
+      "functional_class": "Vessel Label (HT 31/38)",
+      "tier": "Tier 1: Physical Ideogram Anchor",
+      "category": "vessel",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*815"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Written beside a drawn vessel picture on Hagia Triada tablet HT 31 or HT 38"
+    },
+    {
+      "word": "TA-NA-TI",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 4,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*312",
+        "*370"
+      ],
+      "paradigm_root": "TA-NA",
+      "paradigm_forms": [
+        "TA-NA-TI",
+        "TA-NA-TE"
+      ],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (1 Knossos tablets)"
+    },
+    {
+      "word": "DA-I-PI-TA",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 2,
+      "sites": [
+        "Zakros"
+      ],
+      "commodities": [
+        "NI"
+      ],
+      "paradigm_root": "I-PI",
+      "paradigm_forms": [
+        "I-PI",
+        "DA-I-PI-TA"
+      ],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (1 Knossos tablets)"
+    },
+    {
+      "word": "KI-DA-RO",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": "KI-DA",
+      "paradigm_forms": [
+        "KI-DA",
+        "KI-DA-RO",
+        "KI-DA-TA"
+      ],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (1 Knossos tablets)"
+    },
+    {
+      "word": "PA-I-TO",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*327"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (47 Knossos tablets)"
+    },
+    {
+      "word": "A-TA-I-*301-WA-JA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 11,
+      "sites": [
+        "Iouktas",
+        "Kophinas",
+        "Palaikastro",
+        "Syme"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed opening word of the 7-part Minoan mountain-altar prayer (100% slot order, p = 0.0005)"
+    },
+    {
+      "word": "I-TA-JA",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*304",
+        "GRA",
+        "NI",
+        "VIN"
+      ],
+      "paradigm_root": "TA-JA",
+      "paradigm_forms": [
+        "TA-JA",
+        "I-TA-JA",
+        "PI-TA-JA"
+      ],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (2 Knossos tablets)"
+    },
+    {
+      "word": "PA-RA-NE",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*306+MI",
+        "GRA"
+      ],
+      "paradigm_root": "PA-RA",
+      "paradigm_forms": [
+        "PA-RA",
+        "PA-RA-NE"
+      ],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (1 Knossos tablets)"
+    },
+    {
+      "word": "SE-TO-I-JA",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Prassa"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (17 Knossos tablets)"
+    },
+    {
+      "word": "SU-KI-RI-TA",
+      "functional_class": "Cretan City / Name (Knossos)",
+      "tier": "Tier 1: Exact Knossos Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Phaistos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Exact spelling match on Knossos Linear B tablets (6 Knossos tablets)"
+    },
+    {
+      "word": "JA-SA-SA-RA-ME",
+      "functional_class": "Mountain Prayer Formula",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 7,
+      "sites": [
+        "Iouktas",
+        "Palaikastro",
+        "Platanos",
+        "Psykhro"
+      ],
+      "commodities": [],
+      "paradigm_root": "JA-SA-SA-RA",
+      "paradigm_forms": [
+        "JA-SA-SA-RA",
+        "JA-SA-SA-RA-ME",
+        "JA-SA-SA-RA-MA"
+      ],
+      "evidence": "Central sacred formula / deity slot in the 7-part mountain prayer (flips JA- ↔ A- in agreement)"
+    },
+    {
+      "word": "SI-RU-TE",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 7,
+      "sites": [
+        "Iouktas",
+        "Kophinas",
+        "Syme",
+        "Troullos"
+      ],
+      "commodities": [],
+      "paradigm_root": "SI-RU",
+      "paradigm_forms": [
+        "SI-RU",
+        "SI-RU-TE"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "I-PI-NA-MA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 6,
+      "sites": [
+        "Apodoulou",
+        "Iouktas",
+        "Kophinas",
+        "Troullos"
+      ],
+      "commodities": [],
+      "paradigm_root": "I-PI-NA",
+      "paradigm_forms": [
+        "I-PI-NA-MA",
+        "I-PI-NA-MI-NA"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "I-DA",
+      "functional_class": "Mountain Sanctuary Name",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 5,
+      "sites": [
+        "Nerokurou",
+        "Palaikastro",
+        "Zakros"
+      ],
+      "commodities": [
+        "GRA"
+      ],
+      "paradigm_root": "I-DA",
+      "paradigm_forms": [
+        "I-DA",
+        "I-DA-MI"
+      ],
+      "evidence": "Mountain / sanctuary place-name slot in the 7-part stone altar prayer (e.g. Mt. Ida, Mt. Dikte)"
+    },
+    {
+      "word": "U-NA-KA-NA-SI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 4,
+      "sites": [
+        "Iouktas",
+        "Kophinas",
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed liturgical verb slot in the 7-part stone altar prayer (takes -RU- infix on PK Za 11)"
+    },
+    {
+      "word": "A-JA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 3,
+      "sites": [
+        "Malia",
+        "Petras",
+        "Syme"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed opening word of the 7-part Minoan mountain-altar prayer (100% slot order, p = 0.0005)"
+    },
+    {
+      "word": "I-DA-MA-TE",
+      "functional_class": "Mountain Sanctuary Name",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 2,
+      "sites": [
+        "Arkhalkhori"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Mountain / sanctuary place-name slot in the 7-part stone altar prayer (e.g. Mt. Ida, Mt. Dikte)"
+    },
+    {
+      "word": "I-PI-NA-MI-NA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 2,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": "I-PI-NA",
+      "paradigm_forms": [
+        "I-PI-NA-MA",
+        "I-PI-NA-MI-NA"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "JA-JA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 2,
+      "sites": [
+        "Palaikastro",
+        "Syme"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Variable donor / personal slot inside the 7-part stone altar dedication formula"
+    },
+    {
+      "word": "SA-SA-RA-ME",
+      "functional_class": "Mountain Prayer Formula",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 2,
+      "sites": [
+        "Knossos",
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Central sacred formula / deity slot in the 7-part mountain prayer (flips JA- ↔ A- in agreement)"
+    },
+    {
+      "word": "SI-RU",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada",
+        "Palaikastro"
+      ],
+      "commodities": [
+        "*301"
+      ],
+      "paradigm_root": "SI-RU",
+      "paradigm_forms": [
+        "SI-RU",
+        "SI-RU-TE"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "*301-WA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed opening word of the 7-part Minoan mountain-altar prayer (100% slot order, p = 0.0005)"
+    },
+    {
+      "word": "A-KA-NU-ZA-TI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Variable donor / personal slot inside the 7-part stone altar dedication formula"
+    },
+    {
+      "word": "A-NA-TI-*301-WA-JA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed opening word of the 7-part Minoan mountain-altar prayer (100% slot order, p = 0.0005)"
+    },
+    {
+      "word": "A-PA-KI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Variable donor / personal slot inside the 7-part stone altar dedication formula"
+    },
+    {
+      "word": "A-SA-SA-RA-ME",
+      "functional_class": "Mountain Prayer Formula",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Central sacred formula / deity slot in the 7-part mountain prayer (flips JA- ↔ A- in agreement)"
+    },
+    {
+      "word": "A-TA-I-*301-WA-E",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed opening word of the 7-part Minoan mountain-altar prayer (100% slot order, p = 0.0005)"
+    },
+    {
+      "word": "DA-MA-TE",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Kythera"
+      ],
+      "commodities": [],
+      "paradigm_root": "MA-TE",
+      "paradigm_forms": [
+        "DA-MA-TE",
+        "MA-TE-RE",
+        "MA-TE-TI"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "I-JA-TE",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Phaistos"
+      ],
+      "commodities": [],
+      "paradigm_root": "I-JA",
+      "paradigm_forms": [
+        "I-JA",
+        "I-JA-TE"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "I-NA-I-DA",
+      "functional_class": "Mountain Sanctuary Name",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Mountain / sanctuary place-name slot in the 7-part stone altar prayer (e.g. Mt. Ida, Mt. Dikte)"
+    },
+    {
+      "word": "I-NA-TA-I-ZU-DI-SI-KA",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Variable donor / personal slot inside the 7-part stone altar dedication formula"
+    },
+    {
+      "word": "I-PI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": "I-PI",
+      "paradigm_forms": [
+        "I-PI",
+        "DA-I-PI-TA"
+      ],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "JA-DI-KI-TU",
+      "functional_class": "Mountain Sanctuary Name",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Mountain / sanctuary place-name slot in the 7-part stone altar prayer (e.g. Mt. Ida, Mt. Dikte)"
+    },
+    {
+      "word": "JA-DI-WI",
+      "functional_class": "Mountain Sanctuary Name",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [
+        "NI",
+        "OLE"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Mountain / sanctuary place-name slot in the 7-part stone altar prayer (e.g. Mt. Ida, Mt. Dikte)"
+    },
+    {
+      "word": "JA-SA-RA-A-NA-NE",
+      "functional_class": "Mountain Prayer Formula",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Central sacred formula / deity slot in the 7-part mountain prayer (flips JA- ↔ A- in agreement)"
+    },
+    {
+      "word": "JA-SA-SA-RA-MA",
+      "functional_class": "Mountain Prayer Formula",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [],
+      "paradigm_root": "JA-SA-SA-RA",
+      "paradigm_forms": [
+        "JA-SA-SA-RA",
+        "JA-SA-SA-RA-ME",
+        "JA-SA-SA-RA-MA"
+      ],
+      "evidence": "Central sacred formula / deity slot in the 7-part mountain prayer (flips JA- ↔ A- in agreement)"
+    },
+    {
+      "word": "JA-SA-U-NA-KA-NA-SI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed liturgical verb slot in the 7-part stone altar prayer (takes -RU- infix on PK Za 11)"
+    },
+    {
+      "word": "JA-TI-*321",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Variable donor / personal slot inside the 7-part stone altar dedication formula"
+    },
+    {
+      "word": "KI-RU",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Milos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "SA-RA-ME",
+      "functional_class": "Mountain Prayer Formula",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": "SA-RA",
+      "paradigm_forms": [
+        "SA-RA",
+        "SA-RA-ME",
+        "SA-RA-RA"
+      ],
+      "evidence": "Central sacred formula / deity slot in the 7-part mountain prayer (flips JA- ↔ A- in agreement)"
+    },
+    {
+      "word": "SI-PU",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "TA-NA-I-*301-U-TI-NU",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed opening word of the 7-part Minoan mountain-altar prayer (100% slot order, p = 0.0005)"
+    },
+    {
+      "word": "TA-NA-MA-JE",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Petras"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "TA-NU-MU-TI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Variable donor / personal slot inside the 7-part stone altar dedication formula"
+    },
+    {
+      "word": "TU-RU-SA",
+      "functional_class": "Mountain Sanctuary Name",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Kophinas"
+      ],
+      "commodities": [],
+      "paradigm_root": "RU-SA",
+      "paradigm_forms": [
+        "RU-SA",
+        "TU-RU-SA"
+      ],
+      "evidence": "Mountain / sanctuary place-name slot in the 7-part stone altar prayer (e.g. Mt. Ida, Mt. Dikte)"
+    },
+    {
+      "word": "U-NA-A",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Knossos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed liturgical verb slot in the 7-part stone altar prayer (takes -RU- infix on PK Za 11)"
+    },
+    {
+      "word": "U-NA-RU-KA-JA-SI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Fixed liturgical verb slot in the 7-part stone altar prayer (takes -RU- infix on PK Za 11)"
+    },
+    {
+      "word": "U-NA-RU-KA-NA-SI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Iouktas"
+      ],
+      "commodities": [],
+      "paradigm_root": "U-NA-RU-KA-NA",
+      "paradigm_forms": [
+        "U-NA-RU-KA-NA-SI",
+        "U-NA-RU-KA-NA-TI"
+      ],
+      "evidence": "Fixed liturgical verb slot in the 7-part stone altar prayer (takes -RU- infix on PK Za 11)"
+    },
+    {
+      "word": "U-NA-RU-KA-NA-TI",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": "U-NA-RU-KA-NA",
+      "paradigm_forms": [
+        "U-NA-RU-KA-NA-SI",
+        "U-NA-RU-KA-NA-TI"
+      ],
+      "evidence": "Fixed liturgical verb slot in the 7-part stone altar prayer (takes -RU- infix on PK Za 11)"
+    },
+    {
+      "word": "WA-PI-TI-NA-RA2",
+      "functional_class": "Mountain Prayer Clause",
+      "tier": "Tier 1: Za Formula MSA Slot",
+      "category": "ritual",
+      "attestations": 1,
+      "sites": [
+        "Phaistos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Closing clause slot in the 7-part Minoan mountain-altar dedication formula"
+    },
+    {
+      "word": "SA-RA2",
+      "functional_class": "Ledger Header: Standardized Ration Disbursement",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 20,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*23M",
+        "*304",
+        "*304+PA",
+        "*305",
+        "*307"
+      ],
+      "paradigm_root": "SA-RA2",
+      "paradigm_forms": [
+        "SA-RA2",
+        "A-SA-RA2"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 10%, avg commodities 1.9)"
+    },
+    {
+      "word": "*411-VS",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 15,
+      "sites": [
+        "Khania"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "KI-RI-TA2",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*23M",
+        "GRA",
+        "NI",
+        "OLE",
+        "VIN"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Matches Knossos Linear B twin KI-RI-TA-I (1 KN, TA2↔TA +I)"
+    },
+    {
+      "word": "KU-ZU-NI",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VIN"
+      ],
+      "paradigm_root": "KU-ZU",
+      "paradigm_forms": [
+        "KU-ZU-NI",
+        "KU-ZU-NA",
+        "PI-KU-ZU"
+      ],
+      "evidence": "Matches Knossos Linear B twin KU-DO-NI-JO (2 KN, ZU↔DO +JO)"
+    },
+    {
+      "word": "A-KI-RO",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Arkhalkhori"
+      ],
+      "commodities": [],
+      "paradigm_root": "KI-RO",
+      "paradigm_forms": [
+        "KI-RO",
+        "A-KI-RO"
+      ],
+      "evidence": "Matches Knossos Linear B twin A-QI-RO (1 KN, KI↔QI)"
+    },
+    {
+      "word": "A-RA-NA-RE",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Matches Knossos Linear B twin A-RA-NA-RO (1 KN, RE↔RO)"
+    },
+    {
+      "word": "A-TA-DE",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Crete"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Matches Knossos Linear B twin A-TA-ZE-U (1 KN, DE↔ZE +U)"
+    },
+    {
+      "word": "DA-TA-RA",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "NI"
+      ],
+      "paradigm_root": "TA-RA",
+      "paradigm_forms": [
+        "TA-RA",
+        "DA-TA-RA",
+        "PI-TA-RA"
+      ],
+      "evidence": "Matches Knossos Linear B twin DA-TA-RA-MO (1 KN, +MO)"
+    },
+    {
+      "word": "I-DA-A",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Kophinas"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Matches Knossos Linear B twin I-DA-I-JO (1 KN, A↔I +JO)"
+    },
+    {
+      "word": "ME-KI-DI",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Zakros"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Matches Knossos Linear B twin ME-KI-TI (1 KN, DI↔TI)"
+    },
+    {
+      "word": "MI-DA-RA",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Palaikastro"
+      ],
+      "commodities": [],
+      "paradigm_root": "MI-DA",
+      "paradigm_forms": [
+        "MI-DA",
+        "MI-DA-NI",
+        "MI-DA-RA",
+        "JA-MI-DA-RE"
+      ],
+      "evidence": "Matches Knossos Linear B twin MI-SA-RA-JO (1 KN, DA↔SA +JO)"
+    },
+    {
+      "word": "SA-MA-TI",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*414+A"
+      ],
+      "paradigm_root": "SA-MA",
+      "paradigm_forms": [
+        "SA-MA",
+        "SA-MA-RO",
+        "SA-MA-TI"
+      ],
+      "evidence": "Matches Knossos Linear B twin SA-MA-TI-JA (1 KN, +JA)"
+    },
+    {
+      "word": "SI-DA-RO",
+      "functional_class": "Cretan Name (Knossos Twin)",
+      "tier": "Tier 2: Knossos Morphological Bridge",
+      "category": "knossos",
+      "attestations": 1,
+      "sites": [
+        "Gournia"
+      ],
+      "commodities": [],
+      "paradigm_root": "SI-DA",
+      "paradigm_forms": [
+        "SI-DA-RO",
+        "SI-DA-TE",
+        "JA-SI-DA-RA"
+      ],
+      "evidence": "Matches Knossos Linear B twin SI-TA-RO (3 KN, DA↔TA)"
+    },
+    {
+      "word": "A-DU",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 10,
+      "sites": [
+        "Hagia Triada",
+        "Khania",
+        "Tylissos"
+      ],
+      "commodities": [
+        "*301",
+        "*304",
+        "*306",
+        "CYP",
+        "GRA"
+      ],
+      "paradigm_root": "A-DU",
+      "paradigm_forms": [
+        "A-DU",
+        "A-DU-RE"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 70%, avg commodities 1.1)"
+    },
+    {
+      "word": "I-RA2",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 8,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "KU-PA3-NU",
+      "functional_class": "Ledger Header: Grand-Total / Deficit Aggregator",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 7,
+      "sites": [
+        "Hagia Triada",
+        "Phaistos"
+      ],
+      "commodities": [
+        "*21F",
+        "*21M",
+        "*22F",
+        "*312",
+        "*370"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 0%, avg commodities 0.1)"
+    },
+    {
+      "word": "KA-PA",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 6,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*86",
+        "CYP",
+        "GRA",
+        "NI"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.7)"
+    },
+    {
+      "word": "SI-KA",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 6,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "*409-VS",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 5,
+      "sites": [
+        "Khania",
+        "Zominthos"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "DA-KA",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 5,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "*408-VS",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 4,
+      "sites": [
+        "Khania"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "*86-RO",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 4,
+      "sites": [
+        "Khania"
+      ],
+      "commodities": [],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "A-SE",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 4,
+      "sites": [
+        "Hagia Triada",
+        "Zakros"
+      ],
+      "commodities": [
+        "*22F",
+        "*305",
+        "*343",
+        "*904",
+        "VIN"
+      ],
+      "paradigm_root": "A-SE",
+      "paradigm_forms": [
+        "A-SE",
+        "A-SE-JA"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.0)"
+    },
+    {
+      "word": "JE-DI",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 4,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*346"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 75%, avg commodities 0.0)"
+    },
+    {
+      "word": "SA-RO",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 4,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "OLE",
+        "VIN"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 25%, avg commodities 1.0)"
+    },
+    {
+      "word": "*188-DU",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*188",
+        "*304+PA",
+        "*312"
+      ],
+      "paradigm_root": "*188-DU",
+      "paradigm_forms": [
+        "*188-DU",
+        "*188-DU-SE"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.0)"
+    },
+    {
+      "word": "*21F-*118",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Khania",
+        "Zakros"
+      ],
+      "commodities": [
+        "NI"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.3)"
+    },
+    {
+      "word": "*21F-TU-NE",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": "*21F-TU",
+      "paradigm_forms": [
+        "*21F-TU",
+        "*21F-TU-NE"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "A-KA-RU",
+      "functional_class": "Ledger Header: Toponymic / Administrative Dispatch Header",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": "KA-RU",
+      "paradigm_forms": [
+        "KA-RU",
+        "A-KA-RU"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.0)"
+    },
+    {
+      "word": "DA-QE-RA",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "NI"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.3)"
+    },
+    {
+      "word": "KA-KU-PA",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*188+KU",
+        "*304+PA",
+        "CYP"
+      ],
+      "paradigm_root": "KU-PA",
+      "paradigm_forms": [
+        "KU-PA",
+        "KA-KU-PA",
+        "KU-PA-JA"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 0.3)"
+    },
+    {
+      "word": "PA-SE-JA",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*343"
+      ],
+      "paradigm_root": "PA-SE",
+      "paradigm_forms": [
+        "PA-SE",
+        "PA-SE-JA"
+      ],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.0)"
+    },
+    {
+      "word": "QE-RA2-U",
+      "functional_class": "Ledger Header: Grand-Total / Deficit Aggregator",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 3,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "GRA"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 33%, avg commodities 0.3)"
+    },
+    {
+      "word": "U-*34-SI",
+      "functional_class": "Ledger Header: Bulk Assessment / Tax Collection",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 2,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*188",
+        "GRA"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 67%, avg commodities 0.3)"
+    },
+    {
+      "word": "KA-U-DE-TA",
+      "functional_class": "Ledger Header: Standardized Ration Disbursement",
+      "tier": "Tier 2: Accounting Physics Cluster",
+      "category": "header",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "VIN"
+      ],
+      "paradigm_root": null,
+      "paradigm_forms": [],
+      "evidence": "Behaves structurally as a palace ledger header (opens tablet 100%, avg commodities 1.0)"
+    },
+    {
+      "word": "JA-RU-MA-NE",
+      "functional_class": "Inflected Palace Word",
+      "tier": "Tier 2: MDL Inflectional Paradigm",
+      "category": "paradigm",
+      "attestations": 1,
+      "sites": [
+        "Phaistos"
+      ],
+      "commodities": [],
+      "paradigm_root": "RU-MA",
+      "paradigm_forms": [
+        "RU-MA",
+        "KU-RU-MA",
+        "RI-RU-MA",
+        "RU-MA-TA",
+        "JA-RU-MA-NE"
+      ],
+      "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
+    },
+    {
+      "word": "KU-RU-MA",
+      "functional_class": "Inflected Palace Word",
+      "tier": "Tier 2: MDL Inflectional Paradigm",
+      "category": "paradigm",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*306+MI",
+        "GRA"
+      ],
+      "paradigm_root": "RU-MA",
+      "paradigm_forms": [
+        "RU-MA",
+        "KU-RU-MA",
+        "RI-RU-MA",
+        "RU-MA-TA",
+        "JA-RU-MA-NE"
+      ],
+      "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
+    },
+    {
+      "word": "RI-RU-MA",
+      "functional_class": "Inflected Palace Word",
+      "tier": "Tier 2: MDL Inflectional Paradigm",
+      "category": "paradigm",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*516"
+      ],
+      "paradigm_root": "RU-MA",
+      "paradigm_forms": [
+        "RU-MA",
+        "KU-RU-MA",
+        "RI-RU-MA",
+        "RU-MA-TA",
+        "JA-RU-MA-NE"
+      ],
+      "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
+    },
+    {
+      "word": "RU-MA",
+      "functional_class": "Inflected Palace Word",
+      "tier": "Tier 2: MDL Inflectional Paradigm",
+      "category": "paradigm",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [
+        "*21M"
+      ],
+      "paradigm_root": "RU-MA",
+      "paradigm_forms": [
+        "RU-MA",
+        "KU-RU-MA",
+        "RI-RU-MA",
+        "RU-MA-TA",
+        "JA-RU-MA-NE"
+      ],
+      "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
+    },
+    {
+      "word": "RU-MA-TA",
+      "functional_class": "Inflected Palace Word",
+      "tier": "Tier 2: MDL Inflectional Paradigm",
+      "category": "paradigm",
+      "attestations": 1,
+      "sites": [
+        "Hagia Triada"
+      ],
+      "commodities": [],
+      "paradigm_root": "RU-MA",
+      "paradigm_forms": [
+        "RU-MA",
+        "KU-RU-MA",
+        "RI-RU-MA",
+        "RU-MA-TA",
+        "JA-RU-MA-NE"
+      ],
+      "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
+    }
+  ]
+}

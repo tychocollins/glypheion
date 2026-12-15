@@ -8,75 +8,84 @@
   if (!DATA) return;
 
   // =========================================================================
-  // 1. INTERACTIVE HT 13 WINE LEDGER EXPLORER
+  // 1. HERO INTERACTIVE HT 13 WINE RECEIPT WIDGET
   // =========================================================================
-  const ht13Tbody = document.getElementById("ht13-tbody");
+  const ht13Lines = document.getElementById("ht13-lines");
   const ht13Detail = document.getElementById("ht13-detail");
-  let activeHt13Index = 1; // Default highlight: L2 RE-ZA (chipped-clay solve!)
-
-  function statusClass(status) {
-    return `status-badge status-${status || "intact"}`;
-  }
+  let activeHt13Index = 1; // Default: Line 2 RE-ZA (the 131 vs. 130.5 chipped-clay mystery!)
 
   function renderHt13Detail(idx) {
     const row = DATA.ht13_rows[idx];
     if (!row || !ht13Detail) return;
 
-    const tagsHtml = row.cross_tablets
-      .map((t) => `<span class="mini-tag">${escapeHtml(t)}</span>`)
-      .join("");
+    const carvedCls =
+      row.status === "solved"
+        ? "ht13-carved solved"
+        : row.status === "total"
+          ? "ht13-carved total"
+          : "ht13-carved";
+
+    const proofCls =
+      row.status === "solved"
+        ? "proof-pill amber"
+        : row.status === "total"
+          ? "proof-pill emerald"
+          : row.status === "mystery"
+            ? "proof-pill rose"
+            : "proof-pill cyan";
 
     ht13Detail.innerHTML = `
-      <div class="ht13-detail-head">
-        <span class="ht13-detail-word">${escapeHtml(row.line)} · ${escapeHtml(row.word)}</span>
-        <span class="${statusClass(row.status)}">${escapeHtml(row.status_label)}</span>
+      <p class="ht13-detail-row">
+        <strong>Carved on clay (${escapeHtml(row.line)}):</strong>
+        <span class="${carvedCls}">${escapeHtml(row.carved)}</span>
+      </p>
+      <p class="ht13-detail-row">
+        <strong>In plain English:</strong> ${escapeHtml(row.plain_english)}
+      </p>
+      <div class="proof-row" style="margin-top:0.2rem">
+        <span class="${proofCls}">${escapeHtml(row.proof_pill)}</span>
       </div>
-      <p><strong>Palace Network Role:</strong> ${escapeHtml(row.role)}</p>
-      <p>${escapeHtml(row.plain_english)}</p>
-      <div class="ht13-algebra">${escapeHtml(row.algebra)}</div>
-      <div class="tag-list">${tagsHtml}</div>
     `;
   }
 
-  function renderHt13Table() {
-    if (!ht13Tbody) return;
-    ht13Tbody.innerHTML = "";
-    DATA.ht13_rows.forEach((row, idx) => {
-      const tr = document.createElement("tr");
-      tr.className = "interactive-row";
-      tr.tabIndex = 0;
-      tr.setAttribute("aria-selected", String(idx === activeHt13Index));
+  function renderHt13Widget() {
+    if (!ht13Lines) return;
+    ht13Lines.innerHTML = "";
 
-      tr.innerHTML = `
-        <th scope="row">${escapeHtml(row.line)}</th>
-        <td class="mono">${escapeHtml(row.word)}</td>
-        <td class="mono">${escapeHtml(row.reading)}</td>
-        <td><span class="${statusClass(row.status)}">${escapeHtml(row.status_label)}</span></td>
+    DATA.ht13_rows.forEach((row, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.setAttribute("role", "option");
+      btn.setAttribute("aria-selected", String(idx === activeHt13Index));
+      btn.className = "ht13-line-btn";
+      if (row.status === "solved") btn.classList.add("is-solved");
+      if (row.status === "total") btn.classList.add("is-total");
+
+      btn.innerHTML = `
+        <span class="ht13-btn-top">
+          <span>${escapeHtml(row.line)}</span>
+          <span class="ht13-btn-qty">${escapeHtml(row.reading)}</span>
+        </span>
+        <span class="ht13-btn-word">${escapeHtml(row.short_label)}</span>
       `;
 
-      const select = () => {
+      btn.addEventListener("click", () => {
         activeHt13Index = idx;
-        for (const el of ht13Tbody.querySelectorAll("tr")) {
-          el.setAttribute("aria-selected", "false");
+        for (const b of ht13Lines.querySelectorAll(".ht13-line-btn")) {
+          b.setAttribute("aria-selected", "false");
         }
-        tr.setAttribute("aria-selected", "true");
+        btn.setAttribute("aria-selected", "true");
         renderHt13Detail(idx);
-      };
-
-      tr.addEventListener("click", select);
-      tr.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          select();
-        }
       });
-      ht13Tbody.appendChild(tr);
+
+      ht13Lines.appendChild(btn);
     });
+
     renderHt13Detail(activeHt13Index);
   }
 
   // =========================================================================
-  // 2. ACCESSIBLE TABS (aria-selected + hidden="until-found" + beforematch sync)
+  // 2. ACCESSIBLE 5-TAB DISCOVERIES INTERFACE
   // =========================================================================
   const tablist = document.querySelector('[role="tablist"]');
   if (tablist) {
@@ -125,7 +134,6 @@
       });
     });
 
-    // Reveal matching tab panel automatically on browser Find-in-Page
     panels.forEach((panel, idx) => {
       if (!panel) return;
       panel.addEventListener("beforematch", () => activateTab(idx, false));
@@ -133,7 +141,7 @@
   }
 
   // =========================================================================
-  // 3. SEARCHABLE & FILTERABLE 100-WORD EMPIRICAL MINOAN LEXICON
+  // 3. SEARCHABLE 100 ANCHORED MINOAN WORDS TABLE
   // =========================================================================
   const lexTbody = document.getElementById("lex-tbody");
   const lexSearch = document.getElementById("lex-search");
@@ -175,13 +183,13 @@
     });
 
     if (lexCount) {
-      lexCount.textContent = `Showing ${filtered.length} of ${DATA.lexicon.length} constrained Linear A entries`;
+      lexCount.textContent = `Showing ${filtered.length} of ${DATA.lexicon.length} anchored Minoan words`;
     }
 
     const frag = document.createDocumentFragment();
     for (const e of filtered) {
       const tr = document.createElement("tr");
-      const sitesNote = e.sites && e.sites.length ? ` · ${e.sites.slice(0, 2).join(", ")}` : "";
+      const sitesNote = e.sites && e.sites.length ? ` (${e.sites.slice(0, 2).join(", ")})` : "";
       tr.innerHTML = `
         <th scope="row">${escapeHtml(e.word)}</th>
         <td>${escapeHtml(e.functional_class)}</td>
@@ -230,12 +238,10 @@
       });
     });
 
-    // Reset returnValue on close (Modern Web Guidance dialog best practice)
     lightbox.addEventListener("close", () => {
       lightbox.returnValue = "";
     });
 
-    // Fallback for browsers without native closedby="any" (e.g. Safari)
     if (!("closedBy" in HTMLDialogElement.prototype)) {
       const outside = (e, dlg) => {
         const r = dlg.getBoundingClientRect();
@@ -251,6 +257,25 @@
     }
   }
 
+  // =========================================================================
+  // 5. COPY BIBTEX BUTTON
+  // =========================================================================
+  const copyBtn = document.getElementById("copy-bibtex");
+  const bibCode = document.getElementById("bibtex-code");
+  if (copyBtn && bibCode && navigator.clipboard) {
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(bibCode.textContent || "");
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => {
+          copyBtn.textContent = "Copy BibTeX";
+        }, 1800);
+      } catch {
+        copyBtn.textContent = "Select & Copy";
+      }
+    });
+  }
+
   function escapeHtml(str) {
     return String(str ?? "")
       .replaceAll("&", "&amp;")
@@ -260,6 +285,6 @@
       .replaceAll("'", "&#39;");
   }
 
-  renderHt13Table();
+  renderHt13Widget();
   renderLexicon();
 })();
