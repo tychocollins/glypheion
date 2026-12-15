@@ -3140,7 +3140,75 @@ dialog#art-lightbox::backdrop {
   display: flex;
   flex-wrap: wrap;
   gap: 0.65rem;
-  margin-block-start: 1.35rem;
+  margin-block-start: 1.2rem;
+}
+
+.civ-takeaways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-block-end: 1.15rem;
+}
+
+@media (max-width: 820px) {
+  .civ-takeaways-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.civ-takeaway-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.civ-takeaway-item strong {
+  color: #f8fafc;
+  font-size: 0.95rem;
+}
+
+.civ-takeaway-item p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.52;
+}
+
+.civ-hub-handoff {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding: 1.2rem 1.35rem;
+  border-radius: 14px;
+  background: linear-gradient(120deg, rgba(56, 189, 248, 0.10), rgba(14, 21, 37, 0.92) 60%);
+  border: 1px solid rgba(56, 189, 248, 0.36);
+  color: inherit;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.civ-hub-handoff:hover {
+  border-color: var(--cyan);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.civ-hub-handoff h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.12rem;
+  color: #f8fafc;
+}
+
+.civ-hub-handoff p {
+  margin: 0;
+  font-size: 0.87rem;
+  color: #cbd5e1;
+  max-inline-size: 62ch;
 }
 
 .inspector-btn {

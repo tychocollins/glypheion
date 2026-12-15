@@ -190,61 +190,28 @@ window.GLYPHEION_CIVILIZATIONS = [
       { year: "2020", title: "Minoan fractions solved", detail: "Michele Corazza, Silvia Ferrara, and colleagues use mathematical constraints to pin down the Minoan fraction system, including J = 1/2 and B = 1/5." },
       { year: "2026", title: "Open corpora and GLYPHEION permutation audits", detail: "Digitized archives (lineara.xyz, SigLA, kaphtor) let GLYPHEION test grammar, trade loanwords, palace ratios, and candidate languages against thousands of random shuffles." }
     ],
-    findings: [
-      {
-        title: "HT 13 Chipped-Clay Wine Receipt Solved",
-        verdict: "CONFIRMED",
-        metric: "130.5 = 130.5 exact",
-        what_it_means: "The famous mismatch on Tablet HT 13 was not a scribe math error; a broken corner made a plain 5 look like 5.5.",
-        detail: "Setting up the ledger sum algebraically cancels the fraction J on both sides, proving RE-ZA must be integer 5 (5 + 56 + 27.5 + 18 + 19 + 5 = 130.5).",
-        href: "/discoveries/ht13-wine-ledger"
-      },
-      {
-        title: "Minoan Prefixes, Suffixes & Mountain Prayers",
-        verdict: "CONFIRMED",
-        metric: "+275 bits saved (p = 0.000999)",
-        what_it_means: "Even without knowing what the words mean, math proves Minoan bent words with both prefixes and suffixes and carved mountain prayers in a strict 7-word order.",
-        detail: "Grammar compression across 944 clean words finds 15 prefixes, 18 suffixes, and 118 word families, while stone altars follow 100% slot order (p = 0.0005).",
-        href: "/discoveries/mountain-prayers"
-      },
-      {
-        title: "Some Cup Names May Be Trade Loanwords",
-        verdict: "SUGGESTIVE",
-        metric: "Exploratory split: p = 0.0025 (small sample)",
-        what_it_means: "Picture-labeled luxury vessel names on Tablet HT 31 show a suggestive resemblance to Eastern Mediterranean trade words, though the sample is too small to settle the question.",
-        detail: "Exploratory vessel-vs-core split on HT 31 and HT 38; kept in our Lab Notebook as SUGGESTIVE rather than a confirmed language link.",
-        href: "/discoveries/trade-cups-vs-isolate"
-      },
-      {
-        title: "Palace Ration Ratios & Cretan Town Names",
-        verdict: "CONFIRMED",
-        metric: "2:1 Grain-to-Oil (r = +0.87, p = 0.003)",
-        what_it_means: "Hagia Triada's palace accountants handed out twice as much grain as olive oil or figs, and recorded the exact same Cretan towns Greeks later used at Knossos.",
-        detail: "Cross-corpus matching finds 13 multi-sign Cretan town and name anchors (z = +8.72 sigma) alongside steady 2:1 palace ration rules.",
-        href: "/discoveries/palace-economy"
-      },
-      {
-        title: "What It Will Take to Read Linear A",
-        verdict: "CONFIRMED",
-        metric: "~239,000 symbols for blind read (or 1 bilingual)",
-        what_it_means: "Today's ~5,948 readable Minoan symbols are about 40x short of a fully blind read, giving excavators a concrete target: new tablets turn up regularly, and one bilingual text would unlock it.",
-        detail: "Downsampling solved Linear B shows how blind accuracy scales with corpus size (R^2 = 0.976), turning Linear A from a vague mystery into a measurable target.",
-        href: "/discoveries/rosetta-limit"
-      },
-      {
-        title: "Pre-Registered Test of 6 Candidate Language Families",
-        verdict: "NULL",
-        metric: "0/6 families pass holdout + semantic check",
-        what_it_means: "None of the six proposed language families (Hattic, Hurrian, Hittite/Luwian, Semitic, Egyptian, or Pre-Greek) holds up when tested blind on held-out tablets.",
-        detail: "Using the same decipherment solver that recovered 91.8% of Linear B Greek, every candidate language fails strict out-of-sample and meaning-slot checks (p_holm = 1.0).",
-        href: "/rejected"
+    tablet_summary: {
+      eyebrow: "Bridge to the Data",
+      title: "What their tablets reveal",
+      lead: "Minoan clay receipts and mountain offering tables stay mostly untranslated, yet mathematical analysis already reads their accounting structure, grammar patterns, and exact decipherment target.",
+      highlights: [
+        { label: "Balanced ledgers", text: "18 of 35 KU-RO ('total') tablets balance cleanly, including an exact algebraic proof that Tablet HT 13's famous mismatch was cracked clay rather than a scribe mistake." },
+        { label: "Grammar without a dictionary", text: "Stone peak altars follow a strict 7-word ritual order, and Minoan words compress into 15 prefixes, 18 suffixes, and 118 word families with almost no word-final -o." },
+        { label: "Clear roadmap ahead", text: "Six tested Bronze Age languages did not match Linear A above decoys, and our scaling curve shows today's ~5,948 readable symbols are about 40x short of a blind read (unless new digs or one bilingual text change the game)." }
+      ],
+      hub_cta: {
+        badge: "LINEAR A HUB",
+        title: "Explore all Linear A discoveries & live progress meter",
+        desc: "See the full 12 / 944 Linear A progress meter, HT 13 proof, pre-registered language tests, and Lab Notebook studies.",
+        href: "/discoveries/linear-a",
+        btn: "Open Linear A Discoveries ->"
       }
-    ],
+    },
     explore_links: [
-      { label: "Touch Interactive HT 13 Tablet ->", href: "/", primary: true },
+      { label: "Open Linear A Discoveries ->", href: "/discoveries/linear-a", primary: true },
+      { label: "Touch Interactive HT 13 Tablet ->", href: "/", primary: false },
       { label: "Browse Minoan Dictionary ->", href: "/dictionary", primary: false },
-      { label: "Open 3D Symbol Galaxy ->", href: "/galaxy", primary: false },
-      { label: "Read All 6 Discoveries ->", href: "/discoveries", primary: false }
+      { label: "Open 3D Symbol Galaxy ->", href: "/galaxy", primary: false }
     ]
   },
   {
@@ -430,51 +397,26 @@ window.GLYPHEION_CIVILIZATIONS = [
       { year: "1952", title: "Michael Ventris & John Chadwick crack Linear B", detail: "Ventris solves the grid at age 30 and discovers the script is Greek; Blegen's tripod tablet PY Ta 641 confirms the reading in 1953." },
       { year: "2026", title: "GLYPHEION's blind zero-leakage control", detail: "Linear B serves as our strict truth test: every algorithm must crack scrambled Linear B blind before we trust it on Linear A." }
     ],
-    findings: [
-      {
-        title: "Blind 5-Vowel Grid Recovery (Zero Greek Labels)",
-        verdict: "CONFIRMED",
-        metric: "71.4% accuracy (50/70 signs, z = +13.44 sigma)",
-        what_it_means: "After erasing every Greek letter and scrambling the signs into random IDs, GLYPHEION still rebuilt over 70% of Ventris's vowel chart from scratch.",
-        detail: "Automated Kober-triplet detection recovered 190 inflectional triplets and passed both static code-leakage audits and random UUID scrambling (p = 0.000999).",
-        href: "/discoveries/blind-linear-b"
-      },
-      {
-        title: "Blind Cognate Matching Against Ancient Greek",
-        verdict: "CONFIRMED",
-        metric: "91.8% cognate recovery (844/919, z = +58.52 sigma)",
-        what_it_means: "When our language-matching engine is given the right language (Greek), it nails over 9 out of 10 known words completely blind, proving it works when a real match exists.",
-        detail: "Our Phase 9 minimum-cost flow solver passed the >=60% pre-registered gate on MIT CSAIL's NeuroDecipher benchmark (p = 0.000999 vs. 1,000 shuffles).",
-        href: "/discoveries/blind-linear-b"
-      },
-      {
-        title: "MIT CSAIL NeuroDecipher Vowel Benchmark",
-        verdict: "CONFIRMED",
-        metric: "67.7% vowel accuracy (z = +11.14 sigma)",
-        what_it_means: "Our blind grammar solver holds up even on a much smaller independent academic test set of 919 Greek word pairs.",
-        detail: "Reproduces vowel-sharing structure on MIT's published Linear B-Greek dataset without neural training or phonetic hints (p = 0.000999).",
-        href: "/discoveries/blind-linear-b"
-      },
-      {
-        title: "Knossos Shared Cretan Town & Name Bridge",
-        verdict: "CONFIRMED",
-        metric: "13 exact shared names (z = +8.72 sigma)",
-        what_it_means: "Mycenaean scribes at Knossos kept writing the exact same local Cretan towns (like Phaistos) and family names that Minoan clerks had written generations earlier.",
-        detail: "Cross-checking 1,721 Linear A tablets against 5,832 Linear B tablets confirms strong Cretan-only continuity (PA-I-TO: 47 Knossos tablets, 0 on the mainland).",
-        href: "/discoveries/palace-economy"
-      },
-      {
-        title: "Downsampling Curve: What Made Linear B Solvable",
-        verdict: "CONFIRMED",
-        metric: "R^2 = 0.976 (+22.5% accuracy per 10x text)",
-        what_it_means: "Ventris succeeded partly because palace fires preserved tens of thousands of Linear B words; shrinking Linear B to Linear A's current size shows exactly how much new text a blind read requires.",
-        detail: "Subsampling Linear B from 57,000 down to 5,948 tokens causes Kober triplets to drop from 190 to 0.0, quantifying the exact text budget needed without a bilingual key.",
-        href: "/discoveries/rosetta-limit"
+    tablet_summary: {
+      eyebrow: "Bridge to the Data",
+      title: "What their tablets reveal",
+      lead: "Because Linear B is already deciphered Greek, its 5,832 fire-baked tablets serve as GLYPHEION's blind proof of method before we ever touch unread scripts.",
+      highlights: [
+        { label: "Blind vowel-grid proof", text: "With every Greek sound wiped and scrambled into random IDs, our solver still recovered 71.4% of Ventris's 5-vowel chart (+13.44 sigma) and 190 Kober triplets." },
+        { label: "Blind Greek word matching", text: "Given an ancient Greek lexicon with hidden sign values, our cognate solver recovered 91.8% of known Linear B words (844 of 919, +58.52 sigma)." },
+        { label: "Shared Cretan bridge & scaling", text: "Knossos Linear B preserves the exact same Cretan town names as Linear A (like Phaistos), and downsampling Linear B sets our exact data roadmap for reading Linear A." }
+      ],
+      hub_cta: {
+        badge: "LINEAR B CONTROL HUB",
+        title: "Inspect all Linear B blind benchmarks & validation proofs",
+        desc: "View the full 5,832-tablet validation scorecard, MIT NeuroDecipher benchmark, and downsampling curve inside Discoveries.",
+        href: "/discoveries/linear-b",
+        btn: "Open Linear B Control Hub ->"
       }
-    ],
+    },
     explore_links: [
-      { label: "Read the Blind Linear B Proof ->", href: "/discoveries/blind-linear-b", primary: true },
-      { label: "See the Rosetta Math Limit ->", href: "/discoveries/rosetta-limit", primary: false },
+      { label: "Open Linear B Control Hub ->", href: "/discoveries/linear-b", primary: true },
+      { label: "Read the Linear A Roadmap ->", href: "/discoveries/rosetta-limit", primary: false },
       { label: "Compare with Minoan Crete ->", href: "/civ?id=minoan", primary: false },
       { label: "Open 3D Symbol Galaxy ->", href: "/galaxy", primary: false }
     ]

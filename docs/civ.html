@@ -246,18 +246,13 @@
         </div>
       `).join("");
 
-      const findingsHtml = civ.findings.map((f) => `
-        <a class="finding-row-card" href="${esc(f.href)}">
-          <div class="finding-row-head">
-            <span class="${verdictPillClass(f.verdict)}">${esc(f.verdict)}</span>
-            <span class="mono" style="font-size:0.73rem;color:var(--cyan)">${esc(f.metric)}</span>
-          </div>
-          <h3>${esc(f.title)}</h3>
-          <p class="finding-meaning"><strong>What this means:</strong> ${esc(f.what_it_means)}</p>
-          <p class="finding-stat-detail">${esc(f.detail)}</p>
-          <span class="portal-cta" style="font-size:0.80rem">See the Proof -></span>
-        </a>
-      `).join("");
+      const ts = civ.tablet_summary;
+      const tabletTakeawaysHtml = ts ? ts.highlights.map((h) => `
+        <div class="civ-takeaway-item">
+          <strong>${esc(h.label)}</strong>
+          <p>${esc(h.text)}</p>
+        </div>
+      `).join("") : "";
 
       const exploreHtml = civ.explore_links.map((lk) => `
         <a class="${lk.primary ? "inspector-btn" : "inspector-btn secondary"}" href="${esc(lk.href)}">${esc(lk.label)}</a>
@@ -381,17 +376,25 @@
           <div class="history-list">${historyHtml}</div>
         </section>
 
-        <!-- GLYPHEION FINDINGS -->
-        <section id="civ-findings" class="civ-section-block">
-          <p class="eyebrow">The Numbers · Tested Against Random Shuffles</p>
-          <h2>What GLYPHEION Found on ${esc(civ.name)}</h2>
-          <p class="sub-lead" style="margin-bottom:1.15rem">
-            Now that you know the history, here is what our math actually proved and what it ruled out. Every card starts with a plain-English takeaway, followed by the exact statistical check.
-          </p>
-          <div class="findings-grid">${findingsHtml}</div>
+        <!-- WHAT THEIR TABLETS REVEAL (CONCISE BRIDGE INTO DISCOVERIES) -->
+        ${ts ? `
+        <section id="civ-tablets" class="civ-section-block">
+          <p class="eyebrow">${esc(ts.eyebrow)}</p>
+          <h2>${esc(ts.title)}</h2>
+          <p class="sub-lead" style="margin-bottom:1.15rem">${esc(ts.lead)}</p>
+          <div class="civ-takeaways-grid">${tabletTakeawaysHtml}</div>
+
+          <a class="civ-hub-handoff" href="${esc(ts.hub_cta.href)}">
+            <div>
+              <span class="proof-pill cyan" style="margin-bottom:0.45rem">${esc(ts.hub_cta.badge)}</span>
+              <h3>${esc(ts.hub_cta.title)}</h3>
+              <p>${esc(ts.hub_cta.desc)}</p>
+            </div>
+            <span class="inspector-btn">${esc(ts.hub_cta.btn)}</span>
+          </a>
 
           <div class="civ-explore-bar">${exploreHtml}</div>
-        </section>
+        </section>` : ""}
 
         ${otherCiv ? `
         <nav class="article-pager" aria-label="Switch civilization">
@@ -420,7 +423,7 @@
           { id: "civ-script", label: "The Script", isCh: false },
           { id: "civ-known", label: "Known / Unknown", isCh: false },
           { id: "civ-history", label: "History", isCh: false },
-          { id: "civ-findings", label: "Findings", isCh: false }
+          { id: "civ-tablets", label: "Tablets & Data", isCh: false }
         ];
 
         rail.innerHTML = `<div class="civ-rail-track"></div>` + stops.map((s, idx) => `
