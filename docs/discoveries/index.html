@@ -41,9 +41,8 @@
         Each ancient writing system has its own dedicated hub, progress meter, and findings so counts never mix across languages. Start with <strong>Linear A</strong>, inspect our blind <strong>Linear B</strong> proof of method, or track upcoming scripts.
       </p>
 
-      <!-- BIG CLICKABLE SCRIPT PANELS (RENDERED FROM /discoveries.js) -->
-      <div id="script-primary-slot"></div>
-      <div id="script-secondary-grid" class="script-secondary-grid"></div>
+      <!-- UNIFORM FULL-WIDTH STACKED SCRIPT PANELS (RENDERED FROM /discoveries.js) -->
+      <div id="script-stack" class="script-stack"></div>
 
       <!-- COMPACT TESTED & REJECTED LINK BAR -->
       <div id="rejected" class="rejected-bar">
@@ -97,55 +96,43 @@
         .replaceAll(">", "&gt;")
         .replaceAll('"', "&quot;");
 
-      const primary = scripts.find((s) => s.primary) || scripts[0];
-      const secondary = scripts.filter((s) => s.id !== primary.id);
+      const stack = document.getElementById("script-stack");
+      if (!stack) return;
 
-      const renderHighlights = (arr) =>
-        (arr || []).map((h) => `<span class="script-stat-chip mono">${esc(h)}</span>`).join("");
+      const renderProgressStrip = (items) => (items || []).map((it) => `
+        <div class="inline-prog-cell">
+          <div class="inline-prog-head">
+            <span class="inline-prog-lbl">${esc(it.label)}</span>
+            <strong class="inline-prog-val mono tone-text-${esc(it.tone)}">${esc(it.value)}</strong>
+          </div>
+          ${it.pct !== null && it.pct !== undefined ? `
+          <div class="inline-prog-track">
+            <div class="prog-bar-fill tone-${esc(it.tone)}" style="width:${Number(it.pct).toFixed(1)}%"></div>
+          </div>` : ""}
+        </div>
+      `).join("");
 
-      const primarySlot = document.getElementById("script-primary-slot");
-      if (primarySlot && primary) {
-        primarySlot.innerHTML = `
-          <a class="script-panel script-panel-primary" href="${esc(primary.href)}">
-            <div class="script-panel-media">
-              <img src="${esc(primary.image)}" alt="${esc(primary.image_alt)}">
+      stack.innerHTML = scripts.map((s) => `
+        <a class="script-panel script-panel-row" href="${esc(s.href)}">
+          <div class="script-panel-media">
+            <img src="${esc(s.image)}" alt="${esc(s.image_alt)}" loading="lazy">
+          </div>
+          <div class="script-panel-body">
+            <div class="proof-row">
+              <span class="proof-pill ${esc(s.status_tone)}">${esc(s.status)}</span>
+              <span class="proof-pill cyan">${esc(s.role)}</span>
             </div>
-            <div class="script-panel-body">
-              <div class="proof-row">
-                <span class="proof-pill ${esc(primary.status_tone)}">${esc(primary.status)}</span>
-                <span class="proof-pill cyan">${esc(primary.role)}</span>
-              </div>
-              <div class="script-panel-sub mono">${esc(primary.subtitle)}</div>
-              <h2>${esc(primary.name)}</h2>
-              <p>${esc(primary.summary)}</p>
-              <div class="script-stat-row">${renderHighlights(primary.highlights)}</div>
-              <span class="portal-cta script-panel-cta">${esc(primary.cta)}</span>
+            <div class="script-panel-sub mono">${esc(s.subtitle)}</div>
+            <h2>${esc(s.name)}</h2>
+            <p>${esc(s.summary)}</p>
+            <div class="inline-prog-box">
+              <div class="inline-prog-title mono">${esc(s.progress_label || "Progress")}</div>
+              <div class="inline-prog-grid">${renderProgressStrip(s.progress_items)}</div>
             </div>
-          </a>
-        `;
-      }
-
-      const secGrid = document.getElementById("script-secondary-grid");
-      if (secGrid) {
-        secGrid.innerHTML = secondary.map((s) => `
-          <a class="script-panel" href="${esc(s.href)}">
-            <div class="script-panel-thumb-wrap">
-              <img class="script-panel-thumb" src="${esc(s.image)}" alt="${esc(s.image_alt)}" loading="lazy">
-            </div>
-            <div class="script-panel-body">
-              <div class="proof-row">
-                <span class="proof-pill ${esc(s.status_tone)}">${esc(s.status)}</span>
-                <span class="proof-pill cyan">${esc(s.role)}</span>
-              </div>
-              <div class="script-panel-sub mono">${esc(s.subtitle)}</div>
-              <h3>${esc(s.name)}</h3>
-              <p>${esc(s.summary)}</p>
-              <div class="script-stat-row">${renderHighlights(s.highlights)}</div>
-              <span class="portal-cta script-panel-cta">${esc(s.cta)}</span>
-            </div>
-          </a>
-        `).join("");
-      }
+            <span class="portal-cta script-panel-cta">${esc(s.cta)}</span>
+          </div>
+        </a>
+      `).join("");
     })();
   </script>
 </body>

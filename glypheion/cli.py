@@ -635,5 +635,20 @@ def cognate_cmd(
         console.print(f"[bold green]Dashboard rendered:[/bold green] {dash_path.resolve()}")
 
 
+@app.command("structural")
+def structural_cmd(
+    n_permutations: int = typer.Option(2000, "--n-permutations", help="Monte Carlo permutations per null test."),
+    seed: int = typer.Option(20261215, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Phase 10 ideogram/commodity slot, structural motif, and damaged-tablet restoration study."""
+    from glypheion.engine.structural_slots import (
+        format_structural_report,
+        run_structural_slot_investigation,
+    )
+
+    report = run_structural_slot_investigation(n_permutations=n_permutations, seed=seed)
+    console.print(format_structural_report(report))
+
+
 if __name__ == "__main__":
     app()

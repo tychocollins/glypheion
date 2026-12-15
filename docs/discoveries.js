@@ -7,41 +7,41 @@ window.GLYPHEION_SCRIPTS = [
   {
     id: "linear-a",
     name: "Linear A",
-    subtitle: "Minoan Crete · c. 1800 to 1450 BCE",
+    subtitle: "Minoan Crete · c. 1800 to 1450 BCE · 1,721 inscriptions",
     role: "PRIMARY CORPUS",
     status: "UNDECIPHERED",
     status_tone: "rose",
     href: "/discoveries/linear-a",
     image: "/assets/ht13_tablet_decoded_overlay.png",
     image_alt: "Tablet HT 13 wine receipt computer vision and algebra overlay",
-    summary: "Our flagship undeciphered script. Click in to inspect the strictly Linear A progress meter, the exact HT 13 wine-receipt proof, our pre-registered test of six candidate languages, what it will take to read the full archive, and supporting Lab Notebook studies.",
-    highlights: [
-      "1,721 inscriptions",
-      "12 / 944 known meanings",
-      "18 / 35 balanced KU-RO ledgers",
-      "6 languages tested (none matched yet)"
+    summary: "Europe's oldest unread writing system. Open this hub for the strictly Linear A progress meter, the exact HT 13 wine-receipt proof, our pre-registered test of six candidate languages, what it will take to read the full archive, and Lab Notebook notes.",
+    progress_label: "Linear A Decipher Progress",
+    progress_items: [
+      { label: "Known meanings", value: "12 / 944", pct: 2.5, tone: "cyan" },
+      { label: "Confirmed signs", value: "15 / 92", pct: 16.3, tone: "emerald" },
+      { label: "Balanced ledgers", value: "18 / 35", pct: 51.4, tone: "amber" },
+      { label: "Languages tested", value: "6 tested (none matched)", pct: null, tone: "violet" }
     ],
-    cta: "Open Linear A Hub ->",
-    primary: true
+    cta: "Explore Linear A Discoveries ->"
   },
   {
     id: "linear-b",
     name: "Linear B",
-    subtitle: "Mycenaean Greece & Knossos · c. 1450 to 1200 BCE",
+    subtitle: "Mycenaean Greece & Knossos · c. 1450 to 1200 BCE · 5,832 tablets",
     role: "BLIND VALIDATION CONTROL",
     status: "DECIPHERED (1952)",
     status_tone: "emerald",
     href: "/discoveries/linear-b",
     image: "/assets/linear_b_validation_grid.png",
     image_alt: "Blind Linear B validation control scorecard",
-    summary: "Our strict proof of method. Before trusting any claim on unread Linear A, we wipe every Greek letter off 5,832 Linear B tablets and force our blind solvers to recover Ventris's vowel grid and ancient Greek cognates from scratch.",
-    highlights: [
-      "5,832 tablets",
-      "71.4% blind vowel grid (+13.44σ)",
-      "91.8% blind Greek cognates (+58.52σ)"
+    summary: "Our blind positive control on solved Mycenaean Greek. Before making any claim on unread Linear A, we wipe every Greek letter off 5,832 Linear B tablets and prove our algorithms recover the vowel grid and Greek cognates from scratch.",
+    progress_label: "Linear B Control Benchmarks",
+    progress_items: [
+      { label: "Control corpus", value: "5,832 tablets", pct: null, tone: "cyan" },
+      { label: "Blind vowel grid", value: "71.4% (+13.44σ)", pct: 71.4, tone: "emerald" },
+      { label: "Blind Greek cognates", value: "91.8% (+58.52σ)", pct: 91.8, tone: "emerald" }
     ],
-    cta: "Open Linear B Control Hub ->",
-    primary: false
+    cta: "Explore Linear B Validation ->"
   },
   {
     id: "cretan-hieroglyphic",
@@ -53,14 +53,14 @@ window.GLYPHEION_SCRIPTS = [
     href: "/discoveries/cretan-hieroglyphic",
     image: "/assets/minoan_bedrock_synthesis.png",
     image_alt: "Multi-script analysis chart including Cretan Hieroglyphic CHIC bridge testing",
-    summary: "Crete's earlier pictorial script (331 seals and clay bars from the CHIC archive) plus our roadmap for Cypro-Minoan and Proto-Elamite. Every new script gets its own dedicated hub once it passes our permutation and holdout gates.",
-    highlights: [
-      "331 CHIC records",
-      "Linear A lookalike bridge: NULL (p = 0.365)",
-      "Next: Cypro-Minoan & Proto-Elamite"
+    summary: "Crete's earlier pictorial script (331 seals and clay bars in the CHIC archive) plus our pipeline roadmap for Cypro-Minoan and Proto-Elamite. Each new script earns its own hub once its corpus passes our blind control and permutation gates.",
+    progress_label: "Corpus & Pipeline Status",
+    progress_items: [
+      { label: "CHIC archive", value: "331 records", pct: null, tone: "cyan" },
+      { label: "Linear A shape bridge", value: "NULL (p = 0.365)", pct: null, tone: "rose" },
+      { label: "Upcoming scripts", value: "Cypro-Minoan · Proto-Elamite", pct: null, tone: "amber" }
     ],
-    cta: "Open CHIC & Roadmap Hub ->",
-    primary: false
+    cta: "Explore Script & Roadmap ->"
   }
 ];
 
