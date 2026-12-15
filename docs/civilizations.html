@@ -94,9 +94,7 @@
         const dataBadge = civ.has_data
           ? `<span class="proof-pill cyan">GLYPHEION DATA</span>`
           : `<span class="proof-pill">NOT ANALYZED YET</span>`;
-        const imgSrc = civ.card_image || civ.hero_image;
-        const creditAuthor = civ.id === "mycenaean" ? "Andy Hay" : civ.image_credit.author;
-        const creditLicense = civ.id === "mycenaean" ? "CC BY 2.0" : civ.image_credit.license;
+        const imgSrc = civ.hero_image;
         return `
           <a class="civ-card" href="/civ?id=${encodeURIComponent(civ.id)}">
             <div class="civ-card-media">
@@ -113,7 +111,7 @@
               <p>${esc(civ.tagline)}</p>
               <div class="civ-card-foot">
                 <span class="portal-cta">Enter ${esc(civ.name)} -></span>
-                <span class="civ-credit-mini">Photo: ${esc(creditAuthor)} (${esc(creditLicense)})</span>
+                <span class="civ-credit-mini">Photo: ${esc(civ.image_credit.author)} (${esc(civ.image_credit.license)})</span>
               </div>
             </div>
           </a>

@@ -257,14 +257,14 @@ window.GLYPHEION_CIVILIZATIONS = [
     status_tone: "emerald",
     has_data: true,
     card_image: "/img/civ/mycenaean_lion_gate.jpg",
-    hero_image: "/img/civ/mycenaean_lady_fresco.jpg",
-    hero_alt: "The Mycenaean Lady fresco from Mycenae showing a noblewoman holding a necklace on dark painted plaster",
-    hero_position: "center 24%",
+    hero_image: "/img/civ/mycenaean_lion_gate.jpg",
+    hero_alt: "The Lion Gate at the Bronze Age citadel of Mycenae with two sculpted lionesses above a massive stone lintel",
+    hero_position: "center 36%",
     image_credit: {
-      author: "Unknown photographer (National Archaeological Museum, Athens)",
-      license: "Public domain",
-      source_url: "https://commons.wikimedia.org/wiki/File:La_Dame_de_Myc%C3%A8nes,_fresco.jpg",
-      caption: "The 'Mycenaean Lady' (La Dame de Mycenes, 13th century BCE), an original painted plaster fresco from Mycenae showing Minoan artistic influence inside a mainland citadel. Unlike many Knossos panels, this fragment survives without 1900s overpainting."
+      author: "Andy Hay",
+      license: "CC BY 2.0",
+      source_url: "https://commons.wikimedia.org/wiki/File:Path_upto_the_Lion_Gate,_Mycenae_(28693130016).jpg",
+      caption: "The Lion Gate at the citadel of Mycenae (c. 1250 BCE). Two carved lionesses flank a Minoan-style column above a 20-ton limestone lintel guarding the main entrance to the palace."
     },
     tagline: "The bronze-armored kingdoms remembered in Homer's epics: palace fires baked their clay ledgers brick-hard, and a 30-year-old architect cracked their script in 1952.",
     scripts: [
