@@ -291,6 +291,74 @@ h3 {
   margin: 0;
 }
 
+/* 4-Step Pipeline Grid & Script Roadmap Cards */
+.steps-grid,
+.script-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 1rem;
+}
+
+.step-card,
+.script-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.25rem;
+}
+
+.step-num {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-block-end: 0.45rem;
+}
+
+.step-card p,
+.script-card p {
+  margin: 0.4rem 0 0;
+  font-size: 0.91rem;
+  color: var(--muted);
+}
+
+.script-card.done {
+  border-color: rgba(56, 189, 248, 0.30);
+}
+
+.script-card.next {
+  border-style: dashed;
+  border-color: var(--border-hi);
+}
+
+.script-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.plain-text {
+  color: var(--muted);
+  font-size: 0.96rem;
+  max-inline-size: 76ch;
+  margin: 0 0 0.75rem;
+}
+
+.plain-list {
+  margin: 0.5rem 0 0;
+  padding-inline-start: 1.2rem;
+  display: grid;
+  gap: 0.65rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+  max-inline-size: 78ch;
+}
+
+.plain-list strong {
+  color: var(--text);
+}
+
 /* Interactive HT 13 Explorer */
 .ht13-grid {
   display: grid;

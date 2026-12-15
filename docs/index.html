@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GLYPHEION — Mapping the Mathematical Boundary of Undeciphered Linear A</title>
-  <meta name="description" content="Open-source, strictly empirical computational decipherment engine for Bronze Age Aegean scripts (Linear A, Linear B, Cretan Hieroglyphic) — zero LLM translations, gated by blind Linear B benchmarks and Monte Carlo permutation tests.">
+  <title>GLYPHEION — Unsupervised AI Pipeline for Lost-Script Decipherment</title>
+  <meta name="description" content="Open-source, unsupervised pipeline for ancient tablet segmentation, allograph clustering, and lost-script decipherment — no LLM guesswork, verified blind on Linear B and applied to Linear A and Cretan Hieroglyphic.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -14,227 +14,256 @@
     <div class="nav-inner">
       <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>GLYPHEION</a>
       <nav class="nav-links" aria-label="Primary sections">
-        <a href="#ht13">HT 13 Tablet</a>
-        <a href="#blind-proof">Blind Proof</a>
-        <a href="#structure">Minoan Structure</a>
-        <a href="#lexicon">100-Word Lexicon</a>
-        <a href="#galaxy">3D Galaxy</a>
-        <a href="#ceiling">Shannon Ceiling</a>
+        <a href="#pipeline">How It Works</a>
+        <a href="#scripts">Scripts</a>
+        <a href="#case-study">Linear A Case Study</a>
+        <a href="#explore">3D Galaxy &amp; Words</a>
+        <a href="#limits">What Failed</a>
+        <a href="https://github.com/tychocollins/glypheion" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- 1. HERO & PLAIN-ENGLISH SCORECARD -->
+    <!-- 1. HERO: UNIVERSAL LOST-SCRIPT ENGINE -->
     <section id="top" class="hero section">
-      <p class="eyebrow">Computational Epigraphy · Bronze Age Crete (c. 1800–1450 BCE)</p>
-      <h1>Mapping the Mathematical Boundary of Undeciphered Linear A</h1>
+      <p class="eyebrow">Open-Source Computational Epigraphy · Zero LLM Guessing</p>
+      <h1>An unsupervised pipeline for ancient tablets and lost scripts.</h1>
       <p class="lead">
-        Linear A is the undeciphered palace script of Minoan Crete—surviving in only 1,721 clay tablets and stone altars (~5,948 tokens).
-        <strong>GLYPHEION</strong> uses zero LLM guessing and zero fabricated translations: every structural, mathematical, and linguistic claim must survive a blind Linear B ground-truth test and strict Monte Carlo permutation gates.
+        <strong>GLYPHEION</strong> reads photographs of ancient clay tablets, groups handwritten symbol variants, uncovers hidden grammar and ledger math, and checks every discovery against random chance. It never asks an LLM to invent translations.
       </p>
 
       <div class="hero-pills">
-        <span class="pill pill-emerald">Zero LLM Prompting</span>
-        <span class="pill pill-cyan">1,721 Linear A · 5,832 Linear B · 331 CHIC</span>
-        <span class="pill pill-amber">2,000-Shuffle Permutation Gates</span>
-        <span class="pill pill-violet">23/23 Deterministic Unit Tests</span>
+        <span class="pill pill-emerald">Tablet Computer Vision</span>
+        <span class="pill pill-cyan">Sign &amp; Handwriting Clustering</span>
+        <span class="pill pill-amber">Blind Grammar Discovery</span>
+        <span class="pill pill-violet">Strict Random-Shuffle Gates</span>
       </div>
 
       <div class="kpi-grid">
         <article class="kpi-card emerald">
-          <div class="kpi-label">Blind Linear B Proof</div>
-          <div class="kpi-value">71.4% · +13.44σ</div>
-          <p class="kpi-desc">5-vowel Ventris grid recovered blind (p = 0.000999; 67.7% / +11.14σ on MIT NeuroDecipher; UUID-scramble verified).</p>
+          <div class="kpi-label">Blind Sanity Check</div>
+          <div class="kpi-value">71.4% Grid</div>
+          <p class="kpi-desc">Erased all Greek from Linear B and recovered 50 of 70 signs’ vowel groups completely blind (p = 0.001).</p>
         </article>
         <article class="kpi-card cyan">
-          <div class="kpi-label">HT 13 Chipped-Clay Solve</div>
-          <div class="kpi-value">130.5 = 130.5</div>
-          <p class="kpi-desc">Exact rational algebra proves RE-ZA’s damaged ½ scratch is a clay chip (5 + 56 + 27.5 + 18 + 19 + 5 = 130.5).</p>
+          <div class="kpi-label">Case Study #1</div>
+          <div class="kpi-value">1,721 Tablets</div>
+          <p class="kpi-desc">Every published Linear A inscription analyzed alongside 5,832 Linear B tablets and 331 Cretan seals.</p>
         </article>
         <article class="kpi-card amber">
-          <div class="kpi-label">Broken-Clay Inpainting</div>
+          <div class="kpi-label">Broken-Clay Fill-In</div>
           <div class="kpi-value">44.1% Top-5</div>
-          <p class="kpi-desc">Bidirectional Markov + Skip-Frame (43.3% calibrated ensemble) beats a PyTorch Transformer (20.0%) on ultra-low-resource clay.</p>
+          <p class="kpi-desc">Classical probability models beat a neural Transformer by more than 2× at predicting missing signs.</p>
         </article>
         <article class="kpi-card violet">
-          <div class="kpi-label">Empirical Rosetta Ceiling</div>
-          <div class="kpi-value">40.2× · 239k tok</div>
-          <p class="kpi-desc">Downsampling Linear B (R² = 0.976) proves Kober’s triplets drop to 0.0 at Linear A’s 5,948-token budget.</p>
+          <div class="kpi-label">Hard Math Limit</div>
+          <div class="kpi-value">~239k Words</div>
+          <p class="kpi-desc">Measured how much clay any algorithm needs to crack a lost script without a bilingual Rosetta Stone.</p>
         </article>
       </div>
     </section>
 
-    <!-- 2. INTERACTIVE HT 13 WINE TABLET EXPLORER -->
-    <section id="ht13" class="section">
-      <p class="eyebrow">01 · Interactive Clay Forensics</p>
-      <h2>Explore Tablet HT 13: A 3,500-Year-Old Minoan Wine Receipt</h2>
+    <!-- 2. HOW THE UNIVERSAL PIPELINE WORKS (4 SIMPLE STEPS) -->
+    <section id="pipeline" class="section">
+      <p class="eyebrow">01 · The Engine</p>
+      <h2>Four steps that work on any unknown script</h2>
       <p class="sub-lead">
-        Excavated at the villa of Hagia Triada (c. 1450 BCE), <strong>HT 13</strong> lists six wine accounts summed under <code>KU-RO</code> (“Total”) = <code>130 ½</code>. For decades, transcriptions flagged a mismatch because the damaged second line read <code>RE-ZA 5 ½</code> (summing to <code>131</code>). Click any row below to inspect the algebraic proof, palace network role, and cross-tablet links.
+        Most “AI decipherment” demos ask a chatbot to translate an ancient tablet and hope it sounds smart. GLYPHEION does the opposite: it treats an unknown script like a pure math and vision puzzle, and throws away any pattern that could happen by luck.
       </p>
 
-      <div class="ht13-grid">
-        <div>
-          <button type="button" class="figure-btn" data-lightbox-src="assets/ht13_tablet_decoded_overlay.png" data-lightbox-title="HT 13 Tablet CV Scanner & Minoan Ledger Constraint Solver">
-            <img src="assets/ht13_tablet_decoded_overlay.png" alt="Side-by-side excavated clay photo and GORILA facsimile of Linear A tablet HT 13 with cyan glyph bounding boxes, amber RE-ZA damage solve, emerald KU-RO total, and top-3 inpainting bars." width="1800" height="1060">
-            <span class="figure-caption">
-              <span>Clay photo + adaptive contour CV (left) · GORILA vector facsimile + HUD boxes (center) · Rational algebra &amp; inpainting (right)</span>
-              <span class="zoom-badge">[Zoom Figure]</span>
-            </span>
-          </button>
-        </div>
-
-        <div>
-          <div tabindex="0" role="region" aria-labelledby="ht13-caption" class="table-wrapper compact">
-            <table>
-              <caption id="ht13-caption">Click or press Enter on any HT 13 line to inspect its palace dossier</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Line</th>
-                  <th scope="col">Account / Word</th>
-                  <th scope="col">Qty</th>
-                  <th scope="col">Status</th>
-                </tr>
-              </thead>
-              <tbody id="ht13-tbody"></tbody>
-            </table>
-          </div>
-
-          <div id="ht13-detail" class="ht13-detail" aria-live="polite"></div>
-        </div>
+      <div class="steps-grid">
+        <article class="step-card">
+          <div class="step-num">01</div>
+          <h3>Segment the Tablet</h3>
+          <p>Computer vision finds each carved symbol on raw clay photos, compares stroke shapes across scribes, and flags where two “different” catalog signs may just be sloppy handwriting of the same letter.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">02</div>
+          <h3>Prove It Blind First</h3>
+          <p>Before touching an unreadable script, we test the exact same code on a known one (Linear B) with all sound labels wiped out. If the math can’t rediscover real vowels and word endings blind, we don’t trust it.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">03</div>
+          <h3>Extract Structure &amp; Math</h3>
+          <p>Without a dictionary, the engine finds prefixes and suffixes, aligns repeated formulas, predicts missing signs on broken edges, and solves accounting totals directly from numbers on the clay.</p>
+        </article>
+        <article class="step-card">
+          <div class="step-num">04</div>
+          <h3>Shuffle-Test Every Claim</h3>
+          <p>Every result is run against 1,000–2,000 randomly shuffled versions of the corpus. If a proposed city match, sign merge, or language link doesn’t beat random chance cleanly, GLYPHEION rejects it.</p>
+        </article>
       </div>
     </section>
 
-    <!-- 3. BLIND LINEAR B VERIFICATION & KNOSSOS BRIDGE -->
-    <section id="blind-proof" class="section">
-      <p class="eyebrow">02 · Zero-Hallucination Control &amp; Cretan City Bridges</p>
-      <h2>How Do We Know the Math Isn’t Hallucinating?</h2>
+    <!-- 3. SCRIPT COVERAGE & ROADMAP -->
+    <section id="scripts" class="section">
+      <p class="eyebrow">02 · Script Coverage</p>
+      <h2>Built for all lost scripts — starting with Bronze Age Crete</h2>
       <p class="sub-lead">
-        Before touching undeciphered Linear A, we stripped every Greek sound label from 5,832 deciphered Linear B tablets—replacing every syllable with random opaque IDs (verified invariant under random UUID scrambling)—and forced GLYPHEION to rediscover Alice Kober’s inflectional triplets and Michael Ventris’s 5-vowel phonetic grid completely blind.
+        Because every module operates on opaque sign IDs and images rather than language-specific dictionaries, the same pipeline transfers straight to new undeciphered scripts as datasets are plugged in.
       </p>
 
-      <div class="story-grid">
-        <article class="story-card">
-          <h3>Blind Linear B Verification Gate</h3>
-          <div class="stat-strip">
-            <span class="pill pill-emerald">71.4% 5-Vowel Grid</span>
-            <span class="pill pill-cyan">+13.44σ (p = 0.000999)</span>
-            <span class="pill pill-amber">190 Kober Triplets</span>
+      <div class="script-grid">
+        <article class="script-card done">
+          <div class="script-head">
+            <strong>Linear B</strong>
+            <span class="status-badge status-total">Verified Control</span>
           </div>
-          <p>
-            Using Sinkhorn-Knopp Optimal Transport on right-transition distributions plus stem-alternation mutual information, the blind solver placed 50 of 70 Linear B signs into their true Mycenaean Greek vowel columns—and reproduced 67.7% (+11.14σ) on MIT CSAIL’s independent <code>NeuroDecipher</code> dataset.
-          </p>
-          <button type="button" class="figure-btn" data-lightbox-src="assets/linear_b_validation_grid.png" data-lightbox-title="Phase 2: Blind Linear B Verification Gate (+13.44σ)">
-            <img src="assets/linear_b_validation_grid.png" alt="Blind Linear B validation scorecard showing 5-vowel confusion matrix, Monte Carlo null curve at +13.44 sigma, reconstructed Ventris grid, and rediscovered Kober triplets." loading="lazy" width="1800" height="1020">
-            <span class="figure-caption">
-              <span>Zero phonetic labels · Static AST + dynamic UUID leakage audit passed</span>
-              <span class="zoom-badge">[Zoom Figure]</span>
-            </span>
-          </button>
+          <p>5,832 Mycenaean Greek tablets + MIT’s 919-word benchmark. Used with all phonetic labels removed to prove the engine works blind (71.4% vowel grid, +13.44σ).</p>
         </article>
-
-        <article class="story-card">
-          <h3>Linear A ↔ Knossos Linear B City Locks</h3>
-          <div class="stat-strip">
-            <span class="pill pill-emerald">13 Exact ≥3-Sign Bridges</span>
-            <span class="pill pill-cyan">+8.72σ (p = 0.000999)</span>
-            <span class="pill pill-violet">47 KN · 0 Mainland for PA-I-TO</span>
+        <article class="script-card done">
+          <div class="script-head">
+            <strong>Linear A</strong>
+            <span class="status-badge status-bridge">Case Study #1</span>
           </div>
-          <p>
-            Cross-matching all 1,721 Linear A tablets against 5,832 Linear B tablets locks onto real Bronze Age Cretan cities—Phaistos (<code>PA-I-TO</code>, 47 Knossos tablets, 0 mainland), Sybrita (<code>SU-KI-RI-TA</code>), Setoia (<code>SE-TO-I-JA</code>), and Kydonia (<code>KU-ZU-NI ↔ KU-DO-NI-JA</code>)—while our strict FWER permutation gate honestly rejects guesses for mystery signs <code>*118</code> and <code>*301</code>.
-          </p>
-          <button type="button" class="figure-btn" data-lightbox-src="assets/cretan_bridge_network.png" data-lightbox-title="Phase 5: Linear A ↔ Knossos Linear B Cretan Bridge & HT 13 Network">
-            <img src="assets/cretan_bridge_network.png" alt="Bipartite Linear A to Knossos Linear B anchor bridges including KU-ZU-NI to KU-DO-NI-JA, HT 13 cross-tablet clique wheel, suffix productivity bars, and FWER-gated wildcard table." loading="lazy" width="1800" height="1020">
-            <span class="figure-caption">
-              <span>Tier-1/Tier-2 Knossos anchors · HT 13 cliques · Productive Minoan affixes</span>
-              <span class="zoom-badge">[Zoom Figure]</span>
-            </span>
-          </button>
+          <p>All 1,721 surviving Minoan inscriptions. Recovered grammar prefixes/suffixes, palace accounting ratios, trade vessel loanwords, and the exact size limit blocking full translation.</p>
+        </article>
+        <article class="script-card done">
+          <div class="script-head">
+            <strong>Cretan Hieroglyphic</strong>
+            <span class="status-badge status-header">Cross-Script Test</span>
+          </div>
+          <p>331 seals and clay bars from the CHIC corpus. Archival bars mirror Linear A’s structure, while lexical sign matches fail chance due to unmapped symbols like CH 044.</p>
+        </article>
+        <article class="script-card next">
+          <div class="script-head">
+            <strong>Proto-Elamite &amp; Beyond</strong>
+            <span class="status-badge status-intact">Next Targets</span>
+          </div>
+          <p>Same vision + accounting + sequence pipeline queued for CDLI’s 1,600 Proto-Elamite clay tablets, Cypro-Minoan, and the Indus script.</p>
         </article>
       </div>
     </section>
 
-    <!-- 4. STRUCTURAL DECIPHERMENT TABS (PRAYERS, GRAMMAR, WANDERWORT) -->
-    <section id="structure" class="section">
-      <p class="eyebrow">03 · What Minoan Looks Like Structurally</p>
-      <h2>Sacred Mountain Prayers, Inflected Grammar &amp; Luxury Trade Cups</h2>
+    <!-- 4. CASE STUDY #1: LINEAR A (CLEAN TABS — HT 13 IN ITS OWN TAB!) -->
+    <section id="case-study" class="section">
+      <p class="eyebrow">03 · First Benchmark &amp; Case Study</p>
+      <h2>What GLYPHEION found in Aegean clay</h2>
       <p class="sub-lead">
-        Even without translating the native vocabulary into English, unsupervised sequence alignment, Minimum Description Length (MDL) grammar compression, and domain-split permutation testing reveal exactly how Minoan behaved as a language.
+        Pick a tab below to walk through the proof—from the blind Linear B test, to an interactive single-tablet walkthrough (<strong>HT 13</strong>), to what Minoan grammar looks like and why nobody has translated all of it yet.
       </p>
 
       <div class="tabs">
-        <div role="tablist" class="tablist" aria-label="Minoan structural findings">
-          <button type="button" role="tab" id="tab-prayers" aria-selected="true">1. Mountain-Altar Prayers</button>
-          <button type="button" role="tab" id="tab-grammar" aria-selected="false">2. MDL Grammar &amp; -o Deficit</button>
-          <button type="button" role="tab" id="tab-trade" aria-selected="false">3. Trade Cups vs. Isolate Core</button>
+        <div role="tablist" class="tablist" aria-label="Aegean case study views">
+          <button type="button" role="tab" id="tab-blind" aria-selected="true">1. Blind Proof (Linear B)</button>
+          <button type="button" role="tab" id="tab-ht13" aria-selected="false">2. Interactive Tablet: HT 13</button>
+          <button type="button" role="tab" id="tab-minoan" aria-selected="false">3. Prayers, Grammar &amp; Trade</button>
+          <button type="button" role="tab" id="tab-ceiling" aria-selected="false">4. Why It Stops Here</button>
         </div>
 
         <div class="tab-panels">
-          <div role="tabpanel" id="panel-prayers" aria-labelledby="tab-prayers" tabindex="0">
+          <!-- TAB 1: BLIND PROOF + CRETAN CITIES -->
+          <div role="tabpanel" id="panel-blind" aria-labelledby="tab-blind" tabindex="0">
             <div class="tabpanel-inner">
               <div>
-                <h3>The 7-Slot Minoan Stone Libation Prayer (100% Order Concordance, +6.8σ)</h3>
-                <p class="sub-lead" style="margin-bottom:0.75rem">
-                  Across stone offering tables carved on Cretan mountain peaks (Mount Iouktas, Palaikastro/Dikte, Kophinas, Troullos, Syme, Psychro), Multiple Sequence Alignment locks every dedication into a rigid 7-slot sentence template—with <strong>100% syntactic order concordance</strong> (<code>p = 0.0005</code>). On Palaikastro <code>PK Za 11</code>, flipping the prefix on the mountain slot (<code>JA- → A-DI-KI-TE-TE</code>) triggers a lockstep prefix flip on the ritual formula (<code>JA- → A-SA-SA-RA-ME</code>) plus a <code>-RU-</code> verbal infix—direct proof of active Minoan grammatical agreement.
+                <h3>First, prove the math works when the answers are hidden</h3>
+                <p class="plain-text">
+                  Linear B was deciphered in 1952 as early Greek. We stripped every single sound value out of 5,832 Linear B tablets, renamed each symbol to a random code, and ran GLYPHEION blind. Purely from how symbols alternate at the ends of words, the engine rediscovered 190 word-ending triplets and sorted <strong>71.4%</strong> of the script into the right vowel columns—something that happens by chance less than once in a thousand tries.
                 </p>
-                <div class="stat-strip">
-                  <span class="pill pill-emerald">100% Slot Order (p = 0.0005)</span>
-                  <span class="pill pill-cyan">Pre/Suf Ratio = 0.77 (Rules out Hurrian)</span>
-                  <span class="pill pill-amber">Typological #1 Fit: Hattic (d = 1.99)</span>
-                </div>
+                <p class="plain-text">
+                  When we then linked Linear A to Knossos Linear B tablets from the exact same island, real Cretan city names locked straight across scripts—like <code>PA-I-TO</code> (Phaistos, 47 tablets in Crete, 0 on mainland Greece) and <code>KU-ZU-NI</code> (Kydonia).
+                </p>
               </div>
-              <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_structural_decipherment.png" data-lightbox-title="Phase 6: Minoan Structural Decipherment — Za Prayer MSA & Typology">
-                <img src="assets/minoan_structural_decipherment.png" alt="Four-panel Minoan structural decipherment figure showing aligned 7-slot Za stone libation matrix, combined semantic anchor gate, vowel transition heatmap, and Bronze Age typological distances." loading="lazy" width="1800" height="1060">
-                <span class="figure-caption">
-                  <span>Panel A: 7-slot Za sentence MSA · Panel B: Combined anchors (incl. toponyms — audited in Tab 2 &amp; 3) · Panel D: Typological distance</span>
-                  <span class="zoom-badge">[Zoom Figure]</span>
-                </span>
-              </button>
+              <div class="tab-figures-2">
+                <button type="button" class="figure-btn" data-lightbox-src="assets/linear_b_validation_grid.png" data-lightbox-title="Blind Linear B Verification Gate (71.4% Grid, +13.44σ)">
+                  <img src="assets/linear_b_validation_grid.png" alt="Blind Linear B validation showing 71.4 percent 5-vowel grid accuracy at 13.44 sigma above random chance." loading="lazy" width="1800" height="1020">
+                  <span class="figure-caption"><span>Blind Linear B check: 71.4% accuracy (+13.44σ)</span><span class="zoom-badge">[Zoom]</span></span>
+                </button>
+                <button type="button" class="figure-btn" data-lightbox-src="assets/cretan_bridge_network.png" data-lightbox-title="Linear A ↔ Knossos Linear B City Bridges">
+                  <img src="assets/cretan_bridge_network.png" alt="Verified city-name bridges between Linear A and Knossos Linear B tablets." loading="lazy" width="1800" height="1020">
+                  <span class="figure-caption"><span>Shared Cretan cities across Linear A &amp; B (+8.72σ)</span><span class="zoom-badge">[Zoom]</span></span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div role="tabpanel" id="panel-grammar" aria-labelledby="tab-grammar" hidden="until-found">
+          <!-- TAB 2: DEDICATED HT 13 INTERACTIVE WINDOW -->
+          <div role="tabpanel" id="panel-ht13" aria-labelledby="tab-ht13" hidden="until-found">
             <div class="tabpanel-inner">
-              <div>
-                <h3>MDL Grammar Compression (+275.0 Bits, +5.91σ) &amp; the Back-Vowel Merger</h3>
-                <p class="sub-lead" style="margin-bottom:0.75rem">
-                  Factoring 944 clean Linear A words into <strong>15 Prefixes + Root + 18 Suffixes</strong> compresses the corpus by <strong>+275.04 bits</strong> over flat storage—more than 3× the shuffled null ceiling (<code>z = +5.91σ, p = 0.000999</code>)—isolating 118 multi-form paradigms including <code>RE-ZA / DU-RE-ZA / KI-RE-ZA</code> and <code>KU-ZU-NI / KU-ZU-NA / PI-KU-ZU</code>. Simultaneously, Linear A uses <code>-o</code> signs only <strong>3.0%</strong> word-finally versus <strong>47.9%</strong> in Linear B (<code>p = 0.0005</code>), quantifying Minoan’s 3–4 vowel <code>/u~o/</code> neutralization.
-                </p>
-                <div class="stat-strip">
-                  <span class="pill pill-emerald">+275.04 Bits Saved (p = 0.000999)</span>
-                  <span class="pill pill-cyan">118 Inflectional Paradigms</span>
-                  <span class="pill pill-amber">HT 13 KA-U-DE-TA → Ration Header (p = 0.0050)</span>
-                  <span class="pill pill-violet">Non-Toponym Pre-Greek Audit: p = 0.1254</span>
+              <div class="ht13-tab-intro">
+                <div>
+                  <h3>One tablet up close: Hagia Triada Wine Receipt (HT 13)</h3>
+                  <p class="plain-text">
+                    To see how tablet vision, broken-edge prediction, and ledger math work together on a real artifact, inspect <strong>HT 13</strong> (c. 1450 BCE). Six accounts add up to <code>KU-RO</code> (“Total”) = <code>130 ½</code>. For decades, scholars noted a puzzling <code>131 vs. 130.5</code> mismatch on line 2 (<code>RE-ZA</code>). Because that corner of clay is chipped, simple algebra proves the stray <code>½</code> mark is clay damage—the real number is cleanly <strong>5</strong>. Click any line below to trace that account across other palace tablets.
+                  </p>
                 </div>
               </div>
-              <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_grammar_and_lexicon.png" data-lightbox-title="Phase 7: MDL Paradigms, Accounting Physics Headers, Phonetics & Non-Toponym Audit">
-                <img src="assets/minoan_grammar_and_lexicon.png" alt="Four-panel Minoan grammar figure showing MDL paradigm trees, Accounting Physics header clusters, Bayesian vowel shift matrix, and Non-Toponym vs. Toponym audit." loading="lazy" width="1800" height="1060">
-                <span class="figure-caption">
-                  <span>Panel A: MDL paradigms · Panel B: Header physics · Panel C: Bayesian shift LOOCV (+15.1 nats) · Panel D: Non-toponym self-audit</span>
-                  <span class="zoom-badge">[Zoom Figure]</span>
-                </span>
-              </button>
+
+              <div class="ht13-grid">
+                <div>
+                  <button type="button" class="figure-btn" data-lightbox-src="assets/ht13_tablet_decoded_overlay.png" data-lightbox-title="HT 13 Tablet Vision Scanner & Ledger Math Solve">
+                    <img src="assets/ht13_tablet_decoded_overlay.png" alt="Raw clay photograph and vector drawing of Linear A tablet HT 13 with bounding boxes, damaged corner solve, and total check." loading="lazy" width="1800" height="1060">
+                    <span class="figure-caption">
+                      <span>Clay photo (left) · Vector drawing (center) · Algebra &amp; fill-in (right)</span>
+                      <span class="zoom-badge">[Zoom]</span>
+                    </span>
+                  </button>
+                </div>
+
+                <div>
+                  <div tabindex="0" role="region" aria-labelledby="ht13-caption" class="table-wrapper compact">
+                    <table>
+                      <caption id="ht13-caption">Click any line on HT 13 to see its math and cross-tablet links</caption>
+                      <thead>
+                        <tr>
+                          <th scope="col">Line</th>
+                          <th scope="col">Account</th>
+                          <th scope="col">Qty</th>
+                          <th scope="col">Status</th>
+                        </tr>
+                      </thead>
+                      <tbody id="ht13-tbody"></tbody>
+                    </table>
+                  </div>
+
+                  <div id="ht13-detail" class="ht13-detail" aria-live="polite"></div>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div role="tabpanel" id="panel-trade" aria-labelledby="tab-trade" hidden="until-found">
+          <!-- TAB 3: PRAYERS, GRAMMAR & TRADE CUPS -->
+          <div role="tabpanel" id="panel-minoan" aria-labelledby="tab-minoan" hidden="until-found">
             <div class="tabpanel-inner">
               <div>
-                <h3>Two-Layer Language: Mediterranean Trade Loanwords Sitting on an Isolate Core</h3>
-                <p class="sub-lead" style="margin-bottom:0.75rem">
-                  When we separate luxury vessel labels on tablet <code>HT 31</code> (<code>QA-PA₃</code>, <code>SU-PU</code>, <code>KA-RO-PA₃</code>, <code>PA-TA-QE</code>) from native Minoan domestic and mountain-altar ritual words, a dramatic split emerges: portable trade vessels match an Eastern Mediterranean <em>Wanderwort</em> trade lexicon at <strong><code>p = 0.0025</code></strong> (and broad trade terms match Hurrian at <code>p = 0.0055</code>), while native ritual and core vocabulary collapses completely to zero across every known Bronze Age family (<code>Hurrian p = 0.544</code>, <code>Semitic p = 0.754</code>, <code>Wanderwort p = 1.000</code>). That explains why 70 years of single-family dictionary claims keep failing permutation tests.
-                </p>
-                <div class="stat-strip">
-                  <span class="pill pill-emerald">HT 31 Vessels Wanderwort: p = 0.0025</span>
-                  <span class="pill pill-rose">Core &amp; Za Ritual: All Families Fail (p ≥ 0.13)</span>
-                  <span class="pill pill-cyan">HT Palace GRA:OLE Parity: r = +0.87 (p = 0.0030)</span>
-                </div>
+                <h3>What Minoan looks like without guessing translations</h3>
+                <ul class="plain-list">
+                  <li><strong>A fixed 7-part mountain prayer:</strong> Across stone altars on Cretan mountain peaks, every dedication follows the exact same 7-slot word order (100% match). When the prefix on the mountain name changes from <code>JA-</code> to <code>A-</code>, the ritual word flips in lockstep—showing real grammatical agreement.</li>
+                  <li><strong>Clear prefixes, suffixes, and a missing “o” vowel:</strong> Splitting words into 15 prefixes + roots + 18 suffixes compresses the language by +275 bits over random chance (118 word families). And Linear A ends words in <code>-o</code> only 3% of the time (vs. 48% in Greek Linear B), pointing to a 3-or-4 vowel sound system.</li>
+                  <li><strong>Borrowed trade words on top of a unique local language:</strong> Luxury vessel labels on tablet HT 31 match Eastern Mediterranean trade words (<code>p = 0.0025</code>), just like English borrows “espresso” or “sushi.” Strip those trade cups away and native Minoan prayers match <em>zero</em> known Bronze Age languages—explaining why 70 years of “Minoan is Semitic / Greek / Luwian” claims keep failing statistical checks.</li>
+                </ul>
               </div>
-              <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_bedrock_synthesis.png" data-lightbox-title="Phase 8: Trade Wanderwort Split, CHIC Bridge, Palace Economy & Shannon Ceiling">
-                <img src="assets/minoan_bedrock_synthesis.png" alt="Four-panel Phase 8 bedrock synthesis figure showing Wanderwort vs isolate core split, CHIC Hieroglyphic bridge, Hagia Triada ration ratios and KI-RO graph, and Shannon ceiling curve." loading="lazy" width="1800" height="1060">
+              <div class="tab-figures-2">
+                <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_structural_decipherment.png" data-lightbox-title="Stone Mountain Prayer Alignment & Language Typology">
+                  <img src="assets/minoan_structural_decipherment.png" alt="Aligned 7-slot Minoan stone prayer matrix and typological comparison against Bronze Age neighbor languages." loading="lazy" width="1800" height="1060">
+                  <span class="figure-caption"><span>7-slot stone prayers &amp; grammar profile</span><span class="zoom-badge">[Zoom]</span></span>
+                </button>
+                <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_grammar_and_lexicon.png" data-lightbox-title="Minoan Word Families, Accounting Headers & Non-Toponym Audit">
+                  <img src="assets/minoan_grammar_and_lexicon.png" alt="Induced Minoan word families, palace header clusters, vowel shift matrix, and non-toponym vocabulary audit." loading="lazy" width="1800" height="1060">
+                  <span class="figure-caption"><span>Word families (+275 bits), headers &amp; vowel shifts</span><span class="zoom-badge">[Zoom]</span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 4: WHY IT STOPS HERE (SHANNON CEILING) -->
+          <div role="tabpanel" id="panel-ceiling" aria-labelledby="tab-ceiling" hidden="until-found">
+            <div class="tabpanel-inner">
+              <div>
+                <h3>The hard math limit: there simply isn’t enough clay left</h3>
+                <p class="plain-text">
+                  Why can’t any computer—even one that passes Linear B blind—translate all of Linear A into English today? To find out, we shrank our 5,832 deciphered Linear B tablets down to Linear A’s exact surviving size (about <strong>5,948 tokens</strong>) and ran the blind solver again.
+                </p>
+                <p class="plain-text">
+                  Even for <em>known Greek</em>, blind accuracy drops from 71.4% to <strong>49.0%</strong>, and word-ending triplets crash from 190 down to <strong>zero</strong>. The curve fits with <code>R² = 0.976</code> and shows that locking 85% of a lost syllabary without a bilingual Rosetta Stone takes roughly <strong>239,000 tokens—about 40× more Linear A than archaeologists have found so far.</strong>
+                </p>
+              </div>
+              <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_bedrock_synthesis.png" data-lightbox-title="Trade Loanwords, Cretan Hieroglyphic, Palace Ratios & The Clay Size Limit">
+                <img src="assets/minoan_bedrock_synthesis.png" alt="Four-panel synthesis showing trade vessel split, Cretan Hieroglyphic comparison, Hagia Triada ration ratios, and Linear B downsampling curve." loading="lazy" width="1800" height="1060">
                 <span class="figure-caption">
-                  <span>Panel A: Wanderwort vs. core split · Panel B: 331 CHIC records · Panel C: HT palace economy · Panel D: Shannon ceiling</span>
-                  <span class="zoom-badge">[Zoom Figure]</span>
+                  <span>Panel A: Trade vs. native split · Panel B: Cretan Hieroglyphic · Panel C: Palace ration ratios (2:1 grain:oil) · Panel D: The 40× clay deficit curve</span>
+                  <span class="zoom-badge">[Zoom]</span>
                 </span>
               </button>
             </div>
@@ -243,131 +272,113 @@
       </div>
     </section>
 
-    <!-- 5. SEARCHABLE 100-WORD EMPIRICAL LEXICON + 3D GLYPH GALAXY -->
-    <section id="lexicon" class="section">
-      <p class="eyebrow">04 · Empirical Functional Dictionary &amp; 3D Embedding Space</p>
-      <h2>100 Structurally Constrained Linear A Words</h2>
+    <!-- 5. EXPLORE THE DATA: 3D GLYPH GALAXY + 100 CONSTRAINED WORDS -->
+    <section id="explore" class="section">
+      <p class="eyebrow">04 · Interactive Data Explorer</p>
+      <h2>Fly through the 3D Glyph Galaxy &amp; search 100 constrained words</h2>
       <p class="sub-lead">
-        Every word below earned its place through deterministic mathematics—summation equations, physical vessel drawings, exact Knossos city anchors, <code>Za</code> sanctuary sentence alignment, accounting-physics clustering, or MDL inflectional paradigms. Zero speculative English translations.
+        Below is the live 3D map of Linear A signs—placed by combining how each symbol <em>looks</em> (computer vision) with where it <em>appears in words</em>—followed by the 100 best-constrained Linear A roots and headers from our automated run.
       </p>
 
-      <div class="lexicon-controls">
-        <label class="skip-link" for="lex-search">Search Linear A words, sites, or evidence</label>
-        <input id="lex-search" class="search-input" type="search" placeholder="Search word, class, site, or bridge (e.g. KU-RO, PA-I-TO, HT 31)..." autocomplete="off">
-        <div class="filter-pills" role="group" aria-label="Filter lexicon by evidence tier">
-          <button type="button" class="filter-btn" data-cat="all" aria-pressed="true">All (100)</button>
-          <button type="button" class="filter-btn" data-cat="math" aria-pressed="false">Proven Math</button>
-          <button type="button" class="filter-btn" data-cat="vessel" aria-pressed="false">HT 31 Vessels</button>
-          <button type="button" class="filter-btn" data-cat="knossos" aria-pressed="false">Knossos Cities</button>
-          <button type="button" class="filter-btn" data-cat="ritual" aria-pressed="false">Za Ritual Slots</button>
-          <button type="button" class="filter-btn" data-cat="header" aria-pressed="false">Headers</button>
-          <button type="button" class="filter-btn" data-cat="paradigm" aria-pressed="false">MDL Paradigms</button>
-        </div>
-      </div>
-
-      <div id="lex-count" class="lexicon-meta">Showing 100 of 100 entries</div>
-
-      <div tabindex="0" role="region" aria-labelledby="lex-caption" class="table-wrapper">
-        <table class="lexicon-table">
-          <caption id="lex-caption">Empirical Minoan Functional Lexicon (exported from data/processed/minoan_lexicon_and_grammar.json)</caption>
-          <thead>
-            <tr>
-              <th scope="col">Linear A Word</th>
-              <th scope="col">Functional Class</th>
-              <th scope="col">Confidence Tier</th>
-              <th scope="col">Attest.</th>
-              <th scope="col">Empirical Evidence / Bridge</th>
-            </tr>
-          </thead>
-          <tbody id="lex-tbody"></tbody>
-        </table>
-      </div>
-
-      <div id="galaxy" class="galaxy-frame-wrap">
+      <div id="galaxy" class="galaxy-frame-wrap" style="margin-block-start:0">
         <div class="galaxy-toolbar">
           <div>
-            <strong class="mono" style="color:var(--cyan)">3D LINEAR A GLYPH GALAXY</strong>
-            <span style="color:var(--muted);font-size:0.84rem;margin-inline-start:0.65rem">Fused ResNet-18 visual topology + grammatical context UMAP · Drag to orbit, click any glyph</span>
+            <strong class="mono" style="color:var(--cyan)">3D GLYPH GALAXY</strong>
+            <span style="color:var(--muted);font-size:0.84rem;margin-inline-start:0.65rem">Drag to rotate · Scroll to zoom · Click any dot to inspect a sign</span>
           </div>
           <a class="pill pill-cyan" href="glyph_galaxy.html" target="_blank" rel="noopener">Open Fullscreen ↗</a>
         </div>
         <iframe class="galaxy-frame" src="glyph_galaxy.html" title="Interactive 3D Linear A Glyph Galaxy Explorer" loading="lazy"></iframe>
       </div>
-    </section>
-
-    <!-- 6. SHANNON CEILING & WHAT FAILED OUR PERMUTATION GATES -->
-    <section id="ceiling" class="section">
-      <p class="eyebrow">05 · Information-Theoretic Bedrock &amp; Scientific Honesty</p>
-      <h2>Why Nobody Can Translate All of Linear A Yet</h2>
-      <p class="sub-lead">
-        To measure the exact point where blind decipherment breaks down, we downsampled our <strong>5,832-tablet (60,929-token) deciphered Linear B corpus</strong> down to Linear A’s exact surviving size (<strong>5,948 tokens</strong>) and ran the exact same zero-leakage Kober-Ventris solver. Even for known Mycenaean Greek, blind grid accuracy falls from <code>71.4%</code> to <code>49.0%</code> and productive Kober triplets crash from <code>190</code> to <strong><code>0.0</code></strong>. Crossing 85% blind lock without a bilingual Rosetta Stone requires <strong>~239,376 tokens (40.2× Linear A’s surviving clay)</strong>.
-      </p>
-
-      <button type="button" class="figure-btn" data-lightbox-src="assets/minoan_bedrock_synthesis.png" data-lightbox-title="Phase 8: Empirical Shannon Decipherability Ceiling (R² = 0.976)">
-        <img src="assets/minoan_bedrock_synthesis.png" alt="Empirical Linear B downsampling curve showing accuracy scaling with log tokens (R squared 0.976), zero Kober triplets at Linear A's 5,948 token line, and an 85 percent blind threshold near 239,376 tokens." loading="lazy" width="1800" height="1060">
-        <span class="figure-caption">
-          <span>Panel D: Log-scaling fit R² = 0.976 (+22.5% per decade) · Kober triplets ignite only above ~10,000 tokens</span>
-          <span class="zoom-badge">[Zoom Figure]</span>
-        </span>
-      </button>
 
       <div style="margin-block-start:2.5rem">
-        <h3>What Failed Our Permutation Gates (Explicit Negative Controls)</h3>
+        <h3>100 Structurally Constrained Linear A Words</h3>
         <p class="sub-lead" style="margin-bottom:1rem">
-          An honest computational decipherment engine must report every null result alongside every discovery. Expand any item below to inspect the exact hypotheses GLYPHEION tested and rejected.
+          No made-up English glosses—only words pinned down by math (totals), pictures (vessel labels), shared Cretan city names, mountain prayer slots, or repeated grammar patterns.
         </p>
 
-        <div class="accordion" aria-label="Hypotheses that failed permutation gates">
-          <details>
-            <summary>
-              <span>Pure Non-Toponym Language-Family Dictionary Matches (Semitic, Luwian, Pre-Greek, Egyptian)</span>
-              <span class="summary-p">p = 0.081 – 0.397 [FAIL]</span>
-            </summary>
-            <div class="accordion-body">
-              <p>In Phase 6, combining 32 anchors initially gave Pre-Greek Substrate <code>p = 0.0060</code>. Our Phase 7 self-audit split out the 3 Cretan mountain/town toponyms (<code>I-DA-A</code>, <code>JA-DI-KI-TU</code>, <code>PA-I-TO</code>, which pass at <code>z = +2.98σ, p = 0.0105</code>). On the 29 pure non-toponym vocabulary anchors, <strong>every language family failed <code>p &lt; 0.01</code></strong>: Pre-Greek dropped to <code>p = 0.1254</code>, NW Semitic <code>p = 0.1129</code>, Anatolian <code>p = 0.0815</code>, Egyptian <code>p = 0.3968</code>, and Hurrian <code>p = 0.0155</code> (which then collapsed to <code>p = 0.5437</code> on core/ritual words in Phase 8).</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>
-              <span>Wildcard Mystery Sign Solves (*118, *301, *22, *79/ZU, *86 via Knossos Crossword Gate)</span>
-              <span class="summary-p">FWER p = 0.075 – 0.930 [NULL]</span>
-            </summary>
-            <div class="accordion-body">
-              <p>Testing every known Linear B syllable inside undeciphered Linear A mystery slots against all 5,832 Linear B tablets yielded intriguing candidates (<code>*301 → KA</code>, <code>*118 → WI</code>), but <strong>none cleared our Family-Wise Error Rate permutation gate</strong> (<code>*301 p_FWER = 0.0749</code>, <code>*79/ZU p = 0.2488</code>, <code>*86 p = 0.4096</code>, <code>*118 p = 0.7682</code>, <code>*22 p = 0.9301</code>). GLYPHEION refuses to assign unverified sound values.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>
-              <span>Cretan Hieroglyphic (CHIC) → Linear A Graphic Sequence Collisions (331 Inscriptions)</span>
-              <span class="summary-p">z = +0.54σ, p = 0.3653 [NULL]</span>
-            </summary>
-            <div class="accordion-body">
-              <p>While CHIC archival clay bars structurally mirror Linear A admin tablets (<code>2.74</code> vs <code>2.82</code> signs/word; <code>13.5%</code> vs <code>12.6%</code> top-5 formula share), mapping the 28 high-confidence published CHIC→AB graphic homomorphs yielded only 4 exact 2-sign collisions vs. <code>3.07 ± 1.72</code> expected by random bijection (<code>p = 0.3653</code>) and 0 collisions of length ≥ 3. Top CHIC formulas (<code>044-049</code> 71×, <code>044-005</code> 37×) remain blocked on unmapped sign <code>CH 044</code>.</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>
-              <span>Stem-to-Suffix Vowel Harmony &amp; Above-Chance CV Reduplication</span>
-              <span class="summary-p">p = 0.2499 / z = -0.6σ [NULL]</span>
-            </summary>
-            <div class="accordion-body">
-              <p>Despite famous reduplicated ritual words like <code>JA-SA-SA-RA-ME</code>, Linear A’s corpus-wide same-vowel stem-to-suffix transition rate (<code>23.0%</code> vs. null <code>26.6%</code>, <code>MI = 0.018 bits, p = 0.2499</code>) shows no Turkic/Uralic-style vowel harmony, and its 4.1% CV reduplication rate sits within random syllable-permutation expectation (<code>z = -0.6σ</code>).</p>
-            </div>
-          </details>
-
-          <details>
-            <summary>
-              <span>PyTorch Transformer vs. Classical Markov on Ultra-Low-Resource Linear A Inpainting</span>
-              <span class="summary-p">Transformer 20.0% vs Markov 44.1%</span>
-            </summary>
-            <div class="accordion-body">
-              <p>On 1,462 short training tablets (~5,948 tokens), a 2-layer bidirectional PyTorch Transformer achieved only <code>7.7% Top-1 / 20.0% Top-5</code> (barely above the <code>19.7%</code> unigram baseline), whereas a classical Bidirectional Markov + Skip-Frame model hit <code>18.8% Top-1 / 44.1% Top-5</code> (calibrated ensemble <code>43.3%</code>)—an empirical reminder that classical probabilistic models outperform neural nets in extreme low-resource epigraphy.</p>
-            </div>
-          </details>
+        <div class="lexicon-controls">
+          <label class="skip-link" for="lex-search">Search Linear A words, sites, or evidence</label>
+          <input id="lex-search" class="search-input" type="search" placeholder="Search word, city, or tag (e.g. KU-RO, PA-I-TO, HT 31)..." autocomplete="off">
+          <div class="filter-pills" role="group" aria-label="Filter lexicon by evidence type">
+            <button type="button" class="filter-btn" data-cat="all" aria-pressed="true">All (100)</button>
+            <button type="button" class="filter-btn" data-cat="math" aria-pressed="false">Math Totals</button>
+            <button type="button" class="filter-btn" data-cat="vessel" aria-pressed="false">Vessel Labels</button>
+            <button type="button" class="filter-btn" data-cat="knossos" aria-pressed="false">Cretan Cities</button>
+            <button type="button" class="filter-btn" data-cat="ritual" aria-pressed="false">Prayer Slots</button>
+            <button type="button" class="filter-btn" data-cat="header" aria-pressed="false">Headers</button>
+            <button type="button" class="filter-btn" data-cat="paradigm" aria-pressed="false">Word Families</button>
+          </div>
         </div>
+
+        <div id="lex-count" class="lexicon-meta">Showing 100 of 100 entries</div>
+
+        <div tabindex="0" role="region" aria-labelledby="lex-caption" class="table-wrapper">
+          <table class="lexicon-table">
+            <caption id="lex-caption">100 structurally constrained Linear A words (exported from minoan_lexicon_and_grammar.json)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Word</th>
+                <th scope="col">Role</th>
+                <th scope="col">Evidence Tier</th>
+                <th scope="col">Count</th>
+                <th scope="col">Why It’s Constrained</th>
+              </tr>
+            </thead>
+            <tbody id="lex-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HONEST NEGATIVE CONTROLS -->
+    <section id="limits" class="section">
+      <p class="eyebrow">05 · Radical Scientific Honesty</p>
+      <h2>What we tested—and threw out</h2>
+      <p class="sub-lead">
+        Good decipherment software has to say “no” more often than “yes.” Every hypothesis below was tested against 2,000 random shuffles and rejected when it failed to beat luck.
+      </p>
+
+      <div class="accordion" aria-label="Hypotheses that failed random-shuffle tests">
+        <details>
+          <summary>
+            <span>Single-family dictionary claims (Semitic, Luwian, Pre-Greek, Egyptian)</span>
+            <span class="summary-p">Failed (p = 0.08 – 0.40)</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Earlier in our run, Pre-Greek looked significant (<code>p = 0.006</code>). When we checked why, three shared Cretan place names (Ida, Dikte, Phaistos) were doing all the work. Once place names are removed, <strong>no known Bronze Age language family clears <code>p &lt; 0.01</code> on regular vocabulary</strong>—and on native mountain prayers, every family drops to random noise.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>Guessing sounds for undeciphered “mystery” signs (*118, *301, *22, *86)</span>
+            <span class="summary-p">Rejected (p = 0.075 – 0.93)</span>
+          </summary>
+          <div class="accordion-body">
+            <p>We tried plugging every Linear B syllable into Linear A’s mystery signs like a crossword puzzle against all 5,832 Linear B tablets. None beat our strict multiple-testing cutoff, so GLYPHEION leaves them undeciphered instead of guessing.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>Reading Cretan Hieroglyphic seals directly as Linear A words (331 CHIC records)</span>
+            <span class="summary-p">Failed (p = 0.365)</span>
+          </summary>
+          <div class="accordion-body">
+            <p>Cretan Hieroglyphic clay bars look structurally just like Linear A admin tablets (almost identical word length and formula rates). But mapping the 28 published visual look-alike signs only produced 4 short word overlaps vs. 3.1 expected by chance—mostly because key seal symbols like <code>CH 044</code> have no confirmed Linear A match.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary>
+            <span>Neural Transformer vs. simple probability models on tiny broken-clay datasets</span>
+            <span class="summary-p">Transformer 20% vs Markov 44%</span>
+          </summary>
+          <div class="accordion-body">
+            <p>With fewer than 6,000 surviving tokens, a 2-layer PyTorch Transformer barely beat guessing the most common signs (20.0% Top-5 vs. 19.7%). A lightweight Bidirectional Markov + Skip-Frame model hit <strong>44.1% Top-5</strong> (43.3% calibrated ensemble)—proof that bigger neural models starve on ultra-small ancient corpora.</p>
+          </div>
+        </details>
       </div>
     </section>
   </main>
@@ -387,10 +398,10 @@
 
   <footer>
     <div>
-      <strong class="mono" style="color:var(--cyan)">GLYPHEION</strong> · Open-Source Computational Epigraphy · Zero LLMs · Reproducible Python CLI
+      <strong class="mono" style="color:var(--cyan)">GLYPHEION</strong> · Unsupervised Open-Source Lost-Script Decipherment Pipeline
     </div>
     <div class="mono" style="font-size:0.78rem">
-      Data: mwenge/lineara.xyz · mwenge/linearb.xyz · SigLA · MIT NeuroDecipher · CHIC (Apache-2.0)
+      <a href="https://github.com/tychocollins/glypheion" target="_blank" rel="noopener">GitHub</a> · Open Corpora: lineara.xyz · linearb.xyz · SigLA · MIT NeuroDecipher · CHIC
     </div>
   </footer>
 

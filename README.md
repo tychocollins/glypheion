@@ -1,79 +1,75 @@
 # GLYPHEION
 
-**Strictly empirical computational decipherment, tablet computer vision, and statistical epigraphy for Bronze Age Aegean scripts (Linear A, Linear B, and Cretan Hieroglyphic).**
+**An open-source, unsupervised AI pipeline for ancient tablet segmentation, allograph clustering, and lost-script decipherment.**
 
-> **Core Scientific Rule — Zero LLM Hallucinations:**  
-> GLYPHEION never prompts an LLM (OpenAI, Claude, Gemini, etc.) to guess, translate, or interpret ancient scripts. Every discovery across all 8 phases is deterministic mathematics, computer vision, or unsupervised sequence modeling—gated by a **zero-leakage blind Linear B control benchmark** and **1,000–2,000-shuffle Monte Carlo permutation tests**.
+Live interactive explorer: **[glypheion.vercel.app](https://glypheion.vercel.app)**
 
-![HT 13 Tablet CV Scanner & Minoan Ledger Solver](outputs/ht13_tablet_decoded_overlay.png)
+> **Core Engineering Rule — Zero LLM Guessing:**  
+> GLYPHEION never prompts an LLM (OpenAI, Claude, Gemini, etc.) to translate or interpret ancient scripts. Every module is deterministic mathematics, computer vision, or unsupervised sequence modeling—verified blind on a deciphered control script (Linear B) and gated by 1,000–2,000-shuffle permutation tests.
 
 ---
 
-## Executive Summary: What Passed vs. What Failed Our Permutation Gates
+## How the Pipeline Works (Script-Agnostic Architecture)
 
-### Verified Positive Findings
-| Phase | Empirical Finding | Metric / Effect Size | Gate / Proof |
+GLYPHEION treats any undeciphered script as a structured vision, graph, and statistical inference problem:
+
+1. **Tablet Vision & Allograph Clustering (`glypheion/engine/allograph.py`, `viz/`)**  
+   Segments carved glyphs from tablet photographs and facsimiles, fuses ResNet-18 visual topology with contextual sign embeddings, and applies a same-scribe minimal-pair veto to detect handwriting variants (allographs) without merging distinct letters.
+2. **Blind Ground-Truth Verification Gate (`glypheion/benchmarks/blind_kober_ventris.py`)**  
+   Before touching an undeciphered script, strips all known phonetic labels from a deciphered control corpus (`Linear B`, 5,832 tablets + MIT CSAIL `NeuroDecipher`) and proves the engine recovers real linguistic structure blind (verified invariant under random UUID symbol scrambling).
+3. **Unsupervised Structure, Inpainting & Accounting (`glypheion/engine/`)**  
+   Discovers inflectional prefixes/suffixes via two-part Minimum Description Length (MDL), aligns ritual/formulaic sentences via Multiple Sequence Alignment (MSA), restores broken clay lacunae with certainty-masked Markov + Skip-Frame models, and solves accounting totals/fractions via exact rational linear algebra.
+4. **Permutation Gates & Information-Theoretic Limits (`bedrock.py`)**  
+   Tests every candidate cross-script anchor, loanword stratum, and mystery-sign match against 1,000–2,000 null shuffles—publishing both discoveries and explicit negative controls, plus an empirical corpus-size curve measuring the minimum text required for blind decipherment.
+
+---
+
+## Script Coverage & Roadmap
+
+| Script | Status | Corpus Size | Role in GLYPHEION |
 | :--- | :--- | :--- | :--- |
-| **Phase 2** | **Blind Linear B 5-Vowel Ventris Grid** (`mwenge/linearb.xyz`, 5,832 tablets) | **`71.4%`** (`50/70` signs), `190` Kober triplets | **`z = +13.44σ`, `p = 0.000999`** (AST + UUID scramble invariant) |
-| **Phase 2** | **Blind MIT CSAIL `NeuroDecipher` Benchmark** (`919` cognates) | **`67.7%`** 5-vowel grid | **`z = +11.14σ`, `p = 0.000999`** |
-| **Phase 3** | **`HT 13` Chipped-Clay Algebra Solve** (`131` vs `130.5` discrepancy) | **`x(RE-ZA) = 5`** (`J` cancels identically) | Exact rational arithmetic (`5+56+27.5+18+19+5 = 130.5`) |
-| **Phase 3** | **Independent Minoan Fraction Derivation** | `J = 1/2` (`HT 104`), `B = 1/5` (`HT 27a`: `L2+B<1`) | Exact linear constraints (reproduces Corazza et al. 2020) |
-| **Phase 3** | **Broken-Clay Lacuna Inpainting** (SigLA certainty-masked) | **`44.1%` Top-5** Markov+Skip-Frame (**`43.3%`** ensemble; `18.8%` Top-1) | Beats PyTorch Transformer (`20.0%` Top-5) & unigram (`19.7%`) |
-| **Phase 5** | **Linear A ↔ Knossos Linear B City Locks** | `13` exact `≥3`-sign anchors (`PA-I-TO` 47 KN / 0 Mainland) | **`z = +8.72σ`, `p = 0.000999`** |
-| **Phase 5** | **Productive Minoan Suffixes & Prefixes** | `-JA, -TE, -RA, -RO, -ME, -RE` & `A-, I-, SI-, QE-` | Suffix **`+11.09σ`**, Prefix **`+6.72σ`** (`p = 0.000999`) |
-| **Phase 6** | **7-Slot `Za` Stone Libation Prayer MSA** | **`100%`** syntactic order concordance across sanctuaries | **`z = +6.76σ`, `p = 0.0005`** + lockstep `JA- → A-` agreement |
-| **Phase 7** | **MDL Minoan Grammar Compression** (`944` clean words) | **`+275.04 bits`** saved (`15` prefixes, `18` suffixes, `118` paradigms) | **`z = +5.91σ`, `p = 0.000999`** (vs. `+86.0b` null) |
-| **Phase 7** | **`HT 13` Header Physics (`KA-U-DE-TA · VIN · TE`)** | Clusters directly with `SA-RA₂` (**Standardized Ration Disbursement**) | Silhouette `0.283` vs `0.169` (**`z = +3.44σ`, `p = 0.0050`**) |
-| **Phase 7** | **Minoan Back-Vowel Merger (`o/u` Neutralization)** | Word-final `-o`: **`3.0%`** LA vs **`47.9%`** LB (`44.8 pp` gap) | **`p = 0.0005`** (`N = 2,000` shuffles) |
-| **Phase 8** | **Trade *Wanderwort* Vessel Stratum (`HT 31/38`)** | Pure vessels vs Pooled Med. *Wanderwort*: **`z = +2.14σ`** | **`p = 0.0025`** (`<0.005`); broad trade Hurrian **`p = 0.0055`** |
-| **Phase 8** | **Hagia Triada Standardized Ration Parity** | **`GRA : OLE` `r = +0.866`** (`2:1`); `GRA : NI` `r = +0.720` (`2:1`) | **`p = 0.0030`** (`GRA:OLE`), `p = 0.0110` (`GRA:NI`) |
-| **Phase 8** | **Empirical Shannon Decipherability Ceiling** | Linear B downsampling: **`R² = 0.976`** (`+22.5%` / decade) | At LA's `5,948` tok: **`49.0%` acc & `0.0` Kober triplets**; `85%` lock needs **`~239k` tok (`40.2×`)** |
-
-### Explicit Negative Controls (Failed Our Permutation Gates)
-| Hypothesis Tested | Empirical Result | Gate Decision |
-| :--- | :--- | :--- |
-| **Pure Non-Toponym Language-Family Dictionary Match** (`n = 29`, place names removed) | Pre-Greek `p = 0.1254`, NW Semitic `p = 0.1129`, Anatolian `p = 0.0815`, Egyptian `p = 0.3968`, Hurrian `p = 0.0155` | **REJECTED (`p ≥ 0.01`)** — Phase 6's `p = 0.0060` was driven by Cretan toponyms (`Ida`, `Dikte`, `Phaistos`, `p = 0.0105`) |
-| **Indigenous Core Domestic & `Za` Ritual External Affinity** (`n = 16`) | Pre-Greek `p = 0.1299`, Anatolian `p = 0.1529`, Hurrian `p = 0.5437`, NW Semitic `p = 0.7536`, Wanderwort `p = 1.0000` | **REJECTED** — confirms an indigenous Aegean isolate core |
-| **Wildcard Mystery Sign Sound Values** (`*118`, `*301`, `*22`, `*79/ZU`, `*86`) | `*301 p_FWER = 0.0749`, `*79/ZU p = 0.2488`, `*86 p = 0.4096`, `*118 p = 0.7682`, `*22 p = 0.9301` | **REJECTED [NULL]** — mystery signs kept undeciphered |
-| **CHIC Cretan Hieroglyphic → Linear A Graphic Sequence Collisions** (`331` CHIC records) | `4` exact 2-sign hits vs `3.07 ± 1.72` null (`z = +0.54σ`, `p = 0.3653`); `0` hits of length `≥ 3` | **REJECTED [NULL]** — blocked on unmapped `CH 044` (`044-049`, `71×`) |
-| **Stem-to-Suffix Vowel Harmony & CV Reduplication** | Vowel harmony `MI = 0.018b, p = 0.2499`; reduplication `4.1%` (`z = -0.6σ`) | **REJECTED [NULL]** |
+| **Linear B** (Mycenaean Greek) | ✅ Verified | `5,832` tablets + `919` MIT cognates | Blind ground-truth control (`71.4%` 5-vowel grid, `+13.44σ`) |
+| **Linear A** (Minoan Crete) | ✅ Case Study #1 | `1,721` inscriptions (`~5,948` tokens) | Full 8-phase structural, paleographic, and economic analysis |
+| **Cretan Hieroglyphic** (CHIC) | ✅ Cross-Script Test | `331` seals & archival clay bars | Graphic homomorph & register comparison against Linear A |
+| **Proto-Elamite / Cypro-Minoan / Indus** | 🔜 Planned | Open CDLI / corpus feeds | Next undeciphered targets for the same zero-LLM pipeline |
 
 ---
 
-## Visual Overview
+## Case Study #1: Bronze Age Aegean Benchmark (Linear B, Linear A & CHIC)
 
 | Blind Linear B Control (`+13.44σ`) | Bedrock Synthesis & Shannon Ceiling (`R² = 0.976`) |
 | :---: | :---: |
 | ![Blind Linear B Validation Grid](outputs/linear_b_validation_grid.png) | ![Phase 8 Bedrock Synthesis](outputs/minoan_bedrock_synthesis.png) |
 
+### Key Verified Findings
+- **Blind Linear B Sanity Check:** `71.4%` 5-vowel grid reconstruction (`50/70` signs, `z = +13.44σ`, `p = 0.000999`, `190` Kober triplets) and `67.7%` (`+11.14σ`) on MIT CSAIL `NeuroDecipher`, passing both static AST and dynamic UUID-scramble zero-leakage tests.
+- **Minoan Grammar & Back-Vowel Merger:** Two-part MDL compresses 944 clean Linear A words into `15` prefixes + roots + `18` suffixes (`+275.04 bits`, `z = +5.91σ`, `p = 0.000999`, `118` paradigms). Linear A uses word-final `-o` only `3.0%` of the time vs. `47.9%` in Linear B (`p = 0.0005`).
+- **7-Slot Mountain Sanctuary Prayers:** Multiple Sequence Alignment across `Za` stone libation tables achieves `100%` slot order concordance (`+6.76σ`, `p = 0.0005`) and captures lockstep `JA- → A-` prefix agreement.
+- **Two-Layer Vocabulary (Trade Loanwords on an Isolate Core):** `HT 31/38` luxury vessel labels match an Eastern Mediterranean *Wanderwort* trade lexicon (`p = 0.0025`), while indigenous domestic and ritual words match zero known Bronze Age language families (`p ≥ 0.13`).
+- **Palace Accounting & Tablet `HT 13`:** Exact rational algebra independently proves Minoan fractions (`J = 1/2`, `B = 1/5`), resolves `HT 13`'s `131 vs. 130.5` mismatch as a clay chip (`x(RE-ZA) = 5`), detects standardized Hagia Triada staple ration parity (`GRA:OLE r = +0.866`, `p = 0.0030`), and classifies `HT 13`'s header `KA-U-DE-TA` alongside ration operator `SA-RA₂` (`p = 0.0050`).
+- **Broken-Clay Inpainting:** Classical Bidirectional Markov + Skip-Frame hits **`44.1%` Top-5** (**`43.3%`** calibrated ensemble; `18.8%` Top-1), outperforming a PyTorch Transformer (`20.0%` Top-5) on ultra-low-resource clay.
+- **Empirical Information-Theoretic Ceiling:** Downsampling Linear B down to Linear A's `5,948`-token budget drops blind accuracy from `71.4%` to `49.0%` and collapses Kober triplets from `190` to **`0.0`**. Crossing `85%` blind lock without a Rosetta Stone requires **`~239,000` tokens (`40.2×` surviving Linear A, `R² = 0.976`)**.
+
+### Explicit Negative Controls (Failed Permutation Gates)
+- **Single-family non-toponym dictionary claims:** Once 3 shared Cretan place names (`Ida`, `Dikte`, `Phaistos`, `p = 0.0105`) are removed, every language family fails `p < 0.01` (`Pre-Greek p = 0.125`, `NW Semitic p = 0.113`, `Anatolian p = 0.082`, `Egyptian p = 0.397`, `Hurrian p = 0.016` → `0.544` on ritual core).
+- **Wildcard mystery-sign solves (`*118`, `*301`, `*22`, `*79/ZU`, `*86`):** All fail FWER gating (`p = 0.075–0.930`) and remain undeciphered.
+- **CHIC → Linear A graphic lexical collisions (`331` inscriptions):** Only `4` short 2-sign hits vs. `3.07` null (`p = 0.365`); archival bar structure mirrors Linear A admin, but lexical reads stay blocked on unmapped `CH 044`.
+- **Vowel harmony & reduplication:** No significant stem-suffix vowel harmony (`p = 0.250`) or above-chance CV reduplication (`z = -0.6σ`).
+
+<details>
+<summary><strong>More Case Study Figures (HT 13 Tablet Vision, Knossos Bridge & MDL Grammar)</strong></summary>
+
+![HT 13 Tablet CV Scanner & Minoan Ledger Solver](outputs/ht13_tablet_decoded_overlay.png)
+
 | Cretan Bridge & `HT 13` Network (`+8.72σ`) | MDL Grammar, Headers & Non-Toponym Audit |
 | :---: | :---: |
 | ![Cretan Bridge Network](outputs/cretan_bridge_network.png) | ![Minoan Grammar and Lexicon](outputs/minoan_grammar_and_lexicon.png) |
 
----
-
-## Interactive Research Microsite (`docs/`)
-
-The `docs/` folder contains a zero-build-step interactive dark-mode research microsite featuring:
-- Interactive clickable **`HT 13` Wine Ledger Explorer**
-- Zoomable high-resolution figure lightbox across all 6 publication renders
-- Searchable & filterable **100-Word Empirical Minoan Functional Lexicon**
-- Embedded interactive **3D Linear A Glyph Galaxy** (`docs/glyph_galaxy.html`)
-- Collapsible **What Failed Our Permutation Gates** transparency drawer
-
-### Preview Locally
-```bash
-python3 -m http.server -d docs 8000
-# Open http://localhost:8000
-```
-
-### Deploy to Vercel or GitHub Pages
-- **Vercel:** Included [`vercel.json`](vercel.json) sets `"outputDirectory": "docs"`. Connect the repository in Vercel or run `vercel --prod` for instant deployment.
-- **GitHub Pages:** In repository **Settings → Pages**, set Source to **Deploy from a branch** → `main` → `/docs`.
+</details>
 
 ---
 
-## Quick-Start Reproduction (All 8 Phases)
+## Quick-Start Reproduction
 
 ```bash
 # 1. Install in a Python 3.11+ virtual environment
@@ -81,34 +77,23 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
 
-# 2. Phase 1 — Ingest open-access Aegean corpora (Linear A, Linear B, SigLA, MIT NeuroDecipher, CHIC)
+# 2. Run the full 8-phase pipeline end-to-end
 glypheion ingest
-
-# 3. Phase 2 — Blind Linear B ground-truth benchmark (zero phonetic labels + MIT NeuroDecipher)
 glypheion benchmark linear-b --n-permutations 1000
-
-# 4. Phase 3 — Linear A allograph merger, SigLA-masked lacuna inpainter & Minoan ledger solver
 glypheion analyze
-
-# 5. Phase 5 — Cross-corpus Linear A <-> Knossos Linear B bridge & HT 13 cliques
 glypheion bridge --n-permutations 1000
-
-# 6. Phase 6 — Za libation formula MSA, semantic strata & 7-feature typological fingerprint
 glypheion decipher --n-permutations 2000
-
-# 7. Phase 7 — Pre-Greek non-toponym audit, header accounting physics, MDL grammar & 100-word lexicon
 glypheion lexicon --n-permutations 2000
-
-# 8. Phase 8 — Trade Wanderwort split, CHIC Hieroglyphic bridge, HT economy & Shannon ceiling
 glypheion bedrock --n-permutations 2000
-
-# 9. Render all 6 publication PNGs + interactive 3D Glyph Galaxy & print full report
 glypheion render
 glypheion report
 
-# 10. Run strict zero-leakage & scientific gate test suite (23 tests)
+# 3. Run linter & zero-leakage test suite (23 tests)
 ruff check glypheion tests
 pytest -v
+
+# 4. Preview the interactive microsite locally
+python3 -m http.server -d docs 8000
 ```
 
 ---
@@ -117,32 +102,17 @@ pytest -v
 
 ```text
 glypheion/
-├── data/
-│   ├── schema.py              # Normalized corpus Pydantic/dataclass schema
-│   ├── ingest.py              # Reproducible GitHub corpus fetchers & parsers
-│   └── sigla.py               # SigLA certainty, erasure & paleography index
-├── benchmarks/
-│   └── blind_kober_ventris.py # Zero-leakage blind Linear B & MIT NeuroDecipher gate
-├── engine/
-│   ├── allograph.py           # ResNet-18 + context allographs with same-scribe minimal-pair veto
-│   ├── inpaint.py             # SigLA-masked Bidirectional Markov + Skip-Frame + Transformer
-│   ├── accounting.py          # Exact rational KU-RO/KI-RO & Minoan fraction solver
-│   ├── cross_reference.py     # Phase 5 Linear A <-> Knossos Linear B bridge & HT 13 graph
-│   ├── deep_decipher.py       # Phase 6 Za MSA, semantic strata & typological fingerprint
-│   ├── minoan_lexicon.py      # Phase 7 non-toponym audit, header physics, MDL grammar, LOOCV
-│   └── bedrock.py             # Phase 8 Wanderwort split, CHIC bridge, HT economy, Shannon ceiling
-├── viz/
-│   └── render_demo.py         # All 6 dark-mode publication figures + 3D Glyph Galaxy HTML
-└── cli.py                     # Typer CLI (`glypheion`)
-docs/                          # Zero-build static research microsite (Vercel / GitHub Pages ready)
-outputs/                       # Rendered high-resolution PNG figures & glyph_galaxy.html
-tests/                         # 23 deterministic unit tests incl. AST + UUID zero-leakage audit
+├── data/          # Normalized schema, open-corpus fetchers, SigLA certainty masks
+├── benchmarks/    # Zero-leakage blind Linear B & MIT NeuroDecipher verification gate
+├── engine/        # Allograph CV, lacuna inpainting, rational accounting, bridge, MSA, MDL, bedrock
+├── viz/           # Publication dark-mode renderers & 3D Glyph Galaxy HTML exporter
+└── cli.py         # Typer CLI (`glypheion`)
+docs/              # Zero-build static research site (deployed via vercel.json)
+outputs/           # Rendered PNG figures & interactive glyph_galaxy.html
+tests/             # 23 deterministic unit tests incl. AST + UUID zero-leakage audit
 ```
 
----
-
-## Open-Access Data Sources & Acknowledgments
-- **Linear A Corpus & Drawings:** [`mwenge/lineara.xyz`](https://github.com/mwenge/lineara.xyz) (GORILA digitized inscriptions, tablet photos, facsimiles, and glyph bounding boxes).
-- **Linear B Ground-Truth Control:** [`mwenge/linearb.xyz`](https://github.com/mwenge/linearb.xyz) (`5,832` inscriptions) and MIT CSAIL [`j-luo93/NeuroDecipher`](https://github.com/j-luo93/NeuroDecipher) (`linear_b-greek.cog`).
-- **Linear A Paleography & Certainty Masks:** SigLA (`sigla.phis.me`) and [`ryanpavlicek/pyaegean`](https://github.com/ryanpavlicek/pyaegean).
-- **Reconciled Corpus & Digitized CHIC Cretan Hieroglyphic Records:** [`plasma-ai/kaphtor`](https://github.com/plasma-ai/kaphtor) (Apache-2.0; Olivier & Godart 1996 CHIC inscriptions & Ferrara, Montecchi & Valério 2022 / Davis 2024 graphic homomorph tables — GLYPHEION uses strictly the raw inscription & paleographic tables, independent of Semitic translation proposals).
+## Open-Access Data Sources
+- **Linear A:** [`mwenge/lineara.xyz`](https://github.com/mwenge/lineara.xyz) (GORILA transcriptions, photos, facsimiles, glyph boxes)
+- **Linear B Control:** [`mwenge/linearb.xyz`](https://github.com/mwenge/linearb.xyz) (`5,832` tablets) & MIT CSAIL [`j-luo93/NeuroDecipher`](https://github.com/j-luo93/NeuroDecipher)
+- **Paleography & CHIC:** SigLA (`sigla.phis.me`), [`ryanpavlicek/pyaegean`](https://github.com/ryanpavlicek/pyaegean), and [`plasma-ai/kaphtor`](https://github.com/plasma-ai/kaphtor) (Apache-2.0 raw inscription & paleographic tables only, independent of translation claims)
