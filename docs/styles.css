@@ -312,24 +312,24 @@ h3 {
    HOMEPAGE: BOLD DISPLAY HERO + 70/30 OPTICAL STAGE & COMPACT AR CALLOUT HUD
    ============================================================================ */
 .home-hero {
-  padding-block: 0.65rem 1.35rem;
+  padding-block: 0.75rem 1.45rem;
 }
 
 .home-hero-head {
-  margin-block-end: 0.45rem;
+  margin-block-end: 2.25rem;
 }
 
 .home-hero-head .eyebrow {
-  margin-block-end: 0.22rem;
+  margin-block-end: 0.25rem;
   font-size: 0.70rem;
 }
 
 .home-hero-head h1 {
-  font-size: clamp(2.25rem, 3.5vw, 3.2rem);
+  font-size: clamp(2.25rem, 3.2vw, 3.05rem);
   line-height: 1.08;
   letter-spacing: -0.03em;
-  margin-block-end: 0.28rem;
-  max-inline-size: 27ch;
+  margin-block-end: 0.35rem;
+  max-inline-size: 34ch;
 }
 
 .home-hero-head .lead {
@@ -379,7 +379,7 @@ h3 {
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
-  padding: 0.15rem 1.25rem 0.5rem;
+  padding: 0.15rem 1.25rem 20px;
   isolation: isolate;
 }
 
@@ -503,7 +503,7 @@ h3 {
 
 .tablet-svg {
   display: block;
-  height: min(58vh, 535px);
+  height: min(52vh, 490px);
   width: auto;
   max-width: 100%;
   user-select: none;
@@ -625,7 +625,7 @@ h3 {
   max-inline-size: 310px;
   inline-size: 100%;
   justify-self: end;
-  padding-block-start: 4.2rem;
+  padding-block-start: 3.4rem;
 }
 
 @media (max-width: 960px) {
