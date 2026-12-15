@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>No Known Language Matches Linear A | GLYPHEION</title>
+  <meta name="description" content="Pre-registered blind cognate decipherment test across 6 candidate Bronze Age languages and 2 decoys. No tested language matched Linear A; this does not prove it is an isolate.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.glypheion.com/discoveries/no-language-match">
+  <meta property="og:title" content="No Known Language Matches Linear A | GLYPHEION">
+  <meta property="og:description" content="Our solver recovered 91.8% of Linear B Greek blind, yet 0 of 6 tested Bronze Age languages passed on Linear A. Power audit in progress.">
+  <meta property="og:image" content="https://www.glypheion.com/assets/cognate_decipher_dashboard.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.glypheion.com/assets/cognate_decipher_dashboard.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="/"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/discoveries" aria-current="page">Discoveries</a>
+        <a href="/civilizations">Civilizations</a>
+        <a href="/galaxy">3D Galaxy</a>
+        <a href="/dictionary">Dictionary</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/discoveries">← Back to Discoveries</a> <span>·</span> <span>Pre-Registered Cognate Study</span>
+      </nav>
+
+      <div class="article-header">
+        <div class="proof-row" style="margin-bottom:0.85rem">
+          <span class="proof-pill rose">NULL · 0 / 6 Candidate Families Passed</span>
+          <span class="proof-pill amber">Power audit in progress</span>
+        </div>
+        <h1>No known language matches Linear A</h1>
+        <p class="lead">
+          We tested six proposed Bronze Age languages against Linear A using the exact same blind cognate solver that recovers 91.8% of Linear B Greek. No tested language matched above decoys and held-out checks; this does not prove Minoan is an isolate, only that none of these six families clears the bar.
+        </p>
+      </div>
+
+      <figure class="figure-frame">
+        <button type="button" class="figure-btn" data-lightbox-src="/assets/cognate_decipher_dashboard.png" data-lightbox-title="Phase 9 Pre-Registered Cognate Decipherment Dashboard (Blind Linear B Control vs. 6 Candidate Languages + 2 Decoys)">
+          <img src="/assets/cognate_decipher_dashboard.png" alt="Cognate decipherment dashboard showing 91.8% blind recovery on Linear B Greek and null results across all six candidate language families on Linear A">
+          <span class="figure-bar">
+            <span>Blind Linear B Greek control hits 91.8% (+58.52σ), while all 6 Linear A candidates fail holdout and meaning checks</span>
+            <span class="zoom-badge">Click to zoom ⤢</span>
+          </span>
+        </button>
+      </figure>
+
+      <div class="article-prose">
+        <h2>Step 1: Prove the solver works on Greek first</h2>
+        <p>
+          To avoid building a broken test that rejects everything, we started with a strict blind exam on Linear B (following Luo, Cao &amp; Barzilay's minimum-cost flow decipherment framework). We hid the true Greek sign sounds during training and asked the solver to align Linear B words to an ancient Greek lexicon.
+        </p>
+        <p>
+          The solver cleared our pre-registered gate easily, recovering <strong>91.8% of known Linear B to Greek cognates</strong> (844 of 919 words, <code>z = +58.52σ</code>, <code>p = 0.000999</code> against 1,000 shuffled lexicons). Only after passing that control did we run the model on Linear A.
+        </p>
+
+        <h2>Step 2: Lock predictions before looking at Linear A</h2>
+        <p>
+          Before running a single Linear A score, we saved our rules, lexicon sizes, and a site-stratified 80% / 20% train-and-holdout split to <code>preregistered.json</code> with SHA-256 hashes. We built six equal-sized source-cited IPA lexicons (<code>N = 120</code> words each) for <strong>Hattic, Hurrian, Hittite/Luwian, Northwest Semitic (Ugaritic/Phoenician), Egyptian,</strong> and the <strong>Pre-Greek substrate (Beekes)</strong>, plus two decoys that cannot be Minoan: <strong>Basque</strong> and a <strong>length-matched random phoneme list</strong>.
+        </p>
+
+        <h2>Step 3: What happened on Linear A (and why we stay cautious)</h2>
+        <ul>
+          <li><strong>No language beat both decoys on held-out tablets:</strong> While Hurrian, Hittite/Luwian, and Pre-Greek showed weak suggestive bumps on the 80% development split when vowel/liquid shifts were allowed, none beat the Basque and random decoys after Holm multiple-testing correction on the untouched 20% holdout tablets.</li>
+          <li><strong>Meaning-slot cross-check was <code>NULL</code> everywhere:</strong> Checking whether proposed word matches actually fit their tablet context (commodity, person, place, or total from our ledger solver) gave <code>p_holm = 1.0000</code> across all six real languages.</li>
+          <li><strong>What this does NOT prove (Power audit in progress):</strong> A clean null result means no tested language matched under this model and lexicon size. It does <em>not</em> prove that Minoan is a language isolate, nor that a deeper sound-shift or larger vocabulary list could never find a cousin. A formal statistical power audit measuring the exact minimum cognate rate detectable at Linear A's tiny corpus size is currently in progress.</li>
+        </ul>
+      </div>
+
+      <div class="proof-box">
+        <div class="proof-box-title">Pre-Registered Summary · SHA-256 Locked · N = 1,000 Shuffles per Test</div>
+        <p>
+          <strong>Step 1 Blind Linear B -> Greek Control:</strong> <code>91.84%</code> (844/919), <code>z = +58.52σ</code>, <code>p = 0.000999</code> -> <strong>CONFIRMED</strong>.<br>
+          <strong>Step 3 Linear A vs. 6 Real Families + 2 Decoys (20% Holdout):</strong> 0/6 real languages beat both decoys after Holm correction -> <strong>NULL</strong>.<br>
+          <strong>Step 4 Tablet Semantic-Slot Fit Check:</strong> <code>p_holm = 1.0000</code> across all 6 families -> <strong>NULL</strong>.<br>
+          <strong>Status Note:</strong> Power audit in progress to quantify exact sensitivity at Linear A's ~5,948-token scale.
+        </p>
+      </div>
+
+      <nav class="article-pager" aria-label="Discovery navigation">
+        <a href="/discoveries/rosetta-limit">← Previous: Why Linear A Can't Be Cracked Yet</a>
+        <a href="/discoveries/ht13-wine-ledger">Next: Balancing a 3,500-Year-Old Wine Receipt →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-block-end:0.45rem"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</div>
+        <p class="footer-note">Reading 3,500-year-old clay tablets with computer vision and math, not AI guessing.</p>
+        <div class="footer-links-row">
+          <a href="https://github.com/tychocollins/glypheion" target="_blank" rel="noopener">Open-Source Code (GitHub ↗)</a>
+          <a href="/glypheion_results.json" download="glypheion_results.json">Download Raw Data (.json)</a>
+          <a href="/discoveries#rejected">What We Tested &amp; Rejected</a>
+          <a href="/rejected">Full Negative Controls</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.65rem;justify-content:flex-end;align-items:center">
+        <a class="inspector-btn" href="/discoveries/blind-linear-b">See the 91.8% Greek Control →</a>
+        <a class="inspector-btn secondary" href="/rejected">Full Negative Controls →</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <h1 id="lightbox-title">Figure Preview</h1>
+      <form method="dialog"><button type="submit" class="lightbox-close">Close ✕</button></form>
+    </div>
+    <div class="lightbox-body"><img id="lightbox-img" src="" alt=""></div>
+  </dialog>
+
+  <script src="/app.js"></script>
+</body>
+</html>

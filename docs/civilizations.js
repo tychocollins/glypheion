@@ -208,11 +208,11 @@ window.GLYPHEION_CIVILIZATIONS = [
         href: "/discoveries/mountain-prayers"
       },
       {
-        title: "Imported Luxury Cup Names vs. Native Isolate Words",
-        verdict: "CONFIRMED",
-        metric: "Cups p = 0.0025 vs. Core p = 1.00",
-        what_it_means: "Minoans borrowed foreign trade names for fancy metal cups and bowls, while their own everyday and religious words match no known neighboring language.",
-        detail: "Picture-labeled vessel words on HT 31 and HT 38 match Eastern Mediterranean trade words, whereas native ritual and domestic words fail every family tested.",
+        title: "Some Cup Names May Be Trade Loanwords",
+        verdict: "SUGGESTIVE",
+        metric: "Exploratory split: p = 0.0025 (small sample)",
+        what_it_means: "Picture-labeled luxury vessel names on Tablet HT 31 show a suggestive resemblance to Eastern Mediterranean trade words, though the sample is too small to settle the question.",
+        detail: "Exploratory vessel-vs-core split on HT 31 and HT 38; kept in our Lab Notebook as SUGGESTIVE rather than a confirmed language link.",
         href: "/discoveries/trade-cups-vs-isolate"
       },
       {
