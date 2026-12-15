@@ -206,55 +206,45 @@
               ? "inspector-word mystery"
               : "inspector-word";
 
-      const badgeCls =
+      const toneCls =
         hs.status === "solved"
-          ? "proof-pill amber"
+          ? "solved"
           : hs.status === "total"
-            ? "proof-pill emerald"
+            ? "total"
             : hs.status === "mystery"
-              ? "proof-pill rose"
-              : hs.status === "bridge"
-                ? "proof-pill cyan"
-                : "proof-pill violet";
-
-      const linksHtml = (hs.links || [])
-        .map((l) => `<span class="link-chip">${escapeHtml(l)}</span>`)
-        .join("");
+              ? "mystery"
+              : "";
 
       const dictQuery = encodeURIComponent(hs.dict_query || hs.word);
       const primarySign = hs.primary_sign || hs.word.split("-")[0];
       const galaxyQuery = encodeURIComponent(primarySign);
+      const shortGloss = hs.short_summary || hs.summary;
+      const shortProof = hs.short_proof || hs.proof;
+      const shortQty = hs.short_qty || hs.qty_label;
 
       inspectorEl.innerHTML = `
-        <div class="inspector-top">
-          <div>
-            <div class="${wordCls}">${escapeHtml(hs.word)}</div>
-            <div class="inspector-syllables">${escapeHtml(hs.syllables)}</div>
+        <div class="callout-header">
+          <div class="callout-id-group">
+            <div class="callout-crop-box">
+              <svg class="callout-crop-svg" viewBox="${vx} ${vy} ${vw} ${vh}" aria-hidden="true">
+                <image href="${asset.src}" x="0" y="0" width="${asset.width}" height="${asset.height}" />
+              </svg>
+            </div>
+            <div style="min-width:0">
+              <div class="${wordCls}">${escapeHtml(hs.word)}</div>
+              <div class="inspector-syllables">${escapeHtml(hs.syllables)}</div>
+            </div>
           </div>
-          <span class="${badgeCls}">${escapeHtml(hs.badge)}</span>
+          <span class="callout-qty-pill ${toneCls}">${escapeHtml(shortQty)}</span>
         </div>
 
-        <div class="crop-preview-wrap">
-          <svg class="crop-svg" viewBox="${vx} ${vy} ${vw} ${vh}" aria-hidden="true">
-            <image href="${asset.src}" x="0" y="0" width="${asset.width}" height="${asset.height}" />
-          </svg>
-          <div class="crop-qty-box">
-            <div class="crop-qty-label">Carved Value</div>
-            <div class="crop-qty-val">${escapeHtml(hs.qty_label)}</div>
-          </div>
-        </div>
+        <p class="inspector-summary">${escapeHtml(shortGloss)}</p>
 
-        <p class="inspector-summary">${escapeHtml(hs.summary)}</p>
+        <div class="callout-proof-line ${toneCls}" title="${escapeHtml(shortProof)}">${escapeHtml(shortProof)}</div>
 
-        <div class="proof-row">
-          <span class="${badgeCls}">${escapeHtml(hs.proof)}</span>
-        </div>
-
-        <div class="link-chips">${linksHtml}</div>
-
-        <div class="inspector-actions">
-          <a class="inspector-btn" href="/dictionary?q=${dictQuery}">Open in Dictionary →</a>
-          <a class="inspector-btn secondary" href="/galaxy?sign=${galaxyQuery}">View “${escapeHtml(primarySign)}” in 3D Galaxy →</a>
+        <div class="callout-footer-links">
+          <a class="callout-ghost-link" href="/dictionary?q=${dictQuery}">Dictionary →</a>
+          <a class="callout-ghost-link secondary" href="/galaxy?sign=${galaxyQuery}">View ${escapeHtml(primarySign)} in 3D →</a>
         </div>
       `;
       requestAnimationFrame(updateLeaderBeam);
