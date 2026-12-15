@@ -1,5 +1,5 @@
 /* GATE: Only add CONFIRMED or clearly labeled SUGGESTIVE results that passed the pipeline's permutation and holdout gates.
-   Every entry in window.GLYPHEION_DISCOVERIES renders automatically on /discoveries in both Card View and Timeline View.
+   Every entry in window.GLYPHEION_DISCOVERIES renders automatically on /discoveries (featured cards or collapsed Lab Notebook).
    Adding a CONFIRMED entry with kind: "word" or kind: "sign" (plus glyphs, reading, meaning, tablets) renders the special
    carved-glyph decipherment card and increments the live Decipherment Progress tracker automatically. */
 
@@ -67,8 +67,8 @@ window.GLYPHEION_PROGRESS_BASE = {
     "HT 127b"
   ],
 
-  // Candidate Bronze Age families tested against pre-registered 20% holdout & semantic-slot checks (Phase 9)
-  languages_ruled_out: [
+  // Candidate Bronze Age families evaluated on pre-registered 20% holdout & semantic-slot checks (Phase 9)
+  languages_tested: [
     "Hattic",
     "Hurrian",
     "Hittite / Luwian",
