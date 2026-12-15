@@ -12,8 +12,8 @@ window.GLYPHEION_SCRIPTS = [
     status: "UNDECIPHERED",
     status_tone: "rose",
     href: "/discoveries/linear-a",
-    image: "/assets/ht13_tablet_decoded_overlay.png",
-    image_alt: "Tablet HT 13 wine receipt computer vision and algebra overlay",
+    image: "/img/scripts/linear_a_tablet.webp",
+    image_alt: "Page-shaped Minoan Linear A clay tablet with horizontal ruled lines and carved syllabic signs",
     summary: "Europe's oldest unread writing system. Open this hub for the strictly Linear A progress meter, the exact HT 13 wine-receipt proof, our pre-registered test of six candidate languages, what it will take to read the full archive, and Lab Notebook notes.",
     progress_label: "Linear A Decipher Progress",
     progress_items: [
@@ -32,8 +32,8 @@ window.GLYPHEION_SCRIPTS = [
     status: "DECIPHERED (1952)",
     status_tone: "emerald",
     href: "/discoveries/linear-b",
-    image: "/assets/linear_b_validation_grid.png",
-    image_alt: "Blind Linear B validation control scorecard",
+    image: "/img/scripts/linear_b_tablet.webp",
+    image_alt: "Elongated Mycenaean Linear B palm-leaf clay tablet with carved syllabograms and vessel ideograms",
     summary: "Our blind positive control on solved Mycenaean Greek. Before making any claim on unread Linear A, we wipe every Greek letter off 5,832 Linear B tablets and prove our algorithms recover the vowel grid and Greek cognates from scratch.",
     progress_label: "Linear B Control Benchmarks",
     progress_items: [
@@ -51,8 +51,8 @@ window.GLYPHEION_SCRIPTS = [
     status: "UNDECIPHERED",
     status_tone: "amber",
     href: "/discoveries/cretan-hieroglyphic",
-    image: "/assets/minoan_bedrock_synthesis.png",
-    image_alt: "Multi-script analysis chart including Cretan Hieroglyphic CHIC bridge testing",
+    image: "/img/scripts/cretan_hieroglyphic_bar.webp",
+    image_alt: "Four-sided Cretan Hieroglyphic clay bar and stamped seal medallions showing pictorial signs",
     summary: "Crete's earlier pictorial script (331 seals and clay bars in the CHIC archive) plus our pipeline roadmap for Cypro-Minoan and Proto-Elamite. Each new script earns its own hub once its corpus passes our blind control and permutation gates.",
     progress_label: "Corpus & Pipeline Status",
     progress_items: [
