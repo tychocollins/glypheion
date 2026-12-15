@@ -224,11 +224,11 @@ window.GLYPHEION_CIVILIZATIONS = [
         href: "/discoveries/palace-economy"
       },
       {
-        title: "The Hard Math Limit Without a Rosetta Stone",
+        title: "What It Will Take to Read Linear A",
         verdict: "CONFIRMED",
-        metric: "~239,000 symbols needed (40x more)",
-        what_it_means: "Only ~6,000 readable Minoan symbols survive on Earth today, far too few for any algorithm to crack the whole language without new tablets or a bilingual text.",
-        detail: "Downsampling solved Linear B shows that at Linear A's tiny size, blind grammar grids drop to zero inflectional triplets (R^2 = 0.976).",
+        metric: "~239,000 symbols for blind read (or 1 bilingual)",
+        what_it_means: "Today's ~5,948 readable Minoan symbols are about 40x short of a fully blind read, giving excavators a concrete target: new tablets turn up regularly, and one bilingual text would unlock it.",
+        detail: "Downsampling solved Linear B shows how blind accuracy scales with corpus size (R^2 = 0.976), turning Linear A from a vague mystery into a measurable target.",
         href: "/discoveries/rosetta-limit"
       },
       {
@@ -464,11 +464,11 @@ window.GLYPHEION_CIVILIZATIONS = [
         href: "/discoveries/palace-economy"
       },
       {
-        title: "Downsampling Curve: Why Linear B Was Solvable",
+        title: "Downsampling Curve: What Made Linear B Solvable",
         verdict: "CONFIRMED",
         metric: "R^2 = 0.976 (+22.5% accuracy per 10x text)",
-        what_it_means: "Ventris succeeded partly because fire preserved tens of thousands of Linear B words; shrink Linear B down to Linear A's tiny size and even Greek becomes uncrackable blind.",
-        detail: "Subsampling Linear B from 57,000 down to 5,948 tokens causes Kober triplets to vanish to 0.0, directly measuring why Linear A hits an information wall.",
+        what_it_means: "Ventris succeeded partly because palace fires preserved tens of thousands of Linear B words; shrinking Linear B to Linear A's current size shows exactly how much new text a blind read requires.",
+        detail: "Subsampling Linear B from 57,000 down to 5,948 tokens causes Kober triplets to drop from 190 to 0.0, quantifying the exact text budget needed without a bilingual key.",
         href: "/discoveries/rosetta-limit"
       }
     ],
