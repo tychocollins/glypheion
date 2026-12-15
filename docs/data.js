@@ -21,7 +21,7 @@ window.GLYPHEION_DATA = {
       "reading": "HEADER",
       "status": "header",
       "status_label": "Wine Ledger Header",
-      "plain_english": "Opens the receipt with the picture for WINE and the palace tag TE. Our accounting-physics model groups KA-U-DE-TA directly with SA-RA₂—the standard palace word for handing out rations.",
+      "plain_english": "Opens the receipt with the picture for WINE and the palace tag TE. Our accounting-physics model groups KA-U-DE-TA directly with SA-RA₂, the standard palace word for handing out rations.",
       "proof_pill": "Clusters with SA-RA₂ (Ration Disbursement, p = 0.0050) · TE on 55 tablets",
       "cross_tablets": [
         "HT 13 (Hagia Triada)",
@@ -36,7 +36,7 @@ window.GLYPHEION_DATA = {
       "reading": "5 [½?]",
       "status": "solved",
       "status_label": "SOLVED: 5 (Crack!)",
-      "plain_english": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Our equation solver proved the extra ½ scratch sits on a chipped corner—the real entry was 5, so the Minoan accountant’s math was right all along. RE-ZA also shows up owing 6 figs on another palace debt list (HT 88).",
+      "plain_english": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Our equation solver proved the extra ½ scratch sits on a chipped corner, the real entry was 5, so the Minoan accountant’s math was right all along. RE-ZA also shows up owing 6 figs on another palace debt list (HT 88).",
       "proof_pill": "130.5 − 125.5 = 5.0 (fraction J cancels) · Linked to HT 88 KI-RO debt",
       "cross_tablets": [
         "HT 88 (KI-RO fig debt: 6)",
@@ -52,7 +52,7 @@ window.GLYPHEION_DATA = {
       "reading": "56",
       "status": "intact",
       "status_label": "Largest Share (43%)",
-      "plain_english": "Receives the single biggest wine allocation on the tablet—56 units, nearly half the entire receipt. The same account shows up on two other Hagia Triada ledgers (HT 7a and HT 85b), marking TE-TU as a recurring palace official or workshop.",
+      "plain_english": "Receives the single biggest wine allocation on the tablet, 56 units, nearly half the entire receipt. The same account shows up on two other Hagia Triada ledgers (HT 7a and HT 85b), marking TE-TU as a recurring palace official or workshop.",
       "proof_pill": "Multi-Department Official · 3 Hagia Triada tablets (total qty 58)",
       "cross_tablets": [
         "HT 13 (Wine: 56)",
@@ -68,7 +68,7 @@ window.GLYPHEION_DATA = {
       "reading": "27 ½",
       "status": "intact",
       "status_label": "Intact Fraction (½)",
-      "plain_english": "Carries the only intact ½ fraction symbol (J = ½, independently proven from tablet HT 104 where 2J = 1) among the six recipients—matching the ½ in the 130.5 total at the bottom. Also appears right next to DA-SI-*118 on tablet HT 122a.",
+      "plain_english": "Carries the only intact ½ fraction symbol (J = ½, independently proven from tablet HT 104 where 2J = 1) among the six recipients, matching the ½ in the 130.5 total at the bottom. Also appears right next to DA-SI-*118 on tablet HT 122a.",
       "proof_pill": "27 + J where J = 1/2 (proven from HT 104) · Co-occurs with DA-SI-*118 on HT 122a",
       "cross_tablets": [
         "HT 13 (Wine: 27 ½)",
@@ -99,7 +99,7 @@ window.GLYPHEION_DATA = {
       "reading": "19",
       "status": "mystery",
       "status_label": "Unread Sign *118",
-      "plain_english": "A major Hagia Triada collector appearing on 4 tablets alongside both KU-ZU-NI and TE-KI. Its last symbol (*118) has no known sound—and because no guess beat random chance in our crossword test (p = 0.768), GLYPHEION refuses to make one up.",
+      "plain_english": "A major Hagia Triada collector appearing on 4 tablets alongside both KU-ZU-NI and TE-KI. Its last symbol (*118) has no known sound, and because no guess beat random chance in our crossword test (p = 0.768), GLYPHEION refuses to make one up.",
       "proof_pill": "4 Hagia Triada tablets · Sign *118 kept unread (FWER p = 0.768 [NULL])",
       "cross_tablets": [
         "HT 13 (Wine: 19)",
@@ -160,7 +160,7 @@ window.GLYPHEION_DATA = {
       ],
       "paradigm_root": null,
       "paradigm_forms": [],
-      "evidence": "Proven mathematically as “Total” — equals the exact sum of lines on 35 clay ledgers"
+      "evidence": "Proven mathematically as “Total”, equals the exact sum of lines on 35 clay ledgers"
     },
     {
       "word": "KI-RO",
@@ -183,7 +183,7 @@ window.GLYPHEION_DATA = {
         "KI-RO",
         "A-KI-RO"
       ],
-      "evidence": "Proven as “Deficit / Owed” — marks shortfalls across 13 palace accounts"
+      "evidence": "Proven as “Deficit / Owed”, marks shortfalls across 13 palace accounts"
     },
     {
       "word": "PO-TO-KU-RO",
@@ -201,7 +201,7 @@ window.GLYPHEION_DATA = {
       ],
       "paradigm_root": null,
       "paradigm_forms": [],
-      "evidence": "“Grand Total” — prefix PO-TO- attached to KU-RO on multi-page summary tablets (HT 122b, HT 131b)"
+      "evidence": "“Grand Total”, prefix PO-TO- attached to KU-RO on multi-page summary tablets (HT 122b, HT 131b)"
     },
     {
       "word": "QA-PA3",
@@ -1883,7 +1883,7 @@ window.GLYPHEION_DATA = {
       "word": "TI-SA · PU-KO",
       "icon": "*410-VS (Vessel)",
       "qty": "5",
-      "trade_match": "depas (Aegean goblet — TI-SA)",
+      "trade_match": "depas (Aegean goblet, TI-SA)",
       "note": "Opening line of HT 31 pairing vessel labels directly with a drawn goblet icon."
     }
   ],
@@ -1895,7 +1895,7 @@ window.GLYPHEION_DATA = {
       "slots": [
         "A-TA-I-*301-WA-JA",
         "JA-DI-KI-TU",
-        "—",
+        "-",
         "JA-SA-SA-RA-ME",
         "U-NA-KA-NA-SI",
         "I-PI-NA-MA",
@@ -1926,7 +1926,7 @@ window.GLYPHEION_DATA = {
         "A-TA-I-*301-WA-JA",
         "TU-RU-SA",
         "DU-*314-RE",
-        "—",
+        "-",
         "U-NA-KA-NA-SI",
         "I-PI-NA-MA",
         "SI-RU-TE"
@@ -1939,14 +1939,14 @@ window.GLYPHEION_DATA = {
       "highlight": false,
       "slots": [
         "A-TA-I-*301-WA-JA",
-        "—",
+        "-",
         "O-SU-QA-RE",
         "JA-SA-SA-RA-ME",
         "U-NA-KA-NA",
         "I-PI-NA-MA",
         "SI-RU-TE"
       ],
-      "note": "Carved on a stone ritual ladle from Archanes/Troullos—still follows the exact same 7-slot order (100% order concordance across sanctuaries, p = 0.0005)."
+      "note": "Carved on a stone ritual ladle from Archanes/Troullos, still follows the exact same 7-slot order (100% order concordance across sanctuaries, p = 0.0005)."
     }
   ],
   "broken_fragments": [
@@ -2097,7 +2097,7 @@ window.GLYPHEION_DATA = {
         "sum_term": null,
         "status": "header",
         "badge": "Palace Ration Header",
-        "summary": "Opens the wine receipt. Our accounting-physics model groups KA-U-DE-TA right next to SA-RA₂—the palace word used for handing out standardized rations.",
+        "summary": "Opens the wine receipt. Our accounting-physics model groups KA-U-DE-TA right next to SA-RA₂, the palace word used for handing out standardized rations.",
         "proof": "Accounting Physics Cluster: Standardized Ration Disbursement (p = 0.0050)",
         "links": [
           "HT 13 (Hagia Triada, Scribe 8)",
@@ -2130,7 +2130,7 @@ window.GLYPHEION_DATA = {
         "sum_term": null,
         "status": "header",
         "badge": "Wine Ideogram",
-        "summary": "The ancient Minoan picture-sign for WINE (*131a)—inherited directly into Greek Linear B a century later. Tells us every number on this tablet measures jars/units of wine.",
+        "summary": "The ancient Minoan picture-sign for WINE (*131a), inherited directly into Greek Linear B a century later. Tells us every number on this tablet measures jars/units of wine.",
         "proof": "Shared Aegean logogram AB *131a (Linear A & Linear B)",
         "links": [
           "Governs all 6 recipient totals (130 ½ units total)",
@@ -2163,7 +2163,7 @@ window.GLYPHEION_DATA = {
         "sum_term": null,
         "status": "header",
         "badge": "Assessment / Tax Tag",
-        "summary": "A high-frequency single-sign administrative marker appearing on 55 tablets across Crete—opening bulk tax and assessment records.",
+        "summary": "A high-frequency single-sign administrative marker appearing on 55 tablets across Crete, opening bulk tax and assessment records.",
         "proof": "55 tablets across Crete · Bulk Assessment / Tax cluster (82% tablet-initial)",
         "links": [
           "HT 13",
@@ -2199,7 +2199,7 @@ window.GLYPHEION_DATA = {
         "sum_term": 0,
         "status": "solved",
         "badge": "Chipped Clay Mystery Solved",
-        "summary": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Both GORILA and SigLA flag the trailing ½ scratch on a broken corner—and algebra proves RE-ZA must be integer 5 (the fraction J cancels out!). RE-ZA also owes 6 figs on palace debt tablet HT 88.",
+        "summary": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Both GORILA and SigLA flag the trailing ½ scratch on a broken corner, and algebra proves RE-ZA must be integer 5 (the fraction J cancels out!). RE-ZA also owes 6 figs on palace debt tablet HT 88.",
         "proof": "x(RE-ZA) = (130+J) − (125+J) = 5.0 · Linked to HT 88 KI-RO fig debt",
         "links": [
           "HT 88 (KI-RO fig debt: 6)",
@@ -2233,7 +2233,7 @@ window.GLYPHEION_DATA = {
         "sum_term": 1,
         "status": "intact",
         "badge": "Largest Allocation (43%)",
-        "summary": "Receives 56 units of wine—nearly half the entire receipt. The exact same name shows up on two other Hagia Triada ledgers (HT 7a and HT 85b), marking TE-TU as a recurring palace official.",
+        "summary": "Receives 56 units of wine, nearly half the entire receipt. The exact same name shows up on two other Hagia Triada ledgers (HT 7a and HT 85b), marking TE-TU as a recurring palace official.",
         "proof": "Multi-Department Official · 3 Hagia Triada tablets (total recorded qty 58)",
         "links": [
           "HT 13 (Wine: 56)",
@@ -2267,7 +2267,7 @@ window.GLYPHEION_DATA = {
         "sum_term": 2,
         "status": "intact",
         "badge": "Intact Fraction (J = ½)",
-        "summary": "Carries the only intact ½ fraction symbol among the six accounts (proven algebraically as J = ½ from tablet HT 104, where 2J = 1)—matching the ½ in the 130 ½ total. Co-occurs with DA-SI-*118 on tablet HT 122a.",
+        "summary": "Carries the only intact ½ fraction symbol among the six accounts (proven algebraically as J = ½ from tablet HT 104, where 2J = 1), matching the ½ in the 130 ½ total. Co-occurs with DA-SI-*118 on tablet HT 122a.",
         "proof": "27 + J where J = 1/2 (HT 104: 2J = 1) · Clique with DA-SI-*118 on HT 122a",
         "links": [
           "HT 13 (Wine: 27 ½)",
@@ -2346,7 +2346,7 @@ window.GLYPHEION_DATA = {
         "sum_term": 4,
         "status": "mystery",
         "badge": "Contains Unread Sign *118",
-        "summary": "A major Hagia Triada collector appearing on 4 palace tablets alongside both KU-ZU-NI (HT 85a) and TE-KI (HT 122a). Its third sign (*118) is undeciphered—because no sound guess beat random chance (p = 0.768), GLYPHEION refuses to invent one.",
+        "summary": "A major Hagia Triada collector appearing on 4 palace tablets alongside both KU-ZU-NI (HT 85a) and TE-KI (HT 122a). Its third sign (*118) is undeciphered, because no sound guess beat random chance (p = 0.768), GLYPHEION refuses to invent one.",
         "proof": "4 Hagia Triada tablets · Wildcard *118 rejected by FWER gate (p = 0.768 [NULL])",
         "links": [
           "HT 13 (Wine: 19)",
@@ -3124,7 +3124,7 @@ window.GLYPHEION_DATA = {
       "kind": "Commodity Logogram",
       "galaxy_sign": "VIN",
       "proof": "65 corpus occurrences · HT 13 primary commodity",
-      "note": "Marks wine allocations and offerings across Hagia Triada, Khania, and Phaistos—including Tablet HT 13 (130.5 units under header KA-U-DE-TA)."
+      "note": "Marks wine allocations and offerings across Hagia Triada, Khania, and Phaistos, including Tablet HT 13 (130.5 units under header KA-U-DE-TA)."
     },
     {
       "sign": "GRA",

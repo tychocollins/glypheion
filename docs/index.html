@@ -3,48 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GLYPHEION — Touch a 3,500-year-old Minoan tablet decoded by math</title>
+  <title>GLYPHEION | Touch a 3,500-year-old Minoan tablet decoded by math</title>
   <meta name="description" content="Reading 3,500-year-old clay tablets with computer vision and permutation math. Hover directly over Tablet HT 13, fly through the 3D Minoan Symbol Galaxy, and explore 6 verified discoveries.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.glypheion.com/">
-  <meta property="og:title" content="GLYPHEION — Reading 3,500-year-old clay tablets with math, not AI guessing">
+  <meta property="og:title" content="GLYPHEION | Reading 3,500-year-old clay tablets with math, not AI guessing">
   <meta property="og:description" content="Hover directly over a 1450 BCE Minoan wine tablet, see how algebra solved its famous broken-clay math mystery, and explore all 1,721 surviving Linear A inscriptions.">
   <meta property="og:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GLYPHEION — Touch a 3,500-year-old Minoan tablet decoded by math">
-  <meta name="twitter:description" content="Reading 3,500-year-old clay tablets with computer vision and permutation math—zero AI chatbot guessing.">
+  <meta name="twitter:title" content="GLYPHEION | Touch a 3,500-year-old Minoan tablet decoded by math">
+  <meta name="twitter:description" content="Reading 3,500-year-old clay tablets with computer vision and permutation math, with zero AI chatbot guessing.">
   <meta name="twitter:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</a>
+      <a class="brand" href="/"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="discoveries/index.html">Discoveries</a>
-        <a href="galaxy.html">3D Galaxy</a>
-        <a href="dictionary.html">Dictionary</a>
+        <a href="/discoveries">Discoveries</a>
+        <a href="/galaxy">3D Galaxy</a>
+        <a href="/dictionary">Dictionary</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- 1. PURE FOCUSED HERO: INTERACTIVE HOVER-ON-CLAY HT 13 TABLET STAGE -->
     <section class="home-hero section">
       <div class="home-hero-head">
         <p class="eyebrow">Bronze Age Crete (1450 BCE) · Zero AI Chatbot Guessing</p>
-        <h1>Touch a 3,500-year-old Minoan tablet—decoded by math, not AI guessing.</h1>
+        <h1>Touch a 3,500-year-old Minoan tablet, decoded by math instead of AI guessing.</h1>
         <p class="lead">
           Hover or tap directly on the carved symbols of <strong>Tablet HT 13</strong> below to inspect each Minoan word and see how algebra solved its famous broken-clay accounting discrepancy.
         </p>
       </div>
 
       <div class="clay-stage">
-        <!-- LEFT: INTERACTIVE SVG HOTSPOT TABLET WITH BLUEPRINT / PHOTO TOGGLE -->
         <div class="tablet-canvas-card">
           <div class="tablet-toolbar">
             <span class="tablet-hint">✦ Hover or tap any carved word on the clay</span>
@@ -59,12 +57,11 @@
           </div>
         </div>
 
-        <!-- RIGHT: STICKY LIVE WORD INSPECTOR + LIVE RUNNING SUM -->
         <div class="inspector-col">
           <div id="ht13-inspector" class="inspector-card" aria-live="polite"></div>
 
           <div class="equation-bar">
-            <div class="equation-label">Live Running Sum on HT 13 — Hover or click any number to highlight it on the clay</div>
+            <div class="equation-label">Live Running Sum on HT 13: hover or click any number to highlight it on the clay</div>
             <div id="ht13-equation" class="equation-terms"></div>
           </div>
 
@@ -76,21 +73,20 @@
       </div>
     </section>
 
-    <!-- 2. THREE SLEEK PORTAL CARDS (END OF HOMEPAGE) -->
     <section class="section" style="padding-top:1.5rem">
       <p class="eyebrow">Continue Exploring</p>
       <h2>Three ways into the lost Minoan archive</h2>
       <div class="portal-grid" style="margin-top:1.15rem">
-        <a class="portal-card" href="discoveries/index.html">
+        <a class="portal-card" href="/discoveries">
           <div>
             <span class="proof-pill emerald" style="margin-bottom:0.75rem">6 Deep Dives</span>
             <h3>Explore All Discoveries</h3>
-            <p>From proving our math blind on solved Greek (+13.44σ) and separating imported trade cups from native Minoan prayers to measuring the exact Rosetta Stone limit (~239k symbols).</p>
+            <p>From proving our math blind on solved Greek (+13.44σ) and separating imported trade cups from native Minoan prayers, to measuring the exact Rosetta Stone limit (~239k symbols).</p>
           </div>
           <span class="portal-cta">Explore All Discoveries →</span>
         </a>
 
-        <a class="portal-card" href="galaxy.html">
+        <a class="portal-card" href="/galaxy">
           <div>
             <span class="proof-pill cyan" style="margin-bottom:0.75rem">Full-Screen Observatory</span>
             <h3>Fly Through the 3D Galaxy</h3>
@@ -99,11 +95,11 @@
           <span class="portal-cta">Enter 3D Symbol Galaxy →</span>
         </a>
 
-        <a class="portal-card" href="dictionary.html">
+        <a class="portal-card" href="/dictionary">
           <div>
             <span class="proof-pill amber" style="margin-bottom:0.75rem">100 Words · 33 Affixes</span>
             <h3>Browse the Minoan Dictionary</h3>
-            <p>Search every empirically anchored word, picture-labeled HT 31 vessel, Cretan city lock, 15 prefixes, 18 suffixes, and solved Bronze Age fraction—zero invented English.</p>
+            <p>Search every empirically anchored word, picture-labeled HT 31 vessel, Cretan city lock, 15 prefixes, 18 suffixes, and solved Bronze Age fraction, with zero invented English.</p>
           </div>
           <span class="portal-cta">Open Minoan Dictionary →</span>
         </a>
@@ -118,9 +114,9 @@
         <p class="footer-note">Reading 3,500-year-old clay tablets with computer vision and permutation math.</p>
         <p class="footer-credits">Corpora: lineara.xyz · linearb.xyz · SigLA · MIT NeuroDecipher · CHIC · kaphtor.</p>
         <div class="footer-links-row">
-          <a href="glypheion_results.json" download="glypheion_results.json">Download Raw Data (.json)</a>
-          <a href="discoveries/index.html#rejected">What We Tested &amp; Rejected</a>
-          <a href="rejected.html">Full Negative Controls</a>
+          <a href="/glypheion_results.json" download="glypheion_results.json">Download Raw Data (.json)</a>
+          <a href="/discoveries#rejected">What We Tested &amp; Rejected</a>
+          <a href="/rejected">Full Negative Controls</a>
         </div>
       </div>
       <div class="bibtex-box">
@@ -138,7 +134,7 @@
     </div>
   </footer>
 
-  <script src="data.js"></script>
-  <script src="app.js"></script>
+  <script src="/data.js"></script>
+  <script src="/app.js"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-/* GLYPHEION — Shared Multi-Page Controller
+/* GLYPHEION: Shared Multi-Page Controller
    Powers: Hover-on-Clay HT 13 SVG Stage, Discovery Interactive Modules,
    Minoan Dictionary + Word Dossier Modal, Lightbox & BibTeX Copy */
 
@@ -6,7 +6,6 @@
   "use strict";
 
   const DATA = window.GLYPHEION_DATA;
-  const BASE = document.body?.dataset?.base || "";
 
   function escapeHtml(str) {
     return String(str ?? "")
@@ -63,7 +62,8 @@
 
     function currentAsset() {
       const raw = mode === "photo" ? stage.photo : stage.facsimile;
-      return { ...raw, src: BASE + raw.src };
+      const src = raw.src.startsWith("/") ? raw.src : "/" + raw.src;
+      return { ...raw, src };
     }
 
     function rectsFor(hs) {
@@ -188,8 +188,8 @@
         <div class="link-chips">${linksHtml}</div>
 
         <div class="inspector-actions">
-          <a class="inspector-btn" href="${BASE}dictionary.html?q=${dictQuery}">Open in Dictionary →</a>
-          <a class="inspector-btn secondary" href="${BASE}galaxy.html?sign=${galaxyQuery}">View “${escapeHtml(primarySign)}” in 3D Galaxy →</a>
+          <a class="inspector-btn" href="/dictionary?q=${dictQuery}">Open in Dictionary →</a>
+          <a class="inspector-btn secondary" href="/galaxy?sign=${galaxyQuery}">View “${escapeHtml(primarySign)}” in 3D Galaxy →</a>
         </div>
       `;
     }
@@ -438,7 +438,7 @@
         if (galaxySignSet.has(norm) && !seen.has(norm)) {
           seen.add(norm);
           signLinks.push(
-            `<a class="inspector-btn secondary" href="galaxy.html?sign=${encodeURIComponent(norm)}">View “${escapeHtml(norm)}” in 3D Galaxy →</a>`
+            `<a class="inspector-btn secondary" href="/galaxy?sign=${encodeURIComponent(norm)}">View “${escapeHtml(norm)}” in 3D Galaxy →</a>`
           );
         }
       }
@@ -495,7 +495,7 @@
       const prefHtml = g.prefixes
         .map(
           (p) => `
-          <a class="affix-card" href="galaxy.html?sign=${encodeURIComponent(p.sign)}" title="Inspect ${escapeHtml(p.sign)} in 3D Galaxy">
+          <a class="affix-card" href="/galaxy?sign=${encodeURIComponent(p.sign)}" title="Inspect ${escapeHtml(p.sign)} in 3D Galaxy">
             <div class="affix-card-head">
               <span style="color:var(--emerald)">${escapeHtml(p.affix)}</span>
               <span style="font-size:0.72rem;color:var(--muted)">${p.paradigm_count} roots</span>
@@ -509,7 +509,7 @@
       const suffHtml = g.suffixes
         .map(
           (s) => `
-          <a class="affix-card" href="galaxy.html?sign=${encodeURIComponent(s.sign)}" title="Inspect ${escapeHtml(s.sign)} in 3D Galaxy">
+          <a class="affix-card" href="/galaxy?sign=${encodeURIComponent(s.sign)}" title="Inspect ${escapeHtml(s.sign)} in 3D Galaxy">
             <div class="affix-card-head">
               <span style="color:var(--violet)">${escapeHtml(s.affix)}</span>
               <span style="font-size:0.72rem;color:var(--muted)">${s.paradigm_count} roots</span>
@@ -539,7 +539,7 @@
       grammarPanel.innerHTML = `
         <div class="proof-box" style="margin-top:0">
           <div class="proof-box-title">Verified Grammar Compression · +${g.summary.compression_gain_bits} Bits Saved (z = +${g.summary.z_score}σ, p = ${g.summary.p_value})</div>
-          <p>Splitting 944 clean Minoan words into <strong>15 prefixes</strong>, a root stem, and <strong>18 suffixes</strong> compressed the corpus by +275.04 bits—more than 3× random chance (+86.2 bits)—revealing <strong>118 multi-form word families</strong>. Click any prefix or suffix below to inspect that symbol in 3D.</p>
+          <p>Splitting 944 clean Minoan words into <strong>15 prefixes</strong>, a root stem, and <strong>18 suffixes</strong> compressed the corpus by +275.04 bits (more than 3× random chance at +86.2 bits), revealing <strong>118 multi-form word families</strong>. Click any prefix or suffix below to inspect that symbol in 3D.</p>
         </div>
 
         <div class="affix-split">
@@ -577,7 +577,7 @@
             <div class="proof-row"><span class="proof-pill emerald">${escapeHtml(c.proof)}</span></div>
             ${
               c.galaxy_sign
-                ? `<div style="margin-top:0.3rem"><a class="inspector-btn secondary" href="galaxy.html?sign=${encodeURIComponent(c.galaxy_sign)}">View ${escapeHtml(c.galaxy_sign)} in 3D Galaxy →</a></div>`
+                ? `<div style="margin-top:0.3rem"><a class="inspector-btn secondary" href="/galaxy?sign=${encodeURIComponent(c.galaxy_sign)}">View ${escapeHtml(c.galaxy_sign)} in 3D Galaxy →</a></div>`
                 : ""
             }
           </article>

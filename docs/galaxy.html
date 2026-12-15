@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>3D Symbol Galaxy — GLYPHEION</title>
-  <meta name="description" content="Explore all 92 surviving Linear A Minoan symbols in interactive 3D space—positioned by visual stroke shape and grammatical slot across 1,721 Bronze Age tablets.">
+  <title>3D Symbol Galaxy | GLYPHEION</title>
+  <meta name="description" content="Explore all 92 surviving Linear A Minoan symbols in interactive 3D space, positioned by visual stroke shape and grammatical slot across 1,721 Bronze Age tablets.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.glypheion.com/galaxy">
-  <meta property="og:title" content="3D Minoan Symbol Galaxy — GLYPHEION">
+  <meta property="og:title" content="3D Minoan Symbol Galaxy | GLYPHEION">
   <meta property="og:description" content="Fly through 92 Bronze Age Linear A symbols mapped in 3D space by computer vision and grammar.">
   <meta property="og:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="3D Minoan Symbol Galaxy — GLYPHEION">
-  <meta name="twitter:description" content="Explore all 92 surviving Linear A symbols in interactive 3D space—zero AI guessing.">
+  <meta name="twitter:title" content="3D Minoan Symbol Galaxy | GLYPHEION">
+  <meta name="twitter:description" content="Explore all 92 surviving Linear A symbols in interactive 3D space, with zero AI guessing.">
   <meta name="twitter:image" content="https://www.glypheion.com/assets/ht13_tablet_decoded_overlay.png">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/styles.css">
   <style>
     html, body {
       height: 100%;
@@ -349,11 +349,11 @@
 
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</a>
+      <a class="brand" href="/"><svg class="brand-mark" viewBox="18 27 64 46" width="28" height="20" aria-hidden="true"><path fill="#32d096" fill-rule="evenodd" d="M20 29.2 L50 47.7 L50 52.3 L20 70.8 Z M23.8 36 L46.2 50 L23.8 64 Z"/><path fill="#37bcf4" fill-rule="evenodd" d="M80 29.2 L50 47.7 L50 52.3 L80 70.8 Z M76.2 36 L53.8 50 L76.2 64 Z"/></svg>GLYPHEION</a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="discoveries/index.html">Discoveries</a>
-        <a href="galaxy.html" aria-current="page">3D Galaxy</a>
-        <a href="dictionary.html">Dictionary</a>
+        <a href="/discoveries">Discoveries</a>
+        <a href="/galaxy" aria-current="page">3D Galaxy</a>
+        <a href="/dictionary">Dictionary</a>
       </nav>
     </div>
   </header>
@@ -578,7 +578,7 @@
         <div class="stat-grid">
           <div class="stat-cell"><div class="stat-label">Corpus Freq</div><div class="stat-val">${node.frequency}</div></div>
           <div class="stat-cell"><div class="stat-label">Carved Crops</div><div class="stat-val">${node.crops}</div></div>
-          <div class="stat-cell"><div class="stat-label">Distinct Scribes</div><div class="stat-val">${node.distinct_scribes ?? "—"}</div></div>
+          <div class="stat-cell"><div class="stat-label">Distinct Scribes</div><div class="stat-val">${node.distinct_scribes ?? "-"}</div></div>
           <div class="stat-cell"><div class="stat-label">SigLA Certainty</div><div class="stat-val">${((node.sigla_certainty_rate ?? 1) * 100).toFixed(0)}%</div></div>
         </div>
         <div class="bar-row"><div class="bar-meta"><span>Word-Initial</span><span>${(g.initial_rate * 100).toFixed(0)}%</span></div><div class="bar-track"><div class="bar-fill" style="width:${g.initial_rate * 100}%;background:var(--emerald)"></div></div></div>
@@ -589,7 +589,7 @@
           <div class="mono" style="font-size:0.68rem;color:var(--muted);letter-spacing:0.05em">HANDWRITING VARIANT LINKS</div>
           ${alloHtml}
         </div>
-        <a class="dict-jump-btn" href="dictionary.html?q=${dictQuery}">Find words with “${escapeHtml(node.sign)}” in Dictionary →</a>
+        <a class="dict-jump-btn" href="/dictionary?q=${dictQuery}">Find words with “${escapeHtml(node.sign)}” in Dictionary →</a>
       `;
     }
 
