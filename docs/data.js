@@ -2118,7 +2118,9 @@ window.GLYPHEION_DATA = {
             "w": 284,
             "h": 120
           }
-        ]
+        ],
+        "primary_sign": "KA",
+        "dict_query": "KA-U-DE-TA"
       },
       {
         "id": "vin",
@@ -2149,7 +2151,9 @@ window.GLYPHEION_DATA = {
             "w": 76,
             "h": 94
           }
-        ]
+        ],
+        "primary_sign": "VIN",
+        "dict_query": "VIN"
       },
       {
         "id": "te",
@@ -2183,7 +2187,9 @@ window.GLYPHEION_DATA = {
             "w": 67,
             "h": 102
           }
-        ]
+        ],
+        "primary_sign": "TE",
+        "dict_query": "TE"
       },
       {
         "id": "re-za",
@@ -2215,7 +2221,9 @@ window.GLYPHEION_DATA = {
             "w": 190,
             "h": 122
           }
-        ]
+        ],
+        "primary_sign": "RE",
+        "dict_query": "RE-ZA"
       },
       {
         "id": "te-tu",
@@ -2247,7 +2255,9 @@ window.GLYPHEION_DATA = {
             "w": 245,
             "h": 105
           }
-        ]
+        ],
+        "primary_sign": "TU",
+        "dict_query": "TE-TU"
       },
       {
         "id": "te-ki",
@@ -2290,7 +2300,9 @@ window.GLYPHEION_DATA = {
             "w": 145,
             "h": 98
           }
-        ]
+        ],
+        "primary_sign": "KI",
+        "dict_query": "TE-KI"
       },
       {
         "id": "ku-zu-ni",
@@ -2322,7 +2334,9 @@ window.GLYPHEION_DATA = {
             "w": 242,
             "h": 131
           }
-        ]
+        ],
+        "primary_sign": "KU",
+        "dict_query": "KU-ZU-NI"
       },
       {
         "id": "da-si-118",
@@ -2355,7 +2369,9 @@ window.GLYPHEION_DATA = {
             "w": 274,
             "h": 118
           }
-        ]
+        ],
+        "primary_sign": "*118",
+        "dict_query": "DA-SI-*118"
       },
       {
         "id": "i-du-ne-si",
@@ -2398,7 +2414,9 @@ window.GLYPHEION_DATA = {
             "w": 166,
             "h": 101
           }
-        ]
+        ],
+        "primary_sign": "I",
+        "dict_query": "I-DU-NE-SI"
       },
       {
         "id": "ku-ro",
@@ -2429,8 +2447,834 @@ window.GLYPHEION_DATA = {
             "w": 259,
             "h": 111
           }
+        ],
+        "primary_sign": "RO",
+        "dict_query": "KU-RO"
+      }
+    ]
+  },
+  "grammar_affixes": {
+    "summary": {
+      "unique_words": 944,
+      "compression_gain_bits": 275.04,
+      "null_gain_mean_bits": 86.18,
+      "z_score": 5.91,
+      "p_value": 0.000999,
+      "paradigms_count": 118,
+      "words_covered": 265
+    },
+    "prefixes": [
+      {
+        "affix": "A-",
+        "sign": "A",
+        "paradigm_count": 12,
+        "examples": [
+          "A-DI-KI-TE",
+          "A-KA-TA",
+          "A-MI-TA",
+          "A-SA-RA2"
+        ]
+      },
+      {
+        "affix": "DA-",
+        "sign": "DA",
+        "paradigm_count": 10,
+        "examples": [
+          "DA-MA-TE",
+          "DA-TA-RA",
+          "DA-SI-*118",
+          "DA-I-PI-TA"
+        ]
+      },
+      {
+        "affix": "I-",
+        "sign": "I",
+        "paradigm_count": 10,
+        "examples": [
+          "I-KI-RA",
+          "I-TA-JA",
+          "I-TI-TI-KU-NI",
+          "I-DA-DA"
+        ]
+      },
+      {
+        "affix": "JA-",
+        "sign": "JA",
+        "paradigm_count": 8,
+        "examples": [
+          "JA-RU-MA-NE",
+          "JA-MI-DA-RE",
+          "JA-DU-RA-TI",
+          "JA-SI-DA-RA"
+        ]
+      },
+      {
+        "affix": "PI-",
+        "sign": "PI",
+        "paradigm_count": 7,
+        "examples": [
+          "PI-KU-ZU",
+          "PI-TA-JA",
+          "PI-TA-RA",
+          "PI-TE-RI"
+        ]
+      },
+      {
+        "affix": "KA-",
+        "sign": "KA",
+        "paradigm_count": 6,
+        "examples": [
+          "KA-KU-PA",
+          "KA-I-KA",
+          "KA-NU-TI",
+          "KA-A-SI-TE"
+        ]
+      },
+      {
+        "affix": "SI-",
+        "sign": "SI",
+        "paradigm_count": 6,
+        "examples": [
+          "SI-KI-RA",
+          "SI-MI-TA",
+          "SI-DA-RE",
+          "SI-TE-TU"
+        ]
+      },
+      {
+        "affix": "KI-",
+        "sign": "KI",
+        "paradigm_count": 5,
+        "examples": [
+          "KI-KI-RA-JA",
+          "KI-RE-ZA",
+          "KI-MA-RU",
+          "KI-RE-TA2"
+        ]
+      },
+      {
+        "affix": "DU-",
+        "sign": "DU",
+        "paradigm_count": 4,
+        "examples": [
+          "DU-RE-ZA",
+          "DU-MA-I-NA",
+          "DU-NE-MI",
+          "DU-MI-TA-TI-RA2"
+        ]
+      },
+      {
+        "affix": "KU-",
+        "sign": "KU",
+        "paradigm_count": 4,
+        "examples": [
+          "KU-RU-MA",
+          "KU-KU-DA-RA",
+          "KU-MA-JU",
+          "KU-PA-RI"
+        ]
+      },
+      {
+        "affix": "PA-",
+        "sign": "PA",
+        "paradigm_count": 4,
+        "examples": [
+          "PA-DA-SU-TI",
+          "PA-I-KI",
+          "PA-NA-TU",
+          "PA-SA-RI-JA"
+        ]
+      },
+      {
+        "affix": "TU-",
+        "sign": "TU",
+        "paradigm_count": 4,
+        "examples": [
+          "TU-PA-RI",
+          "TU-PI-TA",
+          "TU-RU-SA",
+          "TU-SU-PU2"
+        ]
+      },
+      {
+        "affix": "QA-",
+        "sign": "QA",
+        "paradigm_count": 3,
+        "examples": [
+          "QA-KU-RE",
+          "QA-QA-RU",
+          "QA-TI-DA-TE"
+        ]
+      },
+      {
+        "affix": "QE-",
+        "sign": "QE",
+        "paradigm_count": 3,
+        "examples": [
+          "QE-KU-RE",
+          "QE-SI-TE",
+          "QE-PI-TA"
+        ]
+      },
+      {
+        "affix": "RI-",
+        "sign": "RI",
+        "paradigm_count": 2,
+        "examples": [
+          "RI-RU-MA",
+          "RI-KA-TA"
+        ]
+      }
+    ],
+    "suffixes": [
+      {
+        "affix": "-JA",
+        "sign": "JA",
+        "paradigm_count": 10,
+        "examples": [
+          "KI-KI-RA-JA",
+          "KU-PA-JA",
+          "*306-TU-JA",
+          "A-SE-JA"
+        ]
+      },
+      {
+        "affix": "-NA",
+        "sign": "NA",
+        "paradigm_count": 10,
+        "examples": [
+          "KU-ZU-NA",
+          "A-TA-NA",
+          "DU-MA-I-NA",
+          "NE-MI-NA"
+        ]
+      },
+      {
+        "affix": "-TE",
+        "sign": "TE",
+        "paradigm_count": 10,
+        "examples": [
+          "A-DI-KI-TE",
+          "SI-DA-TE",
+          "SI-RU-TE",
+          "TA-NA-TE"
+        ]
+      },
+      {
+        "affix": "-RE",
+        "sign": "RE",
+        "paradigm_count": 9,
+        "examples": [
+          "JA-MI-DA-RE",
+          "A-TA-RE",
+          "DU-RA-RE",
+          "KA-TA-RE"
+        ]
+      },
+      {
+        "affix": "-TA",
+        "sign": "TA",
+        "paradigm_count": 9,
+        "examples": [
+          "RU-MA-TA",
+          "KI-DA-TA",
+          "DA-I-PI-TA",
+          "MA-KA-I-TA"
+        ]
+      },
+      {
+        "affix": "-TI",
+        "sign": "TI",
+        "paradigm_count": 8,
+        "examples": [
+          "SA-MA-TI",
+          "JA-DU-RA-TI",
+          "MA-TE-TI",
+          "TA-NA-TI"
+        ]
+      },
+      {
+        "affix": "-NE",
+        "sign": "NE",
+        "paradigm_count": 7,
+        "examples": [
+          "JA-RU-MA-NE",
+          "*21F-TU-NE",
+          "PA-TA-NE",
+          "PA-RA-NE"
+        ]
+      },
+      {
+        "affix": "-RA",
+        "sign": "RA",
+        "paradigm_count": 6,
+        "examples": [
+          "MI-DA-RA",
+          "SA-RA-RA",
+          "A-DA-RA",
+          "JA-SI-DA-RA"
+        ]
+      },
+      {
+        "affix": "-MI",
+        "sign": "MI",
+        "paradigm_count": 5,
+        "examples": [
+          "MA-I-MI",
+          "I-DA-MI",
+          "JA-RE-MI",
+          "MI-NU-MI"
+        ]
+      },
+      {
+        "affix": "-RO",
+        "sign": "RO",
+        "paradigm_count": 5,
+        "examples": [
+          "SA-MA-RO",
+          "KI-DA-RO",
+          "A-DA-RO",
+          "SI-DA-RO"
+        ]
+      },
+      {
+        "affix": "-SE",
+        "sign": "SE",
+        "paradigm_count": 5,
+        "examples": [
+          "DI-KI-SE",
+          "*188-DU-SE",
+          "MA-KA-I-SE",
+          "TU-ME-SE"
+        ]
+      },
+      {
+        "affix": "-MA",
+        "sign": "MA",
+        "paradigm_count": 4,
+        "examples": [
+          "JA-SA-SA-RA-MA",
+          "I-PI-NA-MA",
+          "RI-SU-MA",
+          "ZU-RI-NI-MA"
+        ]
+      },
+      {
+        "affix": "-ME",
+        "sign": "ME",
+        "paradigm_count": 4,
+        "examples": [
+          "JA-SA-SA-RA-ME",
+          "SA-RA-ME",
+          "MA-RU-ME",
+          "SA-SA-ME"
+        ]
+      },
+      {
+        "affix": "-NI",
+        "sign": "NI",
+        "paradigm_count": 4,
+        "examples": [
+          "MI-DA-NI",
+          "KU-ZU-NI",
+          "I-TI-TI-KU-NI",
+          "PA-DA-NI"
+        ]
+      },
+      {
+        "affix": "-RU",
+        "sign": "RU",
+        "paradigm_count": 3,
+        "examples": [
+          "DI-DE-RU",
+          "KA-SA-RU",
+          "PA-DA-RU"
+        ]
+      },
+      {
+        "affix": "-SI",
+        "sign": "SI",
+        "paradigm_count": 3,
+        "examples": [
+          "PI-TA-KE-SI",
+          "U-NA-RU-KA-NA-SI",
+          "U-TA-I-SI"
+        ]
+      },
+      {
+        "affix": "-JU",
+        "sign": "JU",
+        "paradigm_count": 2,
+        "examples": [
+          "KU-RE-JU",
+          "A-RA-JU"
+        ]
+      },
+      {
+        "affix": "-MI-NA",
+        "sign": "MI",
+        "paradigm_count": 2,
+        "examples": [
+          "I-PI-NA-MI-NA",
+          "NA-*21F-NE-MI-NA"
+        ]
+      }
+    ],
+    "paradigms": [
+      {
+        "root": "RU-MA",
+        "form_count": 5,
+        "attestations": 5,
+        "prefixes": [
+          "JA",
+          "KU",
+          "RI"
+        ],
+        "suffixes": [
+          "NE",
+          "TA"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "RU-MA",
+          "KU-RU-MA",
+          "RI-RU-MA",
+          "RU-MA-TA",
+          "JA-RU-MA-NE"
+        ]
+      },
+      {
+        "root": "KI-RA",
+        "form_count": 4,
+        "attestations": 5,
+        "prefixes": [
+          "I",
+          "KI",
+          "SI"
+        ],
+        "suffixes": [
+          "JA"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "KI-RA",
+          "I-KI-RA",
+          "SI-KI-RA",
+          "KI-KI-RA-JA"
+        ]
+      },
+      {
+        "root": "KU-RE",
+        "form_count": 4,
+        "attestations": 4,
+        "prefixes": [
+          "QA",
+          "QE"
+        ],
+        "suffixes": [
+          "JU"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "KU-RE",
+          "KU-RE-JU",
+          "QA-KU-RE",
+          "QE-KU-RE"
+        ]
+      },
+      {
+        "root": "MI-DA",
+        "form_count": 4,
+        "attestations": 4,
+        "prefixes": [
+          "JA"
+        ],
+        "suffixes": [
+          "NI",
+          "RA",
+          "RE"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "MI-DA",
+          "MI-DA-NI",
+          "MI-DA-RA",
+          "JA-MI-DA-RE"
+        ]
+      },
+      {
+        "root": "JA-SA-SA-RA",
+        "form_count": 3,
+        "attestations": 9,
+        "prefixes": [],
+        "suffixes": [
+          "MA",
+          "ME"
+        ],
+        "domains": [
+          "both",
+          "za_ritual"
+        ],
+        "forms": [
+          "JA-SA-SA-RA",
+          "JA-SA-SA-RA-ME",
+          "JA-SA-SA-RA-MA"
+        ]
+      },
+      {
+        "root": "KU-PA",
+        "form_count": 3,
+        "attestations": 9,
+        "prefixes": [
+          "KA"
+        ],
+        "suffixes": [
+          "JA"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "KU-PA",
+          "KA-KU-PA",
+          "KU-PA-JA"
+        ]
+      },
+      {
+        "root": "SA-MA",
+        "form_count": 3,
+        "attestations": 6,
+        "prefixes": [],
+        "suffixes": [
+          "RO",
+          "TI"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "SA-MA",
+          "SA-MA-RO",
+          "SA-MA-TI"
+        ]
+      },
+      {
+        "root": "RE-ZA",
+        "form_count": 3,
+        "attestations": 5,
+        "prefixes": [
+          "DU",
+          "KI"
+        ],
+        "suffixes": [],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "RE-ZA",
+          "DU-RE-ZA",
+          "KI-RE-ZA"
+        ]
+      },
+      {
+        "root": "DI-KI",
+        "form_count": 3,
+        "attestations": 4,
+        "prefixes": [
+          "A"
+        ],
+        "suffixes": [
+          "SE",
+          "TE"
+        ],
+        "domains": [
+          "admin",
+          "za_ritual"
+        ],
+        "forms": [
+          "DI-KI",
+          "DI-KI-SE",
+          "A-DI-KI-TE"
+        ]
+      },
+      {
+        "root": "KI-DA",
+        "form_count": 3,
+        "attestations": 4,
+        "prefixes": [],
+        "suffixes": [
+          "RO",
+          "TA"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "KI-DA",
+          "KI-DA-RO",
+          "KI-DA-TA"
+        ]
+      },
+      {
+        "root": "KU-ZU",
+        "form_count": 3,
+        "attestations": 4,
+        "prefixes": [
+          "PI"
+        ],
+        "suffixes": [
+          "NA",
+          "NI"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "KU-ZU-NI",
+          "KU-ZU-NA",
+          "PI-KU-ZU"
+        ]
+      },
+      {
+        "root": "SA-RA",
+        "form_count": 3,
+        "attestations": 4,
+        "prefixes": [],
+        "suffixes": [
+          "ME",
+          "RA"
+        ],
+        "domains": [
+          "admin",
+          "za_ritual"
+        ],
+        "forms": [
+          "SA-RA",
+          "SA-RA-ME",
+          "SA-RA-RA"
+        ]
+      },
+      {
+        "root": "A-DA",
+        "form_count": 3,
+        "attestations": 3,
+        "prefixes": [],
+        "suffixes": [
+          "RA",
+          "RO"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "A-DA",
+          "A-DA-RA",
+          "A-DA-RO"
+        ]
+      },
+      {
+        "root": "A-TA",
+        "form_count": 3,
+        "attestations": 3,
+        "prefixes": [],
+        "suffixes": [
+          "NA",
+          "RE"
+        ],
+        "domains": [
+          "admin"
+        ],
+        "forms": [
+          "A-TA",
+          "A-TA-NA",
+          "A-TA-RE"
+        ]
+      },
+      {
+        "root": "I-DA",
+        "form_count": 2,
+        "attestations": 6,
+        "prefixes": [],
+        "suffixes": [
+          "MI"
+        ],
+        "domains": [
+          "both",
+          "za_ritual"
+        ],
+        "forms": [
+          "I-DA",
+          "I-DA-MI"
         ]
       }
     ]
-  }
+  },
+  "commodity_logograms": [
+    {
+      "sign": "VIN",
+      "name": "Wine",
+      "kind": "Commodity Logogram",
+      "galaxy_sign": "VIN",
+      "proof": "65 corpus occurrences · HT 13 primary commodity",
+      "note": "Marks wine allocations and offerings across Hagia Triada, Khania, and Phaistos—including Tablet HT 13 (130.5 units under header KA-U-DE-TA)."
+    },
+    {
+      "sign": "GRA",
+      "name": "Grain / Wheat",
+      "kind": "Commodity Logogram",
+      "galaxy_sign": "GRA",
+      "proof": "64 occurrences · 2:1 ration anchor (r = +0.866, p = 0.0030)",
+      "note": "Primary staple ration on Hagia Triada palace ledgers. Distributed in a strict 2:1 proportion against olive oil (OLE) and figs (NI)."
+    },
+    {
+      "sign": "OLE",
+      "name": "Olive Oil",
+      "kind": "Commodity Logogram",
+      "galaxy_sign": "OLE",
+      "proof": "26 occurrences · GRA:OLE r = +0.866 (p = 0.0030)",
+      "note": "Tracks tightly with grain at a 1:2 oil-to-grain palace ration parity across Hagia Triada administrative tablets."
+    },
+    {
+      "sign": "NI",
+      "name": "Figs",
+      "kind": "Commodity Logogram",
+      "galaxy_sign": "NI",
+      "proof": "133 occurrences · GRA:NI r = +0.720 (p = 0.0110)",
+      "note": "Dual-use sign (syllable NI and fig logogram). Stands alone before numerals 56% of the time and tracks grain at 2:1 parity."
+    },
+    {
+      "sign": "CYP",
+      "name": "Cyperus (Aromatic Spice)",
+      "kind": "Commodity Logogram",
+      "galaxy_sign": "CYP",
+      "proof": "57 occurrences · 91% standalone before numerals",
+      "note": "Aromatic sedge/spice commodity tracked on palace storeroom inventories and perfume/offering records."
+    },
+    {
+      "sign": "OLIV",
+      "name": "Olives",
+      "kind": "Commodity Logogram",
+      "galaxy_sign": "OLIV",
+      "proof": "26 occurrences · 92% standalone before numerals",
+      "note": "Whole olive harvests tracked separately from pressed olive oil (OLE) in Hagia Triada storerooms."
+    },
+    {
+      "sign": "J = 1/2",
+      "name": "Minoan Half Fraction",
+      "kind": "Solved Fraction",
+      "galaxy_sign": null,
+      "proof": "HT 104 algebra: 45+J + 20+J + 29 = 95 => 2J = 1",
+      "note": "Independently derived without hardcoded values from HT 104 and confirmed on HT 13 (KU-RO 130 + J = 130.5)."
+    },
+    {
+      "sign": "B = 1/5",
+      "name": "Minoan Fifth Fraction",
+      "kind": "Solved Fraction",
+      "galaxy_sign": null,
+      "proof": "HT 27a ligature constraint: L2 + B < 1 (rules out 1/3)",
+      "note": "Independently reproduces Corazza et al. (2020) via linear inequality constraints, ruling out the older 1950s hypothesis B = 1/3."
+    }
+  ],
+  "galaxy_signs": [
+    "*118",
+    "*131C",
+    "*164",
+    "*188",
+    "*21F",
+    "*21M",
+    "*22F",
+    "*23M",
+    "*301",
+    "*304",
+    "*305",
+    "*306",
+    "*307",
+    "*308",
+    "*310",
+    "*312",
+    "*314",
+    "*34",
+    "*411",
+    "*47",
+    "*516",
+    "*86",
+    "*904",
+    "A",
+    "AROM",
+    "AU",
+    "CYP",
+    "DA",
+    "DE",
+    "DI",
+    "DU",
+    "E",
+    "GRA",
+    "I",
+    "JA",
+    "JE",
+    "JU",
+    "KA",
+    "KE",
+    "KI",
+    "KO",
+    "KU",
+    "MA",
+    "ME",
+    "MI",
+    "MU",
+    "NA",
+    "NE",
+    "NI",
+    "NU",
+    "O",
+    "OLE",
+    "OLIV",
+    "PA",
+    "PA₃",
+    "PI",
+    "PO",
+    "PU",
+    "PU₂",
+    "QA",
+    "QE",
+    "RA",
+    "RA₂",
+    "RE",
+    "RI",
+    "RO",
+    "RU",
+    "SA",
+    "SE",
+    "SI",
+    "SU",
+    "TA",
+    "TA₂",
+    "TE",
+    "TI",
+    "TO",
+    "TU",
+    "U",
+    "VIN",
+    "VS",
+    "WA",
+    "WI",
+    "ZA",
+    "ZE",
+    "ZU",
+    "double mina",
+    "—",
+    "≈",
+    "≈ ¹⁄₆",
+    "𐝉",
+    "𐝍",
+    "𐝓"
+  ]
 };

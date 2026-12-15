@@ -1,10 +1,12 @@
 /* GLYPHEION — Shared Multi-Page Controller
-   Powers: Hover-on-Clay HT 13 SVG Stage, Tablets Explorer, 100-Word Lexicon, Lightbox & BibTeX */
+   Powers: Hover-on-Clay HT 13 SVG Stage, Discovery Interactive Modules,
+   Minoan Dictionary + Word Dossier Modal, Lightbox & BibTeX Copy */
 
 (() => {
   "use strict";
 
   const DATA = window.GLYPHEION_DATA;
+  const BASE = document.body?.dataset?.base || "";
 
   function escapeHtml(str) {
     return String(str ?? "")
@@ -15,8 +17,33 @@
       .replaceAll("'", "&#39;");
   }
 
+  function normalizeGalaxySign(sign) {
+    return String(sign || "")
+      .trim()
+      .toUpperCase()
+      .replaceAll("PA3", "PA₃")
+      .replaceAll("RA2", "RA₂")
+      .replaceAll("TA2", "TA₂")
+      .replaceAll("PU2", "PU₂");
+  }
+
+  function attachLightDismissFallback(dlg) {
+    if (!dlg || "closedBy" in HTMLDialogElement.prototype) return;
+    const outside = (e) => {
+      const r = dlg.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    dlg.addEventListener("pointerdown", (e) => {
+      pressedOutside = outside(e);
+    });
+    dlg.addEventListener("pointerup", (e) => {
+      if (pressedOutside && outside(e)) dlg.close();
+    });
+  }
+
   // =========================================================================
-  // 1. INTERACTIVE HOVER-ON-CLAY HT 13 STAGE (Home & Tablets Pages)
+  // 1. INTERACTIVE HOVER-ON-CLAY HT 13 STAGE (Home & HT 13 Discovery Page)
   // =========================================================================
   function initHt13ClayStage() {
     const svgEl = document.getElementById("ht13-svg");
@@ -27,15 +54,16 @@
 
     const stage = DATA.ht13_stage;
     const hotspots = stage.hotspots;
-    let mode = "facsimile"; // Default crisp dark vector blueprint; toggleable to real clay photo!
-    let activeId = "re-za"; // Default pulsing amber highlight: the 131 vs 130.5 chipped clay mystery!
+    let mode = "facsimile";
+    let activeId = "re-za";
     let lockedId = null;
 
     const modeBtns = Array.from(document.querySelectorAll("[data-tablet-mode]"));
     const svgNS = "http://www.w3.org/2000/svg";
 
     function currentAsset() {
-      return mode === "photo" ? stage.photo : stage.facsimile;
+      const raw = mode === "photo" ? stage.photo : stage.facsimile;
+      return { ...raw, src: BASE + raw.src };
     }
 
     function rectsFor(hs) {
@@ -74,18 +102,18 @@
         }
 
         g.addEventListener("mouseenter", () => {
-          if (!lockedId) selectHotspot(hs.id, false);
+          if (!lockedId) selectHotspot(hs.id);
         });
-        g.addEventListener("focus", () => selectHotspot(hs.id, false));
+        g.addEventListener("focus", () => selectHotspot(hs.id));
         g.addEventListener("click", () => {
           lockedId = lockedId === hs.id ? null : hs.id;
-          selectHotspot(hs.id, true);
+          selectHotspot(hs.id);
         });
         g.addEventListener("keydown", (e) => {
           if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
             lockedId = hs.id;
-            selectHotspot(hs.id, true);
+            selectHotspot(hs.id);
           }
         });
         svgEl.appendChild(g);
@@ -128,6 +156,10 @@
         .map((l) => `<span class="link-chip">${escapeHtml(l)}</span>`)
         .join("");
 
+      const dictQuery = encodeURIComponent(hs.dict_query || hs.word);
+      const primarySign = hs.primary_sign || hs.word.split("-")[0];
+      const galaxyQuery = encodeURIComponent(primarySign);
+
       inspectorEl.innerHTML = `
         <div class="inspector-top">
           <div>
@@ -154,6 +186,11 @@
         </div>
 
         <div class="link-chips">${linksHtml}</div>
+
+        <div class="inspector-actions">
+          <a class="inspector-btn" href="${BASE}dictionary.html?q=${dictQuery}">Open in Dictionary →</a>
+          <a class="inspector-btn secondary" href="${BASE}galaxy.html?sign=${galaxyQuery}">View “${escapeHtml(primarySign)}” in 3D Galaxy →</a>
+        </div>
       `;
     }
 
@@ -179,7 +216,6 @@
       renderInspector(id);
     }
 
-    // Build interactive running-sum equation bar: 5 + 56 + 27.5 + 18 + 19 + 5 = 130.5
     if (eqTermsEl) {
       const terms = [
         { id: "re-za", label: "5", cls: "is-solved" },
@@ -221,7 +257,6 @@
       eqTermsEl.appendChild(totBtn);
     }
 
-    // Build quick word chips for easy mobile tapping
     if (quickWordsEl) {
       quickWordsEl.innerHTML = "";
       for (const hs of hotspots) {
@@ -239,7 +274,6 @@
       }
     }
 
-    // Mode toggle (Vector Blueprint vs Real Clay Photo)
     modeBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         mode = btn.dataset.tabletMode || "facsimile";
@@ -254,72 +288,9 @@
   }
 
   // =========================================================================
-  // 2. ACCESSIBLE TABS (Tablets Page)
+  // 2. DISCOVERY INTERACTIVE CARDS (HT 31 Cups, Za Altars, Broken Fragments)
   // =========================================================================
-  function initTabs() {
-    const tablist = document.querySelector('[role="tablist"]');
-    if (!tablist) return;
-    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
-    const panels = tabs.map((t) =>
-      document.querySelector(`[role="tabpanel"][aria-labelledby="${CSS.escape(t.id)}"]`)
-    );
-
-    function activateTab(idx, focusTab = false) {
-      tabs.forEach((t, i) => {
-        const selected = i === idx;
-        t.setAttribute("aria-selected", String(selected));
-        t.tabIndex = selected ? 0 : -1;
-        const panel = panels[i];
-        if (panel) {
-          if (selected) {
-            panel.hidden = false;
-            panel.tabIndex = 0;
-          } else {
-            panel.hidden = "until-found";
-            panel.removeAttribute("tabindex");
-          }
-        }
-      });
-      if (focusTab) tabs[idx].focus();
-      tabs[idx].scrollIntoView({ block: "nearest", inline: "nearest" });
-    }
-
-    tabs.forEach((tab, idx) => {
-      tab.tabIndex = idx === 0 ? 0 : -1;
-      tab.addEventListener("click", () => activateTab(idx, false));
-      tab.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowRight") {
-          e.preventDefault();
-          activateTab((idx + 1) % tabs.length, true);
-        } else if (e.key === "ArrowLeft") {
-          e.preventDefault();
-          activateTab((idx - 1 + tabs.length) % tabs.length, true);
-        } else if (e.key === "Home") {
-          e.preventDefault();
-          activateTab(0, true);
-        } else if (e.key === "End") {
-          e.preventDefault();
-          activateTab(tabs.length - 1, true);
-        }
-      });
-    });
-
-    panels.forEach((panel, idx) => {
-      if (!panel) return;
-      panel.addEventListener("beforematch", () => activateTab(idx, false));
-    });
-
-    // Support URL hash deep links like /tablets.html#ht31
-    const hashMap = { "#ht13": 0, "#ht31": 1, "#za": 2, "#broken": 3 };
-    if (window.location.hash in hashMap) {
-      activateTab(hashMap[window.location.hash], false);
-    }
-  }
-
-  // =========================================================================
-  // 3. TABLETS PAGE RENDERERS (HT 31 Vessels, Za Altars, Broken Fragments)
-  // =========================================================================
-  function initTabletsRenderers() {
+  function initDiscoveryWidgets() {
     if (!DATA) return;
 
     const vGrid = document.getElementById("ht31-vessels-grid");
@@ -404,17 +375,41 @@
   }
 
   // =========================================================================
-  // 4. SEARCHABLE 100-WORD LEXICON (Lexicon Page)
+  // 3. COMPLETE MINOAN DICTIONARY + WORD DOSSIER MODAL (dictionary.html)
   // =========================================================================
-  function initLexicon() {
+  function initDictionary() {
     const lexTbody = document.getElementById("lex-tbody");
     if (!lexTbody || !DATA || !DATA.lexicon) return;
 
     const lexSearch = document.getElementById("lex-search");
     const lexCount = document.getElementById("lex-count");
-    const filterBtns = Array.from(document.querySelectorAll(".filter-btn"));
-    let currentCat = "all";
+    const filterBtns = Array.from(document.querySelectorAll(".dict-view-btn"));
+    const grammarPanel = document.getElementById("dict-grammar-panel");
+    const commodityPanel = document.getElementById("dict-commodity-panel");
+    const tableWrap = document.getElementById("dict-table-wrap");
+
+    const wordModal = document.getElementById("word-modal");
+    const wmTitle = document.getElementById("wm-title");
+    const wmBody = document.getElementById("wm-body");
+    attachLightDismissFallback(wordModal);
+
+    const galaxySignSet = new Set((DATA.galaxy_signs || []).map((s) => normalizeGalaxySign(s)));
+
+    let currentView = "all";
     let currentQuery = "";
+
+    // Read ?q= deep-link from URL (e.g. from HT 13 inspector or 3D Galaxy)
+    const params = new URLSearchParams(window.location.search);
+    const initialQ = params.get("q");
+    const initialTab = params.get("tab");
+    if (initialQ && lexSearch) {
+      currentQuery = initialQ;
+      lexSearch.value = initialQ;
+    }
+    if (initialTab && ["all", "cups", "places", "grammar", "ritual"].includes(initialTab)) {
+      currentView = initialTab;
+      filterBtns.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.view === currentView)));
+    }
 
     function tierBadgeClass(cat) {
       switch (cat) {
@@ -427,10 +422,193 @@
       }
     }
 
+    function openWordModal(entry) {
+      if (!wordModal || !wmTitle || !wmBody) return;
+      wmTitle.textContent = entry.word;
+
+      // Build clickable per-sign 3D Galaxy jump pills
+      const parts = String(entry.word || "")
+        .split("-")
+        .map((p) => p.trim())
+        .filter(Boolean);
+      const seen = new Set();
+      const signLinks = [];
+      for (const part of parts) {
+        const norm = normalizeGalaxySign(part);
+        if (galaxySignSet.has(norm) && !seen.has(norm)) {
+          seen.add(norm);
+          signLinks.push(
+            `<a class="inspector-btn secondary" href="galaxy.html?sign=${encodeURIComponent(norm)}">View “${escapeHtml(norm)}” in 3D Galaxy →</a>`
+          );
+        }
+      }
+
+      const sitesText = entry.sites && entry.sites.length ? entry.sites.join(", ") : "Multiple Cretan sites";
+      const commText = entry.commodities && entry.commodities.length ? entry.commodities.join(", ") : "None locked";
+      const rootText = entry.paradigm_root || "Standalone stem";
+
+      wmBody.innerHTML = `
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.65rem">
+          <div style="font-size:1.05rem;font-weight:700;color:#fff">${escapeHtml(entry.functional_class)}</div>
+          <span class="${tierBadgeClass(entry.category)}">${escapeHtml(entry.tier)}</span>
+        </div>
+
+        <p style="margin:0;color:#cbd5e1;line-height:1.65">${escapeHtml(entry.evidence)}</p>
+
+        <div class="word-modal-meta">
+          <div class="wm-stat">
+            <div class="wm-stat-label">Corpus Count</div>
+            <div class="wm-stat-val">${entry.attestations} tablets</div>
+          </div>
+          <div class="wm-stat">
+            <div class="wm-stat-label">Root Family</div>
+            <div class="wm-stat-val">${escapeHtml(rootText)}</div>
+          </div>
+          <div class="wm-stat">
+            <div class="wm-stat-label">Commodities</div>
+            <div class="wm-stat-val">${escapeHtml(commText)}</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="wm-stat-label" style="margin-bottom:0.35rem">Find-Sites in Crete</div>
+          <div style="font-size:0.88rem;color:var(--text)">${escapeHtml(sitesText)}</div>
+        </div>
+
+        ${
+          signLinks.length
+            ? `<div>
+                <div class="wm-stat-label" style="margin-bottom:0.45rem">Inspect Individual Carved Symbols in 3D</div>
+                <div class="sign-galaxy-links">${signLinks.join("")}</div>
+              </div>`
+            : ""
+        }
+      `;
+
+      wordModal.showModal();
+    }
+
+    // Render Grammar Affixes & Top Word Families Panel once
+    function renderGrammarPanel() {
+      if (!grammarPanel || !DATA.grammar_affixes) return;
+      const g = DATA.grammar_affixes;
+      const prefHtml = g.prefixes
+        .map(
+          (p) => `
+          <a class="affix-card" href="galaxy.html?sign=${encodeURIComponent(p.sign)}" title="Inspect ${escapeHtml(p.sign)} in 3D Galaxy">
+            <div class="affix-card-head">
+              <span style="color:var(--emerald)">${escapeHtml(p.affix)}</span>
+              <span style="font-size:0.72rem;color:var(--muted)">${p.paradigm_count} roots</span>
+            </div>
+            <div class="affix-card-ex">${escapeHtml((p.examples || []).slice(0, 2).join(", "))}</div>
+          </a>
+        `
+        )
+        .join("");
+
+      const suffHtml = g.suffixes
+        .map(
+          (s) => `
+          <a class="affix-card" href="galaxy.html?sign=${encodeURIComponent(s.sign)}" title="Inspect ${escapeHtml(s.sign)} in 3D Galaxy">
+            <div class="affix-card-head">
+              <span style="color:var(--violet)">${escapeHtml(s.affix)}</span>
+              <span style="font-size:0.72rem;color:var(--muted)">${s.paradigm_count} roots</span>
+            </div>
+            <div class="affix-card-ex">${escapeHtml((s.examples || []).slice(0, 2).join(", "))}</div>
+          </a>
+        `
+        )
+        .join("");
+
+      const parHtml = g.paradigms
+        .map(
+          (par) => `
+          <article class="paradigm-card">
+            <div class="vessel-head">
+              <span class="mono" style="color:var(--cyan);font-weight:700;font-size:0.96rem">Root: ${escapeHtml(par.root)}</span>
+              <span class="proof-pill">${par.form_count} forms</span>
+            </div>
+            <div class="form-chips">
+              ${par.forms.map((f) => `<span class="form-chip">${escapeHtml(f)}</span>`).join("")}
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      grammarPanel.innerHTML = `
+        <div class="proof-box" style="margin-top:0">
+          <div class="proof-box-title">Verified Grammar Compression · +${g.summary.compression_gain_bits} Bits Saved (z = +${g.summary.z_score}σ, p = ${g.summary.p_value})</div>
+          <p>Splitting 944 clean Minoan words into <strong>15 prefixes</strong>, a root stem, and <strong>18 suffixes</strong> compressed the corpus by +275.04 bits—more than 3× random chance (+86.2 bits)—revealing <strong>118 multi-form word families</strong>. Click any prefix or suffix below to inspect that symbol in 3D.</p>
+        </div>
+
+        <div class="affix-split">
+          <div class="affix-box">
+            <span class="proof-pill emerald">15 Productive Prefixes</span>
+            <div class="affix-chips">${prefHtml}</div>
+          </div>
+          <div class="affix-box">
+            <span class="proof-pill violet">18 Productive Suffixes</span>
+            <div class="affix-chips">${suffHtml}</div>
+          </div>
+        </div>
+
+        <div>
+          <p class="eyebrow" style="margin-bottom:0.35rem">Inflected Word Families</p>
+          <h3 style="margin:0 0 0.85rem">Top Minoan Root Paradigms</h3>
+          <div class="paradigm-grid">${parHtml}</div>
+        </div>
+      `;
+    }
+
+    // Render Commodities & Fractions Panel once
+    function renderCommodityPanel() {
+      if (!commodityPanel || !DATA.commodity_logograms) return;
+      const cardsHtml = DATA.commodity_logograms
+        .map(
+          (c) => `
+          <article class="commodity-card">
+            <div class="vessel-head">
+              <span class="mono" style="color:var(--amber);font-weight:800;font-size:1.04rem">${escapeHtml(c.sign)}</span>
+              <span class="proof-pill">${escapeHtml(c.kind)}</span>
+            </div>
+            <div style="font-weight:700;color:#fff;font-size:0.96rem">${escapeHtml(c.name)}</div>
+            <p class="vessel-note">${escapeHtml(c.note)}</p>
+            <div class="proof-row"><span class="proof-pill emerald">${escapeHtml(c.proof)}</span></div>
+            ${
+              c.galaxy_sign
+                ? `<div style="margin-top:0.3rem"><a class="inspector-btn secondary" href="galaxy.html?sign=${encodeURIComponent(c.galaxy_sign)}">View ${escapeHtml(c.galaxy_sign)} in 3D Galaxy →</a></div>`
+                : ""
+            }
+          </article>
+        `
+        )
+        .join("");
+
+      commodityPanel.innerHTML = `
+        <div>
+          <p class="eyebrow" style="margin-bottom:0.35rem">Visual Accounting Signs &amp; Fractions</p>
+          <h3 style="margin:0 0 0.85rem">Minoan Commodities &amp; Solved Fractions</h3>
+          <div class="commodity-grid">${cardsHtml}</div>
+        </div>
+      `;
+    }
+
+    function matchesView(e) {
+      if (currentView === "all") return true;
+      if (currentView === "cups") return e.category === "vessel" || e.category === "math" || e.category === "header";
+      if (currentView === "places") {
+        return e.category === "knossos" || /ida|dikte|phaistos|kydonia|peak|sanctuary|toponym/i.test(e.evidence + " " + e.functional_class);
+      }
+      if (currentView === "ritual") return e.category === "ritual";
+      if (currentView === "grammar") return Boolean(e.paradigm_root) || e.category === "morph";
+      return true;
+    }
+
     function render() {
       const q = currentQuery.trim().toLowerCase();
       const filtered = DATA.lexicon.filter((e) => {
-        if (currentCat !== "all" && e.category !== currentCat) return false;
+        if (!matchesView(e)) return false;
         if (!q) return true;
         const hay = [
           e.word,
@@ -446,26 +624,51 @@
         return hay.includes(q);
       });
 
+      if (grammarPanel) grammarPanel.hidden = currentView !== "grammar";
+      if (commodityPanel) commodityPanel.hidden = currentView !== "cups";
+      if (tableWrap) tableWrap.hidden = false;
+
       if (lexCount) {
-        lexCount.textContent = `Showing ${filtered.length} of ${DATA.lexicon.length} anchored Minoan words`;
+        lexCount.textContent = `Showing ${filtered.length} of ${DATA.lexicon.length} anchored Minoan words · Click any row to inspect & jump to 3D symbols`;
       }
 
       const frag = document.createDocumentFragment();
-      for (const e of filtered) {
+      if (filtered.length === 0) {
         const tr = document.createElement("tr");
-        const sitesNote = e.sites && e.sites.length ? ` (${e.sites.slice(0, 2).join(", ")})` : "";
-        tr.innerHTML = `
-          <th scope="row">${escapeHtml(e.word)}</th>
-          <td>${escapeHtml(e.functional_class)}</td>
-          <td><span class="${tierBadgeClass(e.category)}">${escapeHtml(e.tier)}</span></td>
-          <td class="mono">${e.attestations}</td>
-          <td>${escapeHtml(e.evidence)}${escapeHtml(sitesNote)}</td>
-        `;
+        tr.innerHTML = `<td colspan="5" style="text-align:center;color:var(--muted);padding:1.5rem">No dictionary entries match “${escapeHtml(currentQuery)}” in this tab. Try switching to “All 100 Words”.</td>`;
         frag.appendChild(tr);
+      } else {
+        for (const e of filtered) {
+          const tr = document.createElement("tr");
+          tr.className = "dict-row";
+          tr.tabIndex = 0;
+          tr.setAttribute("role", "button");
+          tr.setAttribute("aria-label", `Inspect ${e.word}: ${e.functional_class}`);
+          const sitesNote = e.sites && e.sites.length ? ` (${e.sites.slice(0, 2).join(", ")})` : "";
+          tr.innerHTML = `
+            <th scope="row">${escapeHtml(e.word)}<span class="dict-row-hint" aria-hidden="true">↗</span></th>
+            <td>${escapeHtml(e.functional_class)}</td>
+            <td><span class="${tierBadgeClass(e.category)}">${escapeHtml(e.tier)}</span></td>
+            <td class="mono">${e.attestations}</td>
+            <td>${escapeHtml(e.evidence)}${escapeHtml(sitesNote)}</td>
+          `;
+          tr.addEventListener("click", () => openWordModal(e));
+          tr.addEventListener("keydown", (ev) => {
+            if (ev.key === "Enter" || ev.key === " ") {
+              ev.preventDefault();
+              openWordModal(e);
+            }
+          });
+          frag.appendChild(tr);
+        }
       }
+
       lexTbody.innerHTML = "";
       lexTbody.appendChild(frag);
     }
+
+    renderGrammarPanel();
+    renderCommodityPanel();
 
     if (lexSearch) {
       lexSearch.addEventListener("input", (e) => {
@@ -476,7 +679,7 @@
 
     filterBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
-        currentCat = btn.dataset.cat || "all";
+        currentView = btn.dataset.view || "all";
         filterBtns.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
         render();
       });
@@ -486,7 +689,7 @@
   }
 
   // =========================================================================
-  // 5. NATIVE <dialog closedby="any"> LIGHTBOX + BIBTEX COPY
+  // 4. NATIVE <dialog closedby="any"> LIGHTBOX + BIBTEX COPY
   // =========================================================================
   function initLightboxAndCopy() {
     const lightbox = document.getElementById("lightbox");
@@ -509,20 +712,7 @@
       lightbox.addEventListener("close", () => {
         lightbox.returnValue = "";
       });
-
-      if (!("closedBy" in HTMLDialogElement.prototype)) {
-        const outside = (e, dlg) => {
-          const r = dlg.getBoundingClientRect();
-          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-        };
-        let pressedOutside = false;
-        lightbox.addEventListener("pointerdown", (e) => {
-          pressedOutside = outside(e, lightbox);
-        });
-        lightbox.addEventListener("pointerup", (e) => {
-          if (pressedOutside && outside(e, lightbox)) lightbox.close();
-        });
-      }
+      attachLightDismissFallback(lightbox);
     }
 
     const copyBtn = document.getElementById("copy-bibtex");
@@ -543,8 +733,7 @@
   }
 
   initHt13ClayStage();
-  initTabs();
-  initTabletsRenderers();
-  initLexicon();
+  initDiscoveryWidgets();
+  initDictionary();
   initLightboxAndCopy();
 })();

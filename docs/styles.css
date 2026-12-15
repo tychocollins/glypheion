@@ -1115,3 +1115,268 @@ dialog#lightbox::backdrop { background: rgba(4, 7, 13, 0.85); backdrop-filter: b
 .bibtex-copy { appearance: none; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.35); color: var(--cyan); font-family: var(--font-mono); font-size: 0.72rem; padding: 0.22rem 0.58rem; border-radius: 6px; cursor: pointer; }
 .bibtex-copy:hover { background: rgba(56, 189, 248, 0.22); }
 .bibtex-box pre { margin: 0; padding: 0.75rem 0.85rem; font-family: var(--font-mono); font-size: 0.76rem; color: #cbd5e1; overflow-x: auto; line-height: 1.5; }
+
+/* Inspector Deep-Link Action Buttons (HT 13 -> Dictionary & 3D Galaxy) */
+.inspector-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-block-start: 0.9rem;
+  padding-block-start: 0.85rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.inspector-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.44rem 0.82rem;
+  border-radius: 8px;
+  border: 1px solid rgba(56, 189, 248, 0.42);
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--cyan);
+  text-decoration: none;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.inspector-btn:hover {
+  background: rgba(56, 189, 248, 0.22);
+  border-color: var(--cyan);
+  text-decoration: none;
+}
+
+.inspector-btn.secondary {
+  border-color: rgba(167, 139, 250, 0.42);
+  background: rgba(167, 139, 250, 0.11);
+  color: var(--violet);
+}
+
+.inspector-btn.secondary:hover {
+  background: rgba(167, 139, 250, 0.21);
+  border-color: var(--violet);
+}
+
+/* Dictionary Clickable Rows + Word Dossier Modal */
+.lexicon-table tbody tr.dict-row {
+  cursor: pointer;
+  transition: background 0.12s ease;
+}
+
+.lexicon-table tbody tr.dict-row:hover {
+  background: rgba(56, 189, 248, 0.08);
+}
+
+.lexicon-table tbody tr.dict-row:hover th {
+  background: #132138;
+  color: #ffffff;
+}
+
+.dict-row-hint {
+  display: inline-block;
+  margin-inline-start: 0.4rem;
+  font-size: 0.72rem;
+  color: var(--muted);
+  opacity: 0.7;
+}
+
+dialog#word-modal {
+  padding: 0;
+  border: 1px solid var(--border-hi);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  inline-size: min(94vw, 620px);
+  max-block-size: 90vh;
+  margin: auto;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+dialog#word-modal[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog#word-modal:modal {
+  overscroll-behavior: contain;
+}
+
+dialog#word-modal::backdrop {
+  background: rgba(4, 7, 13, 0.82);
+  backdrop-filter: blur(5px);
+  overscroll-behavior: contain;
+}
+
+.word-modal-body {
+  padding: 1.25rem 1.35rem 1.45rem;
+  overflow-y: auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.word-modal-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.65rem;
+}
+
+.wm-stat {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.6rem 0.75rem;
+}
+
+.wm-stat-label {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.wm-stat-val {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 0.15rem;
+}
+
+.sign-galaxy-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+/* Dictionary Sub-Views: Grammar Affixes, Paradigms & Commodities */
+.dict-panel-block {
+  margin-block-start: 1.5rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.affix-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 1rem;
+}
+
+.affix-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.25rem;
+}
+
+.affix-chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(138px, 1fr));
+  gap: 0.55rem;
+  margin-block-start: 0.85rem;
+}
+
+.affix-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.6rem 0.75rem;
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.affix-card:hover {
+  border-color: var(--cyan);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.affix-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.affix-card-ex {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.paradigm-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.85rem;
+}
+
+.paradigm-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.95rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.form-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.form-chip {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  padding: 0.18rem 0.5rem;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1px solid var(--border-hi);
+  color: #dbeafe;
+}
+
+.commodity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.85rem;
+}
+
+.commodity-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+/* Minimal Footer Links */
+.footer-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.15rem;
+  align-items: center;
+  margin-block-start: 0.65rem;
+  font-size: 0.84rem;
+}
+
+.footer-links-row a {
+  color: var(--muted);
+}
+
+.footer-links-row a:hover {
+  color: var(--cyan);
+}
