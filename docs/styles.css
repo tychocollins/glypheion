@@ -266,34 +266,328 @@ h3 {
   font-size: 0.98rem;
 }
 
-/* Split-Screen Hero */
+/* Hero Actions & 4-Card Row */
 .hero {
-  padding-block: 2.35rem 3rem;
+  padding-block: 3.1rem 3rem;
 }
 
-.hero-split {
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 1.35rem 1.85rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 680;
+  font-size: 0.92rem;
+  padding: 0.68rem 1.15rem;
+  border-radius: 9px;
+  text-decoration: none !important;
+  transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary {
+  background: var(--cyan);
+  color: var(--bg);
+}
+
+.btn-primary:hover {
+  background: #67d0fb;
+}
+
+.btn-secondary {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border-hi);
+}
+
+.btn-secondary:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.kpi-grid-4 {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
-  gap: 1.85rem;
-  align-items: start;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.95rem;
 }
 
-@media (max-width: 1020px) {
-  .hero-split {
-    grid-template-columns: 1fr;
+@media (max-width: 980px) {
+  .kpi-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-}
-
-.kpi-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem;
 }
 
 @media (max-width: 560px) {
-  .kpi-grid {
+  .kpi-grid-4 {
     grid-template-columns: 1fr;
   }
+}
+
+/* Multi-Artifact Works Explorer Grids */
+.ht13-work-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .ht13-work-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ht13-inspector {
+  background: rgba(7, 11, 18, 0.45);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.95rem;
+}
+
+.plain-text {
+  color: #cbd5e1;
+  font-size: 0.96rem;
+  max-inline-size: 82ch;
+  margin: 0.35rem 0 0;
+}
+
+/* Work 2: HT 31 Vessel Inventory Cards */
+.vessel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.85rem;
+}
+
+.vessel-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border-hi);
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.vessel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.vessel-word {
+  font-family: var(--font-mono);
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--amber);
+}
+
+.vessel-qty {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--emerald);
+  background: rgba(52, 211, 153, 0.12);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  padding: 0.12rem 0.45rem;
+  border-radius: 5px;
+}
+
+.vessel-icon {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--cyan);
+}
+
+.vessel-match {
+  font-size: 0.84rem;
+  color: var(--text);
+}
+
+.vessel-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Work 3: Za Stone Altar 7-Slot Matrix */
+.za-compare {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.za-row-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+}
+
+.za-row-card.is-shift {
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.05);
+}
+
+.za-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-block-end: 0.6rem;
+}
+
+.za-slots {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(110px, 1fr));
+  gap: 0.4rem;
+  overflow-x: auto;
+  padding-block-end: 0.25rem;
+}
+
+.za-slot {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.4rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.za-slot.shift-cell {
+  border-color: var(--amber);
+  background: rgba(251, 191, 36, 0.12);
+}
+
+.za-slot-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.za-slot-val {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--cyan);
+}
+
+.za-slot.shift-cell .za-slot-val {
+  color: var(--amber);
+}
+
+.za-note {
+  margin: 0.55rem 0 0;
+  font-size: 0.83rem;
+  color: var(--muted);
+}
+
+/* Work 4: Broken Clay Edge Restoration Cards */
+.broken-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 0.9rem;
+}
+
+.broken-card {
+  background: var(--surface-2);
+  border: 1px solid var(--border-hi);
+  border-radius: 10px;
+  padding: 0.95rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.broken-ctx {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.45rem 0.65rem;
+}
+
+.broken-ctx mark {
+  background: rgba(251, 191, 36, 0.22);
+  color: var(--amber);
+  padding: 0.05rem 0.28rem;
+  border-radius: 4px;
+}
+
+.pred-bars {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.pred-bar-row {
+  display: grid;
+  grid-template-columns: 56px 1fr 48px;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.pred-track {
+  height: 8px;
+  background: var(--bg);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.pred-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--cyan);
+}
+
+.pred-bar-row:first-child .pred-fill {
+  background: var(--emerald);
+}
+
+/* Section 03: 4-Card Visual Findings Grid */
+.findings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+@media (max-width: 900px) {
+  .findings-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.finding-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.finding-card p {
+  margin: 0;
+  font-size: 0.91rem;
+  color: var(--muted);
+}
+
+.finding-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
 }
 
 .kpi-card {

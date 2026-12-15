@@ -1,8 +1,8 @@
 # GLYPHEION
 
-**An open-source, unsupervised AI pipeline for ancient tablet segmentation, allograph clustering, and lost-script decipherment.**
+**Reading 3,500-year-old clay tablets with computer vision and permutation math.**
 
-Live interactive explorer: **[glypheion.vercel.app](https://glypheion.vercel.app)**
+Live interactive explorer: **[glypheion.com](https://www.glypheion.com)**
 
 > **Core Engineering Rule — Zero LLM Guessing:**  
 > GLYPHEION never prompts an LLM (OpenAI, Claude, Gemini, etc.) to translate or interpret ancient scripts. Every module is deterministic mathematics, computer vision, or unsupervised sequence modeling—verified blind on a deciphered control script (Linear B) and gated by 1,000–2,000-shuffle permutation tests.

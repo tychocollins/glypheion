@@ -285,6 +285,95 @@
       .replaceAll("'", "&#39;");
   }
 
+  // =========================================================================
+  // 1B. WORK 2 (HT 31 VESSELS), WORK 3 (ZA ALTARS), WORK 4 (BROKEN CLAY)
+  // =========================================================================
+  function renderHt31Vessels() {
+    const grid = document.getElementById("ht31-vessels-grid");
+    if (!grid || !DATA.ht31_vessels) return;
+    grid.innerHTML = DATA.ht31_vessels
+      .map(
+        (v) => `
+        <article class="vessel-card">
+          <div class="vessel-head">
+            <span class="vessel-word">${escapeHtml(v.word)}</span>
+            <span class="vessel-qty">qty ${escapeHtml(v.qty)}</span>
+          </div>
+          <div class="vessel-icon">Drawn icon: ${escapeHtml(v.icon)}</div>
+          <div class="vessel-match"><strong>Trade match:</strong> ${escapeHtml(v.trade_match)}</div>
+          <p class="vessel-note">${escapeHtml(v.note)}</p>
+        </article>
+      `
+      )
+      .join("");
+  }
+
+  function renderZaAltars() {
+    const wrap = document.getElementById("za-compare");
+    if (!wrap || !DATA.za_altars) return;
+    const slotNames = ["S1 Open", "S2 Peak", "S3 Donor", "S4 Formula", "S5 Verb", "S6 Clause", "S7 Close"];
+    wrap.innerHTML = DATA.za_altars
+      .map((row) => {
+        const slotsHtml = row.slots
+          .map((val, i) => {
+            const isShiftCell = row.highlight && (i === 1 || i === 3 || i === 4);
+            return `
+              <div class="za-slot ${isShiftCell ? "shift-cell" : ""}">
+                <span class="za-slot-lbl">${slotNames[i]}</span>
+                <span class="za-slot-val">${escapeHtml(val)}</span>
+              </div>
+            `;
+          })
+          .join("");
+        return `
+          <article class="za-row-card ${row.highlight ? "is-shift" : ""}">
+            <div class="za-row-head">
+              <strong class="mono" style="color:${row.highlight ? "var(--amber)" : "var(--cyan)"}">${escapeHtml(row.id)}</strong>
+              <span class="proof-pill ${row.highlight ? "amber" : ""}">${escapeHtml(row.site)}</span>
+            </div>
+            <div class="za-slots">${slotsHtml}</div>
+            <p class="za-note">${escapeHtml(row.note)}</p>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function renderBrokenFragments() {
+    const grid = document.getElementById("broken-grid");
+    if (!grid || !DATA.broken_fragments) return;
+    grid.innerHTML = DATA.broken_fragments
+      .map((f) => {
+        const ctxHtml = escapeHtml(f.context).replace("[?]", "<mark>[?]</mark>");
+        const barsHtml = f.preds
+          .map(
+            (p, i) => `
+            <div class="pred-bar-row">
+              <span style="color:${i === 0 ? "var(--emerald)" : "var(--text)"};font-weight:${i === 0 ? "700" : "400"}">#${i + 1} ${escapeHtml(p.sign)}</span>
+              <div class="pred-track"><div class="pred-fill" style="width:${Math.min(100, Math.round(p.pct * 1.6))}%"></div></div>
+              <span style="text-align:right;color:var(--muted)">${p.pct.toFixed(1)}%</span>
+            </div>
+          `
+          )
+          .join("");
+        return `
+          <article class="broken-card">
+            <div class="vessel-head">
+              <strong class="mono" style="color:var(--cyan)">${escapeHtml(f.id)} · ${escapeHtml(f.site)}</strong>
+              <span class="proof-pill">${escapeHtml(f.kind)}</span>
+            </div>
+            <div class="broken-ctx">${ctxHtml}</div>
+            <div class="pred-bars">${barsHtml}</div>
+            <p class="vessel-note">${escapeHtml(f.explain)}</p>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   renderHt13Widget();
+  renderHt31Vessels();
+  renderZaAltars();
+  renderBrokenFragments();
   renderLexicon();
 })();

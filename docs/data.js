@@ -1842,5 +1842,239 @@ window.GLYPHEION_DATA = {
       ],
       "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
     }
+  ],
+  "ht31_vessels": [
+    {
+      "word": "QA-PA₃",
+      "icon": "*815 (Jar/Vessel)",
+      "qty": "10",
+      "trade_match": "kappu (Hurrian/Aegean bowl)",
+      "note": "Written directly over the vessel icon; passes Med. trade-vessel gate (p = 0.0025)."
+    },
+    {
+      "word": "SU-PU",
+      "icon": "*415-VS (Tripod/Bowl)",
+      "qty": "10",
+      "trade_match": "sappu (Semitic/Aegean bowl)",
+      "note": "Classic Eastern Mediterranean trade-vessel word shared across Bronze Age ports."
+    },
+    {
+      "word": "KA-RO-PA₃",
+      "icon": "*416-VS (Cup/Goblet)",
+      "qty": "10",
+      "trade_match": "karabos (Aegean vessel/shell)",
+      "note": "Demonstrates Minoan special sign PA₃ (*56) mapping to labial [b/pʰ]."
+    },
+    {
+      "word": "SU-PA₃-RA",
+      "icon": "*815 (Vessel)",
+      "qty": "300",
+      "trade_match": "sapli (Hurrian/Anatolian bowl)",
+      "note": "Bulk palace store of 300 vessels; top out-of-sample LOOCV phonetic shift (+6.91 LL)."
+    },
+    {
+      "word": "PA-TA-QE",
+      "icon": "*815 (Flat Dish)",
+      "qty": "3,000",
+      "trade_match": "patane (Pre-Greek flat dish)",
+      "note": "Massive count of 3,000 small cups/dishes; echoes Classical Greek loanword patane."
+    },
+    {
+      "word": "TI-SA · PU-KO",
+      "icon": "*410-VS (Vessel)",
+      "qty": "5",
+      "trade_match": "depas (Aegean goblet — TI-SA)",
+      "note": "Opening line of HT 31 pairing vessel labels directly with a drawn goblet icon."
+    }
+  ],
+  "za_altars": [
+    {
+      "id": "IO Za 2",
+      "site": "Mount Iouktas (Peak Sanctuary)",
+      "highlight": false,
+      "slots": [
+        "A-TA-I-*301-WA-JA",
+        "JA-DI-KI-TU",
+        "—",
+        "JA-SA-SA-RA-ME",
+        "U-NA-KA-NA-SI",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "note": "Canonical 7-slot stone dedication formula from Mount Iouktas overlooking Knossos. Notice JA- on both Slot 2 (Mt. Dikte) and Slot 4 (sacred formula)."
+    },
+    {
+      "id": "PK Za 11",
+      "site": "Palaikastro (Petsophas Peak)",
+      "highlight": true,
+      "slots": [
+        "A-TA-I-*301-WA-JA",
+        "A-DI-KI-TE-TE",
+        "PI-TE-RI",
+        "A-SA-SA-RA-ME",
+        "U-NA-RU-KA-NA-TI",
+        "I-PI-NA-MI-NA",
+        "SI-RU"
+      ],
+      "note": "Lockstep grammar shift! Flipping Slot 2 from JA- to A-DI-KI-TE-TE flips Slot 4 in lockstep to A-SA-SA-RA-ME and inserts a -RU- infix inside the verb (U-NA-RU-KA-NA-TI)."
+    },
+    {
+      "id": "KO Za 1",
+      "site": "Mount Kophinas (Peak Sanctuary)",
+      "highlight": false,
+      "slots": [
+        "A-TA-I-*301-WA-JA",
+        "TU-RU-SA",
+        "DU-*314-RE",
+        "—",
+        "U-NA-KA-NA-SI",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "note": "Different mountain sanctuary, identical slot order: Slots 1, 5, 6, and 7 stay locked while Slots 2–3 swap in local place and donor names."
+    },
+    {
+      "id": "TL Za 1",
+      "site": "Troullos (Stone Ladle)",
+      "highlight": false,
+      "slots": [
+        "A-TA-I-*301-WA-JA",
+        "—",
+        "O-SU-QA-RE",
+        "JA-SA-SA-RA-ME",
+        "U-NA-KA-NA",
+        "I-PI-NA-MA",
+        "SI-RU-TE"
+      ],
+      "note": "Carved on a stone ritual ladle from Archanes/Troullos—still follows the exact same 7-slot order (100% order concordance across sanctuaries, p = 0.0005)."
+    }
+  ],
+  "broken_fragments": [
+    {
+      "id": "HT 123+124a",
+      "site": "Hagia Triada",
+      "kind": "Damaged Summary Line (SigLA)",
+      "context": "<NUM> · [?]-RO · <NUM>",
+      "explain": "Automatically restores KU-RO (“Total”) right after a column of numbers at 53.4% top-1 confidence.",
+      "preds": [
+        {
+          "sign": "KU",
+          "pct": 53.4
+        },
+        {
+          "sign": "≈1/6",
+          "pct": 2.8
+        },
+        {
+          "sign": "RU",
+          "pct": 2.0
+        }
+      ]
+    },
+    {
+      "id": "HT 6b",
+      "site": "Hagia Triada",
+      "kind": "Damaged Word Stem (SigLA)",
+      "context": "WA-[?]-NI-MI · <NUM>",
+      "explain": "Predicts medial syllable DI (46.0%) from bilateral left+right skip-frame context.",
+      "preds": [
+        {
+          "sign": "DI",
+          "pct": 46.0
+        },
+        {
+          "sign": "TA",
+          "pct": 3.0
+        },
+        {
+          "sign": "KU",
+          "pct": 2.7
+        }
+      ]
+    },
+    {
+      "id": "KH 26",
+      "site": "Khania",
+      "kind": "Chipped Clay Edge",
+      "context": "[?] · VIR+ · <NUM>",
+      "explain": "Before the MAN/PERSON ideogram and a number, predicts header sign KA (38.1%).",
+      "preds": [
+        {
+          "sign": "KA",
+          "pct": 38.1
+        },
+        {
+          "sign": "A",
+          "pct": 5.7
+        },
+        {
+          "sign": "NA",
+          "pct": 4.7
+        }
+      ]
+    },
+    {
+      "id": "ARKH 6",
+      "site": "Arkhanes / Arkhalkhori",
+      "kind": "Chipped Clay Edge",
+      "context": "TE-RI · [?]",
+      "explain": "On a broken right edge after TE-RI, predicts continuation vowel I (37.2%) ahead of SI and KU.",
+      "preds": [
+        {
+          "sign": "I",
+          "pct": 37.2
+        },
+        {
+          "sign": "SI",
+          "pct": 6.2
+        },
+        {
+          "sign": "KU",
+          "pct": 4.3
+        }
+      ]
+    },
+    {
+      "id": "KH 95",
+      "site": "Khania",
+      "kind": "Chipped Clay Edge",
+      "context": "[?] · SE · <NUM>",
+      "explain": "Predicts opening prefix KA (37.0%) before SE + numeral.",
+      "preds": [
+        {
+          "sign": "KA",
+          "pct": 37.0
+        },
+        {
+          "sign": "A",
+          "pct": 5.5
+        },
+        {
+          "sign": "GRA",
+          "pct": 2.8
+        }
+      ]
+    },
+    {
+      "id": "HT 12",
+      "site": "Hagia Triada",
+      "kind": "Chipped Commodity Slot",
+      "context": "QE-TU-NE · [?] · <NUM>",
+      "explain": "Right between an account name and a number, predicts the GRAIN ideogram GRA (36.5%)!",
+      "preds": [
+        {
+          "sign": "GRA",
+          "pct": 36.5
+        },
+        {
+          "sign": "NI",
+          "pct": 5.1
+        },
+        {
+          "sign": "SI",
+          "pct": 3.0
+        }
+      ]
+    }
   ]
 };
