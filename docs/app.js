@@ -42,9 +42,13 @@
   }
 
   // =========================================================================
-  // 1. INTERACTIVE HOVER-ON-CLAY HT 13 STAGE (Home & HT 13 Discovery Page)
+  // 1. INTERACTIVE HOVER-ON-CLAY HT 13 STAGE (Optical Scanner + RTI + Leader Beam)
   // =========================================================================
   function initHt13ClayStage() {
+    const stageEl = document.getElementById("ht13-stage");
+    const opticalLeftEl = document.getElementById("ht13-optical-left");
+    const tiltWrapEl = document.getElementById("ht13-tilt-wrap");
+    const leaderSvgEl = document.getElementById("ht13-leader-svg");
     const svgEl = document.getElementById("ht13-svg");
     const inspectorEl = document.getElementById("ht13-inspector");
     const eqTermsEl = document.getElementById("ht13-equation");
@@ -53,26 +57,85 @@
 
     const stage = DATA.ht13_stage;
     const hotspots = stage.hotspots;
-    let mode = "facsimile";
+    let mode = "ar"; // Default: AR Optical Scan on real excavated clay!
     let activeId = "re-za";
     let lockedId = null;
 
     const modeBtns = Array.from(document.querySelectorAll("[data-tablet-mode]"));
     const svgNS = "http://www.w3.org/2000/svg";
 
+    const STATUS_COLORS = {
+      solved: "#fbbf24",
+      total: "#34d399",
+      mystery: "#fb7185",
+      bridge: "#38bdf8",
+      header: "#a78bfa",
+    };
+
+    function isClayMode() {
+      return mode === "ar" || mode === "raw";
+    }
+
     function currentAsset() {
-      const raw = mode === "photo" ? stage.photo : stage.facsimile;
+      const raw = isClayMode() ? stage.photo : stage.facsimile;
       const src = raw.src.startsWith("/") ? raw.src : "/" + raw.src;
       return { ...raw, src };
     }
 
     function rectsFor(hs) {
-      return mode === "photo" ? hs.photo_rects : hs.facsimile_rects;
+      return isClayMode() ? hs.photo_rects : hs.facsimile_rects;
+    }
+
+    function updateLeaderBeam() {
+      if (!leaderSvgEl || !stageEl || !inspectorEl) return;
+      if (window.innerWidth <= 960) {
+        leaderSvgEl.innerHTML = "";
+        return;
+      }
+      const activeGroup = svgEl.querySelector(`.hotspot-group[data-hotspot-id="${CSS.escape(activeId)}"]`);
+      const hs = hotspots.find((h) => h.id === activeId);
+      if (!activeGroup || !hs) {
+        leaderSvgEl.innerHTML = "";
+        return;
+      }
+
+      const stageRect = stageEl.getBoundingClientRect();
+      const boxRect = activeGroup.getBoundingClientRect();
+      const hudRect = inspectorEl.getBoundingClientRect();
+      if (!boxRect.width || !hudRect.width) return;
+
+      const x1 = boxRect.right - stageRect.left;
+      const y1 = boxRect.top + boxRect.height * 0.5 - stageRect.top;
+      const x2 = hudRect.left - stageRect.left;
+      const y2 = hudRect.top + Math.min(46, hudRect.height * 0.24) - stageRect.top;
+      const elbowX = x1 + Math.max(24, (x2 - x1) * 0.45);
+      const col = STATUS_COLORS[hs.status] || "#38bdf8";
+
+      leaderSvgEl.setAttribute("viewBox", `0 0 ${stageRect.width} ${stageRect.height}`);
+      leaderSvgEl.innerHTML = `
+        <defs>
+          <filter id="beam-glow" x="-20%" y="-20%" width="140%" height="140%">
+            <feGaussianBlur stdDeviation="2.6" result="blur"/>
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+        </defs>
+        <path d="M ${x1.toFixed(1)} ${y1.toFixed(1)} L ${elbowX.toFixed(1)} ${y1.toFixed(1)} L ${elbowX.toFixed(1)} ${y2.toFixed(1)} L ${x2.toFixed(1)} ${y2.toFixed(1)}"
+              fill="none" stroke="${col}" stroke-opacity="0.72" stroke-width="1.5" stroke-dasharray="4 3" filter="url(#beam-glow)"/>
+        <circle cx="${x1.toFixed(1)}" cy="${y1.toFixed(1)}" r="4" fill="${col}" filter="url(#beam-glow)"/>
+        <circle cx="${x1.toFixed(1)}" cy="${y1.toFixed(1)}" r="8" fill="none" stroke="${col}" stroke-opacity="0.45" stroke-width="1.2"/>
+        <rect x="${(x2 - 3.5).toFixed(1)}" y="${(y2 - 3.5).toFixed(1)}" width="7" height="7" rx="1.5" fill="${col}" filter="url(#beam-glow)"/>
+      `;
     }
 
     function renderSvg() {
       const asset = currentAsset();
       svgEl.setAttribute("viewBox", `0 0 ${asset.width} ${asset.height}`);
+      svgEl.classList.toggle("mode-raw", mode === "raw");
+      svgEl.classList.toggle("mode-ar", mode === "ar");
+      svgEl.classList.toggle("mode-blueprint", mode === "blueprint");
       svgEl.innerHTML = "";
 
       const img = document.createElementNS(svgNS, "image");
@@ -118,11 +181,13 @@
         });
         svgEl.appendChild(g);
       }
+      requestAnimationFrame(updateLeaderBeam);
     }
 
     function renderInspector(id) {
       const hs = hotspots.find((h) => h.id === id) || hotspots[3];
       if (!inspectorEl || !hs) return;
+      inspectorEl.dataset.status = hs.status || "bridge";
 
       const asset = currentAsset();
       const firstRect = rectsFor(hs)[0];
@@ -192,6 +257,7 @@
           <a class="inspector-btn secondary" href="/galaxy?sign=${galaxyQuery}">View “${escapeHtml(primarySign)}” in 3D Galaxy →</a>
         </div>
       `;
+      requestAnimationFrame(updateLeaderBeam);
     }
 
     function syncActiveStates() {
@@ -215,6 +281,34 @@
       syncActiveStates();
       renderInspector(id);
     }
+
+    // Subtle 3D Micro-Tilt (+/- 2deg) + RTI Raking-Light Cursor Spotlight
+    if (opticalLeftEl && tiltWrapEl && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+      opticalLeftEl.addEventListener("pointermove", (e) => {
+        if (e.pointerType !== "mouse") return;
+        const rect = tiltWrapEl.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const nx = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+        const ny = Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height));
+        const tiltY = (nx - 0.5) * 4.0; // +/- 2.0deg max
+        const tiltX = (0.5 - ny) * 4.0; // +/- 2.0deg max
+        tiltWrapEl.style.setProperty("--tilt-x", `${tiltX.toFixed(2)}deg`);
+        tiltWrapEl.style.setProperty("--tilt-y", `${tiltY.toFixed(2)}deg`);
+        tiltWrapEl.style.setProperty("--rti-x", `${(nx * 100).toFixed(1)}%`);
+        tiltWrapEl.style.setProperty("--rti-y", `${(ny * 100).toFixed(1)}%`);
+        tiltWrapEl.style.setProperty("--rti-opacity", "1");
+        updateLeaderBeam();
+      });
+
+      opticalLeftEl.addEventListener("pointerleave", () => {
+        tiltWrapEl.style.setProperty("--tilt-x", "0deg");
+        tiltWrapEl.style.setProperty("--tilt-y", "0deg");
+        tiltWrapEl.style.setProperty("--rti-opacity", "0");
+        requestAnimationFrame(updateLeaderBeam);
+      });
+    }
+
+    window.addEventListener("resize", () => requestAnimationFrame(updateLeaderBeam));
 
     if (eqTermsEl) {
       const terms = [
@@ -276,7 +370,7 @@
 
     modeBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
-        mode = btn.dataset.tabletMode || "facsimile";
+        mode = btn.dataset.tabletMode || "ar";
         modeBtns.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
         renderSvg();
         renderInspector(activeId);

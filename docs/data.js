@@ -2079,12 +2079,12 @@ window.GLYPHEION_DATA = {
   ],
   "ht13_stage": {
     "photo": {
-      "src": "assets/ht13_photo_dark.jpg",
+      "src": "assets/ht13_clay_cutout.png",
       "width": 425,
       "height": 659
     },
     "facsimile": {
-      "src": "assets/ht13_facsimile_dark.png",
+      "src": "assets/ht13_blueprint_cutout.png",
       "width": 377,
       "height": 632
     },

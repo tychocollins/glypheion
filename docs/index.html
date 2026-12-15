@@ -42,31 +42,46 @@
         </p>
       </div>
 
-      <div class="clay-stage">
-        <div class="tablet-canvas-card">
-          <div class="tablet-toolbar">
-            <span class="tablet-hint">✦ Hover or tap any carved word on the clay</span>
-            <div class="mode-toggle" role="group" aria-label="Switch tablet view">
-              <button type="button" class="mode-btn" data-tablet-mode="facsimile" aria-pressed="true">Vector Blueprint</button>
-              <button type="button" class="mode-btn" data-tablet-mode="photo" aria-pressed="false">Clay Photo</button>
+      <div id="ht13-stage" class="clay-stage">
+        <!-- DYNAMIC SVG LASER LEADER BEAM (Clay Word -> Floating Glass HUD) -->
+        <svg id="ht13-leader-svg" class="leader-overlay" aria-hidden="true"></svg>
+
+        <!-- LEFT 62%: OPEN BORDERLESS OPTICAL SCANNER STAGE -->
+        <div id="ht13-optical-left" class="optical-stage-left">
+          <div class="optical-meta-bar">
+            <span class="optical-spec">HT-13 // 11.4 × 7.8 cm // HAGIA TRIADA</span>
+            <div class="mode-toggle" role="group" aria-label="Switch optical scanner mode">
+              <button type="button" class="mode-btn" data-tablet-mode="ar" aria-pressed="true">AR Optical Scan</button>
+              <button type="button" class="mode-btn" data-tablet-mode="raw" aria-pressed="false">Raw Clay</button>
+              <button type="button" class="mode-btn" data-tablet-mode="blueprint" aria-pressed="false">Vector Blueprint</button>
             </div>
           </div>
 
-          <div class="tablet-svg-wrap">
-            <svg id="ht13-svg" class="tablet-svg" viewBox="0 0 377 632" role="img" aria-label="Interactive Minoan wine tablet HT 13 with clickable carved words"></svg>
+          <div class="optical-ruler-left" aria-hidden="true">
+            <span>00.0mm</span>
+            <span>57.0mm</span>
+            <span>114.0mm</span>
+          </div>
+
+          <div class="tablet-perspective">
+            <div id="ht13-tilt-wrap" class="tablet-svg-wrap">
+              <svg id="ht13-svg" class="tablet-svg mode-ar" viewBox="0 0 425 659" role="img" aria-label="Interactive 1450 BCE Minoan clay wine tablet HT 13 under optical scanner"></svg>
+              <div class="rti-sheen" aria-hidden="true"></div>
+            </div>
           </div>
         </div>
 
+        <!-- RIGHT 38%: COMPACT FLOATING FROSTED-GLASS TELEMETRY HUD -->
         <div class="inspector-col">
-          <div id="ht13-inspector" class="inspector-card" aria-live="polite"></div>
+          <div id="ht13-inspector" class="inspector-card" data-status="solved" aria-live="polite"></div>
 
           <div class="equation-bar">
-            <div class="equation-label">Live Running Sum on HT 13: hover or click any number to highlight it on the clay</div>
+            <div class="equation-label">Live Running Sum on HT 13: hover or click any number</div>
             <div id="ht13-equation" class="equation-terms"></div>
           </div>
 
           <div>
-            <div class="equation-label" style="margin-bottom:0.4rem">Quick Jump to Any Carved Word</div>
+            <div class="equation-label" style="margin-bottom:0.35rem">Quick Jump to Any Carved Word</div>
             <div id="ht13-quick-words" class="quick-words"></div>
           </div>
         </div>

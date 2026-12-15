@@ -309,57 +309,155 @@ h3 {
 }
 
 /* ============================================================================
-   HOMEPAGE: COMPACT HERO + INTERACTIVE HOVER-ON-CLAY HT 13 STAGE
+   HOMEPAGE: COMPACT HERO + 62/38 OPTICAL ARCHAEOLOGY STAGE & FLOATING GLASS HUD
    ============================================================================ */
 .home-hero {
-  padding-block: 2.25rem 2.75rem;
+  padding-block: 1.05rem 1.85rem;
 }
 
 .home-hero-head {
-  margin-block-end: 1.65rem;
+  margin-block-end: 0.75rem;
 }
 
+.home-hero-head .eyebrow {
+  margin-block-end: 0.32rem;
+  font-size: 0.71rem;
+}
+
+.home-hero-head h1 {
+  font-size: clamp(1.42rem, 2.35vw, 2.15rem);
+  margin-block-end: 0.32rem;
+  max-inline-size: 46ch;
+}
+
+.home-hero-head .lead {
+  font-size: 0.94rem;
+  line-height: 1.5;
+  max-inline-size: 74ch;
+  color: #9fb1c8;
+}
+
+/* 62% Open Optical Stage (Left) + 38% Compact Floating Glass HUD (Right) */
 .clay-stage {
+  position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
-  gap: 1.75rem;
-  align-items: start;
+  grid-template-columns: minmax(0, 1.62fr) minmax(320px, 395px);
+  gap: 1.5rem;
+  align-items: center;
 }
 
-@media (max-width: 920px) {
+@media (max-width: 960px) {
   .clay-stage {
     grid-template-columns: 1fr;
+    gap: 1.15rem;
   }
 }
 
-.tablet-canvas-card {
-  background: var(--surface);
-  border: 1px solid var(--border-hi);
-  border-radius: 16px;
-  padding: 0.9rem;
-  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.45);
+/* Dynamic SVG Laser Leader Beam Connecting Clay Word -> Floating HUD */
+.leader-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 6;
+  overflow: visible;
 }
 
-.tablet-toolbar {
+@media (max-width: 960px) {
+  .leader-overlay {
+    display: none;
+  }
+}
+
+/* Open Borderless Optical Scanner Stage (Zero Rectangular Card Box!) */
+.optical-stage-left {
+  position: relative;
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 1.5rem 0.65rem;
+  min-block-size: min(69vh, 615px);
+  isolation: isolate;
+}
+
+/* Feathered Faint Millimeter Coordinate Grid Dissolved Directly Into the Canvas */
+.optical-stage-left::before {
+  content: "";
+  position: absolute;
+  inset: -0.5rem -1rem;
+  z-index: -2;
+  pointer-events: none;
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.048) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.048) 1px, transparent 1px);
+  background-size: 26px 26px;
+  -webkit-mask-image: radial-gradient(ellipse 76% 78% at 50% 52%, #000 44%, transparent 100%);
+  mask-image: radial-gradient(ellipse 76% 78% at 50% 52%, #000 44%, transparent 100%);
+}
+
+/* Soft Ambient Radial Glow Recessed Behind the Clay Stone */
+.optical-stage-left::after {
+  content: "";
+  position: absolute;
+  inset: 6% 14%;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(ellipse 58% 62% at 50% 52%, rgba(56, 189, 248, 0.10), rgba(251, 191, 36, 0.04) 48%, transparent 74%);
+  filter: blur(22px);
+}
+
+/* Delicate Calibration Reticles & Millimeter Ticks */
+.optical-meta-bar {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
-  margin-block-end: 0.7rem;
+  gap: 0.6rem;
+  margin-block-end: 0.55rem;
+  z-index: 4;
 }
 
-.tablet-hint {
+.optical-spec {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--amber);
+  font-size: 0.67rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(148, 163, 184, 0.72);
 }
 
+.optical-ruler-left {
+  position: absolute;
+  inset-inline-start: 0.15rem;
+  inset-block: 3.6rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  letter-spacing: 0.06em;
+  color: rgba(56, 189, 248, 0.42);
+  border-inline-start: 1px solid rgba(56, 189, 248, 0.18);
+  padding-inline-start: 0.4rem;
+}
+
+@media (max-width: 720px) {
+  .optical-ruler-left {
+    display: none;
+  }
+}
+
+/* 3-Mode Scanner Pill (AR Optical Scan · Raw Clay · Vector Blueprint) */
 .mode-toggle {
   display: inline-flex;
-  background: var(--bg);
-  border: 1px solid var(--border-hi);
-  border-radius: 8px;
-  padding: 2px;
+  background: rgba(10, 16, 29, 0.82);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-radius: 999px;
+  padding: 3px;
   gap: 2px;
 }
 
@@ -369,62 +467,126 @@ h3 {
   background: transparent;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  padding: 0.28rem 0.62rem;
-  border-radius: 6px;
+  font-size: 0.69rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
   cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mode-btn:hover {
+  color: var(--text);
 }
 
 .mode-btn[aria-pressed="true"] {
-  background: rgba(56, 189, 248, 0.20);
-  color: var(--cyan);
+  background: rgba(56, 189, 248, 0.22);
+  color: #e0f6ff;
   font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.42);
+}
+
+/* Physical 3D Micro-Tilt Container & RTI Raking-Light Sheen */
+.tablet-perspective {
+  perspective: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
 }
 
 .tablet-svg-wrap {
   position: relative;
-  border-radius: 10px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: #070b12;
-  max-inline-size: 420px;
-  margin-inline: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-block-size: min(63vh, 575px);
+  transform-style: preserve-3d;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tablet-svg-wrap {
+    transform: none !important;
+    transition: none !important;
+  }
 }
 
 .tablet-svg {
   display: block;
-  width: 100%;
-  height: auto;
+  height: min(63vh, 575px);
+  width: auto;
+  max-width: 100%;
   user-select: none;
+  overflow: visible;
+  filter:
+    drop-shadow(0 28px 52px rgba(0, 0, 0, 0.92))
+    drop-shadow(0 4px 16px rgba(56, 189, 248, 0.10));
 }
 
-/* Interactive SVG Hotspot Boxes on the Clay */
+@media (max-width: 960px) {
+  .optical-stage-left {
+    min-block-size: auto;
+    padding: 0.25rem 0.25rem 0.5rem;
+  }
+  .tablet-svg {
+    height: auto;
+    max-height: 62vh;
+    width: min(88vw, 370px);
+  }
+}
+
+/* Interactive RTI Raking-Light Cursor Sheen */
+.rti-sheen {
+  position: absolute;
+  inset: -8%;
+  pointer-events: none;
+  z-index: 3;
+  opacity: var(--rti-opacity, 0);
+  transition: opacity 0.28s ease;
+  background: radial-gradient(
+    circle 155px at var(--rti-x, 50%) var(--rti-y, 50%),
+    rgba(255, 240, 212, 0.20),
+    rgba(56, 189, 248, 0.08) 46%,
+    transparent 74%
+  );
+  mix-blend-mode: screen;
+}
+
+/* Interactive SVG Hotspot Boxes Projected Directly Onto the Carved Clay */
 .hotspot-group {
   cursor: pointer;
   outline: none;
 }
 
 .hotspot-rect {
-  fill: rgba(56, 189, 248, 0.05);
-  stroke: rgba(56, 189, 248, 0.32);
-  stroke-width: 1.8;
-  rx: 7;
-  transition: fill 0.16s ease, stroke 0.16s ease, stroke-width 0.16s ease;
+  fill: rgba(56, 189, 248, 0.04);
+  stroke: rgba(56, 189, 248, 0.42);
+  stroke-width: 1.7;
+  rx: 6;
+  transition: fill 0.16s ease, stroke 0.16s ease, stroke-width 0.16s ease, opacity 0.18s ease;
+}
+
+/* Raw Clay Mode: Keep Non-Active Boxes Invisible so Untouched Clay Shines */
+.tablet-svg.mode-raw .hotspot-group:not(.is-active):not(:hover) .hotspot-rect {
+  opacity: 0;
 }
 
 .hotspot-group:hover .hotspot-rect,
 .hotspot-group:focus-visible .hotspot-rect,
 .hotspot-group.is-active .hotspot-rect {
-  fill: rgba(56, 189, 248, 0.20);
+  opacity: 1;
+  fill: rgba(56, 189, 248, 0.18);
   stroke: #38bdf8;
-  stroke-width: 2.8;
+  stroke-width: 2.7;
 }
 
 /* Pulsing Amber Hotspot for RE-ZA Chipped Clay Mystery */
 .hotspot-group.status-solved .hotspot-rect {
-  fill: rgba(251, 191, 36, 0.16);
+  fill: rgba(251, 191, 36, 0.15);
   stroke: #fbbf24;
-  stroke-width: 2.6;
+  stroke-width: 2.5;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -434,29 +596,29 @@ h3 {
 }
 
 @keyframes amberPulse {
-  0%, 100% { stroke-opacity: 0.95; fill-opacity: 0.14; }
-  50%      { stroke-opacity: 0.45; fill-opacity: 0.26; }
+  0%, 100% { stroke-opacity: 0.96; fill-opacity: 0.12; }
+  50%      { stroke-opacity: 0.48; fill-opacity: 0.25; }
 }
 
 .hotspot-group.status-solved.is-active .hotspot-rect,
 .hotspot-group.status-solved:hover .hotspot-rect {
-  fill: rgba(251, 191, 36, 0.28);
+  fill: rgba(251, 191, 36, 0.27);
   stroke: #fbbf24;
-  stroke-width: 3.2;
+  stroke-width: 3.1;
 }
 
 /* Emerald Hotspot for KU-RO Total */
 .hotspot-group.status-total .hotspot-rect {
-  fill: rgba(52, 211, 153, 0.14);
+  fill: rgba(52, 211, 153, 0.12);
   stroke: #34d399;
-  stroke-width: 2.4;
+  stroke-width: 2.3;
 }
 
 .hotspot-group.status-total.is-active .hotspot-rect,
 .hotspot-group.status-total:hover .hotspot-rect {
-  fill: rgba(52, 211, 153, 0.26);
+  fill: rgba(52, 211, 153, 0.24);
   stroke: #34d399;
-  stroke-width: 3.2;
+  stroke-width: 3.0;
 }
 
 /* Rose Hotspot for Mystery Sign *118 */
@@ -467,34 +629,53 @@ h3 {
   stroke-width: 3.0;
 }
 
-/* Sticky Live Word Inspector Panel */
+/* Right 38%: Compact Floating Frosted-Glass Telemetry HUD */
 .inspector-col {
-  position: sticky;
-  inset-block-start: 4.75rem;
+  position: relative;
+  z-index: 8;
   display: grid;
-  gap: 1rem;
+  gap: 0.72rem;
+  max-inline-size: 400px;
+  inline-size: 100%;
+  justify-self: end;
+}
+
+@media (max-width: 960px) {
+  .inspector-col {
+    max-inline-size: none;
+    justify-self: stretch;
+  }
 }
 
 .inspector-card {
-  background: var(--surface);
-  border: 1px solid var(--border-hi);
-  border-radius: 16px;
-  padding: 1.35rem 1.45rem;
+  background: rgba(12, 19, 34, 0.78);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
   display: grid;
-  gap: 0.95rem;
+  gap: 0.72rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
+
+.inspector-card[data-status="solved"]  { border-color: rgba(251, 191, 36, 0.48); box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55), 0 0 22px rgba(251, 191, 36, 0.08); }
+.inspector-card[data-status="total"]   { border-color: rgba(52, 211, 153, 0.48); box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55), 0 0 22px rgba(52, 211, 153, 0.08); }
+.inspector-card[data-status="mystery"] { border-color: rgba(251, 113, 133, 0.48); box-shadow: 0 18px 46px rgba(0, 0, 0, 0.55), 0 0 22px rgba(251, 113, 133, 0.08); }
+.inspector-card[data-status="header"]  { border-color: rgba(167, 139, 250, 0.45); }
 
 .inspector-top {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.65rem;
+  gap: 0.45rem;
 }
 
 .inspector-word {
   font-family: var(--font-mono);
-  font-size: 1.65rem;
+  font-size: 1.32rem;
   font-weight: 800;
   color: var(--cyan);
   line-height: 1.1;
@@ -506,26 +687,26 @@ h3 {
 
 .inspector-syllables {
   font-family: var(--font-mono);
-  font-size: 0.85rem;
+  font-size: 0.76rem;
   color: var(--muted);
-  margin-block-start: 0.2rem;
+  margin-block-start: 0.16rem;
 }
 
-/* Magnified Carved Glyph Crop Box */
+/* Compact Magnified Carved Glyph Crop Box */
 .crop-preview-wrap {
-  background: #070b12;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 0.55rem 0.75rem;
+  background: rgba(7, 11, 18, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.18);
+  border-radius: 9px;
+  padding: 0.42rem 0.65rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.75rem;
 }
 
 .crop-svg {
-  height: 76px;
-  max-width: 240px;
+  height: 54px;
+  max-width: 175px;
   width: auto;
   display: block;
 }
@@ -536,75 +717,77 @@ h3 {
 }
 
 .crop-qty-label {
-  font-size: 0.68rem;
+  font-size: 0.62rem;
   color: var(--muted);
   text-transform: uppercase;
+  letter-spacing: 0.06em;
 }
 
 .crop-qty-val {
-  font-size: 1.25rem;
+  font-size: 1.04rem;
   font-weight: 800;
   color: var(--text);
 }
 
 .inspector-summary {
   margin: 0;
-  font-size: 1rem;
-  color: #dbe5f2;
-  line-height: 1.6;
+  font-size: 0.88rem;
+  color: #d6e1ee;
+  line-height: 1.52;
 }
 
 .link-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
+  gap: 0.32rem;
 }
 
 .link-chip {
   font-family: var(--font-mono);
-  font-size: 0.73rem;
-  padding: 0.22rem 0.55rem;
-  border-radius: 6px;
-  background: var(--surface-2);
+  font-size: 0.68rem;
+  padding: 0.16rem 0.48rem;
+  border-radius: 5px;
+  background: rgba(18, 28, 48, 0.78);
   border: 1px solid var(--border);
   color: var(--muted);
 }
 
 /* Live Interactive Running-Sum Equation Bar */
 .equation-bar {
-  background: var(--surface-2);
+  background: rgba(12, 19, 34, 0.72);
+  backdrop-filter: blur(12px);
   border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 0.85rem 1rem;
+  border-radius: 11px;
+  padding: 0.65rem 0.82rem;
 }
 
 .equation-label {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.64rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--muted);
-  margin-block-end: 0.45rem;
+  margin-block-end: 0.35rem;
 }
 
 .equation-terms {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.32rem;
+  gap: 0.24rem;
   font-family: var(--font-mono);
-  font-size: 0.9rem;
+  font-size: 0.80rem;
 }
 
 .eq-term {
   appearance: none;
-  background: var(--bg);
+  background: rgba(7, 11, 18, 0.85);
   border: 1px solid var(--border);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.86rem;
-  padding: 0.22rem 0.52rem;
-  border-radius: 6px;
+  font-size: 0.76rem;
+  padding: 0.16rem 0.42rem;
+  border-radius: 5px;
   cursor: pointer;
 }
 
@@ -1127,10 +1310,10 @@ dialog#lightbox::backdrop { background: rgba(4, 7, 13, 0.85); backdrop-filter: b
 .inspector-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.55rem;
-  margin-block-start: 0.9rem;
-  padding-block-start: 0.85rem;
-  border-block-start: 1px solid var(--border);
+  gap: 0.45rem;
+  margin-block-start: 0.2rem;
+  padding-block-start: 0.65rem;
+  border-block-start: 1px solid rgba(56, 189, 248, 0.16);
 }
 
 .inspector-btn {
@@ -1138,10 +1321,10 @@ dialog#lightbox::backdrop { background: rgba(4, 7, 13, 0.85); backdrop-filter: b
   align-items: center;
   gap: 0.35rem;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  padding: 0.44rem 0.82rem;
-  border-radius: 8px;
+  padding: 0.36rem 0.68rem;
+  border-radius: 7px;
   border: 1px solid rgba(56, 189, 248, 0.42);
   background: rgba(56, 189, 248, 0.12);
   color: var(--cyan);
