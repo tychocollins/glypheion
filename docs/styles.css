@@ -38,6 +38,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: clip;
   background:
     radial-gradient(ellipse 80% 45% at 50% -10%, rgba(56, 189, 248, 0.11), transparent 65%),
     var(--bg);
@@ -1602,4 +1603,214 @@ dialog#word-modal::backdrop {
 
 .footer-links-row a:hover {
   color: var(--cyan);
+}
+
+/* ============================================================================
+   COMPREHENSIVE MOBILE RESPONSIVENESS (iPhone 375px - 640px)
+   ============================================================================ */
+@media (max-width: 640px) {
+  .nav-inner {
+    padding: 0.56rem 0.72rem;
+    gap: 0.35rem;
+  }
+
+  .brand {
+    font-size: 0.76rem;
+    letter-spacing: 0.08em;
+    gap: 0.36rem;
+  }
+
+  .brand-mark {
+    inline-size: 21px;
+    block-size: 15px;
+  }
+
+  .nav-links {
+    gap: 0.12rem;
+    overflow-x: visible;
+  }
+
+  .nav-links a {
+    font-size: 0.75rem;
+    padding: 0.32rem 0.46rem;
+    border-radius: 6px;
+  }
+
+  main {
+    padding: 0 0.9rem 4rem;
+  }
+
+  .section {
+    padding-block: 1.85rem;
+  }
+
+  .home-hero {
+    padding-block: 0.85rem 1.4rem;
+  }
+
+  .home-hero-head {
+    margin-block-end: 1rem;
+  }
+
+  .home-hero-head .eyebrow {
+    font-size: 0.64rem;
+    letter-spacing: 0.07em;
+  }
+
+  .home-hero-head h1 {
+    font-size: clamp(1.55rem, 6.2vw, 2.1rem);
+    line-height: 1.12;
+    max-inline-size: none;
+  }
+
+  .home-hero-head .lead {
+    font-size: 0.87rem;
+    line-height: 1.48;
+  }
+
+  .optical-meta-bar {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.45rem;
+    margin-block-end: 0.6rem;
+  }
+
+  .optical-spec {
+    font-size: 0.62rem;
+    text-align: center;
+  }
+
+  .mode-toggle {
+    max-width: 100%;
+  }
+
+  .mode-btn {
+    font-size: 0.65rem;
+    padding: 0.28rem 0.52rem;
+    white-space: nowrap;
+  }
+
+  .optical-stage-left {
+    padding: 0.1rem 0.1rem 0.35rem;
+  }
+
+  .tablet-svg {
+    width: min(82vw, 340px);
+    height: auto;
+    max-height: 55dvh;
+  }
+
+  .inspector-card {
+    min-block-size: auto;
+    padding: 13px 14px;
+  }
+
+  .callout-proof-line {
+    white-space: normal;
+    line-height: 1.35;
+  }
+
+  .equation-terms {
+    gap: 0.22rem;
+    font-size: 0.75rem;
+  }
+
+  .eq-term {
+    font-size: 0.72rem;
+    padding: 0.16rem 0.38rem;
+  }
+
+  /* Single-column cards across Discoveries, Dictionary & Sub-pages */
+  .portal-grid,
+  .discovery-hub-grid,
+  .vessel-grid,
+  .broken-grid,
+  .paradigm-grid,
+  .commodity-grid,
+  .affix-split {
+    grid-template-columns: 1fr;
+  }
+
+  .article-wrap {
+    padding-block: 1.25rem 2.5rem;
+  }
+
+  .article-pager {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .article-pager a {
+    text-align: center;
+  }
+
+  .figure-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+    font-size: 0.78rem;
+  }
+
+  .accordion summary {
+    flex-wrap: wrap;
+    padding: 0.85rem 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .summary-p {
+    margin-inline-start: 1.25rem;
+    font-size: 0.71rem;
+  }
+
+  .accordion-body {
+    padding: 0 0.95rem 0.9rem 1.15rem;
+    font-size: 0.88rem;
+  }
+
+  .search-input {
+    max-inline-size: none;
+    width: 100%;
+  }
+
+  .filter-btn {
+    font-size: 0.71rem;
+    padding: 0.32rem 0.58rem;
+  }
+
+  .site-footer {
+    padding: 1.75rem 0.9rem 5.5rem;
+  }
+
+  .footer-grid > div:last-child {
+    justify-content: flex-start !important;
+  }
+
+  .footer-links-row {
+    justify-content: flex-start !important;
+    gap: 0.55rem 0.9rem;
+    font-size: 0.80rem;
+  }
+}
+
+@media (max-width: 385px) {
+  .brand {
+    font-size: 0.71rem;
+    letter-spacing: 0.05em;
+    gap: 0.3rem;
+  }
+
+  .brand-mark {
+    inline-size: 19px;
+    block-size: 14px;
+  }
+
+  .nav-links a {
+    font-size: 0.71rem;
+    padding: 0.28rem 0.38rem;
+  }
+
+  .mode-btn {
+    font-size: 0.61rem;
+    padding: 0.26rem 0.44rem;
+  }
 }
