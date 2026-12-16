@@ -37,65 +37,35 @@
         <a href="/discoveries">← All Scripts</a> <span>·</span> <span>Linear A</span>
       </nav>
 
-      <div class="proof-row" style="margin-bottom:0.65rem">
-        <span class="proof-pill rose">UNDECIPHERED</span>
-        <span class="proof-pill cyan">LINEAR A · 1,721 INSCRIPTIONS</span>
-      </div>
-      <h1>Linear A discoveries &amp; progress</h1>
-      <p class="sub-lead disc-sub-lead">
-        Everything on this page is strictly about <strong>Linear A</strong> (Minoan Crete, c. 1800 to 1450 BCE). A result only appears here after passing strict random-shuffle checks.
+      <h1>Linear A</h1>
+      <p class="sub-lead disc-sub-lead" style="margin-bottom:0">
+        Minoan Crete (c. 1800 to 1450 BCE) · 1,721 surviving inscriptions. Every finding below passed strict random-shuffle checks.
       </p>
 
-      <!-- STRICTLY LINEAR A PROGRESS METER -->
-      <section id="progress-tracker" class="progress-tracker" style="margin-block-start:0;margin-block-end:1.25rem" aria-label="Linear A decipherment progress"></section>
+      <!-- SINGLE SLIM HORIZONTAL PROGRESS BAR -->
+      <div id="progress-tracker" class="slim-stat-bar" aria-label="Linear A decipherment progress"></div>
 
-      <!-- WHY LINEAR A IS SO HARD TO CRACK (EVERYDAY SCALE STRIP) -->
-      <section class="stat-bar" style="margin-block:0 1.65rem" aria-label="Why Linear A is so hard to crack">
-        <div class="stat-bar-header">
-          <span class="stat-bar-header-title">Why Linear A Is So Hard to Crack</span>
-          <a class="stat-bar-header-link" href="/discoveries/rosetta-limit">See what it will take (~239,000 signs blind) -></a>
-        </div>
-        <div class="stat-bar-grid is-three">
-          <div class="stat-cell is-cyan">
-            <span class="stat-cell-kicker">Tiny Surviving Archive</span>
-            <div class="stat-cell-val">~10 typed pages</div>
-            <p>
-              Every Linear A sign ever found (~7,147 to 7,500 signs total; <strong>5,948</strong> clean syllable tokens in our dataset) fits on roughly ten typewritten pages, about the length of two or three news articles.
-            </p>
-          </div>
-          <div class="stat-cell is-amber">
-            <span class="stat-cell-kicker">Bookkeeping, Not Books</span>
-            <div class="stat-cell-val">~90% receipts</div>
-            <p>
-              Almost no stories, letters, or laws survive. Around 90% of the tablets are short palace inventory lists made of names, wine/grain/olive symbols, and numbers.
-            </p>
-          </div>
-          <div class="stat-cell is-rose">
-            <span class="stat-cell-kicker">No Bilingual Key</span>
-            <div class="stat-cell-val">0 Rosetta Stones</div>
-            <p>
-              Unlike Egyptian hieroglyphs (the Rosetta Stone) or Linear B (early Greek across 5,832 tablets), Linear A has no bilingual translation tablet and no confirmed match to any known language family.
-            </p>
-          </div>
-        </div>
-      </section>
+      <!-- ONE-LINE EVERYDAY SCALE CALLOUT -->
+      <p class="hub-scale-line">
+        <strong>Why it's hard:</strong> All surviving Linear A fits on ~10 typed pages (~7,500 signs): 90% palace receipts, 0 Rosetta Stones.
+        <a href="/discoveries/rosetta-limit">Read why -></a>
+      </p>
 
-      <!-- LINEAR A DISCOVERIES (HT 13 LEAD + FEATURED PAIR + COLLAPSED LAB NOTEBOOK) -->
-      <div id="disc-lead-slot"></div>
-      <div id="disc-featured-grid" class="featured-pair-grid"></div>
+      <!-- UNIFORM 2-COLUMN EDITORIAL DISCOVERY GRID -->
+      <div id="disc-featured-grid" class="editorial-card-grid"></div>
       <div id="disc-notebook-slot"></div>
 
       <!-- COMPACT TESTED & REJECTED BAR -->
       <div id="rejected" class="rejected-bar">
         <div>
-          <span class="proof-pill rose">What Didn't Work</span>
+          <span class="proof-pill rose">Negative Controls</span>
           <strong>Ideas we tested and threw out on Linear A</strong>
-          <span class="rejected-bar-desc">Ancient language comparisons, mystery-sign guesses, and vowel patterns that failed our random-shuffle checks.</span>
+          <span class="rejected-bar-desc">Language claims, sign guesses, and vowel patterns that failed our random-shuffle checks.</span>
         </div>
-        <a class="inspector-btn secondary" href="/rejected">See What We Tested &amp; Rejected -></a>
+        <a class="inspector-btn secondary" href="/rejected">See What Failed -></a>
       </div>
 
-      <nav class="article-pager" style="margin-top:1.35rem" aria-label="Script hubs">
+      <nav class="article-pager" style="margin-top:1.5rem" aria-label="Script hubs">
         <a href="/discoveries">← All Scripts</a>
         <a href="/discoveries/linear-b">Next Script: Linear B (Blind Control) -></a>
       </nav>
@@ -151,15 +121,7 @@
         return "rose";
       };
 
-      const isNewEntry = (dateStr) => {
-        if (!dateStr) return false;
-        const d = new Date(`${dateStr}T00:00:00Z`);
-        if (Number.isNaN(d.getTime())) return false;
-        const diffDays = (Date.now() - d.getTime()) / (1000 * 60 * 60 * 24);
-        return diffDays >= -2 && diffDays <= 30;
-      };
-
-      // 1. Render Strictly Linear A Progress Meter
+      // 1. Render Single Slim Horizontal Progress Bar (4 live-computed metrics, zero nested boxes)
       const wordSet = new Set(base.confirmed_words || []);
       const signSet = new Set(base.confirmed_signs || []);
       const tabletSet = new Set(base.balanced_tablets || []);
@@ -176,143 +138,136 @@
         }
       });
 
-      const barMetrics = [
-        {
-          label: "Words with known meaning",
-          count: wordSet.size,
-          total: base.total_clean_words || 944,
-          unit: "words",
-          tone: "cyan",
-          how: "Counts Linear A words anchored by exact accounting roles (KU-RO, PO-TO-KU-RO, KI-RO), verified Cretan place names (Phaistos, Ida, Dikte, Kydonia), or physical vessel drawings on HT 31."
-        },
-        {
-          label: "Signs with confirmed values",
-          count: signSet.size,
-          total: base.total_core_signs || 92,
-          unit: "signs",
-          tone: "emerald",
-          how: "Counts non-syllabic Linear A signs whose values are confirmed by ledger equations (10 fraction signs like J = 1/2 and B = 1/5) or unambiguous commodity pictures (wine, grain, oil, figs, people)."
-        },
-        {
-          label: "Tablets fully balanced",
-          count: tabletSet.size,
-          total: base.total_kuro_tablets || 35,
-          unit: "ledgers",
-          tone: "amber",
-          how: "Counts Linear A KU-RO ('total') tablets whose entries either sum cleanly intact (7 tablets) or resolve uniquely through exact rational algebra on damaged edges (11 tablets, including HT 13)."
-        }
-      ];
-
-      const langHow = "Counts candidate Bronze Age language families evaluated against Linear A through our pre-registered 20% holdout and semantic-slot checks (Hattic, Hurrian, Hittite/Luwian, NW Semitic, Egyptian, Pre-Greek). None matched above decoys; power audit is still pending.";
-
       const trackerEl = document.getElementById("progress-tracker");
       if (trackerEl) {
-        const barCardsHtml = barMetrics.map((m) => {
-          const pct = Math.min(100, Math.max(2.2, (m.count / m.total) * 100)).toFixed(1);
-          const displayPct = ((m.count / m.total) * 100).toFixed(1);
-          return `
-            <div class="prog-metric">
-              <div class="prog-metric-head">
-                <span class="prog-metric-label">${esc(m.label)}</span>
-                <span class="prog-metric-num mono"><strong>${m.count}</strong> / ${m.total}</span>
-              </div>
-              <div class="prog-bar-track" role="progressbar" aria-valuenow="${m.count}" aria-valuemin="0" aria-valuemax="${m.total}" aria-label="${esc(m.label)}">
-                <div class="prog-bar-fill tone-${m.tone}" style="width:${pct}%"></div>
-              </div>
-              <div class="prog-metric-foot">
-                <span class="prog-metric-sub mono">${displayPct}% of ${m.total} ${esc(m.unit)}</span>
-                <span class="how-tip" tabindex="0">How we count<span class="how-tip-box" role="tooltip">${esc(m.how)}</span></span>
-              </div>
-            </div>
-          `;
-        }).join("");
-
-        const langCardHtml = `
-          <div class="prog-metric prog-metric-count">
-            <div class="prog-metric-head">
-              <span class="prog-metric-label">Languages tested · none matched yet</span>
-            </div>
-            <div class="prog-count-val mono"><strong>${langSet.size} tested</strong></div>
-            <div class="prog-metric-foot">
-              <span class="prog-metric-sub mono">Power audit pending</span>
-              <span class="how-tip" tabindex="0">How we count<span class="how-tip-box" role="tooltip">${esc(langHow)}</span></span>
-            </div>
-          </div>
-        `;
-
         trackerEl.innerHTML = `
-          <div class="prog-header">
-            <div class="proof-row" style="align-items:center">
-              <span class="proof-pill cyan">LINEAR A ONLY</span>
-              <span class="eyebrow" style="margin:0">Linear A Decipherment Progress</span>
-            </div>
-            <span class="mono" style="font-size:0.71rem;color:var(--muted)">Strictly Linear A (1,721 inscriptions) · Computed live from discoveries.js</span>
+          <div class="slim-stat-item">
+            <div class="slim-stat-val">${wordSet.size} <span>/ ${base.total_clean_words || 944}</span></div>
+            <div class="slim-stat-lbl">Known word meanings</div>
           </div>
-          <div class="prog-grid">${barCardsHtml}${langCardHtml}</div>
+          <div class="slim-stat-item">
+            <div class="slim-stat-val">${signSet.size} <span>/ ${base.total_core_signs || 92}</span></div>
+            <div class="slim-stat-lbl">Confirmed sign values</div>
+          </div>
+          <div class="slim-stat-item">
+            <div class="slim-stat-val">${tabletSet.size} <span>/ ${base.total_kuro_tablets || 35}</span></div>
+            <div class="slim-stat-lbl">Balanced ledgers</div>
+          </div>
+          <div class="slim-stat-item">
+            <div class="slim-stat-val">${langSet.size} <span>tested</span></div>
+            <div class="slim-stat-lbl">Languages · none matched yet</div>
+          </div>
         `;
       }
 
-      // 2. Render Linear A Featured Cards (HT 13 Lead + 2-Card Row) + Collapsed Lab Notebook
-      const renderFeaturedPills = (it) => {
-        const label = it.status_label || it.status;
-        const pills = [`<span class="proof-pill ${statusTone(it.status)}">${esc(label)}</span>`];
-        if (isNewEntry(it.date)) pills.push(`<span class="new-badge">NEW</span>`);
-        if (it.extra_pill) pills.push(`<span class="proof-pill amber">${esc(it.extra_pill)}</span>`);
-        return pills.join("");
-      };
-
-      const renderCardMedia = (it, isLead) => {
-        if (it.status === "CONFIRMED" && (it.kind === "word" || it.kind === "sign") && it.glyphs) {
-          const tabletsHtml = (it.tablets || []).map((t) => `<span class="glyph-tablet-chip">${esc(t)}</span>`).join("");
+      // 2. Clean Single-Focus Visual per Discovery Card (No shrunk multi-panel dashboards)
+      const renderCardVisual = (it) => {
+        if (it.id === "ht13-wine-ledger") {
           return `
-            <div class="glyph-decipher-stage">
-              <div class="glyph-decipher-chars" aria-label="Linear A glyphs">${esc(it.glyphs)}</div>
-              <div class="glyph-decipher-reading mono">${esc(it.reading || "")}</div>
-              <div class="glyph-decipher-meaning">"${esc(it.meaning || "")}"</div>
-              ${tabletsHtml ? `<div class="glyph-tablet-row">${tabletsHtml}</div>` : ""}
+            <div class="editorial-card-media">
+              <img class="clay-hero-img" src="/assets/ht13_clay_cutout.png" alt="Excavated Minoan clay wine tablet HT 13">
+              <span class="clay-stage-caption">HT 13 · RE-ZA = 5 · 130.5</span>
             </div>
           `;
         }
-        if (isLead) {
-          return `<div class="discovery-lead-media"><img src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}"></div>`;
-        }
-        return `<img class="discovery-thumb" src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}" loading="lazy">`;
-      };
-
-      const leadItem = items.find((it) => it.featured && it.lead) || items[0];
-      const featuredItems = items.filter((it) => it.featured && it.id !== leadItem.id);
-      const notebookItems = items.filter((it) => !it.featured);
-
-      const leadSlot = document.getElementById("disc-lead-slot");
-      if (leadSlot && leadItem) {
-        leadSlot.innerHTML = `
-          <a class="discovery-card discovery-lead-card" href="${esc(leadItem.evidence_link)}">
-            ${renderCardMedia(leadItem, true)}
-            <div class="discovery-card-body discovery-lead-body">
-              <div class="proof-row">${renderFeaturedPills(leadItem)}</div>
-              <h2>${esc(leadItem.title)}</h2>
-              <p>${esc(leadItem.summary)}</p>
-              <p class="why-matters"><strong>Why it matters:</strong> ${esc(leadItem.why_it_matters)}</p>
-              <div class="disc-card-foot">
-                <span class="portal-cta">${esc(leadItem.cta || "Read Evidence ->")}</span>
-                <span class="mono" style="font-size:0.71rem;color:var(--muted)">${esc(leadItem.stats)}</span>
+        if (it.id === "no-language-match") {
+          return `
+            <div class="editorial-card-media" aria-hidden="true">
+              <div class="card-viz">
+                <div class="card-viz-row">
+                  <div class="card-viz-head">
+                    <span>Blind Greek Control (Linear B)</span>
+                    <strong style="color:var(--emerald)">91.8%</strong>
+                  </div>
+                  <div class="card-viz-track">
+                    <div class="card-viz-fill" style="width:91.8%;background:linear-gradient(90deg,#10b981,#34d399)"></div>
+                  </div>
+                </div>
+                <div class="card-viz-row">
+                  <div class="card-viz-head">
+                    <span>6 Ancient Languages on Linear A</span>
+                    <strong style="color:var(--rose)">0 of 6</strong>
+                  </div>
+                  <div class="card-viz-track">
+                    <div class="card-viz-fill" style="width:2.5%;background:#fb7185"></div>
+                  </div>
+                </div>
+                <div class="card-viz-sub">
+                  <span>Hattic</span><span>·</span><span>Hurrian</span><span>·</span><span>Hittite</span><span>·</span><span>Semitic</span><span>·</span><span>Egyptian</span><span>·</span><span>Pre-Greek</span>
+                </div>
               </div>
             </div>
-          </a>
+          `;
+        }
+        if (it.id === "rosetta-limit") {
+          return `
+            <div class="editorial-card-media" aria-hidden="true">
+              <svg class="card-viz-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <line x1="36" y1="136" x2="394" y2="136" stroke="#1e2b42" stroke-width="1"/>
+                <line x1="36" y1="22" x2="36" y2="136" stroke="#1e2b42" stroke-width="1"/>
+                <line x1="112" y1="22" x2="112" y2="136" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="4 4"/>
+                <path d="M 48 122 C 118 112, 232 74, 376 32" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="112" cy="110" r="5.5" fill="#fb7185"/>
+                <circle cx="376" cy="32" r="5.5" fill="#34d399"/>
+                <text x="122" y="114" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Today: 5,948 signs</text>
+                <text x="122" y="128" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">~10 typed pages (0 clues)</text>
+                <text x="234" y="29" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Blind target: ~239,000</text>
+                <text x="282" y="44" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">40x larger (or 1 bilingual)</text>
+                <text x="36" y="154" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">SURVIVING TEXT VOLUME -></text>
+              </svg>
+            </div>
+          `;
+        }
+        if (it.id === "mountain-prayers") {
+          return `
+            <div class="editorial-card-media" aria-hidden="true">
+              <div class="card-viz">
+                <div class="card-viz-row">
+                  <div class="card-viz-head">
+                    <span>Linear B Greek words ending in "-o"</span>
+                    <strong style="color:var(--cyan)">47.9%</strong>
+                  </div>
+                  <div class="card-viz-track">
+                    <div class="card-viz-fill" style="width:47.9%;background:linear-gradient(90deg,#0284c7,#38bdf8)"></div>
+                  </div>
+                </div>
+                <div class="card-viz-row">
+                  <div class="card-viz-head">
+                    <span>Linear A Minoan words ending in "-o"</span>
+                    <strong style="color:var(--amber)">3.0%</strong>
+                  </div>
+                  <div class="card-viz-track">
+                    <div class="card-viz-fill" style="width:3.5%;background:linear-gradient(90deg,#d97706,#fbbf24)"></div>
+                  </div>
+                </div>
+                <div class="card-viz-sub">
+                  <span>100% 7-word altar order</span><span>·</span><span>118 word families</span><span>·</span><span>15 prefixes / 18 suffixes</span>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+        return `
+          <div class="editorial-card-media">
+            <img class="clay-hero-img" src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}" loading="lazy">
+          </div>
         `;
-      }
+      };
+
+      // 3. Uniform 2-Column Editorial Grid (4 core stories) + Collapsed Lab Notebook
+      const featuredItems = items.filter((it) => it.featured);
+      const notebookItems = items.filter((it) => !it.featured);
 
       const featGrid = document.getElementById("disc-featured-grid");
       if (featGrid) {
         featGrid.innerHTML = featuredItems.map((it) => `
-          <a class="discovery-card ${it.kind === "word" || it.kind === "sign" ? "is-glyph-card" : ""}" href="${esc(it.evidence_link)}">
-            ${renderCardMedia(it, false)}
-            <div class="discovery-card-body">
-              <div class="proof-row">${renderFeaturedPills(it)}</div>
-              <h3>${esc(it.title)}</h3>
+          <a class="editorial-card" href="${esc(it.evidence_link)}">
+            ${renderCardVisual(it)}
+            <div class="editorial-card-body">
+              <span class="proof-pill ${statusTone(it.status)}">${esc(it.status_label || it.status)}</span>
+              <h2>${esc(it.title)}</h2>
               <p>${esc(it.summary)}</p>
-              <p class="why-matters"><strong>Why it matters:</strong> ${esc(it.why_it_matters)}</p>
-              <span class="portal-cta">${esc(it.cta || "Read Evidence ->")}</span>
+              <span class="editorial-card-cta">Read story -></span>
             </div>
           </a>
         `).join("");
@@ -327,14 +282,14 @@
               <strong>${esc(it.title)}</strong>
               <span>${esc(it.summary)}</span>
             </div>
-            <span class="lab-row-link">${esc(it.cta || "Read note ->")}</span>
+            <span class="lab-row-link">Read note -></span>
           </a>
         `).join("");
 
         nbSlot.innerHTML = `
           <details class="lab-notebook">
             <summary class="lab-notebook-summary">
-              <span class="lab-notebook-bar-text"><strong>Linear A Lab Notebook</strong> · ${notebookItems.length} supporting studies</span>
+              <span class="lab-notebook-bar-text"><strong>Supporting Studies</strong> · ${notebookItems.length} additional notes</span>
               <span class="lab-notebook-expand mono">Expand</span>
             </summary>
             <div class="lab-notebook-list">${rowsHtml}</div>
