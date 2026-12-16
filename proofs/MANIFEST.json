@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T06:21:22Z",
+  "generated_utc": "2026-12-16T06:40:15Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 22,
-  "total_bytes": 1585452,
+  "total_proof_files": 24,
+  "total_bytes": 1698620,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -439,6 +439,45 @@
       "reproduce_command": "glypheion audit-accounting-ratios",
       "figure": null,
       "test_suite": "tests/test_accounting_ratios.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 2 (Prosopography)",
+      "file": "14_prosopography_slots.json",
+      "source_path": "data/processed/prosopography_slots_report.json",
+      "title": "Step 2 Proper-Noun Slots, Prosopography Roster Networks & Cross-Script Linear B Onomastics",
+      "status": "AUDITED",
+      "bytes": 109590,
+      "sha256": "832c885ffad9198daaa9b3494f6a4f753aab135d3592515401b9ba6d46440294",
+      "reproduce_command": "glypheion audit-prosopography",
+      "figure": null,
+      "test_suite": "tests/test_prosopography_slots.py",
+      "headline_metrics": {
+        "thresholds_sha256": "dbb3f0cffc260048",
+        "tracked_recurring_words": 61,
+        "global_slot_rigidity_z": -10.88,
+        "global_slot_rigidity_verdict": "CONFIRMED",
+        "within_site_hand_lock_z": 6.69,
+        "within_site_hand_lock_verdict": "CONFIRMED",
+        "tablet_site_lock_z": 5.37,
+        "roster_network_edges": 27,
+        "roster_network_z": 7.21,
+        "roster_network_verdict": "CONFIRMED",
+        "combined_knossos_verdict": "SUGGESTIVE",
+        "combined_crete_specificity_verdict": "NULL"
+      }
+    },
+    {
+      "phase": "Step 2 (Prosopography TXT)",
+      "file": "14_prosopography_slots.txt",
+      "source_path": "outputs/prosopography_slots_report.txt",
+      "title": "Plain-Text Step 2 Proper-Noun Slots & Prosopography Network Report",
+      "status": "AUDITED",
+      "bytes": 3578,
+      "sha256": "5520d6193ac1b083f7d87209fa7db265e426afd860b8a19b4cf907d5bced59c8",
+      "reproduce_command": "glypheion audit-prosopography",
+      "figure": null,
+      "test_suite": "tests/test_prosopography_slots.py",
       "headline_metrics": {}
     }
   ]

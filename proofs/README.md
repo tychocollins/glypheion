@@ -30,6 +30,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Phase 12 (Core Audit TXT) | [`12_core_discoveries_audit.txt`](./12_core_discoveries_audit.txt) — Plain-Text Pre-Registered Core-Discoveries Audit Report | `AUDITED` | `47eb42f1f429` | 5.4 KB | `glypheion audit-core` |
 | Step 1A (Ratios) | [`13_accounting_ratios.json`](./13_accounting_ratios.json) — Step 1A Cross-Tablet Commodity Ratios, Proportions, Balance & Scribal-Hand Audit | `AUDITED` | `6ac50a22d065` | 33.9 KB | `glypheion audit-accounting-ratios` |
 | Step 1A (Ratios TXT) | [`13_accounting_ratios.txt`](./13_accounting_ratios.txt) — Plain-Text Step 1A Cross-Tablet Commodity Ratios & Accounting Syntax Report | `AUDITED` | `6a6d531e0d00` | 6.8 KB | `glypheion audit-accounting-ratios` |
+| Step 2 (Prosopography) | [`14_prosopography_slots.json`](./14_prosopography_slots.json) — Step 2 Proper-Noun Slots, Prosopography Roster Networks & Cross-Script Linear B Onomastics | `AUDITED` | `832c885ffad9` | 107.0 KB | `glypheion audit-prosopography` |
+| Step 2 (Prosopography TXT) | [`14_prosopography_slots.txt`](./14_prosopography_slots.txt) — Plain-Text Step 2 Proper-Noun Slots & Prosopography Network Report | `AUDITED` | `5520d6193ac1` | 3.5 KB | `glypheion audit-prosopography` |
 
 ## How to Verify Integrity
 

@@ -718,6 +718,21 @@ def audit_accounting_ratios_cmd(
     console.print(format_accounting_ratios_report(report), markup=False)
 
 
+@app.command("audit-prosopography")
+def audit_prosopography_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261230, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 2 proper-noun slot, prosopography roster network & cross-script Linear B onomastics audit."""
+    from glypheion.prosopography_slots import (
+        format_prosopography_report,
+        run_prosopography_audit,
+    )
+
+    report = run_prosopography_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_prosopography_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

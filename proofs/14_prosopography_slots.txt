@@ -1,0 +1,42 @@
+======================================================================================
+GLYPHEION STEP 2: PROPER-NOUN SLOTS, PROSOPOGRAPHY & CROSS-SCRIPT ONOMASTICS
+Pre-Registered Thresholds SHA-256: dbb3f0cffc26004831d78bb11839a69d360238cae17a4f7394e4b01ddccef5a4
+======================================================================================
+
+1. SYNTACTIC SLOT, SCRIBAL-HAND & SITE CONCENTRATION (N=1,000 SHUFFLES)
+--------------------------------------------------------------------------------------
+  Tracked recurring words (>=3 occs, >=2 tabs): 61 (from 1,253 word occurrences)
+  Global Slot Rigidity:  norm_H=0.2316 vs null 0.4682 (z=-10.88, p=0.00100) -> [CONFIRMED]
+  Per-word Slot Locks:   0 CONFIRMED, 1 SUGGESTIVE / 61
+  Within-Site Hand Lock: mean_purity=0.5241 vs null 0.3637 (n=28, z=+6.69, p=0.00100) -> [CONFIRMED]
+  Tablet Site Lock:      mean_purity=0.8249 vs null 0.6401 (n=57, z=+5.37, p=0.00100) -> [CONFIRMED]
+
+2. RECIPIENT PROSOPOGRAPHY NETWORKS VS. HEADER / PLACE OPERATORS
+--------------------------------------------------------------------------------------
+  Partition: 32 RECIPIENT_ENTRY | 5 HEADER/PLACE | 24 MIXED
+  Top Recipients: ['SA-RA₂', 'KU-PA₃-NU', 'DA-RE', 'DI-NA-U', 'MA-DI', 'SA-RU', 'KU-NI-SU', '*306-TU', 'A-SE', 'DA-ME']
+  Top Headers:    ['KA-PA', '*21F-TU-NE', 'A-KA-RU', 'DA-QE-RA', 'U-*34-SI']
+  Cross-Tablet Recipient Roster Network (28 multi-recipient tabs): obs=27 recurring pairs (wt=69) vs null 8.64 +/- 2.55 (z=+7.21, p=0.00100) -> [CONFIRMED]
+    Roster (5 names across 5 tabs ['HT10a', 'HT10b', 'HT122a', 'HT7a', 'HT85a']): DA-RE, DA-RI-DA, DA-SI-*118, TA-NA-TI, U-*325-ZA | comms=['VIR']
+    Roster (5 names across 4 tabs ['HT86a', 'HT86b', 'HT95a', 'HT95b']): DA-ME, DI-DE-RU, KU-NI-SU, MI-NU-TE, SA-RU | comms=['GRA']
+    Roster (5 names across 3 tabs ['HT122a', 'HT9a', 'HT9b']): *306-TU, *324-DI-RA, DI-NA-U, PA-DE, TA-I-AROM | comms=['VIN']
+    Roster (2 names across 3 tabs ['ZA15a', 'ZA4a', 'ZA5b']): *28B-NU-MA-RE, SI-PI-KI | comms=[]
+    Roster (2 names across 2 tabs ['HT3', 'PH(?)31a']): KU-PA₃-NU, MA-DI | comms=[]
+  Recipient vs. Header Affix Split: 5 tested -> 0 CONFIRMED, 0 SUGGESTIVE
+
+3. CROSS-SCRIPT LINEAR A <-> LINEAR B ONOMASTICS (KNOSSOS VS. MAINLAND CONTROL)
+--------------------------------------------------------------------------------------
+  [RECIPIENT_ENTRY_CANDIDATES] (n=32 LA words): Knossos exact=4 (null=1.48, z=+2.24, p=0.04595) | Mainland exact=3 (null=0.82, z=+2.53) | KN-ML diff=+1 (z=+0.28, p=0.55644)
+    Verdicts: Knossos=[NULL] | Crete-Specificity=[NULL]
+    Knossos exact matches (all individual matches SUGGESTIVE): ['MA-DI', 'SA-MA', 'TA-NA-TI', 'PA-DE']
+    Mainland exact matches: ['MA-DI', 'A-SE', 'SA-MA']
+  [HEADER_OPERATOR_OR_PLACE_CANDIDATES] (n=5 LA words): Knossos exact=1 (null=0.18, z=+2.10, p=0.17882) | Mainland exact=1 (null=0.12, z=+2.68) | KN-ML diff=+0 (z=-0.15, p=0.94605)
+    Verdicts: Knossos=[NULL] | Crete-Specificity=[NULL]
+    Knossos exact matches (all individual matches SUGGESTIVE): ['KA-PA']
+    Mainland exact matches: ['KA-PA']
+  [COMBINED_ACCOUNTING_CANDIDATES] (n=37 LA words): Knossos exact=5 (null=1.7, z=+2.87, p=0.01299) | Mainland exact=4 (null=0.97, z=+3.17) | KN-ML diff=+1 (z=+0.21, p=0.54645)
+    Verdicts: Knossos=[SUGGESTIVE] | Crete-Specificity=[NULL]
+    Knossos exact matches (all individual matches SUGGESTIVE): ['MA-DI', 'SA-MA', 'TA-NA-TI', 'PA-DE', 'KA-PA']
+    Mainland exact matches: ['MA-DI', 'A-SE', 'SA-MA', 'KA-PA']
+
+======================================================================================

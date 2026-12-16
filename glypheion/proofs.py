@@ -261,6 +261,25 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "within_scribe_hand_verdict": h3["within_scribe_hand_quantity_consistency"]["verdict"],
         }
 
+    if dest_name == "14_prosopography_slots.json":
+        p1 = data["pillar_2_1_slot_and_hand_concentration"]
+        p2 = data["pillar_2_2_prosopography_and_operator_separation"]
+        p3 = data["pillar_2_3_cross_script_onomastics"]
+        return {
+            "thresholds_sha256": data["preregistered_thresholds_sha256"][:16],
+            "tracked_recurring_words": p1["n_tracked_recurring_words"],
+            "global_slot_rigidity_z": p1["global_slot_rigidity"]["z_score"],
+            "global_slot_rigidity_verdict": p1["global_slot_rigidity"]["verdict"],
+            "within_site_hand_lock_z": p1["global_within_site_scribal_hand_concentration"]["z_score"],
+            "within_site_hand_lock_verdict": p1["global_within_site_scribal_hand_concentration"]["verdict"],
+            "tablet_site_lock_z": p1["global_tablet_site_concentration"]["z_score"],
+            "roster_network_edges": p2["prosopography_roster_network"]["observed_recurring_pair_edges"],
+            "roster_network_z": p2["prosopography_roster_network"]["edge_count_z"],
+            "roster_network_verdict": p2["prosopography_roster_network"]["verdict"],
+            "combined_knossos_verdict": p3["combined_accounting_candidates_audit"]["class_level_knossos_verdict"],
+            "combined_crete_specificity_verdict": p3["combined_accounting_candidates_audit"]["class_level_crete_specificity_verdict"],
+        }
+
     return {}
 
 
@@ -484,6 +503,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-accounting-ratios",
         "figure": None,
         "test_suite": "tests/test_accounting_ratios.py",
+    },
+    {
+        "phase": "Step 2 (Prosopography)",
+        "source": "data/processed/prosopography_slots_report.json",
+        "dest": "14_prosopography_slots.json",
+        "title": "Step 2 Proper-Noun Slots, Prosopography Roster Networks & Cross-Script Linear B Onomastics",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-prosopography",
+        "figure": None,
+        "test_suite": "tests/test_prosopography_slots.py",
+    },
+    {
+        "phase": "Step 2 (Prosopography TXT)",
+        "source": "outputs/prosopography_slots_report.txt",
+        "dest": "14_prosopography_slots.txt",
+        "title": "Plain-Text Step 2 Proper-Noun Slots & Prosopography Network Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-prosopography",
+        "figure": None,
+        "test_suite": "tests/test_prosopography_slots.py",
     },
 ]
 
