@@ -160,13 +160,13 @@
         `;
       }
 
-      // 2. Clean Single-Focus Visual per Discovery Card (No shrunk multi-panel dashboards)
+      // 2. Clean Single-Focus Visual per Discovery Card (No shrunk dashboards or dense code lists)
       const renderCardVisual = (it) => {
         if (it.id === "ht13-wine-ledger") {
           return `
             <div class="editorial-card-media">
-              <img class="clay-hero-img" src="/assets/ht13_clay_cutout.png" alt="Excavated Minoan clay wine tablet HT 13">
-              <span class="clay-stage-caption">HT 13 · RE-ZA = 5 · 130.5</span>
+              <img class="clay-hero-img" src="/assets/ht13_clay_cutout.png" alt="Excavated Minoan clay wine tablet">
+              <span class="clay-stage-caption">Wine receipt · 130.5 balanced</span>
             </div>
           `;
         }
@@ -176,8 +176,8 @@
               <div class="card-viz">
                 <div class="card-viz-row">
                   <div class="card-viz-head">
-                    <span>Blind Greek Control (Linear B)</span>
-                    <strong style="color:var(--emerald)">91.8%</strong>
+                    <span>Blind test on solved Greek</span>
+                    <strong style="color:var(--emerald)">92% matched</strong>
                   </div>
                   <div class="card-viz-track">
                     <div class="card-viz-fill" style="width:91.8%;background:linear-gradient(90deg,#10b981,#34d399)"></div>
@@ -185,15 +185,12 @@
                 </div>
                 <div class="card-viz-row">
                   <div class="card-viz-head">
-                    <span>6 Ancient Languages on Linear A</span>
-                    <strong style="color:var(--rose)">0 of 6</strong>
+                    <span>Six ancient languages on Linear A</span>
+                    <strong style="color:var(--rose)">0 of 6 matched</strong>
                   </div>
                   <div class="card-viz-track">
                     <div class="card-viz-fill" style="width:2.5%;background:#fb7185"></div>
                   </div>
-                </div>
-                <div class="card-viz-sub">
-                  <span>Hattic</span><span>·</span><span>Hurrian</span><span>·</span><span>Hittite</span><span>·</span><span>Semitic</span><span>·</span><span>Egyptian</span><span>·</span><span>Pre-Greek</span>
                 </div>
               </div>
             </div>
@@ -209,10 +206,8 @@
                 <path d="M 48 122 C 118 112, 232 74, 376 32" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
                 <circle cx="112" cy="110" r="5.5" fill="#fb7185"/>
                 <circle cx="376" cy="32" r="5.5" fill="#34d399"/>
-                <text x="122" y="114" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Today: 5,948 signs</text>
-                <text x="122" y="128" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">~10 typed pages (0 clues)</text>
-                <text x="234" y="29" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Blind target: ~239,000</text>
-                <text x="282" y="44" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10">40x larger (or 1 bilingual)</text>
+                <text x="124" y="114" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Today: ~10 typed pages</text>
+                <text x="242" y="29" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Blind target: ~40x more</text>
                 <text x="36" y="154" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">SURVIVING TEXT VOLUME -></text>
               </svg>
             </div>
@@ -224,8 +219,8 @@
               <div class="card-viz">
                 <div class="card-viz-row">
                   <div class="card-viz-head">
-                    <span>Linear B Greek words ending in "-o"</span>
-                    <strong style="color:var(--cyan)">47.9%</strong>
+                    <span>Early Greek words ending in "-o"</span>
+                    <strong style="color:var(--cyan)">48%</strong>
                   </div>
                   <div class="card-viz-track">
                     <div class="card-viz-fill" style="width:47.9%;background:linear-gradient(90deg,#0284c7,#38bdf8)"></div>
@@ -233,15 +228,12 @@
                 </div>
                 <div class="card-viz-row">
                   <div class="card-viz-head">
-                    <span>Linear A Minoan words ending in "-o"</span>
-                    <strong style="color:var(--amber)">3.0%</strong>
+                    <span>Minoan words ending in "-o"</span>
+                    <strong style="color:var(--amber)">3%</strong>
                   </div>
                   <div class="card-viz-track">
                     <div class="card-viz-fill" style="width:3.5%;background:linear-gradient(90deg,#d97706,#fbbf24)"></div>
                   </div>
-                </div>
-                <div class="card-viz-sub">
-                  <span>100% 7-word altar order</span><span>·</span><span>118 word families</span><span>·</span><span>15 prefixes / 18 suffixes</span>
                 </div>
               </div>
             </div>
