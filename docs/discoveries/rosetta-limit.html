@@ -45,31 +45,50 @@
         </p>
       </div>
 
-      <!-- PLAIN-ENGLISH 3-PART FRONT DOOR -->
-      <div class="plain-trio">
-        <section class="plain-card is-did">
-          <h2>What we did</h2>
-          <p>
-            We took our solved Greek Linear B archive (which has roughly ten times as much text as Linear A), shrank it step by step down to Linear A's tiny size, and ran our blind decipherment test at every size to see where the math stops having enough clues.
-          </p>
-        </section>
+      <!-- VISUAL CLAY-VOLUME SCALE COMPARISON -->
+      <section class="scale-box" aria-label="Surviving Linear A volume vs blind decipherment target">
+        <p class="scale-analogy">
+          Trying to decode Linear A blindly today is like trying to piece together a 400-page novel from 10 torn pages.
+        </p>
+        <div class="scale-track-wrap">
+          <div class="scale-track" role="img" aria-label="5,948 surviving Linear A symbols is roughly 2.5 percent of the 239,000 symbols needed for a blind read">
+            <div class="scale-fill-now"></div>
+          </div>
+          <div class="scale-meta">
+            <span class="scale-now-lbl">Today's archive: 5,948 readable symbols (~2.5%)</span>
+            <span class="scale-target-lbl">Fully blind target (no bilingual stone): ~239,000 symbols (40x larger)</span>
+          </div>
+        </div>
+        <div class="scale-stats-row">
+          <div class="scale-stat-cell">
+            <strong>190 -> 0</strong>
+            <span>Repeating grammar clues vanish when solved Greek is shrunk to Linear A's size.</span>
+          </div>
+          <div class="scale-stat-cell">
+            <strong>+22.5 pts</strong>
+            <span>Accuracy climbs predictably every time surviving clay multiplies by 10x.</span>
+          </div>
+          <div class="scale-stat-cell">
+            <strong>1 Bilingual</strong>
+            <span>A single Minoan-Greek or Minoan-Egyptian inscription would bypass the 40x gap.</span>
+          </div>
+        </div>
+      </section>
 
-        <section class="plain-card is-found">
-          <h2>What we found</h2>
-          <ul>
-            <li><strong>At Linear A's current size, grammar clues dry up:</strong> When solved Greek is shrunk down to Linear A's <strong>5,948</strong> readable symbols, the repeating word-ending patterns Ventris relied on drop from <strong>190 down to 0</strong>.</li>
-            <li><strong>A clear, measurable target:</strong> Reading Linear A completely blind without a dictionary takes roughly <strong>239,000 symbols</strong> (about <strong>40 times</strong> what has been found so far).</li>
-            <li><strong>That gap can close:</strong> New Linear A tablets and carved stones still turn up in Cretan excavations regularly, and discovering even a single bilingual inscription (Minoan paired with Greek or Egyptian) would shortcut the blind-data requirement immediately.</li>
-          </ul>
-        </section>
+      <section class="story-prose">
+        <h2>Why we shrank solved Greek to measure the gap</h2>
+        <p>
+          Think of trying to solve a giant crossword puzzle when almost all the clues have been ripped off the page. Even the smartest human or computer needs enough crossing words before the grid snaps into place. To measure exactly how much text a blind decipherment needs, we took solved Greek Linear B (roughly ten times larger than Linear A), cut it down slice by slice, and ran our blind solver at every size.
+        </p>
+        <p>
+          The moment solved Greek shrinks down to Linear A's <strong>5,948</strong> readable symbols, the repeating word-ending patterns that let Alice Kober and Michael Ventris crack Linear B drop from <strong>190 all the way down to 0</strong>. Even a language we know is Greek stops giving a blind algorithm enough repeating pairs to lock every sound down.
+        </p>
 
-        <section class="plain-card is-how">
-          <h2>How we did it</h2>
-          <p>
-            Think of trying to solve a giant crossword puzzle when you only have three clues left. Even the smartest solver cannot uniquely fill in the grid until enough crossing words survive. By testing our own blind solver on smaller and smaller slices of solved Linear B, we got a straight, predictable line showing how accuracy climbs every time the amount of surviving clay multiplies by ten.
-          </p>
-        </section>
-      </div>
+        <h2>How the gap can close</h2>
+        <p>
+          Measuring the target turns an old mystery into a clear roadmap. Archaeologists still uncover new Linear A tablets, stone offering tables, and gold rings in Crete regularly, steadily adding fresh words to the archive. And the ~239,000-symbol number only applies to a <em>purely blind</em> read with zero outside help: finding even one short bilingual text pairing Minoan with Greek, Egyptian, or Akkadian would shortcut that requirement overnight.
+        </p>
+      </section>
 
       <figure class="figure-frame">
         <button type="button" class="figure-btn" data-lightbox-src="/assets/thumb_shannon_ceiling.png" data-lightbox-title="Linear B Downsampling Curve: How Decipherment Accuracy Scales With Text Volume">
@@ -81,11 +100,11 @@
         </button>
       </figure>
 
-      <!-- COLLAPSIBLE TECHNICAL PROOF & BENCHMARKS DRAWER -->
+      <!-- COLLAPSIBLE TECHNICAL PROOF & DATA DRAWER -->
       <details class="tech-proof-drawer">
         <summary>
-          <span class="tech-proof-title">Technical Proof &amp; Downsampling Scaling Law</span>
-          <span class="tech-proof-toggle">Show exact curve numbers</span>
+          <span class="tech-proof-title">Technical Proof &amp; Data</span>
+          <span class="tech-proof-toggle">Show scaling law &amp; exact curve numbers</span>
         </summary>
         <div class="tech-proof-body">
           <ul>

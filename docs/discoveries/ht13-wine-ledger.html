@@ -45,32 +45,22 @@
         </p>
       </div>
 
-      <!-- PLAIN-ENGLISH 3-PART FRONT DOOR -->
-      <div class="plain-trio">
-        <section class="plain-card is-did">
-          <h2>What we did</h2>
+      <!-- VISUAL MYSTERY OPENING: 131 vs 130.5 -->
+      <div class="receipt-compare">
+        <div class="receipt-slip is-mystery">
+          <span class="receipt-label">The Decades-Old Puzzle</span>
+          <div class="receipt-num">131 vs 130.5</div>
           <p>
-            We checked the numbers on a 3,500-year-old Minoan wine receipt (Tablet HT 13) where the total seemed off by half a unit, and we built a statistical model trained only on intact clay tablets to see how well it can guess missing letters on broken edges.
+            Adding up the six wine entries on Tablet HT 13 seemed to give <strong>131</strong>, yet the total carved at the bottom (<em>KU-RO</em>) clearly says <strong>130.5</strong>. Did a Minoan palace clerk make a half-unit addition mistake?
           </p>
-        </section>
-
-        <section class="plain-card is-found">
-          <h2>What we found</h2>
-          <ul>
-            <li><strong>The ancient clerk's math was right:</strong> A faint scratch on Line 2 that looked like an extra "1/2" mark sits right on a chipped corner. Solving the receipt proves that entry must be an exact whole <strong>5</strong>, making the six lines add up cleanly to the carved total of <strong>130.5</strong>.</li>
-            <li><strong>Simple pattern math beat heavy AI on scarce clay:</strong> Because only about 7,500 Linear A signs survive in the entire world, a modern neural network starved (getting the right missing sign in its top 5 guesses only <strong>20.0%</strong> of the time). A simpler pattern model more than doubled it to <strong>44.1%</strong> and correctly spotted familiar accounting words like <em>KU-RO</em> ("total") on broken lines.</li>
-          </ul>
-        </section>
-
-        <section class="plain-card is-how">
-          <h2>How we did it</h2>
+        </div>
+        <div class="receipt-slip is-solved">
+          <span class="receipt-label">The Broken-Clay Answer</span>
+          <div class="receipt-num">RE-ZA = 5</div>
           <p>
-            Think of the tablet like a paper grocery receipt with one torn corner. If you can read the total at the bottom and every other item, basic subtraction tells you the missing number. Even better, because the "1/2" symbol appears once in the list and once in the total, it cancels out on both sides, so the answer is 5 no matter what fraction the symbol stood for.
+            No. The faint scratch that looked like an extra "1/2" sits right on a chipped edge next to <strong>RE-ZA</strong>. Simple subtraction proves that entry must be an exact whole <strong>5</strong>, balancing the receipt to <strong>130.5</strong>.
           </p>
-          <p>
-            For chipped words on other broken tablets, think of guessing a missing word in a very short, torn book. We hid every damaged spot during training so our model only learned from clean, undamaged carvings, then tested it by hiding real intact signs and checking how often the true sign landed in its top guesses.
-          </p>
-        </section>
+        </div>
       </div>
 
       <figure class="figure-frame">
@@ -83,6 +73,55 @@
         </button>
       </figure>
 
+      <section class="story-prose">
+        <h2>Why the missing half cancels out completely</h2>
+        <p>
+          Think of Tablet HT 13 like a paper grocery receipt with one torn corner. If you can read the total at the bottom and every other line item, you do not have to guess what tore off. On Line 2, the entry <strong>RE-ZA</strong> ends right against a broken edge where both major archaeological catalogs mark a faint half-fraction scratch as uncertain clay damage.
+        </p>
+        <p>
+          Even better, you do not even need to know what fraction the Minoan symbol <em>J</em> stood for to prove RE-ZA is 5. Because <em>J</em> appears once on the receipt (next to <em>TE-KI</em>, 27 + J) and once in the bottom total (130 + J), it cancels cleanly off both sides:
+        </p>
+        <div class="cancel-strip" aria-label="Half-fraction cancellation on HT 13">
+          <span>RE-ZA = (130 + <span class="cancel-strike">J</span>) - (56 + 27 + <span class="cancel-strike">J</span> + 18 + 19 + 5) =</span>
+          <span class="cancel-result">5</span>
+        </div>
+        <p>
+          That clears the ancient clerk completely: <strong>5 + 56 + 27.5 + 18 + 19 + 5 = 130.5</strong>. On a separate intact tablet (HT 104), the same receipt math independently proves that <em>J</em> really is 1/2.
+        </p>
+
+        <h2>What happens when a letter breaks off instead of a number?</h2>
+        <p>
+          Most Minoan clay tablets were shattered when Bronze Age palaces burned, leaving words sliced in half along broken edges. To see if software can restore those missing syllables without guessing wildly, we hid every damaged spot during training so our models only learned from clean, undamaged carvings, then tested them on real held-out tablets.
+        </p>
+        <p>
+          With only about 7,500 Linear A symbols surviving on Earth, a modern neural network starved for data and struggled. A much simpler statistical pattern model that looks at neighboring letters more than doubled the neural network's top-5 accuracy and spotted familiar accounting words like <strong>KU-RO</strong> ("total") on real broken edges:
+        </p>
+      </section>
+
+      <div class="compare-bars" aria-label="Broken-clay letter prediction comparison">
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Focused pattern model</strong> (neighbor &amp; skip-frame probabilities)</span>
+            <span class="compare-bar-val" style="color:var(--emerald)">44.1% top-5</span>
+          </div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-emerald" style="width:44.1%"></div></div>
+        </div>
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Modern neural network</strong> (2-layer Transformer, starved on scarce clay)</span>
+            <span class="compare-bar-val" style="color:var(--amber)">20.0% top-5</span>
+          </div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-amber" style="width:20%"></div></div>
+        </div>
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Simple frequency guessing</strong> (picking the most common signs)</span>
+            <span class="compare-bar-val" style="color:var(--muted)">19.7% top-5</span>
+          </div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-muted" style="width:19.7%"></div></div>
+        </div>
+      </div>
+
       <section style="margin-top:2rem">
         <p class="eyebrow">Real Chipped Tablets</p>
         <h2 style="margin-top:0.2rem">Best guesses for missing letters on broken clay edges</h2>
@@ -92,11 +131,11 @@
         <div id="broken-grid" class="broken-grid"></div>
       </section>
 
-      <!-- COLLAPSIBLE TECHNICAL PROOF & BENCHMARKS DRAWER -->
+      <!-- COLLAPSIBLE TECHNICAL PROOF & DATA DRAWER -->
       <details class="tech-proof-drawer">
         <summary>
-          <span class="tech-proof-title">Technical Proof, Equations &amp; Exact Benchmarks</span>
-          <span class="tech-proof-toggle">Show math &amp; model details</span>
+          <span class="tech-proof-title">Technical Proof &amp; Data</span>
+          <span class="tech-proof-toggle">Show equations &amp; model benchmarks</span>
         </summary>
         <div class="tech-proof-body">
           <p>

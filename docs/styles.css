@@ -1699,64 +1699,567 @@ h3 {
   color: var(--muted);
 }
 
-/* Plain-English 3-Part Story Lead (What we did / What we found / How we did it) */
-.plain-trio {
+/* Tailored Editorial Story Components (Varied per Discovery Page) */
+.story-prose {
   display: grid;
-  gap: 1.15rem;
-  margin-block: 1.5rem 2rem;
+  gap: 0.95rem;
+  margin-block: 1.35rem 1.75rem;
 }
 
-.plain-card {
-  background: rgba(14, 21, 37, 0.72);
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  padding: 1.25rem 1.4rem;
-}
-
-.plain-card.is-found {
-  border-inline-start: 3px solid var(--emerald);
-}
-
-.plain-card.is-did {
-  border-inline-start: 3px solid var(--cyan);
-}
-
-.plain-card.is-how {
-  border-inline-start: 3px solid var(--amber);
-}
-
-.plain-card h2 {
-  font-size: 1.08rem;
+.story-prose h2 {
+  font-size: 1.32rem;
   color: #f8fafc;
-  margin-block: 0 0.55rem;
-  letter-spacing: -0.01em;
+  margin-block: 0.55rem 0.1rem;
+  letter-spacing: -0.015em;
 }
 
-.plain-card p {
-  margin: 0 0 0.65rem;
-  font-size: 0.98rem;
-  line-height: 1.66;
+.story-prose p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.7;
   color: #d6e0ee;
   max-inline-size: 72ch;
 }
 
-.plain-card p:last-child {
-  margin-block-end: 0;
+.story-prose strong {
+  color: #f8fafc;
 }
 
-.plain-card ul {
-  margin: 0;
-  padding-inline-start: 1.2rem;
+/* 1. HT 13 Receipt Tally Visual */
+.receipt-compare {
   display: grid;
-  gap: 0.55rem;
-  font-size: 0.96rem;
-  line-height: 1.6;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem;
+  margin-block: 1.4rem 1.75rem;
+}
+
+@media (max-width: 720px) {
+  .receipt-compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+.receipt-slip {
+  background: rgba(14, 21, 37, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.15rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.receipt-slip.is-mystery {
+  border-top: 3px solid var(--amber);
+}
+
+.receipt-slip.is-solved {
+  border-top: 3px solid var(--emerald);
+}
+
+.receipt-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.receipt-num {
+  font-family: var(--font-mono);
+  font-size: 1.85rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.receipt-slip.is-mystery .receipt-num { color: var(--amber); }
+.receipt-slip.is-solved .receipt-num { color: var(--emerald); }
+
+.receipt-slip p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: #cbd5e1;
+}
+
+.cancel-strip {
+  background: rgba(12, 20, 36, 0.85);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-block: 0.5rem 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: #e2e8f0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cancel-strike {
+  text-decoration: line-through;
+  color: var(--amber);
+  opacity: 0.9;
+}
+
+.cancel-result {
+  color: var(--emerald);
+  font-weight: 800;
+}
+
+/* Inline Comparison Meter Bars (HT 13 model comparison, -o vowel gap, etc.) */
+.compare-bars {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 0.65rem 1.5rem;
+  padding: 1.15rem 1.3rem;
+  background: rgba(14, 21, 37, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.compare-bar-item {
+  display: grid;
+  gap: 0.32rem;
+}
+
+.compare-bar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  color: #e2e8f0;
+}
+
+.compare-bar-val {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.compare-bar-track {
+  height: 11px;
+  background: rgba(7, 11, 18, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.compare-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.compare-bar-fill.is-emerald { background: linear-gradient(90deg, #10b981, #34d399); }
+.compare-bar-fill.is-cyan { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+.compare-bar-fill.is-amber { background: linear-gradient(90deg, #d97706, #fbbf24); }
+.compare-bar-fill.is-muted { background: #475569; }
+
+/* 2. Blind Taste Test Scoreboard (No Known Language) */
+.taste-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 1rem;
+  margin-block: 1.35rem 1.75rem;
+}
+
+@media (max-width: 780px) {
+  .taste-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.taste-panel {
+  background: rgba(14, 21, 37, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.taste-panel.is-pass { border-inline-start: 4px solid var(--emerald); }
+.taste-panel.is-null { border-inline-start: 4px solid var(--rose); }
+
+.taste-big {
+  font-family: var(--font-mono);
+  font-size: 2.05rem;
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+.taste-panel.is-pass .taste-big { color: var(--emerald); }
+.taste-panel.is-null .taste-big { color: var(--rose); }
+
+.taste-panel p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.58;
+  color: #cbd5e1;
+}
+
+.lang-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+  margin-top: 0.2rem;
+}
+
+.lang-chip {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  padding: 0.24rem 0.56rem;
+  border-radius: 999px;
+  background: rgba(251, 113, 133, 0.08);
+  border: 1px solid rgba(251, 113, 133, 0.28);
+  color: #fecdd3;
+}
+
+.lang-chip.is-decoy {
+  background: rgba(148, 163, 184, 0.1);
+  border-color: rgba(148, 163, 184, 0.3);
+  color: #cbd5e1;
+}
+
+.honest-callout {
+  padding: 1.05rem 1.25rem;
+  border-radius: 12px;
+  background: rgba(251, 191, 36, 0.06);
+  border: 1px solid rgba(251, 191, 36, 0.28);
+  margin-block: 1.25rem 1.75rem;
+  font-size: 0.95rem;
+  line-height: 1.62;
+  color: #e2e8f0;
+}
+
+.honest-callout strong {
+  color: var(--amber);
+}
+
+/* 3. Blindfold Protocol Strip (Linear B Method) */
+.protocol-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-block: 1.35rem 1.5rem;
+}
+
+@media (max-width: 780px) {
+  .protocol-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+.protocol-step {
+  background: rgba(14, 21, 37, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.protocol-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--cyan);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.protocol-step h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  color: #f8fafc;
+}
+
+.protocol-step p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #cbd5e1;
+}
+
+.exam-score-band {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 0.5rem 1.65rem;
+}
+
+@media (max-width: 680px) {
+  .exam-score-band {
+    grid-template-columns: 1fr;
+  }
+}
+
+.exam-score-card {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(14, 21, 37, 0.85));
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  border-radius: 14px;
+  padding: 1.15rem 1.3rem;
+}
+
+.exam-score-card .exam-val {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--emerald);
+  line-height: 1.1;
+}
+
+.exam-score-card .exam-sub {
+  margin: 0.35rem 0 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
   color: #d6e0ee;
 }
 
-.plain-card li strong {
+/* 4. Clay-Volume Visual Scale (Rosetta Limit) */
+.scale-box {
+  background: rgba(14, 21, 37, 0.8);
+  border: 1px solid var(--border-hi);
+  border-radius: 16px;
+  padding: 1.35rem 1.45rem;
+  margin-block: 1.35rem 1.75rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.scale-analogy {
+  font-size: 1.06rem;
+  font-weight: 650;
+  color: #f8fafc;
+  margin: 0;
+  line-height: 1.48;
+}
+
+.scale-track-wrap {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.scale-track {
+  position: relative;
+  height: 28px;
+  background: rgba(7, 11, 18, 0.92);
+  border: 1px solid var(--border-hi);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.scale-fill-now {
+  height: 100%;
+  width: 2.5%;
+  min-width: 14px;
+  background: linear-gradient(90deg, #38bdf8, #34d399);
+  border-radius: 999px 0 0 999px;
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.65);
+}
+
+.scale-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.79rem;
+}
+
+.scale-now-lbl { color: var(--cyan); font-weight: 700; }
+.scale-target-lbl { color: var(--muted); }
+
+.scale-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+@media (max-width: 680px) {
+  .scale-stats-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.scale-stat-cell strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
   color: #f8fafc;
 }
+
+.scale-stat-cell span {
+  font-size: 0.84rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+/* 5. Inline 7-Slot Sentence Diagram (Mountain Prayers) */
+.sentence-diagram {
+  background: rgba(14, 21, 37, 0.8);
+  border: 1px solid var(--border-hi);
+  border-radius: 16px;
+  padding: 1.25rem 1.35rem;
+  margin-block: 1.35rem 1.75rem;
+}
+
+.sentence-diagram-head {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--cyan);
+  margin: 0 0 0.85rem;
+}
+
+.sentence-slots {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(108px, 1fr));
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+}
+
+.sentence-slot {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.6rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sentence-slot.is-paired {
+  border-color: rgba(251, 191, 36, 0.6);
+  background: rgba(251, 191, 36, 0.08);
+}
+
+.sentence-slot-num {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--muted);
+}
+
+.sentence-slot-word {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.sentence-slot.is-paired .sentence-slot-word {
+  color: var(--amber);
+}
+
+.sentence-slot-role {
+  font-size: 0.76rem;
+  line-height: 1.35;
+  color: #94a3b8;
+}
+
+/* 6. Palace Economy Split (Towns + 2:1 Ration Ratio Blocks) */
+.palace-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem;
+  margin-block: 1.35rem 1.75rem;
+}
+
+@media (max-width: 780px) {
+  .palace-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.palace-panel {
+  background: rgba(14, 21, 37, 0.78);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.2rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.palace-panel h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #f8fafc;
+}
+
+.palace-panel p {
+  margin: 0;
+  font-size: 0.91rem;
+  line-height: 1.56;
+  color: #cbd5e1;
+}
+
+.ratio-blocks {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.2rem;
+}
+
+.ratio-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: #e2e8f0;
+}
+
+.ratio-row-lbl {
+  min-width: 82px;
+  color: var(--muted);
+}
+
+.ratio-pips {
+  display: flex;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.ratio-pip {
+  height: 14px;
+  border-radius: 5px;
+  flex: 1;
+  max-width: 68px;
+}
+
+.ratio-pip.is-grain { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+.ratio-pip.is-oil { background: linear-gradient(90deg, #10b981, #34d399); }
+.ratio-pip.is-figs { background: linear-gradient(90deg, #0284c7, #38bdf8); }
+
+.town-pair-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.15rem;
+}
+
+.town-pair {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 9px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.town-pair strong { color: var(--cyan); }
+.town-pair span { color: var(--muted); }
 
 /* Collapsible Technical Proof & Benchmarks Drawer */
 .tech-proof-drawer {

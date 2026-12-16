@@ -45,31 +45,62 @@
         </p>
       </div>
 
-      <!-- PLAIN-ENGLISH 3-PART FRONT DOOR -->
-      <div class="plain-trio">
-        <section class="plain-card is-did">
-          <h2>What we did</h2>
-          <p>
-            We cross-checked all 1,721 Minoan Linear A tablets against 5,832 later Greek Linear B tablets from Knossos, and we measured how grain, olive oil, figs, and recurring account names behave across Hagia Triada's palace storerooms.
-          </p>
-        </section>
+      <section class="story-prose">
+        <p>
+          Imagine opening a drawer of bank statements written in a language you cannot read. You might not know the words for "payroll" or "past due," yet you could still spot recurring town names, recognize standard weekly food payouts, and see which accounts keep turning up on unpaid balance sheets. That is how GLYPHEION reads the storeroom archive of Hagia Triada.
+        </p>
+      </section>
 
-        <section class="plain-card is-found">
-          <h2>What we found</h2>
-          <ul>
-            <li><strong>Shared Cretan place names confirmed:</strong> Confirms 13 multi-syllable names shared between Linear A and Knossos Linear B (note: key Cretan town names like <em>PA-I-TO</em> for Phaistos and <em>KU-DO-NI-JA</em> for Kydonia were already known to scholars, and our shuffle test confirms they appear exclusively on Crete, never on mainland Greece).</li>
-            <li><strong>A steady 2-to-1 ration rule:</strong> Whenever Hagia Triada storeroom tablets list grain alongside olive oil or figs, they hand out roughly <strong>twice as much grain as olive oil</strong> (and twice as much grain as figs).</li>
-            <li><strong>Sorting unread tablet headers by how they behave:</strong> Grouping header words purely by the numbers and food signs that follow them puts HT 13's wine header (<em>KA-U-DE-TA</em>) right beside standard ration-disbursement headers, while tracking <strong>13 accounts</strong> that appear on "still owed" (<em>KI-RO</em>) lists.</li>
-          </ul>
-        </section>
-
-        <section class="plain-card is-how">
-          <h2>How we did it</h2>
+      <!-- TWO-COLUMN VISUAL LEDGER SNAPSHOT: TOWNS + 2:1 RATIONS -->
+      <div class="palace-split">
+        <div class="palace-panel">
+          <span class="receipt-label">Cross-Script Town Check</span>
+          <h3>Shared Cretan place names</h3>
           <p>
-            Think of reading bank statements in a foreign language: you might not know the word for "payroll" or "invoice," yet you can still tell outgoing weekly payouts apart from unpaid balances by how the numbers behave and which names show up together. We scored every shared town name and food ratio against 1,000 to 2,000 random shuffles so lucky coincidences get thrown out.
+            Comparing all 1,721 Linear A tablets against 5,832 later Greek Linear B tablets confirms 13 multi-syllable names shared exclusively on Crete (never on mainland Greece). Note: key Cretan town names like Phaistos and Kydonia were already known to scholars; our shuffle test verifies how tightly they anchor to Crete.
           </p>
-        </section>
+          <div class="town-pair-list">
+            <div class="town-pair"><strong>PA-I-TO · Phaistos</strong><span>47 Knossos · 0 Mainland</span></div>
+            <div class="town-pair"><strong>KU-ZU-NI -> KU-DO-NI-JA</strong><span>Kydonia · 13 Knossos</span></div>
+            <div class="town-pair"><strong>13 shared names</strong><span>All &ge;3-sign exact locks</span></div>
+          </div>
+        </div>
+
+        <div class="palace-panel">
+          <span class="receipt-label">Hagia Triada Storerooms</span>
+          <h3>The 2-to-1 food ration rule</h3>
+          <p>
+            Whenever Hagia Triada ration tablets list grain beside olive oil or figs, palace clerks follow a steady proportion, issuing roughly twice as much grain as olive oil (and twice as much grain as figs):
+          </p>
+          <div class="ratio-blocks" aria-label="2 to 1 ratio of grain to olive oil and figs">
+            <div class="ratio-row">
+              <span class="ratio-row-lbl">Grain</span>
+              <div class="ratio-pips"><span class="ratio-pip is-grain"></span><span class="ratio-pip is-grain"></span></div>
+              <span>2 parts</span>
+            </div>
+            <div class="ratio-row">
+              <span class="ratio-row-lbl">Olive oil</span>
+              <div class="ratio-pips"><span class="ratio-pip is-oil"></span></div>
+              <span>1 part</span>
+            </div>
+            <div class="ratio-row">
+              <span class="ratio-row-lbl">Figs</span>
+              <div class="ratio-pips"><span class="ratio-pip is-figs"></span></div>
+              <span>1 part</span>
+            </div>
+          </div>
+        </div>
       </div>
+
+      <section class="story-prose">
+        <h2>Sorting unread tablet headers by how their numbers behave</h2>
+        <p>
+          We also grouped Minoan tablet-opening headers purely by the quantities and commodity signs that follow them, without ever translating a single word. That automatically placed HT 13's wine header (<strong>KA-U-DE-TA</strong>) right beside standard ration-payout headers (like <strong>SA-RA₂</strong>), paired with bulk assessment tags like <strong>TE</strong>.
+        </p>
+        <p>
+          Following individual names across tablets reveals <strong>13 palace accounts</strong> that show up on <strong>KI-RO</strong> ("still owed / deficit") lists, including <strong>RE-ZA</strong> from our HT 13 wine receipt, who also owes 6 units of figs on Tablet HT 88. Every ratio and town lock was checked against 1,000 to 2,000 random shuffles so lucky coincidences get discarded.
+        </p>
+      </section>
 
       <figure class="figure-frame">
         <button type="button" class="figure-btn" data-lightbox-src="/assets/cretan_bridge_network.png" data-lightbox-title="Shared Cretan Town Names Between Linear A &amp; Knossos Linear B + HT 13 Network">
@@ -81,11 +112,11 @@
         </button>
       </figure>
 
-      <!-- COLLAPSIBLE TECHNICAL PROOF & BENCHMARKS DRAWER -->
+      <!-- COLLAPSIBLE TECHNICAL PROOF & DATA DRAWER -->
       <details class="tech-proof-drawer">
         <summary>
-          <span class="tech-proof-title">Technical Proof · Cross-Script Bridge, Header Clusters &amp; Ration Parity</span>
-          <span class="tech-proof-toggle">Show statistical details</span>
+          <span class="tech-proof-title">Technical Proof &amp; Data</span>
+          <span class="tech-proof-toggle">Show cross-script bridge &amp; ration stats</span>
         </summary>
         <div class="tech-proof-body">
           <ul>
