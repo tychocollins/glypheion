@@ -34,6 +34,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 2 (Prosopography TXT) | [`14_prosopography_slots.txt`](./14_prosopography_slots.txt) — Plain-Text Step 2 Proper-Noun Slots & Prosopography Network Report | `AUDITED` | `5520d6193ac1` | 3.5 KB | `glypheion audit-prosopography` |
 | Step 3 (Transitional Signs) | [`15_transitional_signs.json`](./15_transitional_signs.json) — Step 3 Blind CV Calibration & Distributional Triangulation for Unread Linear A *NNN Signs | `AUDITED` | `77bcdaedb5ac` | 92.1 KB | `glypheion audit-transitional-signs` |
 | Step 3 (Transitional Signs TXT) | [`15_transitional_signs.txt`](./15_transitional_signs.txt) — Plain-Text Step 3 Distributional Sign-Value Triangulation Report | `AUDITED` | `e672a02e377a` | 6.7 KB | `glypheion audit-transitional-signs` |
+| Step 4 (Cross-Script) | [`16_cross_script_alignment.json`](./16_cross_script_alignment.json) — Step 4 Cross-Script Formula & Structural Alignment (Cretan Hieroglyphic, Linear A & Cypro-Minoan) | `AUDITED` | `e2c169bc5c88` | 30.3 KB | `glypheion audit-cross-script` |
+| Step 4 (Cross-Script TXT) | [`16_cross_script_alignment.txt`](./16_cross_script_alignment.txt) — Plain-Text Step 4 Cross-Script Formula & Structural Alignment Report | `AUDITED` | `2e66a2f5b38f` | 3.5 KB | `glypheion audit-cross-script` |
 
 ## How to Verify Integrity
 

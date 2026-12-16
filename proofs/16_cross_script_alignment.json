@@ -1,0 +1,1159 @@
+{
+  "schema_version": "step4_cross_script_alignment_v1",
+  "zero_llm_verified": true,
+  "thresholds_locked_before_run": true,
+  "preregistered_thresholds_sha256": "9b7d5bcd29a900ec9e0e3cb08a30cf5d5c5c722858415dc4b0f0b9c8a70a8251",
+  "preregistered_thresholds": {
+    "version": "step4_cross_script_alignment_v1",
+    "n_permutations": 1000,
+    "confirmed_p_holm_lt": 0.01,
+    "confirmed_z_ge": 3.0,
+    "suggestive_p_holm_lt": 0.05,
+    "suggestive_p_raw_lt": 0.01,
+    "suggestive_z_ge": 2.0,
+    "require_both_signmap_and_seq_nulls_for_confirmed_alignment": true,
+    "min_shared_words_for_confirmed": 3
+  },
+  "seed": 20261240,
+  "pillar_4_1_chic_vs_linear_a": {
+    "n_permutations": 1000,
+    "corpus_counts": {
+      "chic_seal_sign_groups": 333,
+      "chic_archive_sign_groups": 240,
+      "published_ch_to_la_cv_mappings": 42
+    },
+    "top_chic_seal_formulas": [
+      {
+        "chic_formula": "044-049",
+        "count": 60,
+        "mapped_la_cv": "?044-TI"
+      },
+      {
+        "chic_formula": "044-005",
+        "count": 36,
+        "mapped_la_cv": "?044-ZU"
+      },
+      {
+        "chic_formula": "038-010-031",
+        "count": 24,
+        "mapped_la_cv": "JA-RI-RE"
+      },
+      {
+        "chic_formula": "042-019",
+        "count": 14,
+        "mapped_la_cv": "A-SA"
+      },
+      {
+        "chic_formula": "038-010",
+        "count": 14,
+        "mapped_la_cv": "JA-RI"
+      },
+      {
+        "chic_formula": "057-034-056",
+        "count": 9,
+        "mapped_la_cv": "?057-TA-DU"
+      },
+      {
+        "chic_formula": "036-092-031",
+        "count": 9,
+        "mapped_la_cv": "?036-RU-RE"
+      },
+      {
+        "chic_formula": "019-095-052",
+        "count": 8,
+        "mapped_la_cv": "SA-RA-NE"
+      }
+    ],
+    "top_chic_archive_formulas": [
+      {
+        "chic_formula": "044-049",
+        "count": 11,
+        "mapped_la_cv": "?044-TI"
+      },
+      {
+        "chic_formula": "042-054-061",
+        "count": 5,
+        "mapped_la_cv": "A-MA-?061"
+      },
+      {
+        "chic_formula": "072-049",
+        "count": 3,
+        "mapped_la_cv": "?072-TI"
+      },
+      {
+        "chic_formula": "050-016",
+        "count": 2,
+        "mapped_la_cv": "?050-?016"
+      },
+      {
+        "chic_formula": "011-056",
+        "count": 2,
+        "mapped_la_cv": "SI-DU"
+      },
+      {
+        "chic_formula": "044-005",
+        "count": 2,
+        "mapped_la_cv": "?044-ZU"
+      },
+      {
+        "chic_formula": "042-061",
+        "count": 2,
+        "mapped_la_cv": "A-?061"
+      },
+      {
+        "chic_formula": "057-013-049",
+        "count": 2,
+        "mapped_la_cv": "?057-RE-TI"
+      }
+    ],
+    "alignment_tests": [
+      {
+        "label": "chic_all_vs_la_all_len2plus",
+        "min_len": 2,
+        "n_unique_source_groups": 342,
+        "n_fully_mapped_groups": 122,
+        "observed_exact_matches": 17,
+        "match_rate_pct": 13.93,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "011-056",
+            "mapped_cv": "SI-DU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "011-092",
+            "mapped_cv": "SI-RU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "013-035",
+            "mapped_cv": "RE-SU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "013-049",
+            "mapped_cv": "RE-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-034",
+            "mapped_cv": "SA-TA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-055",
+            "mapped_cv": "SA-RO",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-095",
+            "mapped_cv": "SA-RA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "025-010",
+            "mapped_cv": "TE-RI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "025-025",
+            "mapped_cv": "TE-TE",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "034-007",
+            "mapped_cv": "TA-MI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "038-011",
+            "mapped_cv": "JA-SI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "042-038",
+            "mapped_cv": "A-JA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "042-054",
+            "mapped_cv": "A-MA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "042-056-031",
+            "mapped_cv": "A-DU-RE",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "047-092",
+            "mapped_cv": "KA-RU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "054-010",
+            "mapped_cv": "MA-RI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "077-038",
+            "mapped_cv": "WI-JA",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-DU-RE",
+          "A-JA",
+          "A-MA",
+          "JA-SI",
+          "KA-RU",
+          "MA-RI",
+          "RE-SU",
+          "RE-TI",
+          "SA-RA",
+          "SA-RO",
+          "SA-TA",
+          "SI-DU",
+          "SI-RU",
+          "TA-MI",
+          "TE-RI",
+          "TE-TE",
+          "WI-JA"
+        ],
+        "sign_map_null_mean": 6.27,
+        "sign_map_null_std": 2.47,
+        "sign_map_null_z": 4.35,
+        "sign_map_null_p": 0.001998,
+        "sequence_null_mean": 9.39,
+        "sequence_null_std": 2.53,
+        "sequence_null_z": 3.01,
+        "sequence_null_p": 0.005994,
+        "sign_map_p_holm": 0.005994,
+        "sequence_p_holm": 0.017982,
+        "verdict": "SUGGESTIVE"
+      },
+      {
+        "label": "chic_all_vs_la_all_len3plus",
+        "min_len": 3,
+        "n_unique_source_groups": 203,
+        "n_fully_mapped_groups": 62,
+        "observed_exact_matches": 1,
+        "match_rate_pct": 1.61,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "042-056-031",
+            "mapped_cv": "A-DU-RE",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-DU-RE"
+        ],
+        "sign_map_null_mean": 0.13,
+        "sign_map_null_std": 0.36,
+        "sign_map_null_z": 2.4,
+        "sign_map_null_p": 0.124875,
+        "sequence_null_mean": 0.28,
+        "sequence_null_std": 0.52,
+        "sequence_null_z": 1.39,
+        "sequence_null_p": 0.248751,
+        "sign_map_p_holm": 0.24975,
+        "sequence_p_holm": 0.497502,
+        "verdict": "NULL"
+      },
+      {
+        "label": "chic_seals_vs_la_stone_ritual",
+        "min_len": 2,
+        "n_unique_source_groups": 146,
+        "n_fully_mapped_groups": 58,
+        "observed_exact_matches": 1,
+        "match_rate_pct": 1.72,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "042-054",
+            "mapped_cv": "A-MA",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-MA"
+        ],
+        "sign_map_null_mean": 0.37,
+        "sign_map_null_std": 0.61,
+        "sign_map_null_z": 1.03,
+        "sign_map_null_p": 0.315684,
+        "sequence_null_mean": 0.77,
+        "sequence_null_std": 0.81,
+        "sequence_null_z": 0.29,
+        "sequence_null_p": 0.567433,
+        "sign_map_p_holm": 0.315684,
+        "sequence_p_holm": 0.567433,
+        "verdict": "NULL"
+      },
+      {
+        "label": "chic_archives_vs_la_clay_ledgers",
+        "min_len": 2,
+        "n_unique_source_groups": 208,
+        "n_fully_mapped_groups": 68,
+        "observed_exact_matches": 9,
+        "match_rate_pct": 13.24,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "011-056",
+            "mapped_cv": "SI-DU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "011-092",
+            "mapped_cv": "SI-RU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "013-035",
+            "mapped_cv": "RE-SU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "013-049",
+            "mapped_cv": "RE-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-034",
+            "mapped_cv": "SA-TA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-055",
+            "mapped_cv": "SA-RO",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "025-010",
+            "mapped_cv": "TE-RI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "042-056-031",
+            "mapped_cv": "A-DU-RE",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "047-092",
+            "mapped_cv": "KA-RU",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-DU-RE",
+          "KA-RU",
+          "RE-SU",
+          "RE-TI",
+          "SA-RO",
+          "SA-TA",
+          "SI-DU",
+          "SI-RU",
+          "TE-RI"
+        ],
+        "sign_map_null_mean": 2.33,
+        "sign_map_null_std": 1.52,
+        "sign_map_null_z": 4.38,
+        "sign_map_null_p": 0.000999,
+        "sequence_null_mean": 3.29,
+        "sequence_null_std": 1.55,
+        "sequence_null_z": 3.67,
+        "sequence_null_p": 0.000999,
+        "sign_map_p_holm": 0.003996,
+        "sequence_p_holm": 0.003996,
+        "verdict": "CONFIRMED"
+      }
+    ]
+  },
+  "pillar_4_2_linear_a_vs_cypro_minoan": {
+    "n_permutations": 1000,
+    "corpus_counts": {
+      "cm_attested_sign_groups": 379,
+      "cm_unique_sign_groups": 357,
+      "cm_grid_ruled_signs": 72
+    },
+    "alignment_tests": [
+      {
+        "label": "cm_vs_la_strict_len2plus",
+        "min_len": 2,
+        "n_unique_source_groups": 357,
+        "n_fully_mapped_groups": 357,
+        "observed_exact_matches": 16,
+        "match_rate_pct": 4.48,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "004-075",
+            "mapped_cv": "TA-RA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "004-091",
+            "mapped_cv": "TA-MI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-023",
+            "mapped_cv": "U-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "047-070",
+            "mapped_cv": "SU-KI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "051-028",
+            "mapped_cv": "PI-NU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "079-070",
+            "mapped_cv": "U-KI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-002",
+            "mapped_cv": "A-NE",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-004",
+            "mapped_cv": "A-TA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-006",
+            "mapped_cv": "A-PA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-008",
+            "mapped_cv": "A-NA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-051",
+            "mapped_cv": "A-PI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-072",
+            "mapped_cv": "A-JA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-075",
+            "mapped_cv": "A-RA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-085",
+            "mapped_cv": "A-RI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "104-023",
+            "mapped_cv": "I-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "110-004",
+            "mapped_cv": "KU-TA",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-JA",
+          "A-NA",
+          "A-NE",
+          "A-PA",
+          "A-PI",
+          "A-RA",
+          "A-RI",
+          "A-TA",
+          "I-TI",
+          "KU-TA",
+          "PI-NU",
+          "SU-KI",
+          "TA-MI",
+          "TA-RA",
+          "U-KI",
+          "U-TI"
+        ],
+        "sign_map_null_mean": 8.41,
+        "sign_map_null_std": 3.11,
+        "sign_map_null_z": 2.44,
+        "sign_map_null_p": 0.022977,
+        "sequence_null_mean": 13.46,
+        "sequence_null_std": 3.2,
+        "sequence_null_z": 0.79,
+        "sequence_null_p": 0.262737,
+        "sign_map_p_holm": 0.068931,
+        "sequence_p_holm": 0.788211,
+        "verdict": "NULL"
+      },
+      {
+        "label": "cm_vs_la_lr_merged_len2plus",
+        "min_len": 2,
+        "n_unique_source_groups": 357,
+        "n_fully_mapped_groups": 357,
+        "observed_exact_matches": 20,
+        "match_rate_pct": 5.6,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "004-075",
+            "mapped_cv": "TA-RA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "004-091",
+            "mapped_cv": "TA-MI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "009-069",
+            "mapped_cv": "RI-JA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "019-023",
+            "mapped_cv": "U-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "047-070",
+            "mapped_cv": "SU-KI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "051-028",
+            "mapped_cv": "PI-NU",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "055-009",
+            "mapped_cv": "MA-RI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "079-070",
+            "mapped_cv": "U-KI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "082-087",
+            "mapped_cv": "SA-RA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "087-023",
+            "mapped_cv": "RA-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-002",
+            "mapped_cv": "A-NE",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-004",
+            "mapped_cv": "A-TA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-006",
+            "mapped_cv": "A-PA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-008",
+            "mapped_cv": "A-NA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-051",
+            "mapped_cv": "A-PI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-072",
+            "mapped_cv": "A-JA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-075",
+            "mapped_cv": "A-RA",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "102-085",
+            "mapped_cv": "A-RI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "104-023",
+            "mapped_cv": "I-TI",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "110-004",
+            "mapped_cv": "KU-TA",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-JA",
+          "A-NA",
+          "A-NE",
+          "A-PA",
+          "A-PI",
+          "A-RA",
+          "A-RI",
+          "A-TA",
+          "I-TI",
+          "KU-TA",
+          "MA-RI",
+          "PI-NU",
+          "RA-TI",
+          "RI-JA",
+          "SA-RA",
+          "SU-KI",
+          "TA-MI",
+          "TA-RA",
+          "U-KI",
+          "U-TI"
+        ],
+        "sign_map_null_mean": 10.07,
+        "sign_map_null_std": 3.3,
+        "sign_map_null_z": 3.01,
+        "sign_map_null_p": 0.006993,
+        "sequence_null_mean": 16.28,
+        "sequence_null_std": 3.42,
+        "sequence_null_z": 1.09,
+        "sequence_null_p": 0.174825,
+        "sign_map_p_holm": 0.027972,
+        "sequence_p_holm": 0.6993,
+        "verdict": "SUGGESTIVE"
+      },
+      {
+        "label": "cm_vs_la_lr_merged_len3plus",
+        "min_len": 3,
+        "n_unique_source_groups": 248,
+        "n_fully_mapped_groups": 248,
+        "observed_exact_matches": 0,
+        "match_rate_pct": 0.0,
+        "matched_pairs_suggestive": [],
+        "matched_words": [],
+        "sign_map_null_mean": 0.25,
+        "sign_map_null_std": 0.51,
+        "sign_map_null_z": -0.49,
+        "sign_map_null_p": 1.0,
+        "sequence_null_mean": 0.52,
+        "sequence_null_std": 0.73,
+        "sequence_null_z": -0.71,
+        "sequence_null_p": 1.0,
+        "sign_map_p_holm": 1.0,
+        "sequence_p_holm": 1.0,
+        "verdict": "NULL"
+      },
+      {
+        "label": "cm_vs_la_stone_ritual",
+        "min_len": 2,
+        "n_unique_source_groups": 357,
+        "n_fully_mapped_groups": 357,
+        "observed_exact_matches": 2,
+        "match_rate_pct": 0.56,
+        "matched_pairs_suggestive": [
+          {
+            "source_codes": "102-002",
+            "mapped_cv": "A-NE",
+            "candidate_status": "SUGGESTIVE"
+          },
+          {
+            "source_codes": "104-023",
+            "mapped_cv": "I-TI",
+            "candidate_status": "SUGGESTIVE"
+          }
+        ],
+        "matched_words": [
+          "A-NE",
+          "I-TI"
+        ],
+        "sign_map_null_mean": 1.3,
+        "sign_map_null_std": 1.1,
+        "sign_map_null_z": 0.63,
+        "sign_map_null_p": 0.36963,
+        "sequence_null_mean": 1.5,
+        "sequence_null_std": 1.18,
+        "sequence_null_z": 0.42,
+        "sequence_null_p": 0.452547,
+        "sign_map_p_holm": 0.73926,
+        "sequence_p_holm": 0.905094,
+        "verdict": "NULL"
+      }
+    ],
+    "mainland_linear_b_negative_control": {
+      "label": "negative_control_cm_vs_lb_mainland_lr",
+      "min_len": 2,
+      "n_unique_source_groups": 357,
+      "n_fully_mapped_groups": 357,
+      "observed_exact_matches": 25,
+      "match_rate_pct": 7.0,
+      "matched_pairs_suggestive": [
+        {
+          "source_codes": "004-008",
+          "mapped_cv": "TA-NA",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "006-021",
+          "mapped_cv": "PA-KO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "006-025",
+          "mapped_cv": "PA-KA",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "011-021",
+          "mapped_cv": "PE-KO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "012-023",
+          "mapped_cv": "PO-TI",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "012-097",
+          "mapped_cv": "PO-RO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "015-017",
+          "mapped_cv": "KO-NO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "021-008",
+          "mapped_cv": "KO-NA",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "025-021",
+          "mapped_cv": "KA-KO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "025-025",
+          "mapped_cv": "KA-KA",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "025-082-013",
+          "mapped_cv": "KA-SA-TO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "027-009-090",
+          "mapped_cv": "SI-RI-JO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "027-069",
+          "mapped_cv": "SI-JA",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "038-001",
+          "mapped_cv": "E-WE",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "038-005",
+          "mapped_cv": "E-RO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "038-033",
+          "mapped_cv": "E-RE",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "038-065",
+          "mapped_cv": "E-NI",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "073-097",
+          "mapped_cv": "MO-RO",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "087-025",
+          "mapped_cv": "RA-KA",
+          "candidate_status": "SUGGESTIVE"
+        },
+        {
+          "source_codes": "102-004",
+          "mapped_cv": "A-TA",
+          "candidate_status": "SUGGESTIVE"
+        }
+      ],
+      "matched_words": [
+        "A-PI",
+        "A-RI",
+        "A-RO",
+        "A-TA",
+        "A-TA-RA",
+        "A-TI",
+        "E-NI",
+        "E-RE",
+        "E-RO",
+        "E-WE",
+        "KA-KA",
+        "KA-KO",
+        "KA-SA-TO",
+        "KO-NA",
+        "KO-NO",
+        "MO-RO",
+        "PA-KA",
+        "PA-KO",
+        "PE-KO",
+        "PO-RO"
+      ],
+      "sign_map_null_mean": 14.08,
+      "sign_map_null_std": 4.09,
+      "sign_map_null_z": 2.67,
+      "sign_map_null_p": 0.012987,
+      "sequence_null_mean": 19.51,
+      "sequence_null_std": 3.82,
+      "sequence_null_z": 1.44,
+      "sequence_null_p": 0.094905,
+      "la_matches_per_1k_target_words": 25.81,
+      "lb_mainland_matches_per_1k_target_words": 8.87,
+      "la_to_lb_density_ratio": 2.91
+    }
+  },
+  "pillar_4_3_three_script_structural_typology": {
+    "n_permutations": 1000,
+    "structural_morphology_profiles": [
+      {
+        "subcorpus": "CHIC_Seals",
+        "n_tokens": 333,
+        "n_unique_types": 146,
+        "recurring_token_share": 0.6126,
+        "mean_sign_length_types": 2.863,
+        "prefix_z": 2.82,
+        "prefix_p_raw": 0.011988,
+        "suffix_z": 0.35,
+        "suffix_p_raw": 0.343656,
+        "prefix_to_suffix_ratio": 1.201,
+        "top_prefixes": [
+          {
+            "sign": "042",
+            "word_count": 15,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "019",
+            "word_count": 9,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "038",
+            "word_count": 9,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "070",
+            "word_count": 9,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "049",
+            "word_count": 11,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "031",
+            "word_count": 9,
+            "bare_stem_alternations": 4
+          },
+          {
+            "sign": "056",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "070",
+            "word_count": 7,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "prefix_p_holm": 0.05994,
+        "suffix_p_holm": 0.687312,
+        "prefix_verdict": "NULL",
+        "suffix_verdict": "NULL"
+      },
+      {
+        "subcorpus": "CHIC_Archives",
+        "n_tokens": 240,
+        "n_unique_types": 208,
+        "recurring_token_share": 0.2125,
+        "mean_sign_length_types": 2.875,
+        "prefix_z": 1.61,
+        "prefix_p_raw": 0.063936,
+        "suffix_z": 2.28,
+        "suffix_p_raw": 0.021978,
+        "prefix_to_suffix_ratio": 0.946,
+        "top_prefixes": [
+          {
+            "sign": "042",
+            "word_count": 22,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "057",
+            "word_count": 13,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "028",
+            "word_count": 10,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "049",
+            "word_count": 10,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "061",
+            "word_count": 19,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "070",
+            "word_count": 16,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "049",
+            "word_count": 13,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "034",
+            "word_count": 9,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "prefix_p_holm": 0.191808,
+        "suffix_p_holm": 0.087912,
+        "prefix_verdict": "NULL",
+        "suffix_verdict": "NULL"
+      },
+      {
+        "subcorpus": "Linear_A_Stone_Ritual",
+        "n_tokens": 115,
+        "n_unique_types": 92,
+        "recurring_token_share": 0.2609,
+        "mean_sign_length_types": 3.543,
+        "prefix_z": 9.57,
+        "prefix_p_raw": 0.000999,
+        "suffix_z": -1.45,
+        "suffix_p_raw": 0.943057,
+        "prefix_to_suffix_ratio": 2.826,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 18,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "JA",
+            "word_count": 17,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "A",
+            "word_count": 9,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "U",
+            "word_count": 7,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "TE",
+            "word_count": 8,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "JA",
+            "word_count": 7,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SI",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          }
+        ],
+        "prefix_p_holm": 0.00999,
+        "suffix_p_holm": 0.943057,
+        "prefix_verdict": "CONFIRMED",
+        "suffix_verdict": "NULL"
+      },
+      {
+        "subcorpus": "Linear_A_Clay_Ledgers",
+        "n_tokens": 746,
+        "n_unique_types": 514,
+        "recurring_token_share": 0.433,
+        "mean_sign_length_types": 2.881,
+        "prefix_z": 12.15,
+        "prefix_p_raw": 0.000999,
+        "suffix_z": 3.89,
+        "suffix_p_raw": 0.000999,
+        "prefix_to_suffix_ratio": 1.219,
+        "top_prefixes": [
+          {
+            "sign": "A",
+            "word_count": 55,
+            "bare_stem_alternations": 7
+          },
+          {
+            "sign": "KU",
+            "word_count": 28,
+            "bare_stem_alternations": 4
+          },
+          {
+            "sign": "KA",
+            "word_count": 24,
+            "bare_stem_alternations": 3
+          },
+          {
+            "sign": "DA",
+            "word_count": 23,
+            "bare_stem_alternations": 1
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "TA",
+            "word_count": 29,
+            "bare_stem_alternations": 3
+          },
+          {
+            "sign": "NA",
+            "word_count": 28,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "TI",
+            "word_count": 27,
+            "bare_stem_alternations": 4
+          },
+          {
+            "sign": "RE",
+            "word_count": 26,
+            "bare_stem_alternations": 3
+          }
+        ],
+        "prefix_p_holm": 0.00999,
+        "suffix_p_holm": 0.00999,
+        "prefix_verdict": "CONFIRMED",
+        "suffix_verdict": "CONFIRMED"
+      },
+      {
+        "subcorpus": "Cypro_Minoan_All",
+        "n_tokens": 379,
+        "n_unique_types": 357,
+        "recurring_token_share": 0.1055,
+        "mean_sign_length_types": 3.171,
+        "prefix_z": 21.34,
+        "prefix_p_raw": 0.000999,
+        "suffix_z": 7.54,
+        "suffix_p_raw": 0.000999,
+        "prefix_to_suffix_ratio": 1.546,
+        "top_prefixes": [
+          {
+            "sign": "102",
+            "word_count": 53,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "038",
+            "word_count": 26,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "104",
+            "word_count": 26,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "025",
+            "word_count": 22,
+            "bare_stem_alternations": 2
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "023",
+            "word_count": 36,
+            "bare_stem_alternations": 4
+          },
+          {
+            "sign": "008",
+            "word_count": 18,
+            "bare_stem_alternations": 5
+          },
+          {
+            "sign": "097",
+            "word_count": 18,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "075",
+            "word_count": 16,
+            "bare_stem_alternations": 2
+          }
+        ],
+        "prefix_p_holm": 0.00999,
+        "suffix_p_holm": 0.00999,
+        "prefix_verdict": "CONFIRMED",
+        "suffix_verdict": "CONFIRMED"
+      }
+    ],
+    "three_script_simultaneous_overlap": {
+      "n_len2plus_tri_matches": 4,
+      "len2plus_words_suggestive": [
+        "A-JA",
+        "MA-RI",
+        "SA-RA",
+        "TA-MI"
+      ],
+      "n_len3plus_tri_matches": 0,
+      "len3plus_words_suggestive": []
+    }
+  }
+}

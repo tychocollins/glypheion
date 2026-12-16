@@ -1,0 +1,39 @@
+======================================================================================
+GLYPHEION STEP 4: CROSS-SCRIPT FORMULA & STRUCTURAL ALIGNMENT (CHIC / LA / CM)
+Pre-Registered Thresholds SHA-256: 9b7d5bcd29a900ec9e0e3cb08a30cf5d5c5c722858415dc4b0f0b9c8a70a8251
+======================================================================================
+
+1. CRETAN HIEROGLYPHIC (CHIC) <-> LINEAR A (DUAL SIGN-MAP & SEQUENCE NULLS)
+--------------------------------------------------------------------------------------
+  CHIC: 333 seal groups, 240 archive groups | 42 published CH->LA CV correspondences
+  [SUGGESTIVE] chic_all_vs_la_all_len2plus        obs=17/122 | map_null=6.27 (z=+4.35, p_h=0.0060) | seq_null=9.39 (z=+3.01, p_h=0.0180)
+      Matched (SUGGESTIVE): ['A-DU-RE', 'A-JA', 'A-MA', 'JA-SI', 'KA-RU', 'MA-RI', 'RE-SU', 'RE-TI', 'SA-RA', 'SA-RO']
+  [NULL      ] chic_all_vs_la_all_len3plus        obs= 1/62  | map_null=0.13 (z=+2.40, p_h=0.2497) | seq_null=0.28 (z=+1.39, p_h=0.4975)
+      Matched (SUGGESTIVE): ['A-DU-RE']
+  [NULL      ] chic_seals_vs_la_stone_ritual      obs= 1/58  | map_null=0.37 (z=+1.03, p_h=0.3157) | seq_null=0.77 (z=+0.29, p_h=0.5674)
+      Matched (SUGGESTIVE): ['A-MA']
+  [CONFIRMED ] chic_archives_vs_la_clay_ledgers   obs= 9/68  | map_null=2.33 (z=+4.38, p_h=0.0040) | seq_null=3.29 (z=+3.67, p_h=0.0040)
+      Matched (SUGGESTIVE): ['A-DU-RE', 'KA-RU', 'RE-SU', 'RE-TI', 'SA-RO', 'SA-TA', 'SI-DU', 'SI-RU', 'TE-RI']
+
+2. LINEAR A <-> CYPRO-MINOAN (VALERIO 2016 GRID + MAINLAND LINEAR B CONTROL)
+--------------------------------------------------------------------------------------
+  Cypro-Minoan: 379 attested tokens (357 unique) | 72 ruled grid signs
+  [NULL      ] cm_vs_la_strict_len2plus           obs=16/357 | map_null=8.41 (z=+2.44, p_h=0.0689) | seq_null=13.46 (z=+0.79, p_h=0.7882)
+      Matched (SUGGESTIVE): ['A-JA', 'A-NA', 'A-NE', 'A-PA', 'A-PI', 'A-RA', 'A-RI', 'A-TA', 'I-TI', 'KU-TA', 'PI-NU', 'SU-KI']
+  [SUGGESTIVE] cm_vs_la_lr_merged_len2plus        obs=20/357 | map_null=10.07 (z=+3.01, p_h=0.0280) | seq_null=16.28 (z=+1.09, p_h=0.6993)
+      Matched (SUGGESTIVE): ['A-JA', 'A-NA', 'A-NE', 'A-PA', 'A-PI', 'A-RA', 'A-RI', 'A-TA', 'I-TI', 'KU-TA', 'MA-RI', 'PI-NU']
+  [NULL      ] cm_vs_la_lr_merged_len3plus        obs= 0/248 | map_null=0.25 (z=-0.49, p_h=1.0000) | seq_null=0.52 (z=-0.71, p_h=1.0000)
+  [NULL      ] cm_vs_la_stone_ritual              obs= 2/357 | map_null=1.30 (z=+0.63, p_h=0.7393) | seq_null=1.50 (z=+0.42, p_h=0.9051)
+      Matched (SUGGESTIVE): ['A-NE', 'I-TI']
+  Mainland LB Negative Control: obs=25/357 (map z=+2.67, seq z=+1.44) | Density per 1k words: LA=25.81 vs LB_Mainland=8.87 (ratio=2.91x)
+
+3. SCRIPT-AGNOSTIC MORPHOLOGICAL TYPOLOGY (RAW SIGN IDS, ZERO PHONETIC VALUES)
+--------------------------------------------------------------------------------------
+  CHIC_Seals             types=146 len=2.86 recur=61.3% | PRE z= +2.82 [NULL      ] | SUF z= +0.35 [NULL      ]
+  CHIC_Archives          types=208 len=2.88 recur=21.2% | PRE z= +1.61 [NULL      ] | SUF z= +2.28 [NULL      ]
+  Linear_A_Stone_Ritual  types= 92 len=3.54 recur=26.1% | PRE z= +9.57 [CONFIRMED ] | SUF z= -1.45 [NULL      ]
+  Linear_A_Clay_Ledgers  types=514 len=2.88 recur=43.3% | PRE z=+12.15 [CONFIRMED ] | SUF z= +3.89 [CONFIRMED ]
+  Cypro_Minoan_All       types=357 len=3.17 recur=10.5% | PRE z=+21.34 [CONFIRMED ] | SUF z= +7.54 [CONFIRMED ]
+  3-Script Simultaneous Overlap (CHIC & LA & CM): len>=2: 4 ['A-JA', 'MA-RI', 'SA-RA', 'TA-MI'] | len>=3: 0 []
+
+======================================================================================

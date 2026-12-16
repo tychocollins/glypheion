@@ -748,6 +748,21 @@ def audit_transitional_signs_cmd(
     console.print(format_transitional_signs_report(report), markup=False)
 
 
+@app.command("audit-cross-script")
+def audit_cross_script_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261240, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 4 cross-script formula & structural alignment across CHIC, Linear A & Cypro-Minoan."""
+    from glypheion.cross_script_alignment import (
+        format_cross_script_report,
+        run_cross_script_alignment_audit,
+    )
+
+    report = run_cross_script_alignment_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_cross_script_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

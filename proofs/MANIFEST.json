@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T06:49:44Z",
+  "generated_utc": "2026-12-16T07:00:07Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 26,
-  "total_bytes": 1799798,
+  "total_proof_files": 28,
+  "total_bytes": 1834426,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -516,6 +516,43 @@
       "reproduce_command": "glypheion audit-transitional-signs",
       "figure": null,
       "test_suite": "tests/test_transitional_signs.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 4 (Cross-Script)",
+      "file": "16_cross_script_alignment.json",
+      "source_path": "data/processed/cross_script_alignment_report.json",
+      "title": "Step 4 Cross-Script Formula & Structural Alignment (Cretan Hieroglyphic, Linear A & Cypro-Minoan)",
+      "status": "AUDITED",
+      "bytes": 31019,
+      "sha256": "e2c169bc5c88ca02ab65f8516649d365f95c3afa508ffce6c9bd10bb2c6e60d2",
+      "reproduce_command": "glypheion audit-cross-script",
+      "figure": null,
+      "test_suite": "tests/test_cross_script_alignment.py",
+      "headline_metrics": {
+        "thresholds_sha256": "9b7d5bcd29a900ec",
+        "chic_archives_vs_la_clay_verdict": "CONFIRMED",
+        "chic_archives_vs_la_clay_map_z": 4.38,
+        "chic_archives_vs_la_clay_seq_z": 3.67,
+        "chic_seals_vs_la_stone_verdict": "NULL",
+        "cm_vs_la_lr_len2_verdict": "SUGGESTIVE",
+        "cm_vs_la_lr_len3_matches": 0,
+        "cm_prefix_z": 21.34,
+        "cm_suffix_z": 7.54,
+        "three_script_len3_matches": 0
+      }
+    },
+    {
+      "phase": "Step 4 (Cross-Script TXT)",
+      "file": "16_cross_script_alignment.txt",
+      "source_path": "outputs/cross_script_alignment_report.txt",
+      "title": "Plain-Text Step 4 Cross-Script Formula & Structural Alignment Report",
+      "status": "AUDITED",
+      "bytes": 3609,
+      "sha256": "2e66a2f5b38fb1312a1c6a4e298543bb35e937117fc75182c400e80301291bb0",
+      "reproduce_command": "glypheion audit-cross-script",
+      "figure": null,
+      "test_suite": "tests/test_cross_script_alignment.py",
       "headline_metrics": {}
     }
   ]

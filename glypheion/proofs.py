@@ -297,6 +297,26 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "suggestive_consonant_candidates": tr["n_suggestive_consonant_candidates"],
         }
 
+    if dest_name == "16_cross_script_alignment.json":
+        p1 = data["pillar_4_1_chic_vs_linear_a"]
+        p2 = data["pillar_4_2_linear_a_vs_cypro_minoan"]
+        p3 = data["pillar_4_3_three_script_structural_typology"]
+        ch_by = {t["label"]: t for t in p1["alignment_tests"]}
+        cm_by = {t["label"]: t for t in p2["alignment_tests"]}
+        prof_by = {p["subcorpus"]: p for p in p3["structural_morphology_profiles"]}
+        return {
+            "thresholds_sha256": data["preregistered_thresholds_sha256"][:16],
+            "chic_archives_vs_la_clay_verdict": ch_by["chic_archives_vs_la_clay_ledgers"]["verdict"],
+            "chic_archives_vs_la_clay_map_z": ch_by["chic_archives_vs_la_clay_ledgers"]["sign_map_null_z"],
+            "chic_archives_vs_la_clay_seq_z": ch_by["chic_archives_vs_la_clay_ledgers"]["sequence_null_z"],
+            "chic_seals_vs_la_stone_verdict": ch_by["chic_seals_vs_la_stone_ritual"]["verdict"],
+            "cm_vs_la_lr_len2_verdict": cm_by["cm_vs_la_lr_merged_len2plus"]["verdict"],
+            "cm_vs_la_lr_len3_matches": cm_by["cm_vs_la_lr_merged_len3plus"]["observed_exact_matches"],
+            "cm_prefix_z": prof_by["Cypro_Minoan_All"]["prefix_z"],
+            "cm_suffix_z": prof_by["Cypro_Minoan_All"]["suffix_z"],
+            "three_script_len3_matches": p3["three_script_simultaneous_overlap"]["n_len3plus_tri_matches"],
+        }
+
     return {}
 
 
@@ -560,6 +580,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-transitional-signs",
         "figure": None,
         "test_suite": "tests/test_transitional_signs.py",
+    },
+    {
+        "phase": "Step 4 (Cross-Script)",
+        "source": "data/processed/cross_script_alignment_report.json",
+        "dest": "16_cross_script_alignment.json",
+        "title": "Step 4 Cross-Script Formula & Structural Alignment (Cretan Hieroglyphic, Linear A & Cypro-Minoan)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-cross-script",
+        "figure": None,
+        "test_suite": "tests/test_cross_script_alignment.py",
+    },
+    {
+        "phase": "Step 4 (Cross-Script TXT)",
+        "source": "outputs/cross_script_alignment_report.txt",
+        "dest": "16_cross_script_alignment.txt",
+        "title": "Plain-Text Step 4 Cross-Script Formula & Structural Alignment Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-cross-script",
+        "figure": None,
+        "test_suite": "tests/test_cross_script_alignment.py",
     },
 ]
 
