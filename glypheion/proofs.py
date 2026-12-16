@@ -317,6 +317,20 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "three_script_len3_matches": p3["three_script_simultaneous_overlap"]["n_len3plus_tri_matches"],
         }
 
+    if dest_name == "17_hypothesis_ledger.json":
+        sc = data["summary_counts"]
+        mc = data["manifest_integrity_check"]
+        return {
+            "engine_config_sha256": data["engine_config_sha256"][:16],
+            "total_hypotheses": sc["total_hypotheses"],
+            "confirmed_count": sc["CONFIRMED"],
+            "suggestive_count": sc["SUGGESTIVE"],
+            "null_count": sc["NULL"],
+            "manifest_verified": mc.get("verified"),
+            "sample_word_queries": len(data.get("sample_word_role_queries", [])),
+            "sample_sign_queries": len(data.get("sample_sign_substitution_queries", [])),
+        }
+
     return {}
 
 
@@ -600,6 +614,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-cross-script",
         "figure": None,
         "test_suite": "tests/test_cross_script_alignment.py",
+    },
+    {
+        "phase": "Step 5 (Hypothesis Engine)",
+        "source": "data/processed/hypothesis_ledger.json",
+        "dest": "17_hypothesis_ledger.json",
+        "title": "Step 5 Unified Falsifiable Hypothesis Ledger (Steps 1A-4 + Word/Sign Query Benchmarks)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion run-hypotheses",
+        "figure": None,
+        "test_suite": "tests/test_hypothesis_engine.py",
+    },
+    {
+        "phase": "Step 5 (Hypothesis Engine TXT)",
+        "source": "outputs/hypothesis_ledger.txt",
+        "dest": "17_hypothesis_ledger.txt",
+        "title": "Plain-Text Step 5 Unified Falsifiable Hypothesis Ledger Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion run-hypotheses",
+        "figure": None,
+        "test_suite": "tests/test_hypothesis_engine.py",
     },
 ]
 

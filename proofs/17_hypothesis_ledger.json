@@ -1,0 +1,725 @@
+{
+  "schema_version": "step5_hypothesis_engine_v1",
+  "zero_llm_verified": true,
+  "engine_config_sha256": "9ed9fac66017e9d00c6783ee197d8c18b071f34326e53a5827792404a0cedbb0",
+  "manifest_integrity_check": {
+    "verified": true,
+    "files_checked": 28,
+    "total_bytes": 1834426
+  },
+  "summary_counts": {
+    "total_hypotheses": 16,
+    "CONFIRMED": 8,
+    "SUGGESTIVE": 4,
+    "NULL": 4
+  },
+  "hypothesis_ledger": [
+    {
+      "hypothesis_id": "H1A_KURO_EXACT_BALANCE",
+      "step": "Step 1A",
+      "question": "Do explicit KU-RO intact blocks sum exactly above shuffled-quantity chance?",
+      "observed": "7/13 (53.8%)",
+      "null_mean": 0.046,
+      "z_score": 33.18,
+      "p_raw": 0.000999,
+      "p_holm": 0.002997,
+      "verdict": "CONFIRMED",
+      "caveat": "Confirmed on 7/13 intact KU-RO blocks; unmarked multi-line tablets score 0/40 (clean negative control).",
+      "proof_file": "proofs/13_accounting_ratios.json",
+      "threshold_sha256": "909499fe003f1e7e"
+    },
+    {
+      "hypothesis_id": "H1A_UNMARKED_TOTAL_NEG_CTRL",
+      "step": "Step 1A",
+      "question": "Do unmarked multi-line tablets hide an unlabeled bottom total?",
+      "observed": "0/40 (0.0%)",
+      "null_mean": 0.09,
+      "z_score": -0.3,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "NULL",
+      "caveat": "Clean negative control: Minoan clerks explicitly marked sums with KU-RO.",
+      "proof_file": "proofs/13_accounting_ratios.json",
+      "threshold_sha256": "909499fe003f1e7e"
+    },
+    {
+      "hypothesis_id": "H1A_WITHIN_HAND_SCALE",
+      "step": "Step 1A",
+      "question": "Do individual Hagia Triada scribal hands specialize in tighter quantity scales within the same commodity?",
+      "observed": 1.2988,
+      "null_mean": 1.517,
+      "z_score": -4.03,
+      "p_raw": 0.000999,
+      "p_holm": 0.000999,
+      "verdict": "CONFIRMED",
+      "caveat": "371 typed commodity entries across 22 attributed Hagia Triada hands.",
+      "proof_file": "proofs/13_accounting_ratios.json",
+      "threshold_sha256": "909499fe003f1e7e"
+    },
+    {
+      "hypothesis_id": "H1A_FIXED_WORD_QTY_SARU",
+      "step": "Step 1A",
+      "question": "Does SA-RU co-occur with a fixed grain (GRA) disbursement across independent tablets?",
+      "observed": "CV=0.0 (20, 20, 20)",
+      "null_mean": 1.078,
+      "z_score": -2.65,
+      "p_raw": 0.008991,
+      "p_holm": 0.044955,
+      "verdict": "SUGGESTIVE",
+      "caveat": "3 tablets (HT 86/95 grain roster); suggestive under 5-word Holm FWER.",
+      "proof_file": "proofs/13_accounting_ratios.json",
+      "threshold_sha256": "909499fe003f1e7e"
+    },
+    {
+      "hypothesis_id": "H1A_INTER_COMMODITY_GRA_OLE",
+      "step": "Step 1A",
+      "question": "Do GRA and OLE maintain a tighter cross-tablet ratio than random pairing?",
+      "observed": "log_std=1.0834 (med=2.375)",
+      "null_mean": 2.1221,
+      "z_score": -4.01,
+      "p_raw": 0.001998,
+      "p_holm": 0.033966,
+      "verdict": "SUGGESTIVE",
+      "caveat": "16 tablets; strong z=-4.01 but 17-pair Holm floor at N=1,000 keeps it SUGGESTIVE.",
+      "proof_file": "proofs/13_accounting_ratios.json",
+      "threshold_sha256": "909499fe003f1e7e"
+    },
+    {
+      "hypothesis_id": "H2_SYNTACTIC_SLOT_RIGIDITY",
+      "step": "Step 2",
+      "question": "Do recurring Linear A words lock into fixed syntactic accounting slots?",
+      "observed": 0.2316,
+      "null_mean": 0.4682,
+      "z_score": -10.88,
+      "p_raw": 0.000999,
+      "p_holm": 0.000999,
+      "verdict": "CONFIRMED",
+      "caveat": "61 recurring words (>=3 occs, >=2 tablets) across 1,253 occurrences.",
+      "proof_file": "proofs/14_prosopography_slots.json",
+      "threshold_sha256": "dbb3f0cffc260048"
+    },
+    {
+      "hypothesis_id": "H2_WITHIN_SITE_HAND_LOCK",
+      "step": "Step 2",
+      "question": "Do recurring words lock onto specific scribal hands within the same site?",
+      "observed": 0.5241,
+      "null_mean": 0.3637,
+      "z_score": 6.69,
+      "p_raw": 0.000999,
+      "p_holm": 0.000999,
+      "verdict": "CONFIRMED",
+      "caveat": "Hands permuted strictly within each site to eliminate geographic confounding.",
+      "proof_file": "proofs/14_prosopography_slots.json",
+      "threshold_sha256": "dbb3f0cffc260048"
+    },
+    {
+      "hypothesis_id": "H2_PROSOPOGRAPHY_ROSTERS",
+      "step": "Step 2",
+      "question": "Do recipient-slot words form recurring multi-tablet people rosters above bipartite chance?",
+      "observed": "27 pairs / 5 rosters",
+      "null_mean": 8.64,
+      "z_score": 7.21,
+      "p_raw": 0.000999,
+      "p_holm": 0.000999,
+      "verdict": "CONFIRMED",
+      "caveat": "Recovers VIR (with HT 13's DA-SI-*118), GRA (20-unit equal share), VIN (with PA-DE), and Zakros rosters.",
+      "proof_file": "proofs/14_prosopography_slots.json",
+      "threshold_sha256": "dbb3f0cffc260048"
+    },
+    {
+      "hypothesis_id": "H2_CROSS_SCRIPT_KNOSSOS_ONOMASTICS",
+      "step": "Step 2",
+      "question": "Do high-stability accounting candidates match Knossos Linear B above syllable-permuted chance?",
+      "observed": "5/37",
+      "null_mean": 1.7,
+      "z_score": 2.87,
+      "p_raw": 0.012987,
+      "p_holm": 0.038961,
+      "verdict": "SUGGESTIVE",
+      "caveat": "Crete-specificity vs. Mainland LB negative control is NULL (z=+0.21); all individual matches SUGGESTIVE.",
+      "proof_file": "proofs/14_prosopography_slots.json",
+      "threshold_sha256": "dbb3f0cffc260048"
+    },
+    {
+      "hypothesis_id": "H3_BLIND_CONSONANT_CALIBRATION",
+      "step": "Step 3",
+      "question": "Does distributional context recover known Linear A CV consonant rows blind above chance?",
+      "observed": "20.4%",
+      "null_mean": "6.3%",
+      "z_score": 4.1,
+      "p_raw": 0.000999,
+      "p_holm": 0.000999,
+      "verdict": "CONFIRMED",
+      "caveat": "54 known CV signs (>=4 types), 3.2x chance; blind vowel-column recovery is NULL (z=+0.84).",
+      "proof_file": "proofs/15_transitional_signs.json",
+      "threshold_sha256": "235d833f636bfdd0"
+    },
+    {
+      "hypothesis_id": "H3_BLIND_VOWEL_CALIBRATION",
+      "step": "Step 3",
+      "question": "Does distributional context recover known Linear A CV vowel columns blind above chance?",
+      "observed": "25.9%",
+      "null_mean": "20.9%",
+      "z_score": 0.84,
+      "p_raw": 0.250749,
+      "p_holm": 0.250749,
+      "verdict": "NULL",
+      "caveat": "NULL calibration automatically disables all unread vowel-column predictions.",
+      "proof_file": "proofs/15_transitional_signs.json",
+      "threshold_sha256": "235d833f636bfdd0"
+    },
+    {
+      "hypothesis_id": "H3_UNREAD_310_T_ROW",
+      "step": "Step 3",
+      "question": "Does unread sign *310 cluster on the T- consonant row (TA, TE, TA₂, TI)?",
+      "observed": "cons_share=58.6%",
+      "null_mean": 0.281,
+      "z_score": 4.05,
+      "p_raw": 0.000999,
+      "p_holm": 0.000999,
+      "verdict": "SUGGESTIVE",
+      "caveat": "Strictly capped at SUGGESTIVE (never CONFIRMED without bilingual proof); top-4 NN are TA, TE, TA₂, TI.",
+      "proof_file": "proofs/15_transitional_signs.json",
+      "threshold_sha256": "235d833f636bfdd0"
+    },
+    {
+      "hypothesis_id": "H4_CHIC_ARCHIVES_VS_LA_CLAY",
+      "step": "Step 4",
+      "question": "Do CHIC clay archives align with Linear A clay ledgers above BOTH sign-map & sequence nulls?",
+      "observed": "9/68",
+      "null_mean": "map=2.33, seq=3.29",
+      "z_score": 3.67,
+      "p_raw": 0.000999,
+      "p_holm": 0.003996,
+      "verdict": "CONFIRMED",
+      "caveat": "Clears both nulls (map z=+4.38, seq z=+3.67); 8/9 matches are 2-sign strings (A-DU-RE is 3 signs).",
+      "proof_file": "proofs/16_cross_script_alignment.json",
+      "threshold_sha256": "9b7d5bcd29a900ec"
+    },
+    {
+      "hypothesis_id": "H4_CHIC_SEALS_VS_LA_STONE",
+      "step": "Step 4",
+      "question": "Do CHIC stone seals align directly with Linear A stone ritual inscriptions?",
+      "observed": "1/58",
+      "null_mean": 0.37,
+      "z_score": 1.03,
+      "p_raw": 0.315684,
+      "p_holm": 0.315684,
+      "verdict": "NULL",
+      "caveat": "NULL: CHIC seal formulas (e.g. 044-049) do not directly bridge to Linear A stone prayers.",
+      "proof_file": "proofs/16_cross_script_alignment.json",
+      "threshold_sha256": "9b7d5bcd29a900ec"
+    },
+    {
+      "hypothesis_id": "H4_CM_VS_LA_LEN3PLUS",
+      "step": "Step 4",
+      "question": "Are there exact >=3-sign phonetic formula overlaps between Cypro-Minoan and Linear A?",
+      "observed": "0/248",
+      "null_mean": 0.52,
+      "z_score": -0.71,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "NULL",
+      "caveat": "0/248 exact >=3-sign overlaps (len>=2 L/R-merged is SUGGESTIVE on map null z=3.01 but NULL on seq null).",
+      "proof_file": "proofs/16_cross_script_alignment.json",
+      "threshold_sha256": "9b7d5bcd29a900ec"
+    },
+    {
+      "hypothesis_id": "H4_CM_RAW_SIGN_MORPHOLOGY",
+      "step": "Step 4",
+      "question": "Does Cypro-Minoan exhibit script-agnostic prefix & suffix productivity on raw sign IDs?",
+      "observed": "PRE z=+21.34, SUF z=+7.54",
+      "null_mean": "0.0 (within-word sign shuffles)",
+      "z_score": 7.54,
+      "p_raw": 0.000999,
+      "p_holm": 0.00999,
+      "verdict": "CONFIRMED",
+      "caveat": "Zero phonetic values assumed; mirrors Linear A clay ledgers (prefix + suffix CONFIRMED).",
+      "proof_file": "proofs/16_cross_script_alignment.json",
+      "threshold_sha256": "9b7d5bcd29a900ec"
+    }
+  ],
+  "sample_word_role_queries": [
+    {
+      "word": "KU-RO",
+      "occurrences": 37,
+      "n_tablets": 34,
+      "dominant_site": "Haghia Triada",
+      "site_counts": {
+        "Haghia Triada": 35,
+        "Phaistos": 1,
+        "Zakros": 1
+      },
+      "sample_tablets": [
+        "HT100",
+        "HT102",
+        "HT104",
+        "HT109",
+        "HT110a",
+        "HT116b",
+        "HT117a",
+        "HT118"
+      ],
+      "n_permutations": 1000,
+      "role_tests": [
+        {
+          "role": "TOTAL_OPERATOR",
+          "metric": "exact_preceding_sum_matches",
+          "observed": 7,
+          "eligible_blocks": 13,
+          "null_mean": 0.027,
+          "z_score": 43.0,
+          "p_raw": 0.000999,
+          "n_supporting_tablets": 7,
+          "p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        },
+        {
+          "role": "SITE_ANCHOR",
+          "metric": "tablet_site_purity(Haghia Triada)",
+          "observed": 0.9412,
+          "null_mean": 0.4157,
+          "z_score": 6.56,
+          "p_raw": 0.000999,
+          "n_supporting_tablets": 32,
+          "p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        },
+        {
+          "role": "RECIPIENT_ENTRY",
+          "metric": "entry_before_qty_rate",
+          "observed": 0.9459,
+          "null_mean": 0.5151,
+          "z_score": 5.2,
+          "p_raw": 0.000999,
+          "n_supporting_tablets": 34,
+          "p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        },
+        {
+          "role": "TABLET_HEADER_OPERATOR",
+          "metric": "tablet_header_rate",
+          "observed": 0.0,
+          "null_mean": 0.0724,
+          "z_score": -1.73,
+          "p_raw": 1.0,
+          "n_supporting_tablets": 34,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "top_supported_role": "TOTAL_OPERATOR",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "word": "SA-RU",
+      "occurrences": 6,
+      "n_tablets": 6,
+      "dominant_site": "Haghia Triada",
+      "site_counts": {
+        "Haghia Triada": 6
+      },
+      "sample_tablets": [
+        "HT123+124a",
+        "HT86a",
+        "HT86b",
+        "HT94b",
+        "HT95a",
+        "HT95b"
+      ],
+      "n_permutations": 1000,
+      "role_tests": [
+        {
+          "role": "SITE_ANCHOR",
+          "metric": "tablet_site_purity(Haghia Triada)",
+          "observed": 1.0,
+          "null_mean": 0.4465,
+          "z_score": 3.23,
+          "p_raw": 0.007992,
+          "n_supporting_tablets": 6,
+          "p_holm": 0.023976,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "role": "RECIPIENT_ENTRY",
+          "metric": "entry_before_qty_rate",
+          "observed": 1.0,
+          "null_mean": 0.511,
+          "z_score": 2.46,
+          "p_raw": 0.015984,
+          "n_supporting_tablets": 6,
+          "p_holm": 0.031968,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "role": "TOTAL_OPERATOR",
+          "metric": "exact_preceding_sum_matches",
+          "observed": 1,
+          "eligible_blocks": 3,
+          "null_mean": 0.003,
+          "z_score": 18.22,
+          "p_raw": 0.003996,
+          "n_supporting_tablets": 1,
+          "p_holm": 0.015984,
+          "verdict": "NULL"
+        },
+        {
+          "role": "TABLET_HEADER_OPERATOR",
+          "metric": "tablet_header_rate",
+          "observed": 0.0,
+          "null_mean": 0.0767,
+          "z_score": -0.71,
+          "p_raw": 1.0,
+          "n_supporting_tablets": 6,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "top_supported_role": "SITE_ANCHOR",
+      "verdict": "SUGGESTIVE"
+    },
+    {
+      "word": "KA-PA",
+      "occurrences": 6,
+      "n_tablets": 6,
+      "dominant_site": "Haghia Triada",
+      "site_counts": {
+        "Haghia Triada": 6
+      },
+      "sample_tablets": [
+        "HT102",
+        "HT105",
+        "HT140",
+        "HT6a",
+        "HT8b",
+        "HT94a"
+      ],
+      "n_permutations": 1000,
+      "role_tests": [
+        {
+          "role": "SITE_ANCHOR",
+          "metric": "tablet_site_purity(Haghia Triada)",
+          "observed": 1.0,
+          "null_mean": 0.4462,
+          "z_score": 3.24,
+          "p_raw": 0.005994,
+          "n_supporting_tablets": 6,
+          "p_holm": 0.023976,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "role": "TABLET_HEADER_OPERATOR",
+          "metric": "tablet_header_rate",
+          "observed": 0.5,
+          "null_mean": 0.0752,
+          "z_score": 3.94,
+          "p_raw": 0.00999,
+          "n_supporting_tablets": 6,
+          "p_holm": 0.02997,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "role": "TOTAL_OPERATOR",
+          "metric": "exact_preceding_sum_matches",
+          "observed": 0,
+          "eligible_blocks": 1,
+          "null_mean": 0.0,
+          "z_score": 0.0,
+          "p_raw": 1.0,
+          "n_supporting_tablets": 0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "role": "RECIPIENT_ENTRY",
+          "metric": "entry_before_qty_rate",
+          "observed": 0.5,
+          "null_mean": 0.518,
+          "z_score": -0.09,
+          "p_raw": 0.693307,
+          "n_supporting_tablets": 6,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "top_supported_role": "SITE_ANCHOR",
+      "verdict": "SUGGESTIVE"
+    },
+    {
+      "word": "DA-SI-*118",
+      "occurrences": 4,
+      "n_tablets": 4,
+      "dominant_site": "Haghia Triada",
+      "site_counts": {
+        "Haghia Triada": 4
+      },
+      "sample_tablets": [
+        "HT122a",
+        "HT13",
+        "HT85a",
+        "HT99b"
+      ],
+      "n_permutations": 1000,
+      "role_tests": [
+        {
+          "role": "SITE_ANCHOR",
+          "metric": "tablet_site_purity(Haghia Triada)",
+          "observed": 1.0,
+          "null_mean": 0.477,
+          "z_score": 2.59,
+          "p_raw": 0.038961,
+          "n_supporting_tablets": 4,
+          "p_holm": 0.155844,
+          "verdict": "NULL"
+        },
+        {
+          "role": "RECIPIENT_ENTRY",
+          "metric": "entry_before_qty_rate",
+          "observed": 1.0,
+          "null_mean": 0.5162,
+          "z_score": 1.93,
+          "p_raw": 0.072927,
+          "n_supporting_tablets": 4,
+          "p_holm": 0.218781,
+          "verdict": "NULL"
+        },
+        {
+          "role": "TOTAL_OPERATOR",
+          "metric": "exact_preceding_sum_matches",
+          "observed": 0,
+          "eligible_blocks": 1,
+          "null_mean": 0.0,
+          "z_score": 0.0,
+          "p_raw": 1.0,
+          "n_supporting_tablets": 0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "role": "TABLET_HEADER_OPERATOR",
+          "metric": "tablet_header_rate",
+          "observed": 0.0,
+          "null_mean": 0.0777,
+          "z_score": -0.57,
+          "p_raw": 1.0,
+          "n_supporting_tablets": 4,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "top_supported_role": null,
+      "verdict": "NULL"
+    }
+  ],
+  "sample_sign_substitution_queries": [
+    {
+      "unread_sign": "*310",
+      "candidate_cv": "TA",
+      "candidate_consonant_row": "T",
+      "candidate_vowel_col": "A",
+      "n_word_types": 6,
+      "n_tablets": 9,
+      "sample_substituted_words": [
+        "KA-RI-*310-I -> KA-RI-TA-I",
+        "KI-*310 -> KI-TA",
+        "KI-*310-RE -> KI-TA-RE",
+        "PI-*310-A -> PI-TA-A",
+        "QA-*310-I -> QA-TA-I",
+        "SI-SI-ZA-NE-*310 -> SI-SI-ZA-NE-TA"
+      ],
+      "n_permutations": 1000,
+      "tests": [
+        {
+          "test": "consonant_row_distributional_similarity",
+          "target_row": "T",
+          "observed": 0.4928,
+          "null_mean": 0.401,
+          "z_score": 2.6,
+          "p_raw": 0.002997,
+          "p_holm": 0.008991,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "test": "minimal_pair_consonant_row_hits",
+          "observed": 1,
+          "total_minimal_pairs": 6,
+          "null_mean": 0.614,
+          "z_score": 0.4,
+          "p_raw": 0.376623,
+          "p_holm": 0.753246,
+          "verdict": "NULL"
+        },
+        {
+          "test": "knossos_linear_b_substituted_matches",
+          "observed": 0,
+          "knossos_matched_words": [],
+          "mainland_control_matches": 0,
+          "null_mean": 0.129,
+          "z_score": -0.38,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "verdict": "SUGGESTIVE",
+      "guardrail": "Strictly capped at SUGGESTIVE (never CONFIRMED without external bilingual confirmation)."
+    },
+    {
+      "unread_sign": "*118",
+      "candidate_cv": "NE",
+      "candidate_consonant_row": "N",
+      "candidate_vowel_col": "E",
+      "n_word_types": 16,
+      "n_tablets": 22,
+      "sample_substituted_words": [
+        "*118-MI -> NE-MI",
+        "*118-MI-NA -> NE-MI-NA",
+        "*21F-*118 -> *21F-NE",
+        "*539-*118 -> *539-NE",
+        "*554-*118 -> *554-NE",
+        "*86-SI-*118-KA -> *86-SI-NE-KA"
+      ],
+      "n_permutations": 1000,
+      "tests": [
+        {
+          "test": "consonant_row_distributional_similarity",
+          "target_row": "N",
+          "observed": 0.6764,
+          "null_mean": 0.6055,
+          "z_score": 1.42,
+          "p_raw": 0.050949,
+          "p_holm": 0.152847,
+          "verdict": "NULL"
+        },
+        {
+          "test": "minimal_pair_consonant_row_hits",
+          "observed": 4,
+          "total_minimal_pairs": 26,
+          "null_mean": 2.322,
+          "z_score": 1.12,
+          "p_raw": 0.347652,
+          "p_holm": 0.695304,
+          "verdict": "NULL"
+        },
+        {
+          "test": "knossos_linear_b_substituted_matches",
+          "observed": 0,
+          "knossos_matched_words": [],
+          "mainland_control_matches": 1,
+          "null_mean": 0.319,
+          "z_score": -0.55,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "verdict": "NULL",
+      "guardrail": "Strictly capped at SUGGESTIVE (never CONFIRMED without external bilingual confirmation)."
+    },
+    {
+      "unread_sign": "*325",
+      "candidate_cv": "ME",
+      "candidate_consonant_row": "M",
+      "candidate_vowel_col": "E",
+      "n_word_types": 3,
+      "n_tablets": 4,
+      "sample_substituted_words": [
+        "A-*325-ZA -> A-ME-ZA",
+        "RI-QE-TI-A-SA-SA-RA-*325 -> RI-QE-TI-A-SA-SA-RA-ME",
+        "U-*325-ZA -> U-ME-ZA"
+      ],
+      "n_permutations": 1000,
+      "tests": [
+        {
+          "test": "consonant_row_distributional_similarity",
+          "target_row": "M",
+          "observed": 0.4322,
+          "null_mean": 0.3553,
+          "z_score": 1.74,
+          "p_raw": 0.031968,
+          "p_holm": 0.095904,
+          "verdict": "NULL"
+        },
+        {
+          "test": "minimal_pair_consonant_row_hits",
+          "observed": 0,
+          "total_minimal_pairs": 2,
+          "null_mean": 0.138,
+          "z_score": -0.27,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "test": "knossos_linear_b_substituted_matches",
+          "observed": 0,
+          "knossos_matched_words": [],
+          "mainland_control_matches": 0,
+          "null_mean": 0.017,
+          "z_score": -0.13,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "verdict": "NULL",
+      "guardrail": "Strictly capped at SUGGESTIVE (never CONFIRMED without external bilingual confirmation)."
+    },
+    {
+      "unread_sign": "*301",
+      "candidate_cv": "WA",
+      "candidate_consonant_row": "W",
+      "candidate_vowel_col": "A",
+      "n_word_types": 22,
+      "n_tablets": 34,
+      "sample_substituted_words": [
+        "*301-*301 -> WA-WA",
+        "*301-NA -> WA-NA",
+        "*301-SI -> WA-SI",
+        "*301-U-RA -> WA-U-RA",
+        "*301-WA -> WA-WA",
+        "*905-*301 -> *905-WA"
+      ],
+      "n_permutations": 1000,
+      "tests": [
+        {
+          "test": "consonant_row_distributional_similarity",
+          "target_row": "W",
+          "observed": 0.6567,
+          "null_mean": 0.6396,
+          "z_score": 0.3,
+          "p_raw": 0.434565,
+          "p_holm": 0.86913,
+          "verdict": "NULL"
+        },
+        {
+          "test": "minimal_pair_consonant_row_hits",
+          "observed": 1,
+          "total_minimal_pairs": 58,
+          "null_mean": 4.713,
+          "z_score": -1.88,
+          "p_raw": 0.972028,
+          "p_holm": 0.972028,
+          "verdict": "NULL"
+        },
+        {
+          "test": "knossos_linear_b_substituted_matches",
+          "observed": 3,
+          "knossos_matched_words": [
+            "A-WA",
+            "E-WA",
+            "TE-WA"
+          ],
+          "mainland_control_matches": 2,
+          "null_mean": 1.43,
+          "z_score": 1.22,
+          "p_raw": 0.233766,
+          "p_holm": 0.701298,
+          "verdict": "NULL"
+        }
+      ],
+      "verdict": "NULL",
+      "guardrail": "Strictly capped at SUGGESTIVE (never CONFIRMED without external bilingual confirmation)."
+    }
+  ]
+}

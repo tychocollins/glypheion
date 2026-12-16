@@ -763,6 +763,66 @@ def audit_cross_script_cmd(
     console.print(format_cross_script_report(report), markup=False)
 
 
+@app.command("run-hypotheses")
+def run_hypotheses_cmd(
+    fresh: bool = typer.Option(False, "--fresh/--no-fresh", help="Recompute Steps 1A-4 from scratch instead of loading cached reports."),
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    verify_manifest: bool = typer.Option(True, "--verify-manifest/--no-verify-manifest", help="Run SHA-256 proofs/MANIFEST.json verification."),
+) -> None:
+    """Run Step 5 unified falsifiable hypothesis-testing engine across Steps 1A-4."""
+    from glypheion.hypothesis_engine import (
+        format_hypothesis_ledger_report,
+        run_all_hypotheses,
+    )
+
+    report = run_all_hypotheses(
+        fresh=fresh,
+        n_permutations=n_permutations,
+        verify_manifest=verify_manifest,
+    )
+    console.print(format_hypothesis_ledger_report(report), markup=False)
+
+
+@app.command("test-word")
+def test_word_cmd(
+    word: str = typer.Argument(..., help="Linear A word to test (e.g., KU-RO, SA-RU, DA-SI-*118)."),
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261250, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Falsifiably test whether a Linear A word acts as a total, recipient, header, or site anchor."""
+    from glypheion.data.ingest import load_corpus_jsonl
+    from glypheion.hypothesis_engine import (
+        evaluate_word_role_hypothesis,
+        format_word_role_report,
+    )
+
+    la_records = load_corpus_jsonl(Path("data/processed/linear_a.jsonl"))
+    res = evaluate_word_role_hypothesis(word, la_records, n_permutations=n_permutations, seed=seed)
+    console.print(format_word_role_report(res), markup=False)
+
+
+@app.command("test-sign")
+def test_sign_cmd(
+    unread_sign: str = typer.Argument(..., help="Unread Linear A sign (e.g., *310, *118, *325)."),
+    candidate_cv: str = typer.Argument(..., help="Candidate CV phonetic value to test (e.g., TA, NE, ME)."),
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261251, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Falsifiably test substituting phonetic value Y for unread sign Z (strictly capped at SUGGESTIVE)."""
+    from glypheion.data.ingest import load_corpus_jsonl
+    from glypheion.hypothesis_engine import (
+        evaluate_sign_substitution_hypothesis,
+        format_sign_substitution_report,
+    )
+
+    la_records = load_corpus_jsonl(Path("data/processed/linear_a.jsonl"))
+    lb_records = load_corpus_jsonl(Path("data/processed/linear_b.jsonl"))
+    res = evaluate_sign_substitution_hypothesis(
+        unread_sign, candidate_cv, la_records, lb_records, n_permutations=n_permutations, seed=seed
+    )
+    console.print(format_sign_substitution_report(res), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

@@ -1,0 +1,73 @@
+==========================================================================================
+GLYPHEION STEP 5: UNIFIED FALSIFIABLE HYPOTHESIS-TESTING ENGINE (STEPS 1A–4)
+Engine Schema SHA-256: 9ed9fac66017e9d00c6783ee197d8c18b071f34326e53a5827792404a0cedbb0
+SHA-256 Proof Manifest Check: verified=True (28 files)
+Ledger Summary (16 hypotheses): 8 CONFIRMED | 4 SUGGESTIVE | 4 NULL
+==========================================================================================
+
+1. UNIFIED HYPOTHESIS LEDGER (STEPS 1A–4)
+------------------------------------------------------------------------------------------
+  [CONFIRMED ] Step 1A | H1A_KURO_EXACT_BALANCE             | z=+33.18 p_h=0.0030
+      Q: Do explicit KU-RO intact blocks sum exactly above shuffled-quantity chance?
+      Obs: 7/13 (53.8%) (null: 0.046) | Confirmed on 7/13 intact KU-RO blocks; unmarked multi-line tablets score 0/40 (clean negative control).
+  [NULL      ] Step 1A | H1A_UNMARKED_TOTAL_NEG_CTRL        | z= -0.30 p_h=1.0000
+      Q: Do unmarked multi-line tablets hide an unlabeled bottom total?
+      Obs: 0/40 (0.0%) (null: 0.09) | Clean negative control: Minoan clerks explicitly marked sums with KU-RO.
+  [CONFIRMED ] Step 1A | H1A_WITHIN_HAND_SCALE              | z= -4.03 p_h=0.0010
+      Q: Do individual Hagia Triada scribal hands specialize in tighter quantity scales within the same commodity?
+      Obs: 1.2988 (null: 1.517) | 371 typed commodity entries across 22 attributed Hagia Triada hands.
+  [SUGGESTIVE] Step 1A | H1A_FIXED_WORD_QTY_SARU            | z= -2.65 p_h=0.0450
+      Q: Does SA-RU co-occur with a fixed grain (GRA) disbursement across independent tablets?
+      Obs: CV=0.0 (20, 20, 20) (null: 1.078) | 3 tablets (HT 86/95 grain roster); suggestive under 5-word Holm FWER.
+  [SUGGESTIVE] Step 1A | H1A_INTER_COMMODITY_GRA_OLE        | z= -4.01 p_h=0.0340
+      Q: Do GRA and OLE maintain a tighter cross-tablet ratio than random pairing?
+      Obs: log_std=1.0834 (med=2.375) (null: 2.1221) | 16 tablets; strong z=-4.01 but 17-pair Holm floor at N=1,000 keeps it SUGGESTIVE.
+  [CONFIRMED ] Step 2  | H2_SYNTACTIC_SLOT_RIGIDITY         | z=-10.88 p_h=0.0010
+      Q: Do recurring Linear A words lock into fixed syntactic accounting slots?
+      Obs: 0.2316 (null: 0.4682) | 61 recurring words (>=3 occs, >=2 tablets) across 1,253 occurrences.
+  [CONFIRMED ] Step 2  | H2_WITHIN_SITE_HAND_LOCK           | z= +6.69 p_h=0.0010
+      Q: Do recurring words lock onto specific scribal hands within the same site?
+      Obs: 0.5241 (null: 0.3637) | Hands permuted strictly within each site to eliminate geographic confounding.
+  [CONFIRMED ] Step 2  | H2_PROSOPOGRAPHY_ROSTERS           | z= +7.21 p_h=0.0010
+      Q: Do recipient-slot words form recurring multi-tablet people rosters above bipartite chance?
+      Obs: 27 pairs / 5 rosters (null: 8.64) | Recovers VIR (with HT 13's DA-SI-*118), GRA (20-unit equal share), VIN (with PA-DE), and Zakros rosters.
+  [SUGGESTIVE] Step 2  | H2_CROSS_SCRIPT_KNOSSOS_ONOMASTICS | z= +2.87 p_h=0.0390
+      Q: Do high-stability accounting candidates match Knossos Linear B above syllable-permuted chance?
+      Obs: 5/37 (null: 1.7) | Crete-specificity vs. Mainland LB negative control is NULL (z=+0.21); all individual matches SUGGESTIVE.
+  [CONFIRMED ] Step 3  | H3_BLIND_CONSONANT_CALIBRATION     | z= +4.10 p_h=0.0010
+      Q: Does distributional context recover known Linear A CV consonant rows blind above chance?
+      Obs: 20.4% (null: 6.3%) | 54 known CV signs (>=4 types), 3.2x chance; blind vowel-column recovery is NULL (z=+0.84).
+  [NULL      ] Step 3  | H3_BLIND_VOWEL_CALIBRATION         | z= +0.84 p_h=0.2507
+      Q: Does distributional context recover known Linear A CV vowel columns blind above chance?
+      Obs: 25.9% (null: 20.9%) | NULL calibration automatically disables all unread vowel-column predictions.
+  [SUGGESTIVE] Step 3  | H3_UNREAD_310_T_ROW                | z= +4.05 p_h=0.0010
+      Q: Does unread sign *310 cluster on the T- consonant row (TA, TE, TA₂, TI)?
+      Obs: cons_share=58.6% (null: 0.281) | Strictly capped at SUGGESTIVE (never CONFIRMED without bilingual proof); top-4 NN are TA, TE, TA₂, TI.
+  [CONFIRMED ] Step 4  | H4_CHIC_ARCHIVES_VS_LA_CLAY        | z= +3.67 p_h=0.0040
+      Q: Do CHIC clay archives align with Linear A clay ledgers above BOTH sign-map & sequence nulls?
+      Obs: 9/68 (null: map=2.33, seq=3.29) | Clears both nulls (map z=+4.38, seq z=+3.67); 8/9 matches are 2-sign strings (A-DU-RE is 3 signs).
+  [NULL      ] Step 4  | H4_CHIC_SEALS_VS_LA_STONE          | z= +1.03 p_h=0.3157
+      Q: Do CHIC stone seals align directly with Linear A stone ritual inscriptions?
+      Obs: 1/58 (null: 0.37) | NULL: CHIC seal formulas (e.g. 044-049) do not directly bridge to Linear A stone prayers.
+  [NULL      ] Step 4  | H4_CM_VS_LA_LEN3PLUS               | z= -0.71 p_h=1.0000
+      Q: Are there exact >=3-sign phonetic formula overlaps between Cypro-Minoan and Linear A?
+      Obs: 0/248 (null: 0.52) | 0/248 exact >=3-sign overlaps (len>=2 L/R-merged is SUGGESTIVE on map null z=3.01 but NULL on seq null).
+  [CONFIRMED ] Step 4  | H4_CM_RAW_SIGN_MORPHOLOGY          | z= +7.54 p_h=0.0100
+      Q: Does Cypro-Minoan exhibit script-agnostic prefix & suffix productivity on raw sign IDs?
+      Obs: PRE z=+21.34, SUF z=+7.54 (null: 0.0 (within-word sign shuffles)) | Zero phonetic values assumed; mirrors Linear A clay ledgers (prefix + suffix CONFIRMED).
+
+2. INTERACTIVE WORD-ROLE QUERIES (`glypheion test-word <WORD>`)
+------------------------------------------------------------------------------------------
+  [CONFIRMED ] KU-RO        (occs=37, tabs=34, site=Haghia Triada) -> top_role=TOTAL_OPERATOR (z=+43.00, p_h=0.0040)
+  [SUGGESTIVE] SA-RU        (occs= 6, tabs= 6, site=Haghia Triada) -> top_role=SITE_ANCHOR (z=+3.23, p_h=0.0240)
+  [SUGGESTIVE] KA-PA        (occs= 6, tabs= 6, site=Haghia Triada) -> top_role=SITE_ANCHOR (z=+3.24, p_h=0.0240)
+  [NULL      ] DA-SI-*118   (occs= 4, tabs= 4, site=Haghia Triada) -> top_role=None (z=+2.59, p_h=0.1558)
+
+3. INTERACTIVE SIGN-SUBSTITUTION QUERIES (`glypheion test-sign <SIGN> <CV>`)
+------------------------------------------------------------------------------------------
+  [SUGGESTIVE] *310   -> TA   (row=T, types=6, tabs=9): row_sim=0.493 (z=+2.60, p_h=0.0090) | KN_LB=0 vs ML=0
+  [NULL      ] *118   -> NE   (row=N, types=16, tabs=22): row_sim=0.676 (z=+1.42, p_h=0.1528) | KN_LB=0 vs ML=1
+  [NULL      ] *325   -> ME   (row=M, types=3, tabs=4): row_sim=0.432 (z=+1.74, p_h=0.0959) | KN_LB=0 vs ML=0
+  [NULL      ] *301   -> WA   (row=W, types=22, tabs=34): row_sim=0.657 (z=+0.30, p_h=0.8691) | KN_LB=3 vs ML=2
+
+==========================================================================================

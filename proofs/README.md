@@ -36,6 +36,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 3 (Transitional Signs TXT) | [`15_transitional_signs.txt`](./15_transitional_signs.txt) — Plain-Text Step 3 Distributional Sign-Value Triangulation Report | `AUDITED` | `e672a02e377a` | 6.7 KB | `glypheion audit-transitional-signs` |
 | Step 4 (Cross-Script) | [`16_cross_script_alignment.json`](./16_cross_script_alignment.json) — Step 4 Cross-Script Formula & Structural Alignment (Cretan Hieroglyphic, Linear A & Cypro-Minoan) | `AUDITED` | `e2c169bc5c88` | 30.3 KB | `glypheion audit-cross-script` |
 | Step 4 (Cross-Script TXT) | [`16_cross_script_alignment.txt`](./16_cross_script_alignment.txt) — Plain-Text Step 4 Cross-Script Formula & Structural Alignment Report | `AUDITED` | `2e66a2f5b38f` | 3.5 KB | `glypheion audit-cross-script` |
+| Step 5 (Hypothesis Engine) | [`17_hypothesis_ledger.json`](./17_hypothesis_ledger.json) — Step 5 Unified Falsifiable Hypothesis Ledger (Steps 1A-4 + Word/Sign Query Benchmarks) | `AUDITED` | `d877d60b7578` | 22.1 KB | `glypheion run-hypotheses` |
+| Step 5 (Hypothesis Engine TXT) | [`17_hypothesis_ledger.txt`](./17_hypothesis_ledger.txt) — Plain-Text Step 5 Unified Falsifiable Hypothesis Ledger Report | `AUDITED` | `53e2b90ba8d4` | 6.6 KB | `glypheion run-hypotheses` |
 
 ## How to Verify Integrity
 

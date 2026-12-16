@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T07:00:07Z",
+  "generated_utc": "2026-12-16T07:14:40Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 28,
-  "total_bytes": 1834426,
+  "total_proof_files": 30,
+  "total_bytes": 1863810,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -553,6 +553,41 @@
       "reproduce_command": "glypheion audit-cross-script",
       "figure": null,
       "test_suite": "tests/test_cross_script_alignment.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 5 (Hypothesis Engine)",
+      "file": "17_hypothesis_ledger.json",
+      "source_path": "data/processed/hypothesis_ledger.json",
+      "title": "Step 5 Unified Falsifiable Hypothesis Ledger (Steps 1A-4 + Word/Sign Query Benchmarks)",
+      "status": "AUDITED",
+      "bytes": 22610,
+      "sha256": "d877d60b7578492c9025083976ea20fdb294ea716586d09ba1ff826bc611fa02",
+      "reproduce_command": "glypheion run-hypotheses",
+      "figure": null,
+      "test_suite": "tests/test_hypothesis_engine.py",
+      "headline_metrics": {
+        "engine_config_sha256": "9ed9fac66017e9d0",
+        "total_hypotheses": 16,
+        "confirmed_count": 8,
+        "suggestive_count": 4,
+        "null_count": 4,
+        "manifest_verified": true,
+        "sample_word_queries": 4,
+        "sample_sign_queries": 4
+      }
+    },
+    {
+      "phase": "Step 5 (Hypothesis Engine TXT)",
+      "file": "17_hypothesis_ledger.txt",
+      "source_path": "outputs/hypothesis_ledger.txt",
+      "title": "Plain-Text Step 5 Unified Falsifiable Hypothesis Ledger Report",
+      "status": "AUDITED",
+      "bytes": 6774,
+      "sha256": "53e2b90ba8d40bcf4ac05cb5e4131d920a024eff47b9c15ceed13556e2885776",
+      "reproduce_command": "glypheion run-hypotheses",
+      "figure": null,
+      "test_suite": "tests/test_hypothesis_engine.py",
       "headline_metrics": {}
     }
   ]
