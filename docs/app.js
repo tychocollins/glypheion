@@ -422,7 +422,10 @@
     if (bGrid && DATA.broken_fragments) {
       bGrid.innerHTML = DATA.broken_fragments
         .map((f) => {
-          const ctxHtml = escapeHtml(f.context).replace("[?]", "<mark>[?]</mark>");
+          const ctxHtml = escapeHtml(f.context)
+            .replaceAll("[?]", "<mark>[?]</mark>")
+            .replaceAll("[Number]", '<span class="ctx-slot">[Number]</span>')
+            .replaceAll("[Person sign]", '<span class="ctx-slot">[Person sign]</span>');
           const barsHtml = f.preds
             .map(
               (p, i) => `

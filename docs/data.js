@@ -1846,45 +1846,45 @@ window.GLYPHEION_DATA = {
   "ht31_vessels": [
     {
       "word": "QA-PA₃",
-      "icon": "*815 (Jar/Vessel)",
+      "icon": "Jar / Vessel drawing",
       "qty": "10",
       "trade_match": "kappu (Hurrian/Aegean bowl)",
-      "note": "Written directly over the vessel icon; passes Med. trade-vessel gate (p = 0.0025)."
+      "note": "Spelled directly above a drawn jar on HT 31; echoes an Eastern Mediterranean word for a bowl."
     },
     {
       "word": "SU-PU",
-      "icon": "*415-VS (Tripod/Bowl)",
+      "icon": "Tripod / Bowl drawing",
       "qty": "10",
       "trade_match": "sappu (Semitic/Aegean bowl)",
-      "note": "Classic Eastern Mediterranean trade-vessel word shared across Bronze Age ports."
+      "note": "A well-traveled Bronze Age port word for a bowl, shared across Eastern Mediterranean trade routes."
     },
     {
       "word": "KA-RO-PA₃",
-      "icon": "*416-VS (Cup/Goblet)",
+      "icon": "Cup / Goblet drawing",
       "qty": "10",
       "trade_match": "karabos (Aegean vessel/shell)",
-      "note": "Demonstrates Minoan special sign PA₃ (*56) mapping to labial [b/pʰ]."
+      "note": "Shows how the Minoan sign PA₃ appears in vessel names matching a 'b/p' sound."
     },
     {
       "word": "SU-PA₃-RA",
-      "icon": "*815 (Vessel)",
+      "icon": "Vessel drawing",
       "qty": "300",
       "trade_match": "sapli (Hurrian/Anatolian bowl)",
-      "note": "Bulk palace store of 300 vessels; top out-of-sample LOOCV phonetic shift (+6.91 LL)."
+      "note": "Bulk palace store of 300 vessels; echoes the Hurrian and Anatolian trade word for a bowl."
     },
     {
       "word": "PA-TA-QE",
-      "icon": "*815 (Flat Dish)",
+      "icon": "Flat Dish drawing",
       "qty": "3,000",
       "trade_match": "patane (Pre-Greek flat dish)",
-      "note": "Massive count of 3,000 small cups/dishes; echoes Classical Greek loanword patane."
+      "note": "Massive palace count of 3,000 small dishes; echoes the later Greek loanword patane (flat dish)."
     },
     {
       "word": "TI-SA · PU-KO",
-      "icon": "*410-VS (Vessel)",
+      "icon": "Goblet drawing",
       "qty": "5",
       "trade_match": "depas (Aegean goblet, TI-SA)",
-      "note": "Opening line of HT 31 pairing vessel labels directly with a drawn goblet icon."
+      "note": "Opening line of HT 31 pairing spelled vessel labels directly with a drawn goblet."
     }
   ],
   "za_altars": [
@@ -1954,7 +1954,7 @@ window.GLYPHEION_DATA = {
       "id": "HT 123+124a",
       "site": "Hagia Triada",
       "kind": "Missing total word after numbers",
-      "context": "<NUM> · [?]-RO · <NUM>",
+      "context": "[Number] · [?]-RO · [Number]",
       "explain": "Right after a column of numbers, the model picks KU (53.4%) to complete KU-RO, the Minoan word for 'Total'.",
       "preds": [
         {
@@ -1975,7 +1975,7 @@ window.GLYPHEION_DATA = {
       "id": "HT 6b",
       "site": "Hagia Triada",
       "kind": "Missing middle letter in a word",
-      "context": "WA-[?]-NI-MI · <NUM>",
+      "context": "WA-[?]-NI-MI · [Number]",
       "explain": "Looking at the letters on both sides of the chip, the model strongly favors DI (46.0%) to complete WA-DI-NI-MI.",
       "preds": [
         {
@@ -1996,8 +1996,8 @@ window.GLYPHEION_DATA = {
       "id": "KH 26",
       "site": "Khania",
       "kind": "Missing starting sign before 'person'",
-      "context": "[?] · VIR+ · <NUM>",
-      "explain": "Right before the stick-figure 'person' sign (VIR) and a count, the top pick is opening sign KA (38.1%).",
+      "context": "[?] · [Person sign] · [Number]",
+      "explain": "Right before the stick-figure 'person' picture sign and a number, the top pick is opening sign KA (38.1%).",
       "preds": [
         {
           "sign": "KA",
@@ -2038,7 +2038,7 @@ window.GLYPHEION_DATA = {
       "id": "KH 95",
       "site": "Khania",
       "kind": "Missing starting sign before a number",
-      "context": "[?] · SE · <NUM>",
+      "context": "[?] · SE · [Number]",
       "explain": "Before the sign SE and a number, the model points to opening sign KA (37.0%) as the likeliest missing piece.",
       "preds": [
         {
@@ -2050,7 +2050,7 @@ window.GLYPHEION_DATA = {
           "pct": 5.5
         },
         {
-          "sign": "GRA",
+          "sign": "Grain",
           "pct": 2.8
         }
       ]
@@ -2059,15 +2059,15 @@ window.GLYPHEION_DATA = {
       "id": "HT 12",
       "site": "Hagia Triada",
       "kind": "Missing food symbol before a number",
-      "context": "QE-TU-NE · [?] · <NUM>",
-      "explain": "Sitting right between a name and a quantity, the model predicts the picture sign for GRAIN (GRA, 36.5%).",
+      "context": "QE-TU-NE · [?] · [Number]",
+      "explain": "Sitting right between a name and a quantity, the model predicts the grain picture sign (36.5%).",
       "preds": [
         {
-          "sign": "GRA",
+          "sign": "Grain",
           "pct": 36.5
         },
         {
-          "sign": "NI",
+          "sign": "Figs",
           "pct": 5.1
         },
         {
@@ -2208,7 +2208,7 @@ window.GLYPHEION_DATA = {
         "sum_term": 0,
         "status": "solved",
         "badge": "Chipped Clay Mystery Solved",
-        "summary": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Both GORILA and SigLA flag the trailing ½ scratch on a broken corner, and algebra proves RE-ZA must be integer 5 (the fraction J cancels out!). RE-ZA also owes 6 figs on palace debt tablet HT 88.",
+        "summary": "For decades, adding up this wine list gave 131 instead of the 130.5 total at the bottom. Major archaeological catalogs flag the trailing ½ scratch on a broken corner, and algebra proves RE-ZA must be integer 5 (the fraction J cancels out!). RE-ZA also owes 6 figs on palace debt tablet HT 88.",
         "proof": "x(RE-ZA) = (130+J) − (125+J) = 5.0 · Linked to HT 88 KI-RO fig debt",
         "links": [
           "HT 88 (KI-RO fig debt: 6)",
