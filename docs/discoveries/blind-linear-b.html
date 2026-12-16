@@ -9,9 +9,9 @@
   <meta property="og:url" content="https://www.glypheion.com/discoveries/blind-linear-b">
   <meta property="og:title" content="How We Know the Method Works | GLYPHEION">
   <meta property="og:description" content="We erased the answers off 5,832 solved Greek tablets and proved our math recovers 71.4% of the vowel grid and 91.8% of Greek words blind.">
-  <meta property="og:image" content="https://www.glypheion.com/assets/linear_b_validation_grid.png">
+  <meta property="og:image" content="https://www.glypheion.com/img/civ/mycenaean_pylos_tablet.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://www.glypheion.com/assets/linear_b_validation_grid.png">
+  <meta name="twitter:image" content="https://www.glypheion.com/img/civ/mycenaean_pylos_tablet.jpg">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
@@ -48,11 +48,11 @@
         </div>
 
         <div class="editorial-hero-media">
-          <figure class="figure-frame">
-            <button type="button" class="figure-btn" data-lightbox-src="/assets/linear_b_validation_grid.png" data-lightbox-title="Blind Linear B Validation: 71.4% 5-Vowel Grid vs. 1,000 Random Shuffles">
-              <img src="/assets/linear_b_validation_grid.png" alt="Blind test chart showing 71 percent vowel chart recovery far outside 1,000 random shuffles">
+          <figure class="figure-frame is-artifact-photo">
+            <button type="button" class="figure-btn" data-lightbox-src="/img/civ/mycenaean_pylos_tablet.jpg" data-lightbox-title="Excavated Mycenaean Linear B Clay Tablet from the Palace of Pylos">
+              <img src="/img/civ/mycenaean_pylos_tablet.jpg" alt="Excavated Bronze Age Mycenaean Linear B clay tablet baked hard in the fire at Pylos">
               <span class="figure-bar">
-                <span>Blind vowel chart rebuilt from word endings vs. 1,000 shuffles</span>
+                <span>Excavated Linear B clay tablet from the Palace of Pylos</span>
                 <span class="zoom-badge">Zoom ⤢</span>
               </span>
             </button>
@@ -74,6 +74,23 @@
         </p>
       </section>
 
+      <div class="compare-bars" aria-label="Blind test accuracy on solved Linear B Greek">
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Greek words matched blind</strong> (844 of 919 known words)</span>
+            <span class="compare-bar-val" style="color:var(--emerald)">92%</span>
+          </div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-emerald" style="width:91.8%"></div></div>
+        </div>
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Vowel chart rebuilt blind</strong> (50 of 70 signs from endings alone)</span>
+            <span class="compare-bar-val" style="color:var(--cyan)">71%</span>
+          </div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-cyan" style="width:71.4%"></div></div>
+        </div>
+      </div>
+
       <!-- 3. WHAT THIS PROVES -->
       <section class="solved-closer is-cyan" aria-label="What this blind control proves">
         <p class="solved-closer-kicker">What This Proves</p>
@@ -88,8 +105,8 @@
       <!-- 4. COLLAPSIBLE TECHNICAL PROOF -->
       <details class="tech-proof-drawer">
         <summary>
-          <span class="tech-proof-title">Show technical proof &amp; numbers</span>
-          <span class="tech-proof-toggle">Zero-leakage audit, z-scores &amp; MIT benchmark</span>
+          <span class="tech-proof-title">Show technical proof &amp; data</span>
+          <span class="tech-proof-toggle">Zero-leakage audit, z-scores, full scorecard &amp; MIT benchmark</span>
         </summary>
         <div class="tech-proof-body">
           <ul>
@@ -97,6 +114,17 @@
             <li><strong>MIT CSAIL NeuroDecipher Dataset (919 cognates):</strong> Vowel grid benchmark scored <strong>67.74%</strong> (<code>z = +11.14σ</code>, <code>p = 0.000999</code>); Phase 9 minimum-cost flow cognate solver recovered <strong>91.84%</strong> (844/919, <code>z = +58.52σ</code>, <code>p = 0.000999</code>).</li>
             <li><strong>Zero-Leakage Guarantee (<code>tests/test_zero_phonetic_leakage.py</code>):</strong> Passes both a static AST source-code audit (confirming no Latin vowel checks exist in feature construction) and a dynamic test replacing every sign name with random 128-bit UUIDs while asserting identical bit-for-bit output.</li>
           </ul>
+          <figure class="tech-proof-figure">
+            <div class="figure-frame">
+              <button type="button" class="figure-btn" data-lightbox-src="/assets/linear_b_validation_grid.png" data-lightbox-title="Blind Linear B Validation: 71.4% 5-Vowel Grid vs. 1,000 Random Shuffles">
+                <img src="/assets/linear_b_validation_grid.png" alt="Full technical verification scorecard showing confusion matrix, vowel grid, and permutation distribution" loading="lazy">
+                <span class="figure-bar">
+                  <span>Full blind verification scorecard &amp; 1,000-shuffle control</span>
+                  <span class="zoom-badge">Zoom ⤢</span>
+                </span>
+              </button>
+            </div>
+          </figure>
         </div>
       </details>
 

@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Linear B Control Hub | GLYPHEION</title>
-  <meta name="description" content="Linear B is GLYPHEION's blind positive control: 5,832 tablets, 71.4% blind vowel grid recovery (+13.44 sigma), and 91.8% blind Greek cognate recovery (+58.52 sigma).">
-  <meta property="og:type" content="website">
+  <title>How We Test Our Math on Solved Greek First (Linear B) | GLYPHEION</title>
+  <meta name="description" content="Before touching unread Linear A, we erase every Greek answer from 5,832 solved Linear B tablets and prove our math rebuilds 71% of the vowel chart and 92% of Greek words completely blind.">
+  <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.glypheion.com/discoveries/linear-b">
-  <meta property="og:title" content="Linear B · Blind Validation Control | GLYPHEION">
-  <meta property="og:description" content="How GLYPHEION proves its decipherment algorithms work blind on solved Greek Linear B before touching Linear A.">
-  <meta property="og:image" content="https://www.glypheion.com/assets/linear_b_validation_grid.png">
+  <meta property="og:title" content="How We Test Our Math on Solved Greek First | GLYPHEION">
+  <meta property="og:description" content="We erase all Greek answers from 5,832 Linear B clay tablets and test whether our math can rebuild the script blindfolded.">
+  <meta property="og:image" content="https://www.glypheion.com/img/scripts/linear_b_tablet.webp">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://www.glypheion.com/assets/linear_b_validation_grid.png">
+  <meta name="twitter:image" content="https://www.glypheion.com/img/scripts/linear_b_tablet.webp">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
@@ -32,117 +32,137 @@
   </header>
 
   <main id="main">
-    <section class="section disc-page-section">
+    <article class="article-wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/discoveries">← All Scripts</a> <span>·</span> <span>Linear B</span>
       </nav>
 
-      <div class="proof-row" style="margin-bottom:0.65rem">
-        <span class="proof-pill emerald">DECIPHERED (VENTRIS 1952)</span>
-        <span class="proof-pill cyan">BLIND ANSWER-KEY TEST · 5,832 TABLETS</span>
-      </div>
-      <h1>How we test our math on solved Greek first</h1>
-      <p class="sub-lead disc-sub-lead">
-        Scholars already cracked Linear B in 1952 (it is an early form of Greek). We use its 5,832 clay tablets as an honest blind exam: we erase all the Greek answers and check if our code can still rebuild the script on its own.
-      </p>
-
-      <!-- LINEAR B CONTROL METER STRIP -->
-      <section class="progress-tracker" style="margin-block-start:0;margin-block-end:1.4rem" aria-label="Linear B validation benchmarks">
-        <div class="prog-header">
-          <div class="proof-row" style="align-items:center">
-            <span class="proof-pill emerald">LINEAR B BLIND TEST</span>
-            <span class="eyebrow" style="margin:0">Proof of Method on Solved Greek</span>
-          </div>
-          <span class="mono" style="font-size:0.71rem;color:var(--muted)">All Greek answers hidden · Zero-cheating tests passed</span>
+      <!-- 1. TOP HERO: PLAIN ENGLISH + ONE CLEAN ARTIFACT VISUAL -->
+      <header class="editorial-hero">
+        <div class="editorial-hero-copy">
+          <span class="proof-pill emerald">SOLVED GREEK · BLIND TEST</span>
+          <h1>How we test our math on solved Greek first</h1>
+          <p class="lead">
+            Scholars cracked Linear B in 1952 and proved it was an early form of Greek. Before trusting a single result on unread Linear A, we erase all the Greek answers from 5,832 clay tablets and check whether our software can still rebuild the script on its own.
+          </p>
         </div>
-        <div class="prog-grid">
-          <div class="prog-metric">
-            <div class="prog-metric-head">
-              <span class="prog-metric-label">Control corpus size</span>
-              <span class="prog-metric-num mono"><strong>5,832</strong></span>
-            </div>
-            <div class="prog-bar-track"><div class="prog-bar-fill tone-cyan" style="width:100%"></div></div>
-            <div class="prog-metric-sub mono">Pylos, Knossos, Mycenae, Thebes</div>
+
+        <div class="editorial-hero-media">
+          <figure class="figure-frame is-artifact-photo">
+            <button type="button" class="figure-btn" data-lightbox-src="/img/scripts/linear_b_tablet.webp" data-lightbox-title="Mycenaean Linear B Palm-Leaf Clay Tablet">
+              <img src="/img/scripts/linear_b_tablet.webp" alt="Elongated Mycenaean Linear B palm-leaf clay tablet with carved syllabic signs and vessel pictures">
+              <span class="figure-bar">
+                <span>Mycenaean Linear B palm-leaf clay tablet used in our blind exam</span>
+                <span class="zoom-badge">Zoom ⤢</span>
+              </span>
+            </button>
+          </figure>
+        </div>
+      </header>
+
+      <!-- 2. STORY & SIMPLE VISUAL (NO DENSE DASHBOARD HEADERS) -->
+      <section class="story-prose">
+        <h2>Passing an honest blind exam before touching Linear A</h2>
+        <p>
+          It is easy to build software that hallucinates clever patterns in an unread script. To keep ourselves honest, we treat 5,832 solved Linear B tablets from Pylos, Knossos, Mycenae, and Thebes as a sealed answer key: we strip out every Greek sound, replace every symbol with a random ID, and run the exact same code we use on Linear A.
+        </p>
+        <p>
+          Purely from repeating word endings across the tablets, our solver automatically rebuilds <strong>71% of the five-vowel chart</strong> (50 out of 70 signs) without a single phonetic hint. When paired with a hidden-label Greek dictionary, it links <strong>92% of words</strong> back to their true Greek twins—proving the math finds real linguistic structure whenever it is truly there:
+        </p>
+      </section>
+
+      <div class="compare-bars" aria-label="Blind test accuracy on solved Linear B Greek">
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Greek words matched blind</strong> (844 of 919 known words)</span>
+            <span class="compare-bar-val" style="color:var(--emerald)">92%</span>
           </div>
-          <div class="prog-metric">
-            <div class="prog-metric-head">
-              <span class="prog-metric-label">Blind 5-vowel grid</span>
-              <span class="prog-metric-num mono"><strong>71.4%</strong></span>
-            </div>
-            <div class="prog-bar-track"><div class="prog-bar-fill tone-emerald" style="width:71.4%"></div></div>
-            <div class="prog-metric-sub mono">50/70 signs · z = +13.44σ (p = 0.000999)</div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-emerald" style="width:91.8%"></div></div>
+        </div>
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Vowel chart rebuilt blind</strong> (50 of 70 signs from word endings alone)</span>
+            <span class="compare-bar-val" style="color:var(--cyan)">71%</span>
           </div>
-          <div class="prog-metric">
-            <div class="prog-metric-head">
-              <span class="prog-metric-label">MIT NeuroDecipher grid</span>
-              <span class="prog-metric-num mono"><strong>67.7%</strong></span>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-cyan" style="width:71.4%"></div></div>
+        </div>
+      </div>
+
+      <!-- 3. WHAT THIS PROVES / TAKEAWAY -->
+      <section class="solved-closer is-cyan" aria-label="What our Linear B blind control proves">
+        <p class="solved-closer-kicker">What This Proves</p>
+        <h2>The short takeaway</h2>
+        <ul>
+          <li><strong>The vowel chart rebuilds without hints:</strong> Repeating word endings across 5,832 clay tablets place 50 out of 70 signs into their true vowel groups completely blind.</li>
+          <li><strong>Real Greek words match easily:</strong> The exact same matcher that scored zero out of six languages on Linear A links 92% of solved Greek words correctly.</li>
+          <li><strong>Zero peeking verified automatically:</strong> Scrambling every symbol label into random IDs produces identical results, making our Linear A findings trustworthy.</li>
+        </ul>
+      </section>
+
+      <!-- 4. COLLAPSIBLE TECHNICAL PROOF -->
+      <details class="tech-proof-drawer">
+        <summary>
+          <span class="tech-proof-title">Show technical proof &amp; data</span>
+          <span class="tech-proof-toggle">5,832 tablets, z-scores, MIT benchmark &amp; zero-leakage audit</span>
+        </summary>
+        <div class="tech-proof-body">
+          <ul>
+            <li><strong>Full Linear B Control Corpus (5,832 tablets: Pylos, Knossos, Mycenae, Thebes):</strong> Automatically detected <strong>190 Kober inflectional triplets</strong> and recovered <strong>71.43%</strong> 5-vowel grid accuracy (50/70 signs, <code>z = +13.44σ</code>, <code>p = 0.000999</code> vs. 1,000 shuffles).</li>
+            <li><strong>MIT CSAIL NeuroDecipher Benchmark (919 pairs):</strong> Blind vowel grid accuracy <strong>67.74%</strong> (<code>z = +11.14σ</code>, <code>p = 0.000999</code>); minimum-cost flow cognate solver recovered <strong>91.84%</strong> (844/919, <code>z = +58.52σ</code>, <code>p = 0.000999</code>).</li>
+            <li><strong>Zero-Leakage Verification (<code>tests/test_zero_phonetic_leakage.py</code>):</strong> Static AST audit confirms zero phonetic labels enter feature extraction, and dynamic 128-bit UUID sign-name scrambling asserts bit-for-bit identical output.</li>
+          </ul>
+          <figure class="tech-proof-figure">
+            <div class="figure-frame">
+              <button type="button" class="figure-btn" data-lightbox-src="/assets/linear_b_validation_grid.png" data-lightbox-title="Blind Linear B Verification Gate: Confusion Matrix, Reconstructed Grid &amp; Permutation Control">
+                <img src="/assets/linear_b_validation_grid.png" alt="Technical verification scorecard for blind Linear B vowel-grid and cognate recovery" loading="lazy">
+                <span class="figure-bar">
+                  <span>Full technical verification scorecard (confusion matrix &amp; 1,000-shuffle control)</span>
+                  <span class="zoom-badge">Zoom ⤢</span>
+                </span>
+              </button>
             </div>
-            <div class="prog-bar-track"><div class="prog-bar-fill tone-emerald" style="width:67.7%"></div></div>
-            <div class="prog-metric-sub mono">919 pairs · z = +11.14σ (p = 0.000999)</div>
-          </div>
-          <div class="prog-metric">
-            <div class="prog-metric-head">
-              <span class="prog-metric-label">Blind Greek cognates</span>
-              <span class="prog-metric-num mono"><strong>91.8%</strong></span>
+          </figure>
+        </div>
+      </details>
+
+      <!-- RELATED STORIES USING CLEAN VISUAL CARDS -->
+      <section style="margin-top:2rem">
+        <p class="eyebrow">Go Deeper</p>
+        <h2 style="margin-top:0.2rem;margin-bottom:1.1rem">Related stories from Linear B</h2>
+        <div class="editorial-card-grid">
+          <a class="editorial-card" href="/discoveries/blind-linear-b">
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/civ/mycenaean_pylos_tablet.jpg" alt="Excavated Mycenaean Linear B clay tablet from the Palace of Pylos" loading="lazy">
+              <span class="clay-stage-caption is-cyan">5,832 tablets · 71% vowel grid</span>
             </div>
-            <div class="prog-bar-track"><div class="prog-bar-fill tone-emerald" style="width:91.8%"></div></div>
-            <div class="prog-metric-sub mono">844/919 · z = +58.52σ (p = 0.000999)</div>
-          </div>
+            <div class="editorial-card-body">
+              <span class="proof-pill cyan">PROOF OF METHOD</span>
+              <h2>Inside the blindfold exam</h2>
+              <p>Walk through how automating Alice Kober's 1940s index-card method solves a lost script like a giant Sudoku puzzle without a single Greek clue.</p>
+              <span class="editorial-card-cta">Read story -></span>
+            </div>
+          </a>
+
+          <a class="editorial-card" href="/discoveries/rosetta-limit">
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/discoveries/rosetta_limit.jpg" alt="Three small Minoan clay tablet fragments beside a dark basalt bilingual stele" loading="lazy">
+              <span class="clay-stage-caption is-amber">~10 pages survive · ~40× target</span>
+            </div>
+            <div class="editorial-card-body">
+              <span class="proof-pill emerald">CONFIRMED</span>
+              <h2>Using solved Greek to measure what Linear A needs</h2>
+              <p>Shrinking solved Linear B down to Linear A's tiny size shows why blind math stalls today and what new discovery would unlock Minoan.</p>
+              <span class="editorial-card-cta">Read story -></span>
+            </div>
+          </a>
         </div>
       </section>
 
-      <!-- LINEAR B FEATURED CONTROL CARD -->
-      <a class="discovery-card discovery-lead-card" href="/discoveries/blind-linear-b">
-        <div class="discovery-lead-media">
-          <img src="/assets/linear_b_validation_grid.png" alt="Blind Linear B validation control scorecard">
-        </div>
-        <div class="discovery-card-body discovery-lead-body">
-          <div class="proof-row">
-            <span class="proof-pill cyan">METHOD VALIDATION</span>
-            <span class="proof-pill emerald">Zero-Leakage AST + UUID Passed</span>
-          </div>
-          <h2>How we know the method works</h2>
-          <p>
-            Before touching unread Linear A, we replaced every Linear B syllabogram with random UUID strings and ran our Kober triplet detector, Ventris vowel-grid solver, and minimum-cost flow cognate aligner completely blind.
-          </p>
-          <p class="why-matters">
-            <strong>Why it matters:</strong> Passing a blind exam on solved Greek proves our math finds real linguistic structure when it is there, making our null results and data targets on Linear A trustworthy.
-          </p>
-          <div class="disc-card-foot">
-            <span class="portal-cta">Read Full Blind Control Benchmark -></span>
-            <span class="mono" style="font-size:0.71rem;color:var(--muted)">190 Kober triplets · 71.4% grid · 91.8% cognates</span>
-          </div>
-        </div>
-      </a>
-
-      <!-- RELATED LINEAR B CROSS-STUDIES -->
-      <div class="featured-pair-grid">
-        <a class="discovery-card" href="/discoveries/rosetta-limit">
-          <img class="discovery-thumb" src="/assets/thumb_shannon_ceiling.png" alt="Linear B downsampling curve measuring text volume needed for blind decipherment" loading="lazy">
-          <div class="discovery-card-body">
-            <div class="proof-row"><span class="proof-pill emerald">CONFIRMED</span><span class="proof-pill cyan">Downsampling Experiment</span></div>
-            <h3>Using Linear B to measure what it will take to read Linear A</h3>
-            <p>Shrinking Linear B down from 57,000 tokens to Linear A's 5,948-symbol size maps the exact log-linear scaling curve (R² = 0.976) for blind decipherment.</p>
-            <span class="portal-cta">See the Scaling Curve -></span>
-          </div>
-        </a>
-
-        <a class="discovery-card" href="/civ?id=mycenaean">
-          <img class="discovery-thumb" src="/img/civ/mycenaean_lion_gate.jpg" alt="The Lion Gate at Mycenae" loading="lazy">
-          <div class="discovery-card-body">
-            <div class="proof-row"><span class="proof-pill emerald">CIVILIZATION ARCHIVE</span><span class="proof-pill">Mycenae &amp; Pylos</span></div>
-            <h3>The Story of Mycenaean Greece &amp; Linear B</h3>
-            <p>Explore the palace fires at Pylos that baked the clay tablets hard, Alice Kober's index cards, and Michael Ventris cracking the script at 30.</p>
-            <span class="portal-cta">Enter Mycenaean Greece -></span>
-          </div>
-        </a>
-      </div>
-
       <nav class="article-pager" style="margin-top:1.35rem" aria-label="Script hubs">
         <a href="/discoveries/linear-a">← Previous Script: Linear A</a>
-        <a href="/discoveries/cretan-hieroglyphic">Next: Cretan Hieroglyphic &amp; Future Scripts -></a>
+        <a href="/discoveries/cretan-hieroglyphic">Next: Cretan Hieroglyphic &amp; Future Scripts →</a>
       </nav>
-    </section>
+    </article>
   </main>
 
   <footer class="site-footer">
@@ -154,6 +174,7 @@
         <div class="footer-links-row">
           <a href="https://github.com/tychocollins/glypheion" target="_blank" rel="noopener">Open-Source Code (GitHub ↗)</a>
           <a href="/glypheion_results.json" download="glypheion_results.json">Download Raw Data (.json)</a>
+          <a href="/civ?id=mycenaean">Mycenaean Greece Story</a>
           <a href="/rejected">What We Tested &amp; Rejected</a>
         </div>
       </div>
@@ -171,6 +192,14 @@
       </div>
     </div>
   </footer>
+
+  <dialog id="lightbox" closedby="any" aria-labelledby="lightbox-title">
+    <div class="lightbox-bar">
+      <h1 id="lightbox-title">Figure Preview</h1>
+      <form method="dialog"><button type="submit" class="lightbox-close">Close ✕</button></form>
+    </div>
+    <div class="lightbox-body"><img id="lightbox-img" src="" alt=""></div>
+  </dialog>
 
   <script src="/app.js"></script>
 </body>

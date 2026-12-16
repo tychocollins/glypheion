@@ -160,7 +160,7 @@
         `;
       }
 
-      // 2. Clean Single-Focus Visual per Discovery Card (No shrunk dashboards or dense code lists)
+      // 2. Clean Museum Artifact Visual per Discovery Card (No generic bars or shrunk dashboards)
       const renderCardVisual = (it) => {
         if (it.id === "ht13-wine-ledger") {
           return `
@@ -172,76 +172,31 @@
         }
         if (it.id === "no-language-match") {
           return `
-            <div class="editorial-card-media" aria-hidden="true">
-              <div class="card-viz">
-                <div class="card-viz-row">
-                  <div class="card-viz-head">
-                    <span>Blind test on solved Greek</span>
-                    <strong style="color:var(--emerald)">92% matched</strong>
-                  </div>
-                  <div class="card-viz-track">
-                    <div class="card-viz-fill" style="width:91.8%;background:linear-gradient(90deg,#10b981,#34d399)"></div>
-                  </div>
-                </div>
-                <div class="card-viz-row">
-                  <div class="card-viz-head">
-                    <span>Six ancient languages on Linear A</span>
-                    <strong style="color:var(--rose)">0 of 6 matched</strong>
-                  </div>
-                  <div class="card-viz-track">
-                    <div class="card-viz-fill" style="width:2.5%;background:#fb7185"></div>
-                  </div>
-                </div>
-              </div>
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/discoveries/no_language_match.jpg" alt="Minoan Linear A clay tablet compared beside ancient Mediterranean script fragments">
+              <span class="clay-stage-caption is-rose">6 ancient languages · 0 matched</span>
             </div>
           `;
         }
         if (it.id === "rosetta-limit") {
           return `
-            <div class="editorial-card-media" aria-hidden="true">
-              <svg class="card-viz-svg" viewBox="0 0 420 170" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <line x1="36" y1="136" x2="394" y2="136" stroke="#1e2b42" stroke-width="1"/>
-                <line x1="36" y1="22" x2="36" y2="136" stroke="#1e2b42" stroke-width="1"/>
-                <line x1="112" y1="22" x2="112" y2="136" stroke="#fb7185" stroke-width="1.2" stroke-dasharray="4 4"/>
-                <path d="M 48 122 C 118 112, 232 74, 376 32" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
-                <circle cx="112" cy="110" r="5.5" fill="#fb7185"/>
-                <circle cx="376" cy="32" r="5.5" fill="#34d399"/>
-                <text x="124" y="114" fill="#fda4af" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Today: ~10 typed pages</text>
-                <text x="242" y="29" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Blind target: ~40x more</text>
-                <text x="36" y="154" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">SURVIVING TEXT VOLUME -></text>
-              </svg>
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/discoveries/rosetta_limit.jpg" alt="Three small Minoan clay tablet fragments beside a dark basalt bilingual stele" loading="lazy">
+              <span class="clay-stage-caption is-cyan">~10 pages survive · ~40× blind target</span>
             </div>
           `;
         }
         if (it.id === "mountain-prayers") {
           return `
-            <div class="editorial-card-media" aria-hidden="true">
-              <div class="card-viz">
-                <div class="card-viz-row">
-                  <div class="card-viz-head">
-                    <span>Early Greek words ending in "-o"</span>
-                    <strong style="color:var(--cyan)">48%</strong>
-                  </div>
-                  <div class="card-viz-track">
-                    <div class="card-viz-fill" style="width:47.9%;background:linear-gradient(90deg,#0284c7,#38bdf8)"></div>
-                  </div>
-                </div>
-                <div class="card-viz-row">
-                  <div class="card-viz-head">
-                    <span>Minoan words ending in "-o"</span>
-                    <strong style="color:var(--amber)">3%</strong>
-                  </div>
-                  <div class="card-viz-track">
-                    <div class="card-viz-fill" style="width:3.5%;background:linear-gradient(90deg,#d97706,#fbbf24)"></div>
-                  </div>
-                </div>
-              </div>
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/discoveries/mountain_prayers.jpg" alt="Minoan carved serpentine stone libation table incised with a Linear A prayer" loading="lazy">
+              <span class="clay-stage-caption is-amber">59 stone altars · 7-word prayer</span>
             </div>
           `;
         }
         return `
-          <div class="editorial-card-media">
-            <img class="clay-hero-img" src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}" loading="lazy">
+          <div class="editorial-card-media is-photo">
+            <img class="card-artifact-img" src="${esc(it.image)}" alt="${esc(it.image_alt || it.title)}" loading="lazy">
           </div>
         `;
       };

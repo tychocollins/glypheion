@@ -1774,6 +1774,33 @@ h3 {
   overflow: hidden;
 }
 
+.editorial-card-media.is-photo {
+  padding: 0;
+  background: #070b12;
+}
+
+.editorial-card-media.is-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 11, 18, 0.04) 48%, rgba(7, 11, 18, 0.68) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.editorial-card-media img.card-artifact-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.38s ease;
+}
+
+.editorial-card:hover .editorial-card-media img.card-artifact-img {
+  transform: scale(1.038);
+}
+
 .editorial-card-media img.clay-hero-img {
   max-height: 186px;
   width: auto;
@@ -1788,15 +1815,33 @@ h3 {
 
 .clay-stage-caption {
   position: absolute;
-  inset-inline-end: 1rem;
-  inset-block-end: 0.85rem;
+  inset-inline-end: 0.95rem;
+  inset-block-end: 0.8rem;
+  z-index: 2;
   font-family: var(--font-mono);
   font-size: 0.72rem;
   color: var(--emerald);
-  background: rgba(7, 11, 18, 0.78);
-  border: 1px solid rgba(52, 211, 153, 0.32);
-  padding: 0.2rem 0.55rem;
+  background: rgba(7, 11, 18, 0.84);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(52, 211, 153, 0.36);
+  padding: 0.22rem 0.58rem;
   border-radius: 999px;
+}
+
+.clay-stage-caption.is-rose {
+  color: #fda4af;
+  border-color: rgba(251, 113, 133, 0.40);
+}
+
+.clay-stage-caption.is-cyan {
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.40);
+}
+
+.clay-stage-caption.is-amber {
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.40);
 }
 
 .editorial-card-body {
@@ -1981,6 +2026,68 @@ h3 {
 
 .editorial-hero-media .figure-frame {
   margin: 0;
+}
+
+.editorial-hero-media .figure-frame.is-artifact-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.editorial-hero-media .figure-frame.is-clay-stage .clay-stage-backdrop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.45rem 1.5rem;
+  aspect-ratio: 16 / 10;
+  background: radial-gradient(circle at 50% 42%, rgba(30, 48, 80, 0.46), rgba(7, 11, 18, 0.98));
+}
+
+.editorial-hero-media .figure-frame.is-clay-stage .clay-stage-backdrop img {
+  max-height: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.72));
+}
+
+/* Calm Editorial Upcoming Scripts List (Zero Cluttered Jargon Cards) */
+.roadmap-list {
+  display: grid;
+  gap: 0.85rem;
+  margin-block: 1.1rem 1.65rem;
+  max-inline-size: 68ch;
+}
+
+.roadmap-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem 1.2rem;
+  background: rgba(14, 21, 37, 0.52);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.roadmap-item-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 0.75rem;
+}
+
+.roadmap-item h3 {
+  margin: 0;
+  font-size: 1.04rem;
+  color: #f8fafc;
+}
+
+.roadmap-item p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.58;
+  color: #cbd5e1;
 }
 
 /* Single Unified Horizontal Comparison Bar (No Mismatched Boxes) */
@@ -2922,6 +3029,21 @@ h3 {
   gap: 0.45rem;
 }
 
+.tech-proof-figure {
+  margin: 0.5rem 0 0;
+  max-inline-size: 640px;
+}
+
+.tech-proof-figure .figure-frame {
+  margin: 0;
+}
+
+.tech-proof-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .plain-help-note {
   margin: 0 0 1.15rem;
   font-size: 0.92rem;
@@ -2995,13 +3117,15 @@ h3 {
   height: auto;
 }
 
-.figure-caption {
+.figure-caption,
+.figure-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.6rem 0.9rem;
+  padding: 0.68rem 0.95rem;
   font-size: 0.82rem;
+  line-height: 1.4;
   color: var(--muted);
   border-block-start: 1px solid var(--border);
   background: rgba(14, 21, 37, 0.95);
@@ -3012,6 +3136,7 @@ h3 {
   font-size: 0.72rem;
   color: var(--cyan);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Tabs */
@@ -4189,7 +4314,7 @@ dialog#word-modal::backdrop {
   transform: scale(1.03);
 }
 
-.zoom-badge {
+.story-figure .zoom-badge {
   position: absolute;
   inset-block-end: 0.55rem;
   inset-inline-end: 0.55rem;
