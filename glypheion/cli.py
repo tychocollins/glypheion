@@ -733,6 +733,21 @@ def audit_prosopography_cmd(
     console.print(format_prosopography_report(report), markup=False)
 
 
+@app.command("audit-transitional-signs")
+def audit_transitional_signs_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261235, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 3 blind CV calibration & distributional triangulation for unread Linear A *NNN signs."""
+    from glypheion.transitional_signs import (
+        format_transitional_signs_report,
+        run_transitional_signs_audit,
+    )
+
+    report = run_transitional_signs_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_transitional_signs_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

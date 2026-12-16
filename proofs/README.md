@@ -32,6 +32,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 1A (Ratios TXT) | [`13_accounting_ratios.txt`](./13_accounting_ratios.txt) — Plain-Text Step 1A Cross-Tablet Commodity Ratios & Accounting Syntax Report | `AUDITED` | `6a6d531e0d00` | 6.8 KB | `glypheion audit-accounting-ratios` |
 | Step 2 (Prosopography) | [`14_prosopography_slots.json`](./14_prosopography_slots.json) — Step 2 Proper-Noun Slots, Prosopography Roster Networks & Cross-Script Linear B Onomastics | `AUDITED` | `832c885ffad9` | 107.0 KB | `glypheion audit-prosopography` |
 | Step 2 (Prosopography TXT) | [`14_prosopography_slots.txt`](./14_prosopography_slots.txt) — Plain-Text Step 2 Proper-Noun Slots & Prosopography Network Report | `AUDITED` | `5520d6193ac1` | 3.5 KB | `glypheion audit-prosopography` |
+| Step 3 (Transitional Signs) | [`15_transitional_signs.json`](./15_transitional_signs.json) — Step 3 Blind CV Calibration & Distributional Triangulation for Unread Linear A *NNN Signs | `AUDITED` | `77bcdaedb5ac` | 92.1 KB | `glypheion audit-transitional-signs` |
+| Step 3 (Transitional Signs TXT) | [`15_transitional_signs.txt`](./15_transitional_signs.txt) — Plain-Text Step 3 Distributional Sign-Value Triangulation Report | `AUDITED` | `e672a02e377a` | 6.7 KB | `glypheion audit-transitional-signs` |
 
 ## How to Verify Integrity
 

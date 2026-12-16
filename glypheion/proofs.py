@@ -280,6 +280,23 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "combined_crete_specificity_verdict": p3["combined_accounting_candidates_audit"]["class_level_crete_specificity_verdict"],
         }
 
+    if dest_name == "15_transitional_signs.json":
+        cal = data["blind_known_sign_calibration"]
+        tr = data["unread_transitional_signs_audit"]
+        return {
+            "thresholds_sha256": data["preregistered_thresholds_sha256"][:16],
+            "blind_known_signs_evaluated": cal["n_known_signs_evaluated"],
+            "blind_vowel_top1": cal["vowel_column_blind_recovery"]["top1_accuracy"],
+            "blind_vowel_verdict": cal["vowel_column_blind_recovery"]["verdict"],
+            "blind_consonant_top1": cal["consonant_row_blind_recovery"]["top1_accuracy"],
+            "blind_consonant_z": cal["consonant_row_blind_recovery"]["z_score"],
+            "blind_consonant_verdict": cal["consonant_row_blind_recovery"]["verdict"],
+            "unread_signs_profiled": tr["n_unread_signs_profiled"],
+            "signs_with_exact_minimal_pairs": tr["n_signs_with_exact_minimal_pairs"],
+            "suggestive_vowel_candidates": tr["n_suggestive_vowel_candidates"],
+            "suggestive_consonant_candidates": tr["n_suggestive_consonant_candidates"],
+        }
+
     return {}
 
 
@@ -523,6 +540,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-prosopography",
         "figure": None,
         "test_suite": "tests/test_prosopography_slots.py",
+    },
+    {
+        "phase": "Step 3 (Transitional Signs)",
+        "source": "data/processed/transitional_signs_report.json",
+        "dest": "15_transitional_signs.json",
+        "title": "Step 3 Blind CV Calibration & Distributional Triangulation for Unread Linear A *NNN Signs",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-transitional-signs",
+        "figure": None,
+        "test_suite": "tests/test_transitional_signs.py",
+    },
+    {
+        "phase": "Step 3 (Transitional Signs TXT)",
+        "source": "outputs/transitional_signs_report.txt",
+        "dest": "15_transitional_signs.txt",
+        "title": "Plain-Text Step 3 Distributional Sign-Value Triangulation Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-transitional-signs",
+        "figure": None,
+        "test_suite": "tests/test_transitional_signs.py",
     },
 ]
 

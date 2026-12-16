@@ -1,0 +1,78 @@
+======================================================================================
+GLYPHEION STEP 3: DISTRIBUTIONAL SIGN-VALUE TRIANGULATION (UNREAD *NNN SIGNS)
+Pre-Registered Thresholds SHA-256: 235d833f636bfdd0a0783118c074277b97b280022293db5f155f49440769fb01
+======================================================================================
+
+1. BLIND CALIBRATION CONTROL ON KNOWN LINEAR A CV SIGNS (BEFORE UNREAD SIGNS)
+--------------------------------------------------------------------------------------
+  Evaluated 54 known CV signs (>=4 types, k=7 NN, N=1000 shuffles):
+    Vowel Column (a/e/i/o/u): Top-1= 25.9% (Top-2= 59.3%) vs null  20.9% (z=+0.84, p=0.25075) -> [NULL]
+    Consonant Row:            Top-1= 20.4% (Top-2= 29.6%) vs null   6.3% (z=+4.10, p=0.00100) -> [CONFIRMED]
+
+2. UNREAD *NNN SIGNS PROFILE, MINIMAL PAIRS & TRIANGULATION (n=23 signs)
+--------------------------------------------------------------------------------------
+  Positional Locks: 0 CONFIRMED, 0 SUGGESTIVE | Exact Minimal Pairs: 18 signs | Bare-Stem Alternations: 4 signs
+  Gated Phonetic Candidates (strictly capped at SUGGESTIVE): 0 vowel-column, 7 consonant-row
+
+  *301    occs=36 types=23 pos=[I:5,M:12,F:6] pos_lock=[NULL       z=-0.74] MP=58 stem=0  <-- Minoan Stone Libation Formula (A-TA-I-*301-WA-JA)
+          NN: ZU(0.77), SE(0.76), JA(0.74), DU(0.74) | vow=U (29%, z=-1.22, [NULL]) | cons=D ([NULL])
+          Minimal Pairs: SA-*301-RI~SA-QE-RI(QE); A-*301~A-DU(DU); A-*301~A-SE(SE)
+  *118    occs=22 types=16 pos=[I:2,M:3,F:11] pos_lock=[NULL       z=-2.76] MP=26 stem=2  <-- HT 13 wine entry & Step 2 VIR Roster (DA-SI-*118)
+          NN: NE(0.74), TE(0.74), TI(0.73), RE(0.72) | vow=E (43%, z=+0.15, [NULL]) | cons=R ([NULL])
+          Minimal Pairs: *118-MI-NA~NE-MI-NA(NE); DA-*118~DA-RE(RE); DA-*118~DA-KA(KA)
+          Bare-Stem Alts: *118-MI-NA->MI-NA; A-SI-*118->A-SI
+  *21F    occs=18 types=13 pos=[I:5,M:5,F:3] pos_lock=[NULL       z=+0.68] MP=24 stem=0
+          NN: QE(0.76), PA(0.75), SI(0.75), MA(0.74) | vow=A (43%, z=+0.07, [NULL]) | cons=Q ([NULL])
+          Minimal Pairs: *21F-TU-NE~QE-TU-NE(QE); JA-*21F~JA-SA(SA); *21F-TU~TE-TU(TE)
+  *306    occs=13 types= 9 pos=[I:6,M:0,F:3] pos_lock=[NULL       z=-2.70] MP=13 stem=0  <-- Step 2 VIN Roster (*306-TU)
+          NN: QE(0.87), JA(0.85), PI(0.83), KA(0.82) | vow=A (43%, z=+0.08, [NULL]) | cons=Q ([NULL])
+          Minimal Pairs: *306-TA-JE~RI-TA-JE(RI); *306-TU~TE-TU(TE); *306-TU~MI-TU(MI)
+  *310    occs= 9 types= 6 pos=[I:0,M:4,F:2] pos_lock=[NULL       z=-1.31] MP= 6 stem=0
+          NN: TA(0.56), TE(0.54), TA₂(0.52), TI(0.52) | vow=A (44%, z=+0.18, [NULL]) | cons=T ([SUGGESTIVE])
+          Minimal Pairs: KI-*310~KI-RO(RO); KI-*310~KI-RA(RA); KI-*310~KI-DA(DA)
+  *86     occs= 9 types= 6 pos=[I:4,M:0,F:2] pos_lock=[NULL       z=-1.31] MP=22 stem=1
+          NN: QE(0.80), JA(0.79), WI(0.77), KA(0.77) | vow=E (29%, z=-1.19, [NULL]) | cons=P ([NULL])
+          Minimal Pairs: *86-RO~KU-RO(KU); *86-RO~KI-RO(KI); *86-KA~SI-KA(SI)
+          Bare-Stem Alts: *86-SI-NI->SI-NI
+  *305    occs= 8 types= 8 pos=[I:2,M:1,F:5] pos_lock=[NULL       z=-0.42] MP=42 stem=0
+          NN: JA(0.81), E(0.80), TE(0.80), SE(0.79) | vow=E (57%, z=+1.49, [NULL]) | cons=J ([NULL])
+          Minimal Pairs: KU-*305~KU-RO(RO); *305-RU~SA-RU(SA); KA-*305~KA-PA(PA)
+  *34     occs= 8 types= 6 pos=[I:2,M:4,F:0] pos_lock=[NULL       z=-1.31] MP= 0 stem=0
+          NN: QE(0.56), MA(0.52), QA(0.52), DA(0.50) | vow=A (57%, z=+1.34, [NULL]) | cons=V_PURE ([NULL])
+  *47     occs= 7 types= 7 pos=[I:3,M:2,F:2] pos_lock=[NULL       z=+0.90] MP=22 stem=0
+          NN: KA(0.80), DA(0.80), E(0.78), JA(0.76) | vow=A (44%, z=+0.16, [NULL]) | cons=K ([NULL])
+          Minimal Pairs: *47-KU-NA~DA-KU-NA(DA); DA-*47-KU~DA-RE-KU(RE); I-*47~I-RA₂(RA₂)
+  *188    occs= 7 types= 5 pos=[I:3,M:0,F:2] pos_lock=[NULL       z=-0.77] MP=10 stem=1
+          NN: E(0.78), WI(0.78), JA(0.77), QE(0.77) | vow=E (29%, z=-1.30, [NULL]) | cons=V_PURE ([NULL])
+          Minimal Pairs: *188-DU~A-DU(A); *188-DU~ZU-DU(ZU); PA₃-*188~PA₃-NI(NI)
+          Bare-Stem Alts: SU-PU₂-*188->SU-PU₂
+  *314    occs= 5 types= 5 pos=[I:1,M:3,F:1] pos_lock=[NULL       z=+0.46] MP= 5 stem=0
+          NN: KI(0.63), MA(0.61), PA(0.61), DA(0.60) | vow=A (57%, z=+1.36, [NULL]) | cons=P ([NULL])
+          Minimal Pairs: DU-*314-RE~DU-RA-RE(RA); PI-*314~PI-SA(SA); PI-*314~PI-MU(MU)
+  *28B    occs= 5 types= 3 pos=[I:2,M:0,F:1] pos_lock=[NULL       z=-0.15] MP=12 stem=0  <-- Step 2 Zakros Roster (*28B-NU-MA-RE)
+          NN: QE(0.82), QA(0.77), JA(0.75), KA(0.74) | vow=A (43%, z=+0.13, [NULL]) | cons=Q ([NULL])
+          Minimal Pairs: *28B-TI~I-TI(I); *28B-TI~NU-TI(NU); *28B-TI~RE-TI(RE)
+  *325    occs= 5 types= 3 pos=[I:0,M:2,F:1] pos_lock=[NULL       z=-0.15] MP= 2 stem=0  <-- Step 2 VIR Roster (U-*325-ZA)
+          NN: ME(0.55), RE(0.54), JU(0.49), NA(0.49) | vow=E (58%, z=+1.63, [NULL]) | cons=J ([NULL])
+          Minimal Pairs: A-*325-ZA~A-DU-ZA(DU); U-*325-ZA~U-DE-ZA(DE)
+  *309    occs= 4 types= 4 pos=[I:4,M:0,F:0] pos_lock=[NULL       z=-3.19] MP= 0 stem=0
+          NN: A(0.74), O(0.65), QA(0.64), U(0.63) | vow=A (31%, z=-1.09, [NULL]) | cons=V_PURE ([SUGGESTIVE])
+  *312    occs= 4 types= 4 pos=[I:3,M:0,F:1] pos_lock=[NULL       z=-0.98] MP=11 stem=1
+          NN: WI(0.80), PI(0.78), O(0.76), A(0.74) | vow=A (42%, z=-0.01, [NULL]) | cons=V_PURE ([NULL])
+          Minimal Pairs: MU-*312~MU-RU(RU); *312-TA~A-TA(A); *312-TA~KI-TA(KI)
+          Bare-Stem Alts: *312-TE-TE->TE-TE
+  *321    occs= 4 types= 4 pos=[I:0,M:0,F:4] pos_lock=[NULL       z=-3.19] MP=19 stem=0
+          NN: JU(0.72), NE(0.71), RO(0.71), RA₂(0.70) | vow=E (42%, z=-0.08, [NULL]) | cons=R ([NULL])
+          Minimal Pairs: KU-*321~KU-RO(RO); MA-*321~MA-DI(DI); KU-*321~KU-PA(PA)
+  *323    occs= 4 types= 4 pos=[I:2,M:2,F:0] pos_lock=[NULL       z=-0.46] MP= 0 stem=0
+          NN: U(0.73), I(0.63), O(0.63), KA(0.59) | vow=U (31%, z=-1.11, [NULL]) | cons=V_PURE ([SUGGESTIVE])
+  *49     occs= 4 types= 3 pos=[I:0,M:1,F:2] pos_lock=[NULL       z=-0.15] MP= 6 stem=0
+          NN: NA(0.60), TA₂(0.59), TI(0.58), JU(0.57) | vow=A (43%, z=+0.15, [NULL]) | cons=T ([NULL])
+          Minimal Pairs: U-*49~U-JU(JU); U-*49~U-KI(KI); U-*49~U-SU(SU)
+  *805    occs= 4 types= 3 pos=[I:2,M:1,F:0] pos_lock=[NULL       z=-0.15] MP= 8 stem=0
+          NN: O(0.72), A(0.60), QA(0.59), KU(0.57) | vow=A (42%, z=-0.04, [NULL]) | cons=V_PURE ([SUGGESTIVE])
+          Minimal Pairs: *805-MI~A-MI(A); *805-MI~DE-MI(DE); *805-MI~E-MI(E)
+  *309B   occs= 3 types= 3 pos=[I:3,M:0,F:0] pos_lock=[NULL       z=-2.25] MP= 0 stem=0
+          NN: QA(0.67), A(0.67), U(0.61), O(0.60) | vow=A (32%, z=-1.07, [NULL]) | cons=V_PURE ([SUGGESTIVE])
+
+======================================================================================

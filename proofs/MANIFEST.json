@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T06:40:15Z",
+  "generated_utc": "2026-12-16T06:49:44Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 24,
-  "total_bytes": 1698620,
+  "total_proof_files": 26,
+  "total_bytes": 1799798,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -478,6 +478,44 @@
       "reproduce_command": "glypheion audit-prosopography",
       "figure": null,
       "test_suite": "tests/test_prosopography_slots.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 3 (Transitional Signs)",
+      "file": "15_transitional_signs.json",
+      "source_path": "data/processed/transitional_signs_report.json",
+      "title": "Step 3 Blind CV Calibration & Distributional Triangulation for Unread Linear A *NNN Signs",
+      "status": "AUDITED",
+      "bytes": 94338,
+      "sha256": "77bcdaedb5ac7916196a8ba27e5893c9fd1e885e2473cb2ebf1f619100b3a669",
+      "reproduce_command": "glypheion audit-transitional-signs",
+      "figure": null,
+      "test_suite": "tests/test_transitional_signs.py",
+      "headline_metrics": {
+        "thresholds_sha256": "235d833f636bfdd0",
+        "blind_known_signs_evaluated": 54,
+        "blind_vowel_top1": 0.2593,
+        "blind_vowel_verdict": "NULL",
+        "blind_consonant_top1": 0.2037,
+        "blind_consonant_z": 4.1,
+        "blind_consonant_verdict": "CONFIRMED",
+        "unread_signs_profiled": 23,
+        "signs_with_exact_minimal_pairs": 18,
+        "suggestive_vowel_candidates": 0,
+        "suggestive_consonant_candidates": 7
+      }
+    },
+    {
+      "phase": "Step 3 (Transitional Signs TXT)",
+      "file": "15_transitional_signs.txt",
+      "source_path": "outputs/transitional_signs_report.txt",
+      "title": "Plain-Text Step 3 Distributional Sign-Value Triangulation Report",
+      "status": "AUDITED",
+      "bytes": 6840,
+      "sha256": "e672a02e377a17e9e343c2c7d2ebf1d77e09f19d935bfccc5059368e7d31fa0e",
+      "reproduce_command": "glypheion audit-transitional-signs",
+      "figure": null,
+      "test_suite": "tests/test_transitional_signs.py",
       "headline_metrics": {}
     }
   ]

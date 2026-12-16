@@ -1,0 +1,3216 @@
+{
+  "schema_version": "step3_transitional_signs_v1",
+  "zero_llm_verified": true,
+  "thresholds_locked_before_run": true,
+  "preregistered_thresholds_sha256": "235d833f636bfdd0a0783118c074277b97b280022293db5f155f49440769fb01",
+  "preregistered_thresholds": {
+    "version": "step3_transitional_signs_v1",
+    "n_permutations": 1000,
+    "min_unread_occurrences": 3,
+    "min_unread_types_for_triangulation": 2,
+    "min_unread_types_for_suggestive_phonetic": 3,
+    "min_known_types_for_blind_calibration": 4,
+    "confirmed_p_holm_lt": 0.01,
+    "confirmed_abs_z_ge": 3.0,
+    "suggestive_p_raw_lt": 0.05,
+    "suggestive_abs_z_ge": 1.8,
+    "top_k_neighbors_for_cv_vote": 7,
+    "never_confirm_unverified_phonetic_value": true
+  },
+  "seed": 20261235,
+  "blind_known_sign_calibration": {
+    "n_known_signs_evaluated": 54,
+    "k_nearest_neighbors": 7,
+    "n_permutations": 1000,
+    "vowel_column_blind_recovery": {
+      "top1_accuracy": 0.2593,
+      "top2_accuracy": 0.5926,
+      "null_mean_top1": 0.2091,
+      "null_std_top1": 0.0597,
+      "z_score": 0.84,
+      "p_raw": 0.250749,
+      "verdict": "NULL"
+    },
+    "consonant_row_blind_recovery": {
+      "top1_accuracy": 0.2037,
+      "top2_accuracy": 0.2963,
+      "null_mean_top1": 0.0629,
+      "null_std_top1": 0.0343,
+      "z_score": 4.1,
+      "p_raw": 0.000999,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "unread_transitional_signs_audit": {
+    "n_permutations": 1000,
+    "n_unread_signs_profiled": 23,
+    "n_confirmed_positional_locks": 0,
+    "n_suggestive_positional_locks": 0,
+    "n_signs_with_exact_minimal_pairs": 18,
+    "n_signs_with_bare_stem_alternations": 4,
+    "n_suggestive_vowel_candidates": 0,
+    "n_suggestive_consonant_candidates": 7,
+    "signs": [
+      {
+        "sign": "*301",
+        "roster_or_formula_context": "Minoan Stone Libation Formula (A-TA-I-*301-WA-JA)",
+        "occurrences_in_words": 36,
+        "unique_word_types": 23,
+        "n_tablets": 34,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "count": 11
+          },
+          {
+            "word": "*301-*301",
+            "count": 2
+          },
+          {
+            "word": "TE-*301",
+            "count": 2
+          },
+          {
+            "word": "*301-NA",
+            "count": 1
+          },
+          {
+            "word": "*301-SI",
+            "count": 1
+          },
+          {
+            "word": "*301-U-RA",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 5,
+          "medial_types": 12,
+          "final_types": 6,
+          "dominant_position": "word_medial",
+          "norm_entropy": 0.93,
+          "null_mean_entropy": 0.9591,
+          "z_score": -0.74,
+          "p_raw": 0.184815,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 58,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "SA-*301-RI",
+            "unread_word_count": 1,
+            "known_partner_word": "SA-QE-RI",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 3,
+            "known_partner_sign": "QE",
+            "known_partner_cv": "Q/E"
+          },
+          {
+            "unread_word": "A-*301",
+            "unread_word_count": 1,
+            "known_partner_word": "A-DU",
+            "known_partner_count": 10,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "DU",
+            "known_partner_cv": "D/U"
+          },
+          {
+            "unread_word": "A-*301",
+            "unread_word_count": 1,
+            "known_partner_word": "A-SE",
+            "known_partner_count": 4,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "SE",
+            "known_partner_cv": "S/E"
+          },
+          {
+            "unread_word": "A-*301",
+            "unread_word_count": 1,
+            "known_partner_word": "A-JA",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "JA",
+            "known_partner_cv": "J/A"
+          },
+          {
+            "unread_word": "A-*301",
+            "unread_word_count": 1,
+            "known_partner_word": "A-MA",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "MA",
+            "known_partner_cv": "M/A"
+          },
+          {
+            "unread_word": "A-*301",
+            "unread_word_count": 1,
+            "known_partner_word": "A-RA",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RA",
+            "known_partner_cv": "R/A"
+          },
+          {
+            "unread_word": "A-*301",
+            "unread_word_count": 1,
+            "known_partner_word": "A-RI",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RI",
+            "known_partner_cv": "R/I"
+          },
+          {
+            "unread_word": "TE-*301",
+            "unread_word_count": 2,
+            "known_partner_word": "TE-RI",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RI",
+            "known_partner_cv": "R/I"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "ZU",
+              "cv": "Z/U",
+              "cosine_sim": 0.7667
+            },
+            {
+              "known_sign": "SE",
+              "cv": "S/E",
+              "cosine_sim": 0.7618
+            },
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.7409
+            },
+            {
+              "known_sign": "DU",
+              "cv": "D/U",
+              "cosine_sim": 0.7396
+            },
+            {
+              "known_sign": "KI",
+              "cv": "K/I",
+              "cosine_sim": 0.7331
+            }
+          ],
+          "top_vowel_column_candidate": "U",
+          "vowel_vote_share": 0.291,
+          "vowel_null_mean_share": 0.423,
+          "vowel_z": -1.22,
+          "vowel_p_raw": 0.83017,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "D",
+          "consonant_vote_share": 0.282,
+          "consonant_null_mean_share": 0.285,
+          "consonant_z": -0.03,
+          "consonant_p_raw": 0.724276,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*118",
+        "roster_or_formula_context": "HT 13 wine entry & Step 2 VIR Roster (DA-SI-*118)",
+        "occurrences_in_words": 22,
+        "unique_word_types": 16,
+        "n_tablets": 22,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "DA-SI-*118",
+            "count": 4
+          },
+          {
+            "word": "*21F-*118",
+            "count": 3
+          },
+          {
+            "word": "I-QA-*118",
+            "count": 2
+          },
+          {
+            "word": "*118-MI",
+            "count": 1
+          },
+          {
+            "word": "*118-MI-NA",
+            "count": 1
+          },
+          {
+            "word": "*539-*118",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 2,
+          "medial_types": 3,
+          "final_types": 11,
+          "dominant_position": "word_final",
+          "norm_entropy": 0.7568,
+          "null_mean_entropy": 0.9349,
+          "z_score": -2.76,
+          "p_raw": 0.025974,
+          "p_holm": 0.571429,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 26,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*118-MI-NA",
+            "unread_word_count": 1,
+            "known_partner_word": "NE-MI-NA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 3,
+            "known_partner_sign": "NE",
+            "known_partner_cv": "N/E"
+          },
+          {
+            "unread_word": "DA-*118",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-RE",
+            "known_partner_count": 7,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RE",
+            "known_partner_cv": "R/E"
+          },
+          {
+            "unread_word": "DA-*118",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-KA",
+            "known_partner_count": 5,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "KA",
+            "known_partner_cv": "K/A"
+          },
+          {
+            "unread_word": "DA-*118",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-ME",
+            "known_partner_count": 4,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "ME",
+            "known_partner_cv": "M/E"
+          },
+          {
+            "unread_word": "*118-MI",
+            "unread_word_count": 1,
+            "known_partner_word": "A-MI",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "A",
+            "known_partner_cv": "V_PURE/A"
+          },
+          {
+            "unread_word": "DA-*118",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-I",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "I",
+            "known_partner_cv": "V_PURE/I"
+          },
+          {
+            "unread_word": "*118-MI",
+            "unread_word_count": 1,
+            "known_partner_word": "DE-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "DE",
+            "known_partner_cv": "D/E"
+          },
+          {
+            "unread_word": "*118-MI",
+            "unread_word_count": 1,
+            "known_partner_word": "E-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "E",
+            "known_partner_cv": "V_PURE/E"
+          }
+        ],
+        "n_bare_stem_alternations": 2,
+        "bare_stem_alternations": [
+          {
+            "affix_position": "word_initial_prefix_or_determinative",
+            "unread_word": "*118-MI-NA",
+            "bare_stem_word": "MI-NA",
+            "bare_stem_count": 1
+          },
+          {
+            "affix_position": "word_final_suffix",
+            "unread_word": "A-SI-*118",
+            "bare_stem_word": "A-SI",
+            "bare_stem_count": 1
+          }
+        ],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "NE",
+              "cv": "N/E",
+              "cosine_sim": 0.7387
+            },
+            {
+              "known_sign": "TE",
+              "cv": "T/E",
+              "cosine_sim": 0.7364
+            },
+            {
+              "known_sign": "TI",
+              "cv": "T/I",
+              "cosine_sim": 0.7272
+            },
+            {
+              "known_sign": "RE",
+              "cv": "R/E",
+              "cosine_sim": 0.7225
+            },
+            {
+              "known_sign": "PU",
+              "cv": "P/U",
+              "cosine_sim": 0.7171
+            }
+          ],
+          "top_vowel_column_candidate": "E",
+          "vowel_vote_share": 0.434,
+          "vowel_null_mean_share": 0.418,
+          "vowel_z": 0.15,
+          "vowel_p_raw": 0.211788,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "R",
+          "consonant_vote_share": 0.423,
+          "consonant_null_mean_share": 0.279,
+          "consonant_z": 1.84,
+          "consonant_p_raw": 0.120879,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*21F",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 18,
+        "unique_word_types": 13,
+        "n_tablets": 18,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*21F-*118",
+            "count": 3
+          },
+          {
+            "word": "*21F-TU-NE",
+            "count": 3
+          },
+          {
+            "word": "JA-*21F",
+            "count": 2
+          },
+          {
+            "word": "*21F-JA-DU",
+            "count": 1
+          },
+          {
+            "word": "*21F-RI-TU-QA",
+            "count": 1
+          },
+          {
+            "word": "*21F-TU",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 5,
+          "medial_types": 5,
+          "final_types": 3,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.977,
+          "null_mean_entropy": 0.9256,
+          "z_score": 0.68,
+          "p_raw": 0.832168,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 24,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*21F-TU-NE",
+            "unread_word_count": 3,
+            "known_partner_word": "QE-TU-NE",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 3,
+            "known_partner_sign": "QE",
+            "known_partner_cv": "Q/E"
+          },
+          {
+            "unread_word": "JA-*21F",
+            "unread_word_count": 2,
+            "known_partner_word": "JA-SA",
+            "known_partner_count": 4,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "SA",
+            "known_partner_cv": "S/A"
+          },
+          {
+            "unread_word": "*21F-TU",
+            "unread_word_count": 1,
+            "known_partner_word": "TE-TU",
+            "known_partner_count": 3,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "TE",
+            "known_partner_cv": "T/E"
+          },
+          {
+            "unread_word": "*21F-TU",
+            "unread_word_count": 1,
+            "known_partner_word": "MI-TU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "MI",
+            "known_partner_cv": "M/I"
+          },
+          {
+            "unread_word": "*21F-TU",
+            "unread_word_count": 1,
+            "known_partner_word": "SI-TU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          },
+          {
+            "unread_word": "JA-*21F",
+            "unread_word_count": 2,
+            "known_partner_word": "JA-JA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "JA",
+            "known_partner_cv": "J/A"
+          },
+          {
+            "unread_word": "JA-*21F",
+            "unread_word_count": 2,
+            "known_partner_word": "JA-SI",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          },
+          {
+            "unread_word": "*21F-*118",
+            "unread_word_count": 3,
+            "known_partner_word": "DA-*118",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "QE",
+              "cv": "Q/E",
+              "cosine_sim": 0.756
+            },
+            {
+              "known_sign": "PA",
+              "cv": "P/A",
+              "cosine_sim": 0.7478
+            },
+            {
+              "known_sign": "SI",
+              "cv": "S/I",
+              "cosine_sim": 0.7453
+            },
+            {
+              "known_sign": "MA",
+              "cv": "M/A",
+              "cosine_sim": 0.7419
+            },
+            {
+              "known_sign": "DU",
+              "cv": "D/U",
+              "cosine_sim": 0.7399
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.427,
+          "vowel_null_mean_share": 0.419,
+          "vowel_z": 0.07,
+          "vowel_p_raw": 0.612388,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "Q",
+          "consonant_vote_share": 0.145,
+          "consonant_null_mean_share": 0.279,
+          "consonant_z": -1.54,
+          "consonant_p_raw": 1.0,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*306",
+        "roster_or_formula_context": "Step 2 VIN Roster (*306-TU)",
+        "occurrences_in_words": 13,
+        "unique_word_types": 9,
+        "n_tablets": 13,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*306-TU",
+            "count": 4
+          },
+          {
+            "word": "*306-TA-JE",
+            "count": 2
+          },
+          {
+            "word": "*306-KI-TA₂",
+            "count": 1
+          },
+          {
+            "word": "*306-QE-DU",
+            "count": 1
+          },
+          {
+            "word": "*306-TI-KA-A-RE",
+            "count": 1
+          },
+          {
+            "word": "*306-TU-JA",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 6,
+          "medial_types": 0,
+          "final_types": 3,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.887,
+          "z_score": -2.7,
+          "p_raw": 0.042957,
+          "p_holm": 0.816184,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 13,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*306-TA-JE",
+            "unread_word_count": 2,
+            "known_partner_word": "RI-TA-JE",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 3,
+            "known_partner_sign": "RI",
+            "known_partner_cv": "R/I"
+          },
+          {
+            "unread_word": "*306-TU",
+            "unread_word_count": 4,
+            "known_partner_word": "TE-TU",
+            "known_partner_count": 3,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "TE",
+            "known_partner_cv": "T/E"
+          },
+          {
+            "unread_word": "*306-TU",
+            "unread_word_count": 4,
+            "known_partner_word": "MI-TU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "MI",
+            "known_partner_cv": "M/I"
+          },
+          {
+            "unread_word": "*306-TU",
+            "unread_word_count": 4,
+            "known_partner_word": "SI-TU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          },
+          {
+            "unread_word": "DI-*306",
+            "unread_word_count": 1,
+            "known_partner_word": "DI-NA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "NA",
+            "known_partner_cv": "N/A"
+          },
+          {
+            "unread_word": "*306-TU",
+            "unread_word_count": 4,
+            "known_partner_word": "A-TU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "A",
+            "known_partner_cv": "V_PURE/A"
+          },
+          {
+            "unread_word": "*306-TU",
+            "unread_word_count": 4,
+            "known_partner_word": "DA-TU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          },
+          {
+            "unread_word": "*306-TU",
+            "unread_word_count": 4,
+            "known_partner_word": "QE-TU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "QE",
+            "known_partner_cv": "Q/E"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "QE",
+              "cv": "Q/E",
+              "cosine_sim": 0.8671
+            },
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.8454
+            },
+            {
+              "known_sign": "PI",
+              "cv": "P/I",
+              "cosine_sim": 0.826
+            },
+            {
+              "known_sign": "KA",
+              "cv": "K/A",
+              "cosine_sim": 0.822
+            },
+            {
+              "known_sign": "WI",
+              "cv": "W/I",
+              "cosine_sim": 0.8153
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.426,
+          "vowel_null_mean_share": 0.418,
+          "vowel_z": 0.08,
+          "vowel_p_raw": 0.544456,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "Q",
+          "consonant_vote_share": 0.288,
+          "consonant_null_mean_share": 0.278,
+          "consonant_z": 0.13,
+          "consonant_p_raw": 0.434565,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*310",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 9,
+        "unique_word_types": 6,
+        "n_tablets": 9,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "QA-*310-I",
+            "count": 4
+          },
+          {
+            "word": "KA-RI-*310-I",
+            "count": 1
+          },
+          {
+            "word": "KI-*310",
+            "count": 1
+          },
+          {
+            "word": "KI-*310-RE",
+            "count": 1
+          },
+          {
+            "word": "PI-*310-A",
+            "count": 1
+          },
+          {
+            "word": "SI-SI-ZA-NE-*310",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 0,
+          "medial_types": 4,
+          "final_types": 2,
+          "dominant_position": "word_medial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.8115,
+          "z_score": -1.31,
+          "p_raw": 0.197802,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 6,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "KI-*310",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-RO",
+            "known_partner_count": 17,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RO",
+            "known_partner_cv": "R/O"
+          },
+          {
+            "unread_word": "KI-*310",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-RA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RA",
+            "known_partner_cv": "R/A"
+          },
+          {
+            "unread_word": "KI-*310",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-DA",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          },
+          {
+            "unread_word": "KI-*310",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-NU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "NU",
+            "known_partner_cv": "N/U"
+          },
+          {
+            "unread_word": "KI-*310",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-RU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RU",
+            "known_partner_cv": "R/U"
+          },
+          {
+            "unread_word": "KI-*310",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-TA",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "TA",
+            "known_partner_cv": "T/A"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "TA",
+              "cv": "T/A",
+              "cosine_sim": 0.5591
+            },
+            {
+              "known_sign": "TE",
+              "cv": "T/E",
+              "cosine_sim": 0.5385
+            },
+            {
+              "known_sign": "TA₂",
+              "cv": "T/A",
+              "cosine_sim": 0.5239
+            },
+            {
+              "known_sign": "TI",
+              "cv": "T/I",
+              "cosine_sim": 0.5157
+            },
+            {
+              "known_sign": "NA",
+              "cv": "N/A",
+              "cosine_sim": 0.509
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.436,
+          "vowel_null_mean_share": 0.417,
+          "vowel_z": 0.18,
+          "vowel_p_raw": 0.290709,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "T",
+          "consonant_vote_share": 0.586,
+          "consonant_null_mean_share": 0.281,
+          "consonant_z": 4.05,
+          "consonant_p_raw": 0.000999,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*86",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 9,
+        "unique_word_types": 6,
+        "n_tablets": 8,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*86-RO",
+            "count": 4
+          },
+          {
+            "word": "*188-*86",
+            "count": 1
+          },
+          {
+            "word": "*86-KA",
+            "count": 1
+          },
+          {
+            "word": "*86-SI-*118-KA",
+            "count": 1
+          },
+          {
+            "word": "*86-SI-NI",
+            "count": 1
+          },
+          {
+            "word": "RE-*86",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 4,
+          "medial_types": 0,
+          "final_types": 2,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.8115,
+          "z_score": -1.31,
+          "p_raw": 0.197802,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 22,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*86-RO",
+            "unread_word_count": 4,
+            "known_partner_word": "KU-RO",
+            "known_partner_count": 37,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "KU",
+            "known_partner_cv": "K/U"
+          },
+          {
+            "unread_word": "*86-RO",
+            "unread_word_count": 4,
+            "known_partner_word": "KI-RO",
+            "known_partner_count": 17,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "KI",
+            "known_partner_cv": "K/I"
+          },
+          {
+            "unread_word": "*86-KA",
+            "unread_word_count": 1,
+            "known_partner_word": "SI-KA",
+            "known_partner_count": 6,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          },
+          {
+            "unread_word": "*86-KA",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-KA",
+            "known_partner_count": 5,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          },
+          {
+            "unread_word": "*86-RO",
+            "unread_word_count": 4,
+            "known_partner_word": "SA-RO",
+            "known_partner_count": 4,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SA",
+            "known_partner_cv": "S/A"
+          },
+          {
+            "unread_word": "*188-*86",
+            "unread_word_count": 1,
+            "known_partner_word": "*188-DU",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "DU",
+            "known_partner_cv": "D/U"
+          },
+          {
+            "unread_word": "RE-*86",
+            "unread_word_count": 1,
+            "known_partner_word": "RE-ZA",
+            "known_partner_count": 3,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "ZA",
+            "known_partner_cv": "Z/A"
+          },
+          {
+            "unread_word": "*86-KA",
+            "unread_word_count": 1,
+            "known_partner_word": "I-KA",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "I",
+            "known_partner_cv": "V_PURE/I"
+          }
+        ],
+        "n_bare_stem_alternations": 1,
+        "bare_stem_alternations": [
+          {
+            "affix_position": "word_initial_prefix_or_determinative",
+            "unread_word": "*86-SI-NI",
+            "bare_stem_word": "SI-NI",
+            "bare_stem_count": 1
+          }
+        ],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "QE",
+              "cv": "Q/E",
+              "cosine_sim": 0.7986
+            },
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.7925
+            },
+            {
+              "known_sign": "WI",
+              "cv": "W/I",
+              "cosine_sim": 0.7674
+            },
+            {
+              "known_sign": "KA",
+              "cv": "K/A",
+              "cosine_sim": 0.7667
+            },
+            {
+              "known_sign": "E",
+              "cv": "V_PURE/E",
+              "cosine_sim": 0.7666
+            }
+          ],
+          "top_vowel_column_candidate": "E",
+          "vowel_vote_share": 0.291,
+          "vowel_null_mean_share": 0.421,
+          "vowel_z": -1.19,
+          "vowel_p_raw": 0.852148,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "P",
+          "consonant_vote_share": 0.277,
+          "consonant_null_mean_share": 0.278,
+          "consonant_z": -0.0,
+          "consonant_p_raw": 0.813187,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*305",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 8,
+        "unique_word_types": 8,
+        "n_tablets": 8,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*305-RU",
+            "count": 1
+          },
+          {
+            "word": "*305-WA-NA",
+            "count": 1
+          },
+          {
+            "word": "KA-*305",
+            "count": 1
+          },
+          {
+            "word": "KU-*305",
+            "count": 1
+          },
+          {
+            "word": "QA-*305",
+            "count": 1
+          },
+          {
+            "word": "RI-*305",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 2,
+          "medial_types": 1,
+          "final_types": 5,
+          "dominant_position": "word_final",
+          "norm_entropy": 0.8194,
+          "null_mean_entropy": 0.8732,
+          "z_score": -0.42,
+          "p_raw": 0.298701,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 42,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "KU-*305",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-RO",
+            "known_partner_count": 37,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RO",
+            "known_partner_cv": "R/O"
+          },
+          {
+            "unread_word": "*305-RU",
+            "unread_word_count": 1,
+            "known_partner_word": "SA-RU",
+            "known_partner_count": 6,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SA",
+            "known_partner_cv": "S/A"
+          },
+          {
+            "unread_word": "KA-*305",
+            "unread_word_count": 1,
+            "known_partner_word": "KA-PA",
+            "known_partner_count": 6,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "PA",
+            "known_partner_cv": "P/A"
+          },
+          {
+            "unread_word": "KU-*305",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-PA",
+            "known_partner_count": 5,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "PA",
+            "known_partner_cv": "P/A"
+          },
+          {
+            "unread_word": "*305-RU",
+            "unread_word_count": 1,
+            "known_partner_word": "A-RU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "A",
+            "known_partner_cv": "V_PURE/A"
+          },
+          {
+            "unread_word": "*305-RU",
+            "unread_word_count": 1,
+            "known_partner_word": "KA-RU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "KA",
+            "known_partner_cv": "K/A"
+          },
+          {
+            "unread_word": "*305-RU",
+            "unread_word_count": 1,
+            "known_partner_word": "MU-RU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "MU",
+            "known_partner_cv": "M/U"
+          },
+          {
+            "unread_word": "*305-RU",
+            "unread_word_count": 1,
+            "known_partner_word": "SI-RU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.8096
+            },
+            {
+              "known_sign": "E",
+              "cv": "V_PURE/E",
+              "cosine_sim": 0.7984
+            },
+            {
+              "known_sign": "TE",
+              "cv": "T/E",
+              "cosine_sim": 0.7977
+            },
+            {
+              "known_sign": "SE",
+              "cv": "S/E",
+              "cosine_sim": 0.7851
+            },
+            {
+              "known_sign": "PU",
+              "cv": "P/U",
+              "cosine_sim": 0.7849
+            }
+          ],
+          "top_vowel_column_candidate": "E",
+          "vowel_vote_share": 0.571,
+          "vowel_null_mean_share": 0.414,
+          "vowel_z": 1.49,
+          "vowel_p_raw": 0.103896,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "J",
+          "consonant_vote_share": 0.146,
+          "consonant_null_mean_share": 0.279,
+          "consonant_z": -1.7,
+          "consonant_p_raw": 1.0,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*34",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 8,
+        "unique_word_types": 6,
+        "n_tablets": 7,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "U-*34-SI",
+            "count": 3
+          },
+          {
+            "word": "*309B-*34-PU-PI",
+            "count": 1
+          },
+          {
+            "word": "*34-JU-TE-MI",
+            "count": 1
+          },
+          {
+            "word": "*34-TI-RI-A-DI-DA-KI-TI-PA-KU",
+            "count": 1
+          },
+          {
+            "word": "PI-*34-TE",
+            "count": 1
+          },
+          {
+            "word": "SI-DU-*34-KU-MI",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 2,
+          "medial_types": 4,
+          "final_types": 0,
+          "dominant_position": "word_medial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.8115,
+          "z_score": -1.31,
+          "p_raw": 0.197802,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 0,
+        "exact_substitution_minimal_pairs": [],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "QE",
+              "cv": "Q/E",
+              "cosine_sim": 0.562
+            },
+            {
+              "known_sign": "MA",
+              "cv": "M/A",
+              "cosine_sim": 0.5225
+            },
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.5163
+            },
+            {
+              "known_sign": "DA",
+              "cv": "D/A",
+              "cosine_sim": 0.5003
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.4965
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.567,
+          "vowel_null_mean_share": 0.424,
+          "vowel_z": 1.34,
+          "vowel_p_raw": 0.130869,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.413,
+          "consonant_null_mean_share": 0.279,
+          "consonant_z": 1.79,
+          "consonant_p_raw": 0.10989,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*47",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 7,
+        "unique_word_types": 7,
+        "n_tablets": 7,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*47-KU-NA",
+            "count": 1
+          },
+          {
+            "word": "*47-NU-RA-JA",
+            "count": 1
+          },
+          {
+            "word": "*47-TE",
+            "count": 1
+          },
+          {
+            "word": "DA-*47-KU",
+            "count": 1
+          },
+          {
+            "word": "I-*47",
+            "count": 1
+          },
+          {
+            "word": "PA₃-SI-*47",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 3,
+          "medial_types": 2,
+          "final_types": 2,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.9821,
+          "null_mean_entropy": 0.8516,
+          "z_score": 0.9,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 22,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*47-KU-NA",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-KU-NA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 3,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          },
+          {
+            "unread_word": "DA-*47-KU",
+            "unread_word_count": 1,
+            "known_partner_word": "DA-RE-KU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 3,
+            "known_partner_sign": "RE",
+            "known_partner_cv": "R/E"
+          },
+          {
+            "unread_word": "I-*47",
+            "unread_word_count": 1,
+            "known_partner_word": "I-RA₂",
+            "known_partner_count": 8,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RA₂",
+            "known_partner_cv": "R/A"
+          },
+          {
+            "unread_word": "I-*47",
+            "unread_word_count": 1,
+            "known_partner_word": "I-DA",
+            "known_partner_count": 5,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          },
+          {
+            "unread_word": "*47-TE",
+            "unread_word_count": 1,
+            "known_partner_word": "SI-TE",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          },
+          {
+            "unread_word": "I-*47",
+            "unread_word_count": 1,
+            "known_partner_word": "I-JA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "JA",
+            "known_partner_cv": "J/A"
+          },
+          {
+            "unread_word": "I-*47",
+            "unread_word_count": 1,
+            "known_partner_word": "I-KA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "KA",
+            "known_partner_cv": "K/A"
+          },
+          {
+            "unread_word": "I-*47",
+            "unread_word_count": 1,
+            "known_partner_word": "I-SE",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "SE",
+            "known_partner_cv": "S/E"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "KA",
+              "cv": "K/A",
+              "cosine_sim": 0.8026
+            },
+            {
+              "known_sign": "DA",
+              "cv": "D/A",
+              "cosine_sim": 0.7956
+            },
+            {
+              "known_sign": "E",
+              "cv": "V_PURE/E",
+              "cosine_sim": 0.7792
+            },
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.7603
+            },
+            {
+              "known_sign": "PI",
+              "cv": "P/I",
+              "cosine_sim": 0.7598
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.437,
+          "vowel_null_mean_share": 0.42,
+          "vowel_z": 0.16,
+          "vowel_p_raw": 0.227772,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "K",
+          "consonant_vote_share": 0.289,
+          "consonant_null_mean_share": 0.279,
+          "consonant_z": 0.13,
+          "consonant_p_raw": 0.401598,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*188",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 7,
+        "unique_word_types": 5,
+        "n_tablets": 6,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*188-DU",
+            "count": 3
+          },
+          {
+            "word": "*188-*86",
+            "count": 1
+          },
+          {
+            "word": "*188-DU-SE",
+            "count": 1
+          },
+          {
+            "word": "PA₃-*188",
+            "count": 1
+          },
+          {
+            "word": "SU-PU₂-*188",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 3,
+          "medial_types": 0,
+          "final_types": 2,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.6126,
+          "null_mean_entropy": 0.7704,
+          "z_score": -0.77,
+          "p_raw": 0.402597,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 10,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*188-DU",
+            "unread_word_count": 3,
+            "known_partner_word": "A-DU",
+            "known_partner_count": 10,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "A",
+            "known_partner_cv": "V_PURE/A"
+          },
+          {
+            "unread_word": "*188-DU",
+            "unread_word_count": 3,
+            "known_partner_word": "ZU-DU",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "ZU",
+            "known_partner_cv": "Z/U"
+          },
+          {
+            "unread_word": "PA₃-*188",
+            "unread_word_count": 1,
+            "known_partner_word": "PA₃-NI",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "NI",
+            "known_partner_cv": "N/I"
+          },
+          {
+            "unread_word": "*188-*86",
+            "unread_word_count": 1,
+            "known_partner_word": "RE-*86",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "RE",
+            "known_partner_cv": "R/E"
+          },
+          {
+            "unread_word": "*188-DU",
+            "unread_word_count": 3,
+            "known_partner_word": "RA₂-DU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "RA₂",
+            "known_partner_cv": "R/A"
+          },
+          {
+            "unread_word": "*188-DU",
+            "unread_word_count": 3,
+            "known_partner_word": "SI-DU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SI",
+            "known_partner_cv": "S/I"
+          },
+          {
+            "unread_word": "*188-DU",
+            "unread_word_count": 3,
+            "known_partner_word": "SU-DU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SU",
+            "known_partner_cv": "S/U"
+          },
+          {
+            "unread_word": "*188-DU",
+            "unread_word_count": 3,
+            "known_partner_word": "WI-DU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "WI",
+            "known_partner_cv": "W/I"
+          }
+        ],
+        "n_bare_stem_alternations": 1,
+        "bare_stem_alternations": [
+          {
+            "affix_position": "word_final_suffix",
+            "unread_word": "SU-PU₂-*188",
+            "bare_stem_word": "SU-PU₂",
+            "bare_stem_count": 1
+          }
+        ],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "E",
+              "cv": "V_PURE/E",
+              "cosine_sim": 0.7808
+            },
+            {
+              "known_sign": "WI",
+              "cv": "W/I",
+              "cosine_sim": 0.7775
+            },
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.7728
+            },
+            {
+              "known_sign": "QE",
+              "cv": "Q/E",
+              "cosine_sim": 0.7677
+            },
+            {
+              "known_sign": "KA",
+              "cv": "K/A",
+              "cosine_sim": 0.7496
+            }
+          ],
+          "top_vowel_column_candidate": "E",
+          "vowel_vote_share": 0.291,
+          "vowel_null_mean_share": 0.426,
+          "vowel_z": -1.3,
+          "vowel_p_raw": 0.873127,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.147,
+          "consonant_null_mean_share": 0.276,
+          "consonant_z": -1.61,
+          "consonant_p_raw": 1.0,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*314",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 5,
+        "unique_word_types": 5,
+        "n_tablets": 5,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*314-TA-MA",
+            "count": 1
+          },
+          {
+            "word": "DU-*314-RE",
+            "count": 1
+          },
+          {
+            "word": "KA-*314-SI",
+            "count": 1
+          },
+          {
+            "word": "PI-*314",
+            "count": 1
+          },
+          {
+            "word": "RA-*314-RA",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 1,
+          "medial_types": 3,
+          "final_types": 1,
+          "dominant_position": "word_medial",
+          "norm_entropy": 0.865,
+          "null_mean_entropy": 0.7704,
+          "z_score": 0.46,
+          "p_raw": 0.621379,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 5,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "DU-*314-RE",
+            "unread_word_count": 1,
+            "known_partner_word": "DU-RA-RE",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 3,
+            "known_partner_sign": "RA",
+            "known_partner_cv": "R/A"
+          },
+          {
+            "unread_word": "PI-*314",
+            "unread_word_count": 1,
+            "known_partner_word": "PI-SA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "SA",
+            "known_partner_cv": "S/A"
+          },
+          {
+            "unread_word": "PI-*314",
+            "unread_word_count": 1,
+            "known_partner_word": "PI-MU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "MU",
+            "known_partner_cv": "M/U"
+          },
+          {
+            "unread_word": "PI-*314",
+            "unread_word_count": 1,
+            "known_partner_word": "PI-NU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "NU",
+            "known_partner_cv": "N/U"
+          },
+          {
+            "unread_word": "PI-*314",
+            "unread_word_count": 1,
+            "known_partner_word": "PI-O",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "O",
+            "known_partner_cv": "V_PURE/O"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "KI",
+              "cv": "K/I",
+              "cosine_sim": 0.6335
+            },
+            {
+              "known_sign": "MA",
+              "cv": "M/A",
+              "cosine_sim": 0.6055
+            },
+            {
+              "known_sign": "PA",
+              "cv": "P/A",
+              "cosine_sim": 0.6055
+            },
+            {
+              "known_sign": "DA",
+              "cv": "D/A",
+              "cosine_sim": 0.597
+            },
+            {
+              "known_sign": "PI",
+              "cv": "P/I",
+              "cosine_sim": 0.594
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.568,
+          "vowel_null_mean_share": 0.424,
+          "vowel_z": 1.36,
+          "vowel_p_raw": 0.13986,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "P",
+          "consonant_vote_share": 0.285,
+          "consonant_null_mean_share": 0.28,
+          "consonant_z": 0.05,
+          "consonant_p_raw": 0.558442,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*28B",
+        "roster_or_formula_context": "Step 2 Zakros Roster (*28B-NU-MA-RE)",
+        "occurrences_in_words": 5,
+        "unique_word_types": 3,
+        "n_tablets": 5,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*28B-NU-MA-RE",
+            "count": 3
+          },
+          {
+            "word": "*28B-TI",
+            "count": 1
+          },
+          {
+            "word": "I-KU-JU-TI-*28B",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 2,
+          "medial_types": 0,
+          "final_types": 1,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.6201,
+          "z_score": -0.15,
+          "p_raw": 0.76024,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 12,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "I-TI",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "I",
+            "known_partner_cv": "V_PURE/I"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "NU-TI",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "NU",
+            "known_partner_cv": "N/U"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "RE-TI",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "RE",
+            "known_partner_cv": "R/E"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "TA-TI",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "TA",
+            "known_partner_cv": "T/A"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "KA-TI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "KA",
+            "known_partner_cv": "K/A"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "MI-TI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "MI",
+            "known_partner_cv": "M/I"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "NA-TI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "NA",
+            "known_partner_cv": "N/A"
+          },
+          {
+            "unread_word": "*28B-TI",
+            "unread_word_count": 1,
+            "known_partner_word": "NE-TI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "NE",
+            "known_partner_cv": "N/E"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "QE",
+              "cv": "Q/E",
+              "cosine_sim": 0.8168
+            },
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.7734
+            },
+            {
+              "known_sign": "JA",
+              "cv": "J/A",
+              "cosine_sim": 0.7481
+            },
+            {
+              "known_sign": "KA",
+              "cv": "K/A",
+              "cosine_sim": 0.7425
+            },
+            {
+              "known_sign": "E",
+              "cv": "V_PURE/E",
+              "cosine_sim": 0.7353
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.431,
+          "vowel_null_mean_share": 0.418,
+          "vowel_z": 0.13,
+          "vowel_p_raw": 0.418581,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "Q",
+          "consonant_vote_share": 0.303,
+          "consonant_null_mean_share": 0.282,
+          "consonant_z": 0.27,
+          "consonant_p_raw": 0.175824,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*325",
+        "roster_or_formula_context": "Step 2 VIR Roster (U-*325-ZA)",
+        "occurrences_in_words": 5,
+        "unique_word_types": 3,
+        "n_tablets": 4,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "U-*325-ZA",
+            "count": 3
+          },
+          {
+            "word": "A-*325-ZA",
+            "count": 1
+          },
+          {
+            "word": "RI-QE-TI-A-SA-SA-RA-*325",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 0,
+          "medial_types": 2,
+          "final_types": 1,
+          "dominant_position": "word_medial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.6201,
+          "z_score": -0.15,
+          "p_raw": 0.76024,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 2,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "A-*325-ZA",
+            "unread_word_count": 1,
+            "known_partner_word": "A-DU-ZA",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 3,
+            "known_partner_sign": "DU",
+            "known_partner_cv": "D/U"
+          },
+          {
+            "unread_word": "U-*325-ZA",
+            "unread_word_count": 3,
+            "known_partner_word": "U-DE-ZA",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 3,
+            "known_partner_sign": "DE",
+            "known_partner_cv": "D/E"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "ME",
+              "cv": "M/E",
+              "cosine_sim": 0.5494
+            },
+            {
+              "known_sign": "RE",
+              "cv": "R/E",
+              "cosine_sim": 0.5441
+            },
+            {
+              "known_sign": "JU",
+              "cv": "J/U",
+              "cosine_sim": 0.4879
+            },
+            {
+              "known_sign": "NA",
+              "cv": "N/A",
+              "cosine_sim": 0.4869
+            },
+            {
+              "known_sign": "TI",
+              "cv": "T/I",
+              "cosine_sim": 0.484
+            }
+          ],
+          "top_vowel_column_candidate": "E",
+          "vowel_vote_share": 0.582,
+          "vowel_null_mean_share": 0.418,
+          "vowel_z": 1.63,
+          "vowel_p_raw": 0.061938,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "J",
+          "consonant_vote_share": 0.275,
+          "consonant_null_mean_share": 0.282,
+          "consonant_z": -0.09,
+          "consonant_p_raw": 0.675325,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*309",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 4,
+        "unique_word_types": 4,
+        "n_tablets": 1,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*309-DA-PU",
+            "count": 1
+          },
+          {
+            "word": "*309-JU-KI",
+            "count": 1
+          },
+          {
+            "word": "*309-RI-JU",
+            "count": 1
+          },
+          {
+            "word": "*309-RI-WA-JU",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 4,
+          "medial_types": 0,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": -0.0,
+          "null_mean_entropy": 0.7383,
+          "z_score": -3.19,
+          "p_raw": 0.030969,
+          "p_holm": 0.65035,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 0,
+        "exact_substitution_minimal_pairs": [],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "A",
+              "cv": "V_PURE/A",
+              "cosine_sim": 0.7401
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.6546
+            },
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.6377
+            },
+            {
+              "known_sign": "U",
+              "cv": "V_PURE/U",
+              "cosine_sim": 0.6264
+            },
+            {
+              "known_sign": "I",
+              "cv": "V_PURE/I",
+              "cosine_sim": 0.6066
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.309,
+          "vowel_null_mean_share": 0.421,
+          "vowel_z": -1.09,
+          "vowel_p_raw": 0.77023,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.59,
+          "consonant_null_mean_share": 0.282,
+          "consonant_z": 3.98,
+          "consonant_p_raw": 0.000999,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*312",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 4,
+        "unique_word_types": 4,
+        "n_tablets": 4,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*312-TA",
+            "count": 1
+          },
+          {
+            "word": "*312-TA₂",
+            "count": 1
+          },
+          {
+            "word": "*312-TE-TE",
+            "count": 1
+          },
+          {
+            "word": "MU-*312",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 3,
+          "medial_types": 0,
+          "final_types": 1,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.5119,
+          "null_mean_entropy": 0.7383,
+          "z_score": -0.98,
+          "p_raw": 0.286713,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 11,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "MU-*312",
+            "unread_word_count": 1,
+            "known_partner_word": "MU-RU",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RU",
+            "known_partner_cv": "R/U"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "A-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "A",
+            "known_partner_cv": "V_PURE/A"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "KI-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "KI",
+            "known_partner_cv": "K/I"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "KU",
+            "known_partner_cv": "K/U"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "MI-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "MI",
+            "known_partner_cv": "M/I"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "NI-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "NI",
+            "known_partner_cv": "N/I"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "PA-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "PA",
+            "known_partner_cv": "P/A"
+          },
+          {
+            "unread_word": "*312-TA",
+            "unread_word_count": 1,
+            "known_partner_word": "SA-TA",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "SA",
+            "known_partner_cv": "S/A"
+          }
+        ],
+        "n_bare_stem_alternations": 1,
+        "bare_stem_alternations": [
+          {
+            "affix_position": "word_initial_prefix_or_determinative",
+            "unread_word": "*312-TE-TE",
+            "bare_stem_word": "TE-TE",
+            "bare_stem_count": 1
+          }
+        ],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "WI",
+              "cv": "W/I",
+              "cosine_sim": 0.7976
+            },
+            {
+              "known_sign": "PI",
+              "cv": "P/I",
+              "cosine_sim": 0.7826
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.7553
+            },
+            {
+              "known_sign": "A",
+              "cv": "V_PURE/A",
+              "cosine_sim": 0.7404
+            },
+            {
+              "known_sign": "E",
+              "cv": "V_PURE/E",
+              "cosine_sim": 0.7349
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.417,
+          "vowel_null_mean_share": 0.418,
+          "vowel_z": -0.01,
+          "vowel_p_raw": 0.683317,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.424,
+          "consonant_null_mean_share": 0.278,
+          "consonant_z": 1.85,
+          "consonant_p_raw": 0.086913,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*321",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 4,
+        "unique_word_types": 4,
+        "n_tablets": 4,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "JA-TI-*321",
+            "count": 1
+          },
+          {
+            "word": "KU-*321",
+            "count": 1
+          },
+          {
+            "word": "MA-*321",
+            "count": 1
+          },
+          {
+            "word": "ZA-*321",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 0,
+          "medial_types": 0,
+          "final_types": 4,
+          "dominant_position": "word_final",
+          "norm_entropy": -0.0,
+          "null_mean_entropy": 0.7383,
+          "z_score": -3.19,
+          "p_raw": 0.030969,
+          "p_holm": 0.65035,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 19,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-RO",
+            "known_partner_count": 37,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RO",
+            "known_partner_cv": "R/O"
+          },
+          {
+            "unread_word": "MA-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "MA-DI",
+            "known_partner_count": 6,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "DI",
+            "known_partner_cv": "D/I"
+          },
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-PA",
+            "known_partner_count": 5,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "PA",
+            "known_partner_cv": "P/A"
+          },
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-RA",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RA",
+            "known_partner_cv": "R/A"
+          },
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-RE",
+            "known_partner_count": 2,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "RE",
+            "known_partner_cv": "R/E"
+          },
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-DA",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "DA",
+            "known_partner_cv": "D/A"
+          },
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-KA",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "KA",
+            "known_partner_cv": "K/A"
+          },
+          {
+            "unread_word": "KU-*321",
+            "unread_word_count": 1,
+            "known_partner_word": "KU-NI",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "NI",
+            "known_partner_cv": "N/I"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "JU",
+              "cv": "J/U",
+              "cosine_sim": 0.7215
+            },
+            {
+              "known_sign": "NE",
+              "cv": "N/E",
+              "cosine_sim": 0.709
+            },
+            {
+              "known_sign": "RO",
+              "cv": "R/O",
+              "cosine_sim": 0.7078
+            },
+            {
+              "known_sign": "RA₂",
+              "cv": "R/A",
+              "cosine_sim": 0.6995
+            },
+            {
+              "known_sign": "TI",
+              "cv": "T/I",
+              "cosine_sim": 0.6885
+            }
+          ],
+          "top_vowel_column_candidate": "E",
+          "vowel_vote_share": 0.422,
+          "vowel_null_mean_share": 0.43,
+          "vowel_z": -0.08,
+          "vowel_p_raw": 0.718282,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "R",
+          "consonant_vote_share": 0.427,
+          "consonant_null_mean_share": 0.283,
+          "consonant_z": 1.74,
+          "consonant_p_raw": 0.103896,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*323",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 4,
+        "unique_word_types": 4,
+        "n_tablets": 3,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*323-*317",
+            "count": 1
+          },
+          {
+            "word": "*323-*344",
+            "count": 1
+          },
+          {
+            "word": "KI-DE-MA-*323-NA",
+            "count": 1
+          },
+          {
+            "word": "SA-*323-MI",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 2,
+          "medial_types": 2,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.6309,
+          "null_mean_entropy": 0.7383,
+          "z_score": -0.46,
+          "p_raw": 0.503497,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 0,
+        "exact_substitution_minimal_pairs": [],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "U",
+              "cv": "V_PURE/U",
+              "cosine_sim": 0.7316
+            },
+            {
+              "known_sign": "I",
+              "cv": "V_PURE/I",
+              "cosine_sim": 0.6318
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.6292
+            },
+            {
+              "known_sign": "KA",
+              "cv": "K/A",
+              "cosine_sim": 0.5879
+            },
+            {
+              "known_sign": "KU",
+              "cv": "K/U",
+              "cosine_sim": 0.5869
+            }
+          ],
+          "top_vowel_column_candidate": "U",
+          "vowel_vote_share": 0.306,
+          "vowel_null_mean_share": 0.425,
+          "vowel_z": -1.11,
+          "vowel_p_raw": 0.851149,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.596,
+          "consonant_null_mean_share": 0.286,
+          "consonant_z": 4.31,
+          "consonant_p_raw": 0.000999,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*49",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 4,
+        "unique_word_types": 3,
+        "n_tablets": 4,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "U-*49",
+            "count": 2
+          },
+          {
+            "word": "DA-U-*49",
+            "count": 1
+          },
+          {
+            "word": "TO-*49-RE",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 0,
+          "medial_types": 1,
+          "final_types": 2,
+          "dominant_position": "word_final",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.6201,
+          "z_score": -0.15,
+          "p_raw": 0.76024,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 6,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "U-*49",
+            "unread_word_count": 2,
+            "known_partner_word": "U-JU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "JU",
+            "known_partner_cv": "J/U"
+          },
+          {
+            "unread_word": "U-*49",
+            "unread_word_count": 2,
+            "known_partner_word": "U-KI",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "KI",
+            "known_partner_cv": "K/I"
+          },
+          {
+            "unread_word": "U-*49",
+            "unread_word_count": 2,
+            "known_partner_word": "U-SU",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "SU",
+            "known_partner_cv": "S/U"
+          },
+          {
+            "unread_word": "U-*49",
+            "unread_word_count": 2,
+            "known_partner_word": "U-TA₂",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "TA₂",
+            "known_partner_cv": "T/A"
+          },
+          {
+            "unread_word": "U-*49",
+            "unread_word_count": 2,
+            "known_partner_word": "U-TE",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "TE",
+            "known_partner_cv": "T/E"
+          },
+          {
+            "unread_word": "U-*49",
+            "unread_word_count": 2,
+            "known_partner_word": "U-TI",
+            "known_partner_count": 1,
+            "slot_index": 1,
+            "word_length": 2,
+            "known_partner_sign": "TI",
+            "known_partner_cv": "T/I"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "NA",
+              "cv": "N/A",
+              "cosine_sim": 0.5984
+            },
+            {
+              "known_sign": "TA₂",
+              "cv": "T/A",
+              "cosine_sim": 0.5897
+            },
+            {
+              "known_sign": "TI",
+              "cv": "T/I",
+              "cosine_sim": 0.5825
+            },
+            {
+              "known_sign": "JU",
+              "cv": "J/U",
+              "cosine_sim": 0.5725
+            },
+            {
+              "known_sign": "DE",
+              "cv": "D/E",
+              "cosine_sim": 0.572
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.432,
+          "vowel_null_mean_share": 0.417,
+          "vowel_z": 0.15,
+          "vowel_p_raw": 0.382617,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "T",
+          "consonant_vote_share": 0.294,
+          "consonant_null_mean_share": 0.281,
+          "consonant_z": 0.16,
+          "consonant_p_raw": 0.24975,
+          "consonant_candidate_verdict": "NULL"
+        }
+      },
+      {
+        "sign": "*805",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 4,
+        "unique_word_types": 3,
+        "n_tablets": 4,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*805-MI",
+            "count": 2
+          },
+          {
+            "word": "*805-*351",
+            "count": 1
+          },
+          {
+            "word": "SI-*805-MI",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 2,
+          "medial_types": 1,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.5794,
+          "null_mean_entropy": 0.6201,
+          "z_score": -0.15,
+          "p_raw": 0.76024,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 8,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "A-MI",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "A",
+            "known_partner_cv": "V_PURE/A"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "DE-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "DE",
+            "known_partner_cv": "D/E"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "E-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "E",
+            "known_partner_cv": "V_PURE/E"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "NE-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "NE",
+            "known_partner_cv": "N/E"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "NI-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "NI",
+            "known_partner_cv": "N/I"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "O-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "O",
+            "known_partner_cv": "V_PURE/O"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "RU-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "RU",
+            "known_partner_cv": "R/U"
+          },
+          {
+            "unread_word": "*805-MI",
+            "unread_word_count": 2,
+            "known_partner_word": "TA-MI",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 2,
+            "known_partner_sign": "TA",
+            "known_partner_cv": "T/A"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.7172
+            },
+            {
+              "known_sign": "A",
+              "cv": "V_PURE/A",
+              "cosine_sim": 0.5989
+            },
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.5875
+            },
+            {
+              "known_sign": "KU",
+              "cv": "K/U",
+              "cosine_sim": 0.5707
+            },
+            {
+              "known_sign": "KO",
+              "cv": "K/O",
+              "cosine_sim": 0.5541
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.419,
+          "vowel_null_mean_share": 0.423,
+          "vowel_z": -0.04,
+          "vowel_p_raw": 0.5005,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.454,
+          "consonant_null_mean_share": 0.285,
+          "consonant_z": 2.29,
+          "consonant_p_raw": 0.020979,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*309B",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 3,
+        "unique_word_types": 3,
+        "n_tablets": 1,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*309B-*34-PU-PI",
+            "count": 1
+          },
+          {
+            "word": "*309B-KI-PU",
+            "count": 1
+          },
+          {
+            "word": "*309B-RI-JU",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 3,
+          "medial_types": 0,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": -0.0,
+          "null_mean_entropy": 0.6201,
+          "z_score": -2.25,
+          "p_raw": 0.104895,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 0,
+        "exact_substitution_minimal_pairs": [],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.6747
+            },
+            {
+              "known_sign": "A",
+              "cv": "V_PURE/A",
+              "cosine_sim": 0.6707
+            },
+            {
+              "known_sign": "U",
+              "cv": "V_PURE/U",
+              "cosine_sim": 0.6117
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.6
+            },
+            {
+              "known_sign": "I",
+              "cv": "V_PURE/I",
+              "cosine_sim": 0.5702
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.317,
+          "vowel_null_mean_share": 0.43,
+          "vowel_z": -1.07,
+          "vowel_p_raw": 0.77023,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.578,
+          "consonant_null_mean_share": 0.278,
+          "consonant_z": 3.88,
+          "consonant_p_raw": 0.001998,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*333",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 3,
+        "unique_word_types": 3,
+        "n_tablets": 3,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*333-DI-NA-SU-KA",
+            "count": 1
+          },
+          {
+            "word": "*333-DI-SU-KA",
+            "count": 1
+          },
+          {
+            "word": "*333-SA-MU",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 3,
+          "medial_types": 0,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": -0.0,
+          "null_mean_entropy": 0.6201,
+          "z_score": -2.25,
+          "p_raw": 0.104895,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 1,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*333-SA-MU",
+            "unread_word_count": 1,
+            "known_partner_word": "JA-SA-MU",
+            "known_partner_count": 1,
+            "slot_index": 0,
+            "word_length": 3,
+            "known_partner_sign": "JA",
+            "known_partner_cv": "J/A"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "A",
+              "cv": "V_PURE/A",
+              "cosine_sim": 0.7397
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.6963
+            },
+            {
+              "known_sign": "PO",
+              "cv": "P/O",
+              "cosine_sim": 0.6759
+            },
+            {
+              "known_sign": "U",
+              "cv": "V_PURE/U",
+              "cosine_sim": 0.6488
+            },
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.6479
+            }
+          ],
+          "top_vowel_column_candidate": "A",
+          "vowel_vote_share": 0.301,
+          "vowel_null_mean_share": 0.421,
+          "vowel_z": -1.13,
+          "vowel_p_raw": 0.846154,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.579,
+          "consonant_null_mean_share": 0.286,
+          "consonant_z": 3.72,
+          "consonant_p_raw": 0.005994,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*815",
+        "roster_or_formula_context": null,
+        "occurrences_in_words": 3,
+        "unique_word_types": 3,
+        "n_tablets": 1,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*815-PA-TA-QE",
+            "count": 1
+          },
+          {
+            "word": "*815-QA-PA₃",
+            "count": 1
+          },
+          {
+            "word": "*815-SU-PA₃-RA",
+            "count": 1
+          }
+        ],
+        "position_profile": {
+          "initial_types": 3,
+          "medial_types": 0,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": -0.0,
+          "null_mean_entropy": 0.6201,
+          "z_score": -2.25,
+          "p_raw": 0.104895,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 0,
+        "exact_substitution_minimal_pairs": [],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": true,
+          "top5_known_cv_neighbors": [
+            {
+              "known_sign": "A",
+              "cv": "V_PURE/A",
+              "cosine_sim": 0.7147
+            },
+            {
+              "known_sign": "O",
+              "cv": "V_PURE/O",
+              "cosine_sim": 0.653
+            },
+            {
+              "known_sign": "QA",
+              "cv": "Q/A",
+              "cosine_sim": 0.6486
+            },
+            {
+              "known_sign": "U",
+              "cv": "V_PURE/U",
+              "cosine_sim": 0.6382
+            },
+            {
+              "known_sign": "KU",
+              "cv": "K/U",
+              "cosine_sim": 0.6022
+            }
+          ],
+          "top_vowel_column_candidate": "U",
+          "vowel_vote_share": 0.41,
+          "vowel_null_mean_share": 0.426,
+          "vowel_z": -0.15,
+          "vowel_p_raw": 0.64036,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": "V_PURE",
+          "consonant_vote_share": 0.588,
+          "consonant_null_mean_share": 0.283,
+          "consonant_z": 4.04,
+          "consonant_p_raw": 0.001998,
+          "consonant_candidate_verdict": "SUGGESTIVE"
+        }
+      },
+      {
+        "sign": "*324",
+        "roster_or_formula_context": "Step 2 VIN Roster (*324-DI-RA)",
+        "occurrences_in_words": 3,
+        "unique_word_types": 1,
+        "n_tablets": 3,
+        "standalone_ideogram_count": 0,
+        "top_words": [
+          {
+            "word": "*324-DI-RA",
+            "count": 3
+          }
+        ],
+        "position_profile": {
+          "initial_types": 1,
+          "medial_types": 0,
+          "final_types": 0,
+          "dominant_position": "word_initial",
+          "norm_entropy": 0.0,
+          "null_mean_entropy": 0.0,
+          "z_score": 0.0,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "n_exact_substitution_minimal_pairs": 1,
+        "exact_substitution_minimal_pairs": [
+          {
+            "unread_word": "*324-DI-RA",
+            "unread_word_count": 3,
+            "known_partner_word": "ZU-DI-RA",
+            "known_partner_count": 2,
+            "slot_index": 0,
+            "word_length": 3,
+            "known_partner_sign": "ZU",
+            "known_partner_cv": "Z/U"
+          }
+        ],
+        "n_bare_stem_alternations": 0,
+        "bare_stem_alternations": [],
+        "distributional_triangulation": {
+          "eligible": false,
+          "top5_known_cv_neighbors": [],
+          "top_vowel_column_candidate": null,
+          "vowel_candidate_verdict": "NULL",
+          "top_consonant_row_candidate": null,
+          "consonant_candidate_verdict": "NULL"
+        }
+      }
+    ]
+  }
+}
