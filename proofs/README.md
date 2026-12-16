@@ -40,6 +40,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 5 (Hypothesis Engine TXT) | [`17_hypothesis_ledger.txt`](./17_hypothesis_ledger.txt) — Plain-Text Step 5 Unified Falsifiable Hypothesis Ledger Report | `AUDITED` | `53e2b90ba8d4` | 6.6 KB | `glypheion run-hypotheses` |
 | Step 5B (Boundary Stress Test) | [`18_boundary_stress_test.json`](./18_boundary_stress_test.json) — Step 5B Adversarial Boundary Stress-Test Audit (Word Traps, 13-Row Sign Sweep & Subcorpus Splits) | `AUDITED` | `9482634fe9a0` | 34.0 KB | `glypheion stress-test` |
 | Step 5B (Boundary Stress Test TXT) | [`18_boundary_stress_test.txt`](./18_boundary_stress_test.txt) — Plain-Text Step 5B Adversarial Boundary Stress-Test Audit Report | `AUDITED` | `76211748795d` | 7.9 KB | `glypheion stress-test` |
+| Step 5C (Non-HT Subcorpus) | [`19_non_ht_subcorpus_audit.json`](./19_non_ht_subcorpus_audit.json) — Step 5C Non-Hagia Triada Subcorpus Audit (Zakros, Khania, Phaistos, Commodity Specialization & Bridges) | `AUDITED` | `ae7c1e41b7ce` | 35.9 KB | `glypheion audit-non-ht` |
+| Step 5C (Non-HT Subcorpus TXT) | [`19_non_ht_subcorpus_audit.txt`](./19_non_ht_subcorpus_audit.txt) — Plain-Text Step 5C Non-Hagia Triada Subcorpus Audit Report | `AUDITED` | `a79d487e7586` | 6.5 KB | `glypheion audit-non-ht` |
 
 ## How to Verify Integrity
 

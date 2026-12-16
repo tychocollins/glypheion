@@ -1,0 +1,75 @@
+============================================================================================
+GLYPHEION STEP 5C: NON-HAGIA TRIADA SUBCORPUS AUDIT (ZAKROS, KHANIA, PHAISTOS & BEYOND)
+Config SHA-256: ff78c1b4f0034e0b8b110cae5ab07627123901046bb226d4b197fb4b828d3c28 | N=1000 shuffles
+Partition: Total LA=1721 | HT Clay=1110 | Non-HT Clay=552 (1470 lines, 33 words >=2 tabs) | Stone Za=59
+============================================================================================
+
+1. PILLAR 1: HT-SHADOW MASKING SWEEP (`Non_HT_Clay_Only` vs. Pooled `All_LA`)
+--------------------------------------------------------------------------------------------
+  Swept 33 recurring Non-HT clay words: 1 CONFIRMED | 0 SUGGESTIVE | 1 UNMASKED (were NULL when HT dominated the pool)
+  [CONFIRMED ] *86-RO           tabs= 4 site=Khania       -> SITE_ANCHOR      z=+3.90 p_h=0.0080 | AllLA=[NULL       p_h=0.1239] <-- UNMASKED!
+  [NULL      ] DU-RE-ZA-SE      tabs= 3 site=Zakros       -> None             z=+3.48 p_h=0.0559 | AllLA=[NULL       p_h=0.2917]
+  [NULL      ] SI-PI-KI         tabs= 3 site=Zakros       -> None             z=+3.43 p_h=0.0879 | AllLA=[NULL       p_h=0.2637]
+  [NULL      ] *28B-NU-MA-RE    tabs= 3 site=Zakros       -> None             z=+3.32 p_h=0.0959 | AllLA=[NULL       p_h=0.2757]
+  [NULL      ] SA-MI-DA-E       tabs= 2 site=Zakros       -> None             z=+3.28 p_h=0.3437 | AllLA=[NULL       p_h=0.7153]
+  [NULL      ] KA-DI            tabs= 2 site=Zakros       -> None             z=+3.14 p_h=0.3716 | AllLA=[NULL       p_h=0.8551]
+  [NULL      ] *805-MI          tabs= 2 site=Khania       -> None             z=+3.03 p_h=0.3956 | AllLA=[NULL       p_h=0.8232]
+  [NULL      ] AU-SI-RE         tabs= 2 site=Phaistos     -> None             z=+3.00 p_h=0.4036 | AllLA=[NULL       p_h=0.7113]
+  [NULL      ] I-DA             tabs= 2 site=Zakros       -> None             z=+2.98 p_h=0.4076 | AllLA=[NULL       p_h=1.0000]
+  [NULL      ] I-DA-MA-TE       tabs= 2 site=Arkhalkhori  -> None             z=+2.98 p_h=0.4076 | AllLA=[NULL       p_h=0.8032]
+  [NULL      ] DA-I-PI-TA       tabs= 2 site=Zakros       -> None             z=+2.97 p_h=0.4116 | AllLA=[NULL       p_h=0.8392]
+  [NULL      ] QE-DE-MI-NU      tabs= 2 site=Malia        -> None             z=+2.83 p_h=0.4476 | AllLA=[NULL       p_h=0.8032]
+  [NULL      ] QE-SI-ZU-E       tabs= 2 site=Zakros       -> None             z=+2.76 p_h=0.4675 | AllLA=[NULL       p_h=0.8032]
+  [NULL      ] SI-TE            tabs= 2 site=Miletos      -> None             z=+2.39 p_h=0.5035 | AllLA=[NULL       p_h=0.5834]
+  [NULL      ] KU-RO            tabs= 2 site=Phaistos     -> None             z=+1.87 p_h=0.5115 | AllLA=[CONFIRMED  p_h=0.0040]
+  [NULL      ] KU-RA            tabs= 2 site=Arkhalkhori  -> None             z=+1.83 p_h=0.5514 | AllLA=[NULL       p_h=1.0000]
+  [NULL      ] MA-KA-I-TA       tabs= 2 site=Palaikastro  -> None             z=+1.76 p_h=0.6194 | AllLA=[NULL       p_h=1.0000]
+  [NULL      ] JA-SA            tabs= 3 site=Malia        -> None             z=+1.85 p_h=0.7872 | AllLA=[NULL       p_h=1.0000]
+
+2. PILLAR 2: NON-HT BOOKKEEPING SYNTAX, SITE LOCK & LOCAL ROSTER NETWORK
+--------------------------------------------------------------------------------------------
+  Global Slot Rigidity (n=33): norm_H=0.2407 vs null 0.3875 (z=-2.69, p_h=0.0100) -> [SUGGESTIVE]
+  Tablet-Site Purity   (n=33): purity=0.702 vs null 0.5797 (z=+2.97, p_h=0.0060) -> [SUGGESTIVE]
+  Local Roster Network (12 multi-word tabs): obs=3 pairs (wt=7) vs null 0.39 +/- 0.59 (z=+4.43, p_h=0.0100) -> [CONFIRMED]
+    Roster (3 words, wt=7): *28B-NU-MA-RE, QE-SI-ZU-E, SI-PI-KI | tabs=['ZA15a', 'ZA4a', 'ZA5b'] | sites={'Zakros': 3} | comms={}
+
+3. PILLAR 3: INTER-PALACE COMMODITY SPECIALIZATION & KHANIA `*86-RO` AUDIT
+--------------------------------------------------------------------------------------------
+  Entry-Level  All 9 Sites (n=734): chi2=371.97 vs null 42.91 (z=+33.08, p_h=0.0040) -> [CONFIRMED]
+  Entry-Level  Non-HT Only (n=200): chi2=159.83 vs null 35.87 (z=+13.82, p_h=0.0040) -> [CONFIRMED]
+  Tablet-Level All 9 Sites (n=285): chi2=106.54 vs null 42.36 (z=+6.85, p_h=0.0040) -> [CONFIRMED]
+  Tablet-Level Non-HT Only (n=104): chi2=73.26 vs null 36.59 (z=+4.07, p_h=0.0040) -> [CONFIRMED]
+    Haghia Triada   (n=534): GRA:26%(45t), OLE:24%(36t), VIR:18%(21t), NI:12%(32t)
+    Khania          (n=127): CYP:55%(31t), NI:16%(13t), GRA:9%(8t), VIN:8%(4t)
+    Zakros          (n= 38): GRA:29%(7t), VIN:29%(5t), NI:21%(2t), OLIV:21%(4t)
+    Phaistos        (n=  8): VIR:50%(2t), VIN:25%(2t), CYP:12%(1t), NI:12%(1t)
+    Arkhalkhori     (n= 17): GRA:59%(3t), OLIV:24%(1t), OLE:12%(1t), VIN:6%(1t)
+    Malia           (n=  1): GRA:100%(1t)
+    Knossos         (n=  4): GRA:25%(1t), VIN:25%(1t), OLE:25%(1t), NI:25%(1t)
+    Petras          (n=  5): VIR:40%(1t), GRA:40%(1t), OLE:20%(1t)
+  Khania `*86-RO` Audit (4 lines, 4 tabs, all_nodules=True): verdict=[CONFIRMED] top_role=SITE_ANCHOR
+    CAVEAT: All 4 occurrences are on Khania Wa clay sealing nodules (KH Wa 1013-1016) with zero numerals — a stamped sealing batch tag, NOT a ledger total operator.
+    [CONFIRMED ] SITE_ANCHOR            obs=1.0 (null=0.3885) z=+3.90 p_h=0.0080
+    [NULL      ] TOTAL_OPERATOR         obs=0 (null=0.0) z=+0.00 p_h=1.0000
+    [NULL      ] TABLET_HEADER_OPERATOR obs=0.0 (null=0.0622) z=-0.52 p_h=1.0000
+    [NULL      ] RECIPIENT_ENTRY        obs=0.0 (null=0.3995) z=-1.62 p_h=1.0000
+
+4. PILLAR 4: INTER-SITE CLAY VOCABULARY BRIDGES
+--------------------------------------------------------------------------------------------
+  HT <-> Khania      :  9 shared /  84 site words -> A-DU, A-RA, DA-I, DA-RE, DI-NA, KU-PA, PI-SA, QA-NU-MA, RE-ZA
+  HT <-> Zakros      : 13 shared / 116 site words -> A-RI-NI-TA, A-SE, KI-RA, KU-PA, KU-RO, NU-TI, PA-JA-RE, RU-DI, SA-MA, SA-VIN
+  HT <-> Phaistos    :  6 shared /  53 site words -> A-RI, KU-PA₃-NU, KU-RO, MA-DI, PA-RA, TE-RI
+  HT <-> Knossos     :  1 shared /  51 site words -> DI-NA-U
+  HT <-> Palaikastro :  1 shared /  20 site words -> DA-RE
+  HT <-> Arkhalkhori :  3 shared /  33 site words -> A-RA, KI-RO, TE-RI
+  Top Inter-Non-HT Site Bridges:
+    Khania <-> Zakros: 2 shared -> *21F-*118, KU-PA
+    Khania <-> Arkhalkhori: 1 shared -> A-RA
+    Khania <-> Palaikastro: 1 shared -> DA-RE
+    Khania <-> Phaistos: 1 shared -> A-MI
+    Knossos <-> Arkhalkhori: 1 shared -> A-PA
+    Knossos <-> Petras: 1 shared -> JA-SI
+    Malia <-> Petras: 1 shared -> A-JA
+    Phaistos <-> Arkhalkhori: 1 shared -> TE-RI
+
+============================================================================================

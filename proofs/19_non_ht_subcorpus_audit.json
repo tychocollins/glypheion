@@ -1,0 +1,1435 @@
+{
+  "schema_version": "step5c_non_ht_subcorpus_audit_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "ff78c1b4f0034e0b8b110cae5ab07627123901046bb226d4b197fb4b828d3c28",
+  "n_permutations": 1000,
+  "corpus_partition": {
+    "total_linear_a": 1721,
+    "hagia_triada_clay": 1110,
+    "non_ht_all": 611,
+    "non_ht_clay_only": 552,
+    "stone_ritual_za": 59,
+    "non_ht_clay_parsed_lines": 1470,
+    "non_ht_clay_recurring_words_ge2_tabs": 33
+  },
+  "pillar_1_ht_shadow_masking_sweep": {
+    "n_words_swept": 33,
+    "n_confirmed_in_non_ht_clay": 1,
+    "n_suggestive_in_non_ht_clay": 0,
+    "n_unmasked_by_removing_ht": 1,
+    "unmasked_discoveries": [
+      {
+        "word": "*86-RO",
+        "non_ht_occs": 4,
+        "non_ht_tablets": 4,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Khania": 4
+        },
+        "non_ht_sample_tablets": [
+          "KHWa1013",
+          "KHWa1014",
+          "KHWa1015",
+          "KHWa1016"
+        ],
+        "non_ht_role": "SITE_ANCHOR",
+        "non_ht_z": 3.9,
+        "non_ht_p_holm": 0.007992,
+        "non_ht_verdict": "CONFIRMED",
+        "pooled_all_la_tablets": 4,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.66,
+        "pooled_all_la_p_holm": 0.123876,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": true
+      }
+    ],
+    "all_recurring_word_probes": [
+      {
+        "word": "*86-RO",
+        "non_ht_occs": 4,
+        "non_ht_tablets": 4,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Khania": 4
+        },
+        "non_ht_sample_tablets": [
+          "KHWa1013",
+          "KHWa1014",
+          "KHWa1015",
+          "KHWa1016"
+        ],
+        "non_ht_role": "SITE_ANCHOR",
+        "non_ht_z": 3.9,
+        "non_ht_p_holm": 0.007992,
+        "non_ht_verdict": "CONFIRMED",
+        "pooled_all_la_tablets": 4,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.66,
+        "pooled_all_la_p_holm": 0.123876,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": true
+      },
+      {
+        "word": "DU-RE-ZA-SE",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 3
+        },
+        "non_ht_sample_tablets": [
+          "ZA10a",
+          "ZA10b",
+          "ZA20"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.48,
+        "non_ht_p_holm": 0.055944,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.34,
+        "pooled_all_la_p_holm": 0.291708,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "SI-PI-KI",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 3
+        },
+        "non_ht_sample_tablets": [
+          "ZA15a",
+          "ZA4a",
+          "ZA5b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.43,
+        "non_ht_p_holm": 0.087912,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.38,
+        "pooled_all_la_p_holm": 0.263736,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "*28B-NU-MA-RE",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 3
+        },
+        "non_ht_sample_tablets": [
+          "ZA15a",
+          "ZA4a",
+          "ZA5b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.32,
+        "non_ht_p_holm": 0.095904,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.38,
+        "pooled_all_la_p_holm": 0.275724,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "SA-MI-DA-E",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2
+        },
+        "non_ht_sample_tablets": [
+          "ZA15a",
+          "ZA5a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.28,
+        "non_ht_p_holm": 0.343656,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.15,
+        "pooled_all_la_p_holm": 0.715284,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "KA-DI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2
+        },
+        "non_ht_sample_tablets": [
+          "ZA15b",
+          "ZA4a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.14,
+        "non_ht_p_holm": 0.371628,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.92,
+        "pooled_all_la_p_holm": 0.855144,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "*805-MI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Khania": 2
+        },
+        "non_ht_sample_tablets": [
+          "KHWc2054",
+          "KHWc2055"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.03,
+        "non_ht_p_holm": 0.395604,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.97,
+        "pooled_all_la_p_holm": 0.823176,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "AU-SI-RE",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Phaistos",
+        "non_ht_site_counts": {
+          "Phaistos": 2
+        },
+        "non_ht_sample_tablets": [
+          "PH(?)31a",
+          "PH(?)31b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 3.0,
+        "non_ht_p_holm": 0.403596,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.16,
+        "pooled_all_la_p_holm": 0.711288,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "I-DA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2
+        },
+        "non_ht_sample_tablets": [
+          "ZA21b",
+          "ZA24a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 2.98,
+        "non_ht_p_holm": 0.407592,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 5,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.09,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "I-DA-MA-TE",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Arkhalkhori",
+        "non_ht_site_counts": {
+          "Arkhalkhori": 2
+        },
+        "non_ht_sample_tablets": [
+          "ARZf1",
+          "ARZf2"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 2.98,
+        "non_ht_p_holm": 0.407592,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.0,
+        "pooled_all_la_p_holm": 0.803196,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "DA-I-PI-TA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2
+        },
+        "non_ht_sample_tablets": [
+          "ZA10a",
+          "ZA8"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 2.97,
+        "non_ht_p_holm": 0.411588,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.94,
+        "pooled_all_la_p_holm": 0.83916,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "QE-DE-MI-NU",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Malia",
+        "non_ht_site_counts": {
+          "Malia": 2
+        },
+        "non_ht_sample_tablets": [
+          "MA1a",
+          "MA1b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 2.83,
+        "non_ht_p_holm": 0.447552,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.0,
+        "pooled_all_la_p_holm": 0.803196,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "QE-SI-ZU-E",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2
+        },
+        "non_ht_sample_tablets": [
+          "ZA15a",
+          "ZA4a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 2.76,
+        "non_ht_p_holm": 0.467532,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.0,
+        "pooled_all_la_p_holm": 0.803196,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "SI-TE",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Miletos",
+        "non_ht_site_counts": {
+          "Zakros": 1,
+          "Miletos": 1
+        },
+        "non_ht_sample_tablets": [
+          "MILZb3",
+          "ZA26a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 2.39,
+        "non_ht_p_holm": 0.503496,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.24,
+        "pooled_all_la_p_holm": 0.583416,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "KU-RO",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Phaistos",
+        "non_ht_site_counts": {
+          "Phaistos": 1,
+          "Zakros": 1
+        },
+        "non_ht_sample_tablets": [
+          "PH(?)31a",
+          "ZA15b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.87,
+        "non_ht_p_holm": 0.511488,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 34,
+        "pooled_all_la_role": "TOTAL_OPERATOR",
+        "pooled_all_la_z": 43.0,
+        "pooled_all_la_p_holm": 0.003996,
+        "pooled_all_la_verdict": "CONFIRMED",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "KU-RA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Arkhalkhori",
+        "non_ht_site_counts": {
+          "Zakros": 1,
+          "Arkhalkhori": 1
+        },
+        "non_ht_sample_tablets": [
+          "ARKH2",
+          "ZA20"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.83,
+        "non_ht_p_holm": 0.551448,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.35,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "MA-KA-I-TA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Palaikastro",
+        "non_ht_site_counts": {
+          "Palaikastro": 1,
+          "Zakros": 1
+        },
+        "non_ht_sample_tablets": [
+          "PK1",
+          "ZA5b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.76,
+        "non_ht_p_holm": 0.61938,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.39,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "JA-SA",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Malia",
+        "non_ht_site_counts": {
+          "Malia": 1,
+          "Phaistos": 1,
+          "Samothrace": 1
+        },
+        "non_ht_sample_tablets": [
+          "MAZb8",
+          "PH16b",
+          "SAMWa1"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.85,
+        "non_ht_p_holm": 0.787212,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 4,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.35,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "*21F-*118",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2,
+          "Khania": 1
+        },
+        "non_ht_sample_tablets": [
+          "KH88",
+          "ZA14",
+          "ZA5a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.76,
+        "non_ht_p_holm": 0.835164,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.95,
+        "pooled_all_la_p_holm": 0.73926,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "KU-PA",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Zakros",
+        "non_ht_site_counts": {
+          "Zakros": 2,
+          "Khania": 1
+        },
+        "non_ht_sample_tablets": [
+          "KH29",
+          "ZA11a",
+          "ZA11b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.61,
+        "non_ht_p_holm": 0.955044,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 5,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.05,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "A-DU",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Khania": 2,
+          "Tylissos": 1
+        },
+        "non_ht_sample_tablets": [
+          "KH11",
+          "KH23",
+          "TY3a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 1.49,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 10,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 2.56,
+        "pooled_all_la_p_holm": 0.187812,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "A-MA",
+        "non_ht_occs": 3,
+        "non_ht_tablets": 3,
+        "non_ht_dominant_site": "Haghios Stehanos",
+        "non_ht_site_counts": {
+          "Malia": 1,
+          "Zakros": 1,
+          "Haghios Stehanos": 1
+        },
+        "non_ht_sample_tablets": [
+          "HSZg1",
+          "MA1b",
+          "ZA7b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "*306-TA-JE",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Arkhalkhori",
+        "non_ht_site_counts": {
+          "Arkhalkhori": 1,
+          "Fourni": 1
+        },
+        "non_ht_sample_tablets": [
+          "ARKHZc8",
+          "FOZc1"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "A-JA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Malia",
+        "non_ht_site_counts": {
+          "Malia": 1,
+          "Petras": 1
+        },
+        "non_ht_sample_tablets": [
+          "MA4b",
+          "PEZc4"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.35,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "A-MI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Phaistos": 1,
+          "Khania": 1
+        },
+        "non_ht_sample_tablets": [
+          "KH102",
+          "PH14b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "A-PA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Arkhalkhori",
+        "non_ht_site_counts": {
+          "Knossos": 1,
+          "Arkhalkhori": 1
+        },
+        "non_ht_sample_tablets": [
+          "ARKH1a",
+          "KN32a"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "A-RA",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Arkhalkhori",
+        "non_ht_site_counts": {
+          "Khania": 1,
+          "Arkhalkhori": 1
+        },
+        "non_ht_sample_tablets": [
+          "ARKH1a",
+          "KH79+89"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "DA-RE",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Palaikastro": 1,
+          "Khania": 1
+        },
+        "non_ht_sample_tablets": [
+          "KH104",
+          "PK3"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.27,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 7,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 1.87,
+        "pooled_all_la_p_holm": 0.315684,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "I-SI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Khania",
+        "non_ht_site_counts": {
+          "Khania": 1,
+          "Pyrgos": 1
+        },
+        "non_ht_sample_tablets": [
+          "KH9",
+          "PYRWc4"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.28,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "JA-SI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Knossos",
+        "non_ht_site_counts": {
+          "Knossos": 1,
+          "Petras": 1
+        },
+        "non_ht_sample_tablets": [
+          "KNZb4",
+          "PEZc4"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "NU-RO",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Inatos",
+        "non_ht_site_counts": {
+          "Kamilari": 1,
+          "Inatos": 1
+        },
+        "non_ht_sample_tablets": [
+          "INZb1",
+          "KAMZb1"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "RE-TI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Malia",
+        "non_ht_site_counts": {
+          "Malia": 1,
+          "Milos": 1
+        },
+        "non_ht_sample_tablets": [
+          "MA2b",
+          "MIZb3"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.35,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 2,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      },
+      {
+        "word": "TE-RI",
+        "non_ht_occs": 2,
+        "non_ht_tablets": 2,
+        "non_ht_dominant_site": "Arkhalkhori",
+        "non_ht_site_counts": {
+          "Phaistos": 1,
+          "Arkhalkhori": 1
+        },
+        "non_ht_sample_tablets": [
+          "ARKH6",
+          "PH(?)31b"
+        ],
+        "non_ht_role": null,
+        "non_ht_z": 0.0,
+        "non_ht_p_holm": 1.0,
+        "non_ht_verdict": "NULL",
+        "pooled_all_la_tablets": 3,
+        "pooled_all_la_role": null,
+        "pooled_all_la_z": 0.0,
+        "pooled_all_la_p_holm": 1.0,
+        "pooled_all_la_verdict": "NULL",
+        "unmasked_by_removing_ht": false
+      }
+    ]
+  },
+  "pillar_2_non_ht_syntax_and_rosters": {
+    "global_slot_rigidity": {
+      "n_tracked_words": 33,
+      "observed_norm_H": 0.2407,
+      "null_mean_norm_H": 0.3875,
+      "z_score": -2.69,
+      "p_raw": 0.004995,
+      "p_holm": 0.00999,
+      "verdict": "SUGGESTIVE"
+    },
+    "global_tablet_site_lock": {
+      "n_tracked_words": 33,
+      "observed_mean_purity": 0.702,
+      "null_mean_purity": 0.5797,
+      "z_score": 2.97,
+      "p_raw": 0.001998,
+      "p_holm": 0.005994,
+      "verdict": "SUGGESTIVE"
+    },
+    "non_ht_roster_network": {
+      "n_multi_word_tablets": 12,
+      "observed_recurring_pair_edges": 3,
+      "observed_pair_weight": 7,
+      "null_mean_edges": 0.39,
+      "null_sd_edges": 0.59,
+      "z_score": 4.43,
+      "p_raw": 0.007992,
+      "p_holm": 0.00999,
+      "verdict": "CONFIRMED",
+      "rosters": [
+        {
+          "words": [
+            "*28B-NU-MA-RE",
+            "QE-SI-ZU-E",
+            "SI-PI-KI"
+          ],
+          "n_words": 3,
+          "total_edge_weight": 7,
+          "edges": [
+            {
+              "a": "*28B-NU-MA-RE",
+              "b": "QE-SI-ZU-E",
+              "shared_tablets": 2
+            },
+            {
+              "a": "*28B-NU-MA-RE",
+              "b": "SI-PI-KI",
+              "shared_tablets": 3
+            },
+            {
+              "a": "QE-SI-ZU-E",
+              "b": "SI-PI-KI",
+              "shared_tablets": 2
+            }
+          ],
+          "shared_tablets": [
+            "ZA15a",
+            "ZA4a",
+            "ZA5b"
+          ],
+          "sites": {
+            "Zakros": 3
+          },
+          "commodities": {}
+        }
+      ]
+    }
+  },
+  "pillar_3_commodity_specialization_and_86ro": {
+    "all_major_sites_chi2": {
+      "n_entries": 734,
+      "observed_chi2": 371.97,
+      "null_mean_chi2": 42.91,
+      "null_sd_chi2": 9.95,
+      "z_score": 33.08,
+      "p_raw": 0.000999,
+      "p_holm": 0.003996,
+      "verdict": "CONFIRMED"
+    },
+    "non_ht_sites_only_chi2": {
+      "n_entries": 200,
+      "observed_chi2": 159.83,
+      "null_mean_chi2": 35.87,
+      "null_sd_chi2": 8.97,
+      "z_score": 13.82,
+      "p_raw": 0.000999,
+      "p_holm": 0.003996,
+      "verdict": "CONFIRMED"
+    },
+    "tablet_level_all_sites_chi2": {
+      "n_entries": 285,
+      "observed_chi2": 106.54,
+      "null_mean_chi2": 42.36,
+      "null_sd_chi2": 9.37,
+      "z_score": 6.85,
+      "p_raw": 0.000999,
+      "p_holm": 0.003996,
+      "verdict": "CONFIRMED"
+    },
+    "tablet_level_non_ht_sites_chi2": {
+      "n_entries": 104,
+      "observed_chi2": 73.26,
+      "null_mean_chi2": 36.59,
+      "null_sd_chi2": 9.02,
+      "z_score": 4.07,
+      "p_raw": 0.002997,
+      "p_holm": 0.003996,
+      "verdict": "CONFIRMED"
+    },
+    "site_commodity_profiles": {
+      "Haghia Triada": {
+        "total_tracked_entries": 534,
+        "counts": {
+          "GRA": 138,
+          "OLE": 130,
+          "VIR": 99,
+          "NI": 66,
+          "VIN": 61,
+          "CYP": 22,
+          "OLIV": 18
+        },
+        "distinct_tablets": {
+          "GRA": 45,
+          "OLE": 36,
+          "NI": 32,
+          "VIN": 22,
+          "VIR": 21,
+          "CYP": 15,
+          "OLIV": 10
+        },
+        "top_shares": {
+          "GRA": 0.258,
+          "OLE": 0.243,
+          "VIR": 0.185,
+          "NI": 0.124
+        }
+      },
+      "Khania": {
+        "total_tracked_entries": 127,
+        "counts": {
+          "CYP": 70,
+          "NI": 20,
+          "GRA": 11,
+          "VIN": 10,
+          "VIR": 8,
+          "OLE": 8
+        },
+        "distinct_tablets": {
+          "CYP": 31,
+          "NI": 13,
+          "GRA": 8,
+          "OLE": 5,
+          "VIR": 5,
+          "VIN": 4
+        },
+        "top_shares": {
+          "CYP": 0.551,
+          "NI": 0.157,
+          "GRA": 0.087,
+          "VIN": 0.079
+        }
+      },
+      "Zakros": {
+        "total_tracked_entries": 38,
+        "counts": {
+          "GRA": 11,
+          "VIN": 11,
+          "NI": 8,
+          "OLIV": 8
+        },
+        "distinct_tablets": {
+          "GRA": 7,
+          "VIN": 5,
+          "OLIV": 4,
+          "NI": 2
+        },
+        "top_shares": {
+          "GRA": 0.289,
+          "VIN": 0.289,
+          "NI": 0.211,
+          "OLIV": 0.211
+        }
+      },
+      "Phaistos": {
+        "total_tracked_entries": 8,
+        "counts": {
+          "VIR": 4,
+          "VIN": 2,
+          "CYP": 1,
+          "NI": 1
+        },
+        "distinct_tablets": {
+          "VIN": 2,
+          "VIR": 2,
+          "CYP": 1,
+          "NI": 1
+        },
+        "top_shares": {
+          "VIR": 0.5,
+          "VIN": 0.25,
+          "CYP": 0.125,
+          "NI": 0.125
+        }
+      },
+      "Arkhalkhori": {
+        "total_tracked_entries": 17,
+        "counts": {
+          "GRA": 10,
+          "OLIV": 4,
+          "OLE": 2,
+          "VIN": 1
+        },
+        "distinct_tablets": {
+          "GRA": 3,
+          "OLE": 1,
+          "OLIV": 1,
+          "VIN": 1
+        },
+        "top_shares": {
+          "GRA": 0.588,
+          "OLIV": 0.235,
+          "OLE": 0.118,
+          "VIN": 0.059
+        }
+      },
+      "Malia": {
+        "total_tracked_entries": 1,
+        "counts": {
+          "GRA": 1
+        },
+        "distinct_tablets": {
+          "GRA": 1
+        },
+        "top_shares": {
+          "GRA": 1.0
+        }
+      },
+      "Palaikastro": {
+        "total_tracked_entries": 0,
+        "counts": {},
+        "distinct_tablets": {},
+        "top_shares": {}
+      },
+      "Knossos": {
+        "total_tracked_entries": 4,
+        "counts": {
+          "GRA": 1,
+          "VIN": 1,
+          "OLE": 1,
+          "NI": 1
+        },
+        "distinct_tablets": {
+          "GRA": 1,
+          "NI": 1,
+          "OLE": 1,
+          "VIN": 1
+        },
+        "top_shares": {
+          "GRA": 0.25,
+          "VIN": 0.25,
+          "OLE": 0.25,
+          "NI": 0.25
+        }
+      },
+      "Petras": {
+        "total_tracked_entries": 5,
+        "counts": {
+          "VIR": 2,
+          "GRA": 2,
+          "OLE": 1
+        },
+        "distinct_tablets": {
+          "GRA": 1,
+          "OLE": 1,
+          "VIR": 1
+        },
+        "top_shares": {
+          "VIR": 0.4,
+          "GRA": 0.4,
+          "OLE": 0.2
+        }
+      }
+    },
+    "khania_86ro_audit": {
+      "n_lines": 4,
+      "all_sealing_nodules_batch": true,
+      "caveat": "All 4 occurrences are on Khania Wa clay sealing nodules (KH Wa 1013-1016) with zero numerals — a stamped sealing batch tag, NOT a ledger total operator.",
+      "lines": [
+        {
+          "inscription_id": "KHWa1013",
+          "support_type": "Wa_sealing_nodule",
+          "site": "Khania",
+          "line_idx": 0,
+          "words": [
+            "*86-RO"
+          ],
+          "ideograms": [],
+          "quantity_float": null,
+          "quantity_damaged": false
+        },
+        {
+          "inscription_id": "KHWa1014",
+          "support_type": "Wa_sealing_nodule",
+          "site": "Khania",
+          "line_idx": 0,
+          "words": [
+            "*86-RO"
+          ],
+          "ideograms": [],
+          "quantity_float": null,
+          "quantity_damaged": false
+        },
+        {
+          "inscription_id": "KHWa1015",
+          "support_type": "Wa_sealing_nodule",
+          "site": "Khania",
+          "line_idx": 0,
+          "words": [
+            "*86-RO"
+          ],
+          "ideograms": [],
+          "quantity_float": null,
+          "quantity_damaged": false
+        },
+        {
+          "inscription_id": "KHWa1016",
+          "support_type": "Wa_sealing_nodule",
+          "site": "Khania",
+          "line_idx": 0,
+          "words": [
+            "*86-RO"
+          ],
+          "ideograms": [],
+          "quantity_float": null,
+          "quantity_damaged": false
+        }
+      ],
+      "non_ht_clay_probe": {
+        "word": "*86-RO",
+        "occurrences": 4,
+        "n_tablets": 4,
+        "dominant_site": "Khania",
+        "site_counts": {
+          "Khania": 4
+        },
+        "sample_tablets": [
+          "KHWa1013",
+          "KHWa1014",
+          "KHWa1015",
+          "KHWa1016"
+        ],
+        "n_permutations": 1000,
+        "role_tests": [
+          {
+            "role": "SITE_ANCHOR",
+            "metric": "tablet_site_purity(Khania)",
+            "observed": 1.0,
+            "null_mean": 0.3885,
+            "z_score": 3.9,
+            "p_raw": 0.001998,
+            "n_supporting_tablets": 4,
+            "p_holm": 0.007992,
+            "verdict": "CONFIRMED"
+          },
+          {
+            "role": "TOTAL_OPERATOR",
+            "metric": "exact_preceding_sum_matches",
+            "observed": 0,
+            "eligible_blocks": 0,
+            "null_mean": 0.0,
+            "z_score": 0.0,
+            "p_raw": 1.0,
+            "n_supporting_tablets": 0,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "role": "TABLET_HEADER_OPERATOR",
+            "metric": "tablet_header_rate",
+            "observed": 0.0,
+            "null_mean": 0.0622,
+            "z_score": -0.52,
+            "p_raw": 1.0,
+            "n_supporting_tablets": 4,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "role": "RECIPIENT_ENTRY",
+            "metric": "entry_before_qty_rate",
+            "observed": 0.0,
+            "null_mean": 0.3995,
+            "z_score": -1.62,
+            "p_raw": 1.0,
+            "n_supporting_tablets": 4,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        ],
+        "top_supported_role": "SITE_ANCHOR",
+        "verdict": "CONFIRMED"
+      }
+    }
+  },
+  "pillar_4_inter_site_clay_bridges": {
+    "hagia_triada_to_non_ht_bridges": {
+      "Khania": {
+        "site_vocab_size": 84,
+        "shared_with_ht_count": 9,
+        "shared_words": [
+          "A-DU",
+          "A-RA",
+          "DA-I",
+          "DA-RE",
+          "DI-NA",
+          "KU-PA",
+          "PI-SA",
+          "QA-NU-MA",
+          "RE-ZA"
+        ]
+      },
+      "Zakros": {
+        "site_vocab_size": 116,
+        "shared_with_ht_count": 13,
+        "shared_words": [
+          "A-RI-NI-TA",
+          "A-SE",
+          "KI-RA",
+          "KU-PA",
+          "KU-RO",
+          "NU-TI",
+          "PA-JA-RE",
+          "RU-DI",
+          "SA-MA",
+          "SA-VIN",
+          "SI-TU",
+          "TI-TI-KU",
+          "U-*49"
+        ]
+      },
+      "Phaistos": {
+        "site_vocab_size": 53,
+        "shared_with_ht_count": 6,
+        "shared_words": [
+          "A-RI",
+          "KU-PA₃-NU",
+          "KU-RO",
+          "MA-DI",
+          "PA-RA",
+          "TE-RI"
+        ]
+      },
+      "Knossos": {
+        "site_vocab_size": 51,
+        "shared_with_ht_count": 1,
+        "shared_words": [
+          "DI-NA-U"
+        ]
+      },
+      "Palaikastro": {
+        "site_vocab_size": 20,
+        "shared_with_ht_count": 1,
+        "shared_words": [
+          "DA-RE"
+        ]
+      },
+      "Malia": {
+        "site_vocab_size": 13,
+        "shared_with_ht_count": 0,
+        "shared_words": []
+      },
+      "Arkhalkhori": {
+        "site_vocab_size": 33,
+        "shared_with_ht_count": 3,
+        "shared_words": [
+          "A-RA",
+          "KI-RO",
+          "TE-RI"
+        ]
+      },
+      "Petras": {
+        "site_vocab_size": 17,
+        "shared_with_ht_count": 0,
+        "shared_words": []
+      }
+    },
+    "inter_non_ht_site_bridges": [
+      {
+        "site_a": "Khania",
+        "site_b": "Zakros",
+        "n_shared": 2,
+        "shared_words": [
+          "*21F-*118",
+          "KU-PA"
+        ]
+      },
+      {
+        "site_a": "Khania",
+        "site_b": "Arkhalkhori",
+        "n_shared": 1,
+        "shared_words": [
+          "A-RA"
+        ]
+      },
+      {
+        "site_a": "Khania",
+        "site_b": "Palaikastro",
+        "n_shared": 1,
+        "shared_words": [
+          "DA-RE"
+        ]
+      },
+      {
+        "site_a": "Khania",
+        "site_b": "Phaistos",
+        "n_shared": 1,
+        "shared_words": [
+          "A-MI"
+        ]
+      },
+      {
+        "site_a": "Knossos",
+        "site_b": "Arkhalkhori",
+        "n_shared": 1,
+        "shared_words": [
+          "A-PA"
+        ]
+      },
+      {
+        "site_a": "Knossos",
+        "site_b": "Petras",
+        "n_shared": 1,
+        "shared_words": [
+          "JA-SI"
+        ]
+      },
+      {
+        "site_a": "Malia",
+        "site_b": "Petras",
+        "n_shared": 1,
+        "shared_words": [
+          "A-JA"
+        ]
+      },
+      {
+        "site_a": "Phaistos",
+        "site_b": "Arkhalkhori",
+        "n_shared": 1,
+        "shared_words": [
+          "TE-RI"
+        ]
+      },
+      {
+        "site_a": "Phaistos",
+        "site_b": "Malia",
+        "n_shared": 1,
+        "shared_words": [
+          "JA-SA"
+        ]
+      },
+      {
+        "site_a": "Zakros",
+        "site_b": "Arkhalkhori",
+        "n_shared": 1,
+        "shared_words": [
+          "KU-RA"
+        ]
+      },
+      {
+        "site_a": "Zakros",
+        "site_b": "Malia",
+        "n_shared": 1,
+        "shared_words": [
+          "A-MA"
+        ]
+      },
+      {
+        "site_a": "Zakros",
+        "site_b": "Palaikastro",
+        "n_shared": 1,
+        "shared_words": [
+          "MA-KA-I-TA"
+        ]
+      },
+      {
+        "site_a": "Zakros",
+        "site_b": "Phaistos",
+        "n_shared": 1,
+        "shared_words": [
+          "KU-RO"
+        ]
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T07:46:26Z",
+  "generated_utc": "2026-12-16T18:29:26Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 32,
-  "total_bytes": 1906662,
+  "total_proof_files": 34,
+  "total_bytes": 1950028,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -622,6 +622,41 @@
       "reproduce_command": "glypheion stress-test",
       "figure": null,
       "test_suite": "tests/test_boundary_stress_test.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 5C (Non-HT Subcorpus)",
+      "file": "19_non_ht_subcorpus_audit.json",
+      "source_path": "data/processed/non_ht_subcorpus_audit.json",
+      "title": "Step 5C Non-Hagia Triada Subcorpus Audit (Zakros, Khania, Phaistos, Commodity Specialization & Bridges)",
+      "status": "AUDITED",
+      "bytes": 36739,
+      "sha256": "ae7c1e41b7ceaf1d623e4d864eee8fb0fff01afff24137d279c6decec641cd65",
+      "reproduce_command": "glypheion audit-non-ht",
+      "figure": null,
+      "test_suite": "tests/test_non_ht_subcorpus_audit.py",
+      "headline_metrics": {
+        "config_sha256": "ff78c1b4f0034e0b",
+        "non_ht_clay_inscriptions": 552,
+        "unmasked_words_count": 1,
+        "non_ht_slot_rigidity_verdict": "SUGGESTIVE",
+        "non_ht_site_lock_verdict": "SUGGESTIVE",
+        "non_ht_roster_network_verdict": "CONFIRMED",
+        "all_sites_commodity_chi2_verdict": "CONFIRMED",
+        "non_ht_sites_commodity_chi2_verdict": "CONFIRMED"
+      }
+    },
+    {
+      "phase": "Step 5C (Non-HT Subcorpus TXT)",
+      "file": "19_non_ht_subcorpus_audit.txt",
+      "source_path": "outputs/non_ht_subcorpus_audit.txt",
+      "title": "Plain-Text Step 5C Non-Hagia Triada Subcorpus Audit Report",
+      "status": "AUDITED",
+      "bytes": 6627,
+      "sha256": "a79d487e7586662f5bbca9c75e970ef9819c90d8a81dfc17cbec8c0bc6ea8331",
+      "reproduce_command": "glypheion audit-non-ht",
+      "figure": null,
+      "test_suite": "tests/test_non_ht_subcorpus_audit.py",
       "headline_metrics": {}
     }
   ]

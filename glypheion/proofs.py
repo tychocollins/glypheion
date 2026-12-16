@@ -345,6 +345,21 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "chic_9_matches_with_suggestive_role": b3["chic_9_matches_linear_a_role_audit"]["n_with_suggestive_role"],
         }
 
+    if dest_name == "19_non_ht_subcorpus_audit.json":
+        p1 = data["pillar_1_ht_shadow_masking_sweep"]
+        p2 = data["pillar_2_non_ht_syntax_and_rosters"]
+        p3 = data["pillar_3_commodity_specialization_and_86ro"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "non_ht_clay_inscriptions": data["corpus_partition"]["non_ht_clay_only"],
+            "unmasked_words_count": p1["n_unmasked_by_removing_ht"],
+            "non_ht_slot_rigidity_verdict": p2["global_slot_rigidity"]["verdict"],
+            "non_ht_site_lock_verdict": p2["global_tablet_site_lock"]["verdict"],
+            "non_ht_roster_network_verdict": p2["non_ht_roster_network"]["verdict"],
+            "all_sites_commodity_chi2_verdict": p3["all_major_sites_chi2"]["verdict"],
+            "non_ht_sites_commodity_chi2_verdict": p3["non_ht_sites_only_chi2"]["verdict"],
+        }
+
     return {}
 
 
@@ -668,6 +683,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion stress-test",
         "figure": None,
         "test_suite": "tests/test_boundary_stress_test.py",
+    },
+    {
+        "phase": "Step 5C (Non-HT Subcorpus)",
+        "source": "data/processed/non_ht_subcorpus_audit.json",
+        "dest": "19_non_ht_subcorpus_audit.json",
+        "title": "Step 5C Non-Hagia Triada Subcorpus Audit (Zakros, Khania, Phaistos, Commodity Specialization & Bridges)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-non-ht",
+        "figure": None,
+        "test_suite": "tests/test_non_ht_subcorpus_audit.py",
+    },
+    {
+        "phase": "Step 5C (Non-HT Subcorpus TXT)",
+        "source": "outputs/non_ht_subcorpus_audit.txt",
+        "dest": "19_non_ht_subcorpus_audit.txt",
+        "title": "Plain-Text Step 5C Non-Hagia Triada Subcorpus Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-non-ht",
+        "figure": None,
+        "test_suite": "tests/test_non_ht_subcorpus_audit.py",
     },
 ]
 

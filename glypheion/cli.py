@@ -838,6 +838,21 @@ def stress_test_cmd(
     console.print(format_boundary_stress_test_report(report), markup=False)
 
 
+@app.command("audit-non-ht")
+def audit_non_ht_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261600, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 5C Non-Hagia Triada subcorpus audit (Zakros, Khania, Phaistos, commodity specialization & bridges)."""
+    from glypheion.non_ht_subcorpus_audit import (
+        format_non_ht_subcorpus_report,
+        run_non_ht_subcorpus_audit,
+    )
+
+    report = run_non_ht_subcorpus_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_non_ht_subcorpus_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""
