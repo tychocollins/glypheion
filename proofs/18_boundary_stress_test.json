@@ -1,0 +1,1342 @@
+{
+  "schema_version": "step5b_boundary_stress_test_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "94cffd021da511d0969b474e621a3a00e084308ea2ab5ba9a236e773b286d672",
+  "n_permutations": 1000,
+  "battery_1_word_boundaries": {
+    "dispersed_multi_site_words": [
+      {
+        "word": "A-TA-I-*301-WA-JA",
+        "occurrences": 11,
+        "n_tablets": 11,
+        "dominant_site": "Syme",
+        "n_sites": 5,
+        "top_supported_role": null,
+        "top_z": 0.24,
+        "top_p_holm": 1.0,
+        "verdict": "NULL",
+        "site_entropy": 0.849
+      },
+      {
+        "word": "JA-SA-SA-RA-ME",
+        "occurrences": 7,
+        "n_tablets": 7,
+        "dominant_site": "Iouktas",
+        "n_sites": 5,
+        "top_supported_role": null,
+        "top_z": 0.0,
+        "top_p_holm": 1.0,
+        "verdict": "NULL",
+        "site_entropy": 0.917
+      },
+      {
+        "word": "SI-RU-TE",
+        "occurrences": 7,
+        "n_tablets": 7,
+        "dominant_site": "Iouktas",
+        "n_sites": 5,
+        "top_supported_role": null,
+        "top_z": 0.0,
+        "top_p_holm": 1.0,
+        "verdict": "NULL",
+        "site_entropy": 0.917
+      },
+      {
+        "word": "I-PI-NA-MA",
+        "occurrences": 6,
+        "n_tablets": 6,
+        "dominant_site": "Iouktas",
+        "n_sites": 5,
+        "top_supported_role": null,
+        "top_z": 0.0,
+        "top_p_holm": 1.0,
+        "verdict": "NULL",
+        "site_entropy": 0.97
+      },
+      {
+        "word": "JA-SA",
+        "occurrences": 4,
+        "n_tablets": 4,
+        "dominant_site": "Iouktas",
+        "n_sites": 4,
+        "top_supported_role": null,
+        "top_z": 1.52,
+        "top_p_holm": 1.0,
+        "verdict": "NULL",
+        "site_entropy": 1.0
+      },
+      {
+        "word": "KU-RO",
+        "occurrences": 37,
+        "n_tablets": 34,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 3,
+        "top_supported_role": "TOTAL_OPERATOR",
+        "top_z": 42.24,
+        "top_p_holm": 0.003996,
+        "verdict": "CONFIRMED",
+        "site_entropy": 0.226
+      },
+      {
+        "word": "A-DU",
+        "occurrences": 10,
+        "n_tablets": 10,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 3,
+        "top_supported_role": null,
+        "top_z": 2.7,
+        "top_p_holm": 0.135864,
+        "verdict": "NULL",
+        "site_entropy": 0.73
+      },
+      {
+        "word": "DA-RE",
+        "occurrences": 7,
+        "n_tablets": 7,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 3,
+        "top_supported_role": null,
+        "top_z": 1.85,
+        "top_p_holm": 0.307692,
+        "verdict": "NULL",
+        "site_entropy": 0.725
+      }
+    ],
+    "tight_single_site_words": [
+      {
+        "word": "SA-RA₂",
+        "occurrences": 20,
+        "n_tablets": 20,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": "SITE_ANCHOR",
+        "top_z": 5.46,
+        "top_p_holm": 0.003996,
+        "verdict": "CONFIRMED",
+        "site_entropy": 0.0
+      },
+      {
+        "word": "I-RA₂",
+        "occurrences": 8,
+        "n_tablets": 8,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": "SITE_ANCHOR",
+        "top_z": 3.82,
+        "top_p_holm": 0.007992,
+        "verdict": "CONFIRMED",
+        "site_entropy": 0.0
+      },
+      {
+        "word": "KA-PA",
+        "occurrences": 6,
+        "n_tablets": 6,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": "SITE_ANCHOR",
+        "top_z": 3.38,
+        "top_p_holm": 0.007992,
+        "verdict": "CONFIRMED",
+        "site_entropy": 0.0
+      },
+      {
+        "word": "SA-RU",
+        "occurrences": 6,
+        "n_tablets": 6,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": "SITE_ANCHOR",
+        "top_z": 3.24,
+        "top_p_holm": 0.023976,
+        "verdict": "SUGGESTIVE",
+        "site_entropy": 0.0
+      },
+      {
+        "word": "SI-KA",
+        "occurrences": 6,
+        "n_tablets": 6,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": "SITE_ANCHOR",
+        "top_z": 3.28,
+        "top_p_holm": 0.01998,
+        "verdict": "SUGGESTIVE",
+        "site_entropy": 0.0
+      },
+      {
+        "word": "DA-KA",
+        "occurrences": 5,
+        "n_tablets": 5,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": "SITE_ANCHOR",
+        "top_z": 3.04,
+        "top_p_holm": 0.043956,
+        "verdict": "SUGGESTIVE",
+        "site_entropy": 0.0
+      },
+      {
+        "word": "KU-NI-SU",
+        "occurrences": 5,
+        "n_tablets": 5,
+        "dominant_site": "Haghia Triada",
+        "n_sites": 1,
+        "top_supported_role": null,
+        "top_z": 2.94,
+        "top_p_holm": 0.07992,
+        "verdict": "NULL",
+        "site_entropy": 0.0
+      }
+    ],
+    "compound_and_variant_pairs": [
+      {
+        "pair_label": "Total vs. grand-total compound",
+        "word_a": {
+          "word": "KU-RO",
+          "occurrences": 37,
+          "n_tablets": 34,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 3,
+          "top_supported_role": "TOTAL_OPERATOR",
+          "top_z": 46.52,
+          "top_p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        },
+        "word_b": {
+          "word": "PO-TO-KU-RO",
+          "occurrences": 2,
+          "n_tablets": 2,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 2.09,
+          "top_p_holm": 0.747252,
+          "verdict": "NULL"
+        }
+      },
+      {
+        "pair_label": "Minimal-pair accounting operators (total vs. deficit)",
+        "word_a": {
+          "word": "KU-RO",
+          "occurrences": 37,
+          "n_tablets": 34,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 3,
+          "top_supported_role": "TOTAL_OPERATOR",
+          "top_z": 42.24,
+          "top_p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        },
+        "word_b": {
+          "word": "KI-RO",
+          "occurrences": 17,
+          "n_tablets": 13,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 2,
+          "top_supported_role": "SITE_ANCHOR",
+          "top_z": 4.11,
+          "top_p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        }
+      },
+      {
+        "pair_label": "Hagia Triada anchor vs. bare variant",
+        "word_a": {
+          "word": "SA-RA₂",
+          "occurrences": 20,
+          "n_tablets": 20,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": "SITE_ANCHOR",
+          "top_z": 5.55,
+          "top_p_holm": 0.003996,
+          "verdict": "CONFIRMED"
+        },
+        "word_b": {
+          "word": "SA-RA",
+          "occurrences": 2,
+          "n_tablets": 2,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 2,
+          "top_supported_role": null,
+          "top_z": 2.27,
+          "top_p_holm": 0.631368,
+          "verdict": "NULL"
+        }
+      },
+      {
+        "pair_label": "VIR roster pair sharing DA- initial",
+        "word_a": {
+          "word": "DA-RE",
+          "occurrences": 7,
+          "n_tablets": 7,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 3,
+          "top_supported_role": null,
+          "top_z": 1.78,
+          "top_p_holm": 0.331668,
+          "verdict": "NULL"
+        },
+        "word_b": {
+          "word": "DA-RI-DA",
+          "occurrences": 4,
+          "n_tablets": 4,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 2.61,
+          "top_p_holm": 0.151848,
+          "verdict": "NULL"
+        }
+      },
+      {
+        "pair_label": "Libation formula JA-/A- prefix variant",
+        "word_a": {
+          "word": "JA-SA-SA-RA-ME",
+          "occurrences": 7,
+          "n_tablets": 7,
+          "dominant_site": "Iouktas",
+          "n_sites": 5,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "word_b": {
+          "word": "A-SA-SA-RA-ME",
+          "occurrences": 1,
+          "n_tablets": 1,
+          "dominant_site": "Iouktas",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      },
+      {
+        "pair_label": "2-sign root vs. 3-sign CHIC-matched form",
+        "word_a": {
+          "word": "A-DU",
+          "occurrences": 10,
+          "n_tablets": 10,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 3,
+          "top_supported_role": null,
+          "top_z": 2.73,
+          "top_p_holm": 0.147852,
+          "verdict": "NULL"
+        },
+        "word_b": {
+          "word": "A-DU-RE",
+          "occurrences": 1,
+          "n_tablets": 1,
+          "dominant_site": "Khania",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 3.73,
+          "top_p_holm": 0.271728,
+          "verdict": "NULL"
+        }
+      },
+      {
+        "pair_label": "Mount Ida root vs. compound",
+        "word_a": {
+          "word": "I-DA",
+          "occurrences": 5,
+          "n_tablets": 5,
+          "dominant_site": "Palaikastro",
+          "n_sites": 3,
+          "top_supported_role": null,
+          "top_z": 1.02,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "word_b": {
+          "word": "I-DA-MA-TE",
+          "occurrences": 2,
+          "n_tablets": 2,
+          "dominant_site": "Arkhalkhori",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 2.11,
+          "top_p_holm": 0.735264,
+          "verdict": "NULL"
+        }
+      }
+    ],
+    "single_tablet_repetition_trap": {
+      "total_repeated_single_tablet_words_in_corpus": 5,
+      "top_traps_audited": [
+        {
+          "word": "MA-RU-ME",
+          "occurrences": 3,
+          "n_tablets": 1,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.62,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "word": "A-TI-KA-A-DU-KO-MI",
+          "occurrences": 2,
+          "n_tablets": 1,
+          "dominant_site": "Zakros",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "word": "DA-KU-SE-NE",
+          "occurrences": 2,
+          "n_tablets": 1,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 1.4,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "word": "I-SE",
+          "occurrences": 2,
+          "n_tablets": 1,
+          "dominant_site": "Zakros",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "word": "KA-KI",
+          "occurrences": 2,
+          "n_tablets": 1,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ],
+      "all_gated_null": true
+    }
+  },
+  "battery_2_sign_multi_row_sweep": {
+    "n_signs_swept": 7,
+    "n_rows_per_sign": 13,
+    "total_substitutions_tested": 91,
+    "zero_confirmed_phonetic_leaks": true,
+    "single_tablet_signs_100pct_null": true,
+    "sign_sweeps": [
+      {
+        "sign": "*310",
+        "n_word_types": 6,
+        "n_tablets": 9,
+        "n_suggestive_rows": 2,
+        "suggestive_rows": [
+          "T",
+          "N"
+        ],
+        "top1_row": {
+          "row": "T",
+          "rep_cv": "TA",
+          "n_word_types": 6,
+          "n_tablets": 9,
+          "row_sim": 0.4928,
+          "z_row": 2.57,
+          "p_holm_row": 0.002997,
+          "mp_hits": 1,
+          "mp_total": 6,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "SUGGESTIVE"
+        },
+        "top2_row": {
+          "row": "N",
+          "rep_cv": "NA",
+          "n_word_types": 6,
+          "n_tablets": 9,
+          "row_sim": 0.4884,
+          "z_row": 1.96,
+          "p_holm_row": 0.026973,
+          "mp_hits": 1,
+          "mp_total": 6,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "SUGGESTIVE"
+        },
+        "row_margin_delta_z": 0.61,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "TA",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "TE",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 1,
+            "ml_matches": 0,
+            "kn_words": [
+              "KI-TE"
+            ]
+          },
+          {
+            "cv": "TI",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 1,
+            "kn_words": []
+          },
+          {
+            "cv": "TO",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 1,
+            "ml_matches": 0,
+            "kn_words": [
+              "KI-TO"
+            ]
+          },
+          {
+            "cv": "TU",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      },
+      {
+        "sign": "*306",
+        "n_word_types": 9,
+        "n_tablets": 13,
+        "n_suggestive_rows": 1,
+        "suggestive_rows": [
+          "Q"
+        ],
+        "top1_row": {
+          "row": "Q",
+          "rep_cv": "QA",
+          "n_word_types": 9,
+          "n_tablets": 13,
+          "row_sim": 0.8342,
+          "z_row": 2.13,
+          "p_holm_row": 0.014985,
+          "mp_hits": 1,
+          "mp_total": 13,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "SUGGESTIVE"
+        },
+        "top2_row": {
+          "row": "V_PURE",
+          "rep_cv": "A",
+          "n_word_types": 9,
+          "n_tablets": 13,
+          "row_sim": 0.7636,
+          "z_row": 1.67,
+          "p_holm_row": 0.152847,
+          "mp_hits": 1,
+          "mp_total": 13,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "row_margin_delta_z": 0.46,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "QA",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "QE",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "QI",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "QO",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 1,
+            "kn_words": []
+          },
+          {
+            "cv": "QU",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      },
+      {
+        "sign": "*118",
+        "n_word_types": 16,
+        "n_tablets": 22,
+        "n_suggestive_rows": 1,
+        "suggestive_rows": [
+          "R"
+        ],
+        "top1_row": {
+          "row": "R",
+          "rep_cv": "RA",
+          "n_word_types": 16,
+          "n_tablets": 22,
+          "row_sim": 0.6857,
+          "z_row": 1.98,
+          "p_holm_row": 0.017982,
+          "mp_hits": 4,
+          "mp_total": 26,
+          "kn_matches": 2,
+          "ml_matches": 1,
+          "kn_words": [
+            "DA-RA",
+            "QA-RA"
+          ],
+          "verdict": "SUGGESTIVE"
+        },
+        "top2_row": {
+          "row": "N",
+          "rep_cv": "NA",
+          "n_word_types": 16,
+          "n_tablets": 22,
+          "row_sim": 0.6764,
+          "z_row": 1.44,
+          "p_holm_row": 0.101898,
+          "mp_hits": 4,
+          "mp_total": 26,
+          "kn_matches": 2,
+          "ml_matches": 0,
+          "kn_words": [
+            "DA-NA",
+            "QA-NA"
+          ],
+          "verdict": "NULL"
+        },
+        "row_margin_delta_z": 0.54,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "RA",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 2,
+            "ml_matches": 1,
+            "kn_words": [
+              "DA-RA",
+              "QA-RA"
+            ]
+          },
+          {
+            "cv": "RE",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "RI",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "RO",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 1,
+            "ml_matches": 1,
+            "kn_words": [
+              "DA-RO"
+            ]
+          },
+          {
+            "cv": "RU",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      },
+      {
+        "sign": "*815",
+        "n_word_types": 3,
+        "n_tablets": 1,
+        "n_suggestive_rows": 0,
+        "suggestive_rows": [],
+        "top1_row": {
+          "row": "V_PURE",
+          "rep_cv": "A",
+          "n_word_types": 3,
+          "n_tablets": 1,
+          "row_sim": 0.6167,
+          "z_row": 3.3,
+          "p_holm_row": 0.002997,
+          "mp_hits": 0,
+          "mp_total": 0,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "top2_row": {
+          "row": "Q",
+          "rep_cv": "QA",
+          "n_word_types": 3,
+          "n_tablets": 1,
+          "row_sim": 0.606,
+          "z_row": 1.88,
+          "p_holm_row": 0.05994,
+          "mp_hits": 0,
+          "mp_total": 0,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "row_margin_delta_z": 1.42,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "A",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "E",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "I",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "O",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "U",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      },
+      {
+        "sign": "*309",
+        "n_word_types": 4,
+        "n_tablets": 1,
+        "n_suggestive_rows": 0,
+        "suggestive_rows": [],
+        "top1_row": {
+          "row": "V_PURE",
+          "rep_cv": "A",
+          "n_word_types": 4,
+          "n_tablets": 1,
+          "row_sim": 0.6272,
+          "z_row": 3.3,
+          "p_holm_row": 0.002997,
+          "mp_hits": 0,
+          "mp_total": 0,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "top2_row": {
+          "row": "Q",
+          "rep_cv": "QA",
+          "n_word_types": 4,
+          "n_tablets": 1,
+          "row_sim": 0.6162,
+          "z_row": 1.9,
+          "p_holm_row": 0.053946,
+          "mp_hits": 0,
+          "mp_total": 0,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "row_margin_delta_z": 1.4,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "A",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "E",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "I",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "O",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "U",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      },
+      {
+        "sign": "*325",
+        "n_word_types": 3,
+        "n_tablets": 4,
+        "n_suggestive_rows": 1,
+        "suggestive_rows": [
+          "R"
+        ],
+        "top1_row": {
+          "row": "R",
+          "rep_cv": "RA",
+          "n_word_types": 3,
+          "n_tablets": 4,
+          "row_sim": 0.427,
+          "z_row": 2.05,
+          "p_holm_row": 0.041958,
+          "mp_hits": 0,
+          "mp_total": 2,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "SUGGESTIVE"
+        },
+        "top2_row": {
+          "row": "N",
+          "rep_cv": "NA",
+          "n_word_types": 3,
+          "n_tablets": 4,
+          "row_sim": 0.4295,
+          "z_row": 1.69,
+          "p_holm_row": 0.161838,
+          "mp_hits": 0,
+          "mp_total": 2,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "row_margin_delta_z": 0.36,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "RA",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "RE",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "RI",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "RO",
+            "verdict": "SUGGESTIVE",
+            "kn_matches": 1,
+            "ml_matches": 0,
+            "kn_words": [
+              "A-RO-ZA"
+            ]
+          },
+          {
+            "cv": "RU",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      },
+      {
+        "sign": "*21F",
+        "n_word_types": 13,
+        "n_tablets": 18,
+        "n_suggestive_rows": 0,
+        "suggestive_rows": [],
+        "top1_row": {
+          "row": "Q",
+          "rep_cv": "QA",
+          "n_word_types": 13,
+          "n_tablets": 18,
+          "row_sim": 0.7233,
+          "z_row": 1.63,
+          "p_holm_row": 0.095904,
+          "mp_hits": 4,
+          "mp_total": 24,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "top2_row": {
+          "row": "S",
+          "rep_cv": "SA",
+          "n_word_types": 13,
+          "n_tablets": 18,
+          "row_sim": 0.6917,
+          "z_row": 1.53,
+          "p_holm_row": 0.17982,
+          "mp_hits": 4,
+          "mp_total": 24,
+          "kn_matches": 0,
+          "ml_matches": 0,
+          "kn_words": [],
+          "verdict": "NULL"
+        },
+        "row_margin_delta_z": 0.1,
+        "is_row_specific": false,
+        "top_row_vowel_lb_check": [
+          {
+            "cv": "QA",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "QE",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "QI",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          },
+          {
+            "cv": "QO",
+            "verdict": "NULL",
+            "kn_matches": 1,
+            "ml_matches": 0,
+            "kn_words": [
+              "JA-QO"
+            ]
+          },
+          {
+            "cv": "QU",
+            "verdict": "NULL",
+            "kn_matches": 0,
+            "ml_matches": 0,
+            "kn_words": []
+          }
+        ]
+      }
+    ]
+  },
+  "battery_3_cross_script_and_subcorpus_splits": {
+    "chic_9_matches_linear_a_role_audit": {
+      "n_matches": 9,
+      "n_len2": 8,
+      "n_len3plus": 1,
+      "n_with_confirmed_role": 0,
+      "n_with_suggestive_role": 0,
+      "matches": [
+        {
+          "word": "A-DU-RE",
+          "occurrences": 1,
+          "n_tablets": 1,
+          "dominant_site": "Khania",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 3.56,
+          "top_p_holm": 0.295704,
+          "verdict": "NULL",
+          "sign_length": 3
+        },
+        {
+          "word": "KA-RU",
+          "occurrences": 2,
+          "n_tablets": 2,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 1.99,
+          "top_p_holm": 0.807192,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "RE-SU",
+          "occurrences": 1,
+          "n_tablets": 1,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "RE-TI",
+          "occurrences": 2,
+          "n_tablets": 2,
+          "dominant_site": "Malia",
+          "n_sites": 2,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "SA-RO",
+          "occurrences": 4,
+          "n_tablets": 4,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 2.79,
+          "top_p_holm": 0.091908,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "SA-TA",
+          "occurrences": 1,
+          "n_tablets": 1,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "SI-DU",
+          "occurrences": 1,
+          "n_tablets": 1,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 1,
+          "top_supported_role": null,
+          "top_z": 1.01,
+          "top_p_holm": 1.0,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "SI-RU",
+          "occurrences": 2,
+          "n_tablets": 2,
+          "dominant_site": "Haghia Triada",
+          "n_sites": 2,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL",
+          "sign_length": 2
+        },
+        {
+          "word": "TE-RI",
+          "occurrences": 3,
+          "n_tablets": 3,
+          "dominant_site": "Arkhalkhori",
+          "n_sites": 3,
+          "top_supported_role": null,
+          "top_z": 0.0,
+          "top_p_holm": 1.0,
+          "verdict": "NULL",
+          "sign_length": 2
+        }
+      ]
+    },
+    "subcorpus_ablation": [
+      {
+        "subcorpus": "Hagia_Triada_Only",
+        "n_inscriptions": 1110,
+        "word_probes": [
+          {
+            "word": "KU-RO",
+            "occurrences": 35,
+            "n_tablets": 32,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 1,
+            "top_supported_role": "TOTAL_OPERATOR",
+            "top_z": 40.84,
+            "top_p_holm": 0.003996,
+            "verdict": "CONFIRMED"
+          },
+          {
+            "word": "KI-RO",
+            "occurrences": 16,
+            "n_tablets": 12,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 1,
+            "top_supported_role": null,
+            "top_z": 1.32,
+            "top_p_holm": 0.711288,
+            "verdict": "NULL"
+          },
+          {
+            "word": "SA-RA₂",
+            "occurrences": 20,
+            "n_tablets": 20,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 1,
+            "top_supported_role": null,
+            "top_z": 0.52,
+            "top_p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "word": "KU-PA₃-NU",
+            "occurrences": 7,
+            "n_tablets": 6,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 1,
+            "top_supported_role": null,
+            "top_z": 1.71,
+            "top_p_holm": 0.311688,
+            "verdict": "NULL"
+          },
+          {
+            "word": "SA-RU",
+            "occurrences": 6,
+            "n_tablets": 6,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 1,
+            "top_supported_role": null,
+            "top_z": 18.22,
+            "top_p_holm": 0.015984,
+            "verdict": "NULL"
+          }
+        ]
+      },
+      {
+        "subcorpus": "Non_Hagia_Triada_Sites",
+        "n_inscriptions": 611,
+        "word_probes": [
+          {
+            "word": "KU-RO",
+            "occurrences": 2,
+            "n_tablets": 2,
+            "dominant_site": "Phaistos",
+            "n_sites": 2,
+            "top_supported_role": null,
+            "top_z": 2.0,
+            "top_p_holm": 0.451548,
+            "verdict": "NULL"
+          },
+          {
+            "word": "KI-RO",
+            "occurrences": 1,
+            "n_tablets": 1,
+            "dominant_site": "Arkhalkhori",
+            "n_sites": 1,
+            "top_supported_role": null,
+            "top_z": 1.56,
+            "top_p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "word": "SI-PI-KI",
+            "occurrences": 3,
+            "n_tablets": 3,
+            "dominant_site": "Zakros",
+            "n_sites": 1,
+            "top_supported_role": "SITE_ANCHOR",
+            "top_z": 4.14,
+            "top_p_holm": 0.023976,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "word": "*28B-NU-MA-RE",
+            "occurrences": 3,
+            "n_tablets": 3,
+            "dominant_site": "Zakros",
+            "n_sites": 1,
+            "top_supported_role": "SITE_ANCHOR",
+            "top_z": 4.3,
+            "top_p_holm": 0.027972,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "occurrences": 11,
+            "n_tablets": 11,
+            "dominant_site": "Syme",
+            "n_sites": 5,
+            "top_supported_role": null,
+            "top_z": 2.41,
+            "top_p_holm": 0.211788,
+            "verdict": "NULL"
+          }
+        ]
+      },
+      {
+        "subcorpus": "Clay_Non_Stone_Only",
+        "n_inscriptions": 1662,
+        "word_probes": [
+          {
+            "word": "KU-RO",
+            "occurrences": 37,
+            "n_tablets": 34,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 3,
+            "top_supported_role": "TOTAL_OPERATOR",
+            "top_z": 61.65,
+            "top_p_holm": 0.003996,
+            "verdict": "CONFIRMED"
+          },
+          {
+            "word": "SA-RA₂",
+            "occurrences": 20,
+            "n_tablets": 20,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 1,
+            "top_supported_role": "SITE_ANCHOR",
+            "top_z": 4.95,
+            "top_p_holm": 0.003996,
+            "verdict": "CONFIRMED"
+          },
+          {
+            "word": "KU-PA₃-NU",
+            "occurrences": 8,
+            "n_tablets": 7,
+            "dominant_site": "Haghia Triada",
+            "n_sites": 2,
+            "top_supported_role": null,
+            "top_z": 2.41,
+            "top_p_holm": 0.055944,
+            "verdict": "NULL"
+          },
+          {
+            "word": "SI-PI-KI",
+            "occurrences": 3,
+            "n_tablets": 3,
+            "dominant_site": "Zakros",
+            "n_sites": 1,
+            "top_supported_role": null,
+            "top_z": 2.14,
+            "top_p_holm": 0.371628,
+            "verdict": "NULL"
+          }
+        ]
+      },
+      {
+        "subcorpus": "Stone_Ritual_Za_Only",
+        "n_inscriptions": 59,
+        "word_probes": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "occurrences": 11,
+            "n_tablets": 11,
+            "dominant_site": "Syme",
+            "n_sites": 5,
+            "top_supported_role": null,
+            "top_z": 3.24,
+            "top_p_holm": 0.351648,
+            "verdict": "NULL"
+          },
+          {
+            "word": "JA-SA-SA-RA-ME",
+            "occurrences": 6,
+            "n_tablets": 6,
+            "dominant_site": "Iouktas",
+            "n_sites": 4,
+            "top_supported_role": null,
+            "top_z": 0.68,
+            "top_p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "word": "I-PI-NA-MA",
+            "occurrences": 6,
+            "n_tablets": 6,
+            "dominant_site": "Iouktas",
+            "n_sites": 5,
+            "top_supported_role": null,
+            "top_z": 0.0,
+            "top_p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "word": "U-NA-KA-NA-SI",
+            "occurrences": 4,
+            "n_tablets": 4,
+            "dominant_site": "Iouktas",
+            "n_sites": 3,
+            "top_supported_role": null,
+            "top_z": 0.26,
+            "top_p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        ]
+      }
+    ]
+  }
+}

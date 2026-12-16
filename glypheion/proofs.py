@@ -331,6 +331,20 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "sample_sign_queries": len(data.get("sample_sign_substitution_queries", [])),
         }
 
+    if dest_name == "18_boundary_stress_test.json":
+        b1 = data["battery_1_word_boundaries"]
+        b2 = data["battery_2_sign_multi_row_sweep"]
+        b3 = data["battery_3_cross_script_and_subcorpus_splits"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "single_tablet_traps_all_null": b1["single_tablet_repetition_trap"]["all_gated_null"],
+            "sign_substitutions_swept": b2["total_substitutions_tested"],
+            "zero_confirmed_phonetic_leaks": b2["zero_confirmed_phonetic_leaks"],
+            "single_tablet_signs_100pct_null": b2["single_tablet_signs_100pct_null"],
+            "chic_9_matches_with_confirmed_role": b3["chic_9_matches_linear_a_role_audit"]["n_with_confirmed_role"],
+            "chic_9_matches_with_suggestive_role": b3["chic_9_matches_linear_a_role_audit"]["n_with_suggestive_role"],
+        }
+
     return {}
 
 
@@ -634,6 +648,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion run-hypotheses",
         "figure": None,
         "test_suite": "tests/test_hypothesis_engine.py",
+    },
+    {
+        "phase": "Step 5B (Boundary Stress Test)",
+        "source": "data/processed/boundary_stress_test_report.json",
+        "dest": "18_boundary_stress_test.json",
+        "title": "Step 5B Adversarial Boundary Stress-Test Audit (Word Traps, 13-Row Sign Sweep & Subcorpus Splits)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion stress-test",
+        "figure": None,
+        "test_suite": "tests/test_boundary_stress_test.py",
+    },
+    {
+        "phase": "Step 5B (Boundary Stress Test TXT)",
+        "source": "outputs/boundary_stress_test_report.txt",
+        "dest": "18_boundary_stress_test.txt",
+        "title": "Plain-Text Step 5B Adversarial Boundary Stress-Test Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion stress-test",
+        "figure": None,
+        "test_suite": "tests/test_boundary_stress_test.py",
     },
 ]
 

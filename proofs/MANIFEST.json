@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T07:14:40Z",
+  "generated_utc": "2026-12-16T07:46:26Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 30,
-  "total_bytes": 1863810,
+  "total_proof_files": 32,
+  "total_bytes": 1906662,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -588,6 +588,40 @@
       "reproduce_command": "glypheion run-hypotheses",
       "figure": null,
       "test_suite": "tests/test_hypothesis_engine.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 5B (Boundary Stress Test)",
+      "file": "18_boundary_stress_test.json",
+      "source_path": "data/processed/boundary_stress_test_report.json",
+      "title": "Step 5B Adversarial Boundary Stress-Test Audit (Word Traps, 13-Row Sign Sweep & Subcorpus Splits)",
+      "status": "AUDITED",
+      "bytes": 34799,
+      "sha256": "9482634fe9a03e0a4d058d00a25d67d0a1d4b699b6b3dff6c4915e16b9133ab1",
+      "reproduce_command": "glypheion stress-test",
+      "figure": null,
+      "test_suite": "tests/test_boundary_stress_test.py",
+      "headline_metrics": {
+        "config_sha256": "94cffd021da511d0",
+        "single_tablet_traps_all_null": true,
+        "sign_substitutions_swept": 91,
+        "zero_confirmed_phonetic_leaks": true,
+        "single_tablet_signs_100pct_null": true,
+        "chic_9_matches_with_confirmed_role": 0,
+        "chic_9_matches_with_suggestive_role": 0
+      }
+    },
+    {
+      "phase": "Step 5B (Boundary Stress Test TXT)",
+      "file": "18_boundary_stress_test.txt",
+      "source_path": "outputs/boundary_stress_test_report.txt",
+      "title": "Plain-Text Step 5B Adversarial Boundary Stress-Test Audit Report",
+      "status": "AUDITED",
+      "bytes": 8053,
+      "sha256": "76211748795d89f5b5f1c99ee6858aa4c09d5244c72956f4fb4ab37fe6ab7199",
+      "reproduce_command": "glypheion stress-test",
+      "figure": null,
+      "test_suite": "tests/test_boundary_stress_test.py",
       "headline_metrics": {}
     }
   ]

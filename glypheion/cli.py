@@ -823,6 +823,21 @@ def test_sign_cmd(
     console.print(format_sign_substitution_report(res), markup=False)
 
 
+@app.command("stress-test")
+def stress_test_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261500, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run adversarial boundary stress tests on test-word, test-sign (all 13 rows), and subcorpus splits."""
+    from glypheion.boundary_stress_test import (
+        format_boundary_stress_test_report,
+        run_boundary_stress_tests,
+    )
+
+    report = run_boundary_stress_tests(n_permutations=n_permutations, seed=seed)
+    console.print(format_boundary_stress_test_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

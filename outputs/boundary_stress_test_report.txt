@@ -1,0 +1,82 @@
+============================================================================================
+GLYPHEION BOUNDARY STRESS-TEST AUDIT (TEST-WORD / TEST-SIGN / CROSS-SCRIPT SPLITS)
+Config SHA-256: 94cffd021da511d0969b474e621a3a00e084308ea2ab5ba9a236e773b286d672 | N=1000 shuffles
+============================================================================================
+
+1. BATTERY 1: `test-word` HARDER & WEIRD CASES
+--------------------------------------------------------------------------------------------
+  1A. High-Dispersion Multi-Site Words (>=3 sites):
+      [NULL      ] A-TA-I-*301-WA-JA occs=11 tabs=11 sites=5 (H=0.85) -> None                   z= +0.24 p_h=1.0000
+      [NULL      ] JA-SA-SA-RA-ME   occs= 7 tabs= 7 sites=5 (H=0.92) -> None                   z= +0.00 p_h=1.0000
+      [NULL      ] SI-RU-TE         occs= 7 tabs= 7 sites=5 (H=0.92) -> None                   z= +0.00 p_h=1.0000
+      [NULL      ] I-PI-NA-MA       occs= 6 tabs= 6 sites=5 (H=0.97) -> None                   z= +0.00 p_h=1.0000
+      [NULL      ] JA-SA            occs= 4 tabs= 4 sites=4 (H=1.00) -> None                   z= +1.52 p_h=1.0000
+      [CONFIRMED ] KU-RO            occs=37 tabs=34 sites=3 (H=0.23) -> TOTAL_OPERATOR         z=+42.24 p_h=0.0040
+      [NULL      ] A-DU             occs=10 tabs=10 sites=3 (H=0.73) -> None                   z= +2.70 p_h=0.1359
+      [NULL      ] DA-RE            occs= 7 tabs= 7 sites=3 (H=0.72) -> None                   z= +1.85 p_h=0.3077
+  1B. Tightly Site-Locked High-Frequency Words (1 site, >=5 tabs):
+      [CONFIRMED ] SA-RA₂           occs=20 tabs=20 site=Haghia Triada  -> SITE_ANCHOR            z= +5.46 p_h=0.0040
+      [CONFIRMED ] I-RA₂            occs= 8 tabs= 8 site=Haghia Triada  -> SITE_ANCHOR            z= +3.82 p_h=0.0080
+      [CONFIRMED ] KA-PA            occs= 6 tabs= 6 site=Haghia Triada  -> SITE_ANCHOR            z= +3.38 p_h=0.0080
+      [SUGGESTIVE] SA-RU            occs= 6 tabs= 6 site=Haghia Triada  -> SITE_ANCHOR            z= +3.24 p_h=0.0240
+      [SUGGESTIVE] SI-KA            occs= 6 tabs= 6 site=Haghia Triada  -> SITE_ANCHOR            z= +3.28 p_h=0.0200
+      [SUGGESTIVE] DA-KA            occs= 5 tabs= 5 site=Haghia Triada  -> SITE_ANCHOR            z= +3.04 p_h=0.0440
+      [NULL      ] KU-NI-SU         occs= 5 tabs= 5 site=Haghia Triada  -> None                   z= +2.94 p_h=0.0799
+  1C. Compound & Affix-Variant Pairs Side-by-Side:
+      Total vs. grand-total compound: KU-RO [CONFIRMED TOTAL_OPERATOR n=34t]  vs.  PO-TO-KU-RO [NULL None n=2t]
+      Minimal-pair accounting operators (total vs. deficit): KU-RO [CONFIRMED TOTAL_OPERATOR n=34t]  vs.  KI-RO [CONFIRMED SITE_ANCHOR n=13t]
+      Hagia Triada anchor vs. bare variant: SA-RA₂ [CONFIRMED SITE_ANCHOR n=20t]  vs.  SA-RA [NULL None n=2t]
+      VIR roster pair sharing DA- initial: DA-RE [NULL None n=7t]  vs.  DA-RI-DA [NULL None n=4t]
+      Libation formula JA-/A- prefix variant: JA-SA-SA-RA-ME [NULL None n=7t]  vs.  A-SA-SA-RA-ME [NULL None n=1t]
+      2-sign root vs. 3-sign CHIC-matched form: A-DU [NULL None n=10t]  vs.  A-DU-RE [NULL None n=1t]
+      Mount Ida root vs. compound: I-DA [NULL None n=5t]  vs.  I-DA-MA-TE [NULL None n=2t]
+  1D. Single-Tablet Repetition Trap: 5 corpus words repeat >=2x on 1 tablet | top 5 audited -> all_gated_null=True
+
+2. BATTERY 2: `test-sign` ALL-13-CONSONANT-ROW SPECIFICITY SWEEP
+--------------------------------------------------------------------------------------------
+  Swept 7 unread signs x 13 rows = 91 tests | zero_confirmed_leaks=True | single_tab_100pct_null=True
+  *310  (types= 6, tabs= 9) | top1=T      (z=+2.57, p_h=0.0030, [SUGGESTIVE]) | top2=N      (z=+1.96) | Δz=+0.61 | sugg_rows=['T', 'N'] | LB_in_top_row=['TE(KN=1/ML=0)', 'TI(KN=0/ML=1)', 'TO(KN=1/ML=0)']
+  *306  (types= 9, tabs=13) | top1=Q      (z=+2.13, p_h=0.0150, [SUGGESTIVE]) | top2=V_PURE (z=+1.67) | Δz=+0.46 | sugg_rows=['Q'] | LB_in_top_row=['QO(KN=0/ML=1)']
+  *118  (types=16, tabs=22) | top1=R      (z=+1.98, p_h=0.0180, [SUGGESTIVE]) | top2=N      (z=+1.44) | Δz=+0.54 | sugg_rows=['R'] | LB_in_top_row=['RA(KN=2/ML=1)', 'RO(KN=1/ML=1)']
+  *815  (types= 3, tabs= 1) | top1=V_PURE (z=+3.30, p_h=0.0030, [NULL]) | top2=Q      (z=+1.88) | Δz=+1.42 | sugg_rows=[] | LB_in_top_row=none
+  *309  (types= 4, tabs= 1) | top1=V_PURE (z=+3.30, p_h=0.0030, [NULL]) | top2=Q      (z=+1.90) | Δz=+1.40 | sugg_rows=[] | LB_in_top_row=none
+  *325  (types= 3, tabs= 4) | top1=R      (z=+2.05, p_h=0.0420, [SUGGESTIVE]) | top2=N      (z=+1.69) | Δz=+0.36 | sugg_rows=['R'] | LB_in_top_row=['RO(KN=1/ML=0)']
+  *21F  (types=13, tabs=18) | top1=Q      (z=+1.63, p_h=0.0959, [NULL]) | top2=S      (z=+1.53) | Δz=+0.10 | sugg_rows=[] | LB_in_top_row=['QO(KN=1/ML=0)']
+
+3. BATTERY 3: CHIC SHORT-STRING AUDIT & RECORD-TYPE / SITE-SPLIT ABLATION
+--------------------------------------------------------------------------------------------
+  3A. CHIC Archives <-> LA Clay 9 Matches (8 len=2, 1 len>=3): 0 CONFIRMED / 0 SUGGESTIVE roles in Linear A
+      [NULL      ] A-DU-RE  (len=3) occs= 1 tabs= 1 site=Khania         -> None (p_h=0.2957)
+      [NULL      ] KA-RU    (len=2) occs= 2 tabs= 2 site=Haghia Triada  -> None (p_h=0.8072)
+      [NULL      ] RE-SU    (len=2) occs= 1 tabs= 1 site=Haghia Triada  -> None (p_h=1.0000)
+      [NULL      ] RE-TI    (len=2) occs= 2 tabs= 2 site=Malia          -> None (p_h=1.0000)
+      [NULL      ] SA-RO    (len=2) occs= 4 tabs= 4 site=Haghia Triada  -> None (p_h=0.0919)
+      [NULL      ] SA-TA    (len=2) occs= 1 tabs= 1 site=Haghia Triada  -> None (p_h=1.0000)
+      [NULL      ] SI-DU    (len=2) occs= 1 tabs= 1 site=Haghia Triada  -> None (p_h=1.0000)
+      [NULL      ] SI-RU    (len=2) occs= 2 tabs= 2 site=Haghia Triada  -> None (p_h=1.0000)
+      [NULL      ] TE-RI    (len=2) occs= 3 tabs= 3 site=Arkhalkhori    -> None (p_h=1.0000)
+  3B. Subcorpus Split Ablation (HT vs. Non-HT, Clay vs. Stone):
+      [Hagia_Triada_Only] (1110 inscriptions):
+        [CONFIRMED ] KU-RO              occs=35 tabs=32 -> TOTAL_OPERATOR         z=+40.84 p_h=0.0040
+        [NULL      ] KI-RO              occs=16 tabs=12 -> None                   z= +1.32 p_h=0.7113
+        [NULL      ] SA-RA₂             occs=20 tabs=20 -> None                   z= +0.52 p_h=1.0000
+        [NULL      ] KU-PA₃-NU          occs= 7 tabs= 6 -> None                   z= +1.71 p_h=0.3117
+        [NULL      ] SA-RU              occs= 6 tabs= 6 -> None                   z=+18.22 p_h=0.0160
+      [Non_Hagia_Triada_Sites] (611 inscriptions):
+        [NULL      ] KU-RO              occs= 2 tabs= 2 -> None                   z= +2.00 p_h=0.4515
+        [NULL      ] KI-RO              occs= 1 tabs= 1 -> None                   z= +1.56 p_h=1.0000
+        [SUGGESTIVE] SI-PI-KI           occs= 3 tabs= 3 -> SITE_ANCHOR            z= +4.14 p_h=0.0240
+        [SUGGESTIVE] *28B-NU-MA-RE      occs= 3 tabs= 3 -> SITE_ANCHOR            z= +4.30 p_h=0.0280
+        [NULL      ] A-TA-I-*301-WA-JA  occs=11 tabs=11 -> None                   z= +2.41 p_h=0.2118
+      [Clay_Non_Stone_Only] (1662 inscriptions):
+        [CONFIRMED ] KU-RO              occs=37 tabs=34 -> TOTAL_OPERATOR         z=+61.65 p_h=0.0040
+        [CONFIRMED ] SA-RA₂             occs=20 tabs=20 -> SITE_ANCHOR            z= +4.95 p_h=0.0040
+        [NULL      ] KU-PA₃-NU          occs= 8 tabs= 7 -> None                   z= +2.41 p_h=0.0559
+        [NULL      ] SI-PI-KI           occs= 3 tabs= 3 -> None                   z= +2.14 p_h=0.3716
+      [Stone_Ritual_Za_Only] (59 inscriptions):
+        [NULL      ] A-TA-I-*301-WA-JA  occs=11 tabs=11 -> None                   z= +3.24 p_h=0.3516
+        [NULL      ] JA-SA-SA-RA-ME     occs= 6 tabs= 6 -> None                   z= +0.68 p_h=1.0000
+        [NULL      ] I-PI-NA-MA         occs= 6 tabs= 6 -> None                   z= +0.00 p_h=1.0000
+        [NULL      ] U-NA-KA-NA-SI      occs= 4 tabs= 4 -> None                   z= +0.26 p_h=1.0000
+
+============================================================================================
