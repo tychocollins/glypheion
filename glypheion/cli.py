@@ -665,6 +665,30 @@ def internal_structure_cmd(
     console.print(format_internal_structure_report(report))
 
 
+@app.command("audit-internal-structure")
+def audit_internal_structure_cmd(
+    n_overlap_splits: int = typer.Option(1000, "--n-overlap-splits", help="Site-stratified random splits for overlap null."),
+    n_permutations: int = typer.Option(2000, "--n-permutations", help="Permutations for length and affix tests."),
+    n_bootstraps: int = typer.Option(100, "--n-bootstraps", help="Bootstrap resamples for cluster ARI stability."),
+    n_shuffle_nulls: int = typer.Option(1000, "--n-shuffle-nulls", help="Shuffled feature-column null trials."),
+    seed: int = typer.Option(20261216, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run pre-registered 5-part methodological audit of Phase 11 (stone-vs-clay & word roles)."""
+    from glypheion.engine.internal_structure_audit import (
+        format_internal_structure_audit_report,
+        run_internal_structure_audit,
+    )
+
+    report = run_internal_structure_audit(
+        n_overlap_splits=n_overlap_splits,
+        n_permutations=n_permutations,
+        n_bootstraps=n_bootstraps,
+        n_shuffle_nulls=n_shuffle_nulls,
+        seed=seed,
+    )
+    console.print(format_internal_structure_audit_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

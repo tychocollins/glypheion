@@ -161,16 +161,17 @@ window.GLYPHEION_DISCOVERIES = [
     id: "two-vocabularies",
     script: "linear-a",
     date: "2026-12-16",
-    title: "Stone prayers vs. clay receipts: Minoans used two separate vocabularies",
-    status: "CONFIRMED",
+    title: "Stone prayers vs. clay receipts: what actually holds up under audit",
+    status: "SUGGESTIVE",
+    extra_pill: "Pre-registered audit",
     featured: true,
     image: "/img/discoveries/minoan_stone_offering_amh.jpg",
     image_alt: "Carved Minoan stone ritual offering vessels beside excavated Linear A clay accounting tablets from the Heraklion Archaeological Museum",
-    summary: "Sorting surviving Linear A inscriptions by how and where words appear splits 958 words into four clear job roles—and reveals that temple stone carvings and palace clay receipts share only 3 words out of 668 and use different word-building rules.",
-    why_it_matters: "Even without a dictionary, splitting ceremonial stone prayers from everyday clay ledgers turns a blur of unread signs into two sharply distinct worlds.",
+    summary: "Carved stone offerings and clay palace receipts share only 3 words out of 747, but site-matched random splits show that tiny overlap is expected when 84% of words appear only once. What does survive strict testing is strong word-opening sign concentration on stone—while word length and word-role groupings remain suggestive (6%–8% confident coverage).",
+    why_it_matters: "Stress-testing our own headline finding separates what truly holds up on carved stone from patterns driven by scarce one-off words and separate shrine vs. palace sites.",
     evidence_link: "/discoveries/two-vocabularies",
-    cta: "Read story ->",
-    stats: "3 of 668 words shared · 4 confirmed word roles"
+    cta: "Read the Audit Story ->",
+    stats: "Stone opening signs confirmed · overlap null · 6%–8% confident roles"
   },
   {
     id: "no-language-match",

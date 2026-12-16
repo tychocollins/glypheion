@@ -1,0 +1,3543 @@
+{
+  "schema_version": "phase11_audit_v1",
+  "zero_llm_verified": true,
+  "thresholds_locked_before_run": true,
+  "preregistered_thresholds_sha256": "ebca6a58f8717ee5b9f69f39a88d875994dd238242116e573f4e93022a7ef76d",
+  "preregistered_thresholds": {
+    "version": "phase11_audit_v1",
+    "overlap_null": {
+      "n_splits": 1000,
+      "confirmed_p_low_lt": 0.01,
+      "confirmed_z_le": -3.0,
+      "require_site_matched_pass_for_register_confirmed": true,
+      "linear_b_religious_series": [
+        "Fp",
+        "Fs",
+        "Fr",
+        "Gg",
+        "Tn"
+      ]
+    },
+    "length_test": {
+      "n_permutations": 2000,
+      "confirmed_mw_p_lt": 0.01,
+      "confirmed_perm_p_lt": 0.01,
+      "confirmed_z_ge": 3.0,
+      "require_non_formula_pass_for_confirmed": true
+    },
+    "affix_test": {
+      "n_permutations": 2000,
+      "confirmed_p_lt": 0.01,
+      "confirmed_z_ge": 3.0,
+      "require_strict_non_formula_ja_a_collapsed_pass": true
+    },
+    "role_clusters": {
+      "n_clusters": 5,
+      "min_recurring_freq": 2,
+      "holdout_fraction": 0.2,
+      "holdout_sil_p_lt": 0.01,
+      "holdout_sil_z_ge": 3.0,
+      "holdout_overlap_ari_ge": 0.3,
+      "holdout_overlap_ari_p_lt": 0.01,
+      "n_bootstraps": 100,
+      "stability_mean_ari_ge": 0.5,
+      "stability_p05_ari_ge": 0.3,
+      "n_shuffle_nulls": 1000,
+      "shuffle_sil_p_lt": 0.01,
+      "shuffle_sil_z_ge": 3.0,
+      "support_flag_features_dropped": [
+        "stone_ritual_rate",
+        "clay_tablet_rate",
+        "nodule_roundel_rate"
+      ],
+      "strict_text_only_extra_dropped": [
+        "numeral_free_doc_rate"
+      ]
+    },
+    "coverage": {
+      "min_word_count": 2,
+      "min_bootstraps_seen": 20,
+      "min_bootstrap_consensus": 0.8,
+      "min_centroid_margin": 0.5
+    }
+  },
+  "seed": 20261216,
+  "audit_1_overlap_null": {
+    "n_splits": 1000,
+    "zakros_support_bug_finding": {
+      "n_misclassified_zakros_records": 52,
+      "n_numeral_free_dumped_into_stone_90": 16,
+      "n_with_numerals_excluded_from_clay_322": 36,
+      "explanation": "Phase 11's `_support_bucket` used `'za' in iid.lower()`, which matched the Zakros site prefix `ZA` (52 clay tablets/nodules/labels) instead of case-sensitive `Za` stone libation tables.",
+      "sample_records": [
+        {
+          "inscription_id": "ZA1a",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA1b",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA4a",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA4b",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA5a",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA5b",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA6a",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA6b",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA7a",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": true
+        },
+        {
+          "inscription_id": "ZA7b",
+          "site": "Zakros",
+          "support": "Tablet",
+          "has_numerals": false
+        }
+      ]
+    },
+    "linear_a_published_90_322": {
+      "label": "published_phase11_90_vs_322",
+      "n_stone_docs": 90,
+      "n_clay_docs": 322,
+      "stone_unique_words": 117,
+      "clay_unique_words": 554,
+      "observed_shared_words": 3,
+      "shared_words": [
+        "I-TI",
+        "RU-DI",
+        "SI-RU"
+      ],
+      "observed_jaccard": 0.0045,
+      "stone_site_count": 26,
+      "clay_site_count": 14,
+      "overlapping_sites": [
+        "Arkhalkhori",
+        "Knossos",
+        "Palaikastro",
+        "Petras",
+        "Tylissos",
+        "Zominthos"
+      ],
+      "overlapping_site_vocab_counts": {
+        "stone_words_in_shared_sites": 48,
+        "clay_words_in_shared_sites": 76,
+        "shared_words_in_shared_sites": []
+      },
+      "proportional_site_stratified_null": {
+        "mode": "proportional_site_stratified",
+        "n_splits": 1000,
+        "group_sizes": [
+          90,
+          322
+        ],
+        "observed_shared_words": 3,
+        "expected_shared_mean": 10.11,
+        "expected_shared_std": 3.75,
+        "expected_shared_median": 10.0,
+        "expected_shared_95pct_interval": [
+          4.0,
+          18.0
+        ],
+        "expected_jaccard_mean": 0.0372,
+        "expected_group_a_vocab_mean": 65.9,
+        "expected_group_b_vocab_mean": 215.3,
+        "z_score": -1.9,
+        "p_one_sided_le": 0.018981
+      },
+      "observed_site_matched_null": {
+        "mode": "observed_site_matched",
+        "n_splits": 1000,
+        "group_sizes": [
+          90,
+          322
+        ],
+        "observed_shared_words": 3,
+        "expected_shared_mean": 5.61,
+        "expected_shared_std": 2.09,
+        "expected_shared_median": 5.0,
+        "expected_shared_95pct_interval": [
+          2.0,
+          10.0
+        ],
+        "expected_jaccard_mean": 0.0167,
+        "expected_group_a_vocab_mean": 145.9,
+        "expected_group_b_vocab_mean": 197.1,
+        "z_score": -1.25,
+        "p_one_sided_le": 0.153846
+      },
+      "proportional_gate_passed": false,
+      "site_matched_gate_passed": false,
+      "verdict": "NULL",
+      "interpretation": "Observed shared-word count does not fall significantly below site-stratified random splits."
+    },
+    "linear_a_corrected_true_support": {
+      "label": "corrected_true_support_no_zakros_bug",
+      "n_stone_docs": 74,
+      "n_clay_docs": 357,
+      "stone_unique_words": 107,
+      "clay_unique_words": 643,
+      "observed_shared_words": 3,
+      "shared_words": [
+        "I-DA",
+        "I-TI",
+        "SI-RU"
+      ],
+      "observed_jaccard": 0.004,
+      "stone_site_count": 25,
+      "clay_site_count": 15,
+      "overlapping_sites": [
+        "Arkhalkhori",
+        "Knossos",
+        "Palaikastro",
+        "Petras",
+        "Tylissos",
+        "Zominthos"
+      ],
+      "overlapping_site_vocab_counts": {
+        "stone_words_in_shared_sites": 48,
+        "clay_words_in_shared_sites": 76,
+        "shared_words_in_shared_sites": []
+      },
+      "proportional_site_stratified_null": {
+        "mode": "proportional_site_stratified",
+        "n_splits": 1000,
+        "group_sizes": [
+          74,
+          357
+        ],
+        "observed_shared_words": 3,
+        "expected_shared_mean": 8.69,
+        "expected_shared_std": 3.81,
+        "expected_shared_median": 8.0,
+        "expected_shared_95pct_interval": [
+          2.98,
+          17.0
+        ],
+        "expected_jaccard_mean": 0.0305,
+        "expected_group_a_vocab_mean": 52.7,
+        "expected_group_b_vocab_mean": 240.0,
+        "z_score": -1.49,
+        "p_one_sided_le": 0.063936
+      },
+      "observed_site_matched_null": {
+        "mode": "observed_site_matched",
+        "n_splits": 1000,
+        "group_sizes": [
+          74,
+          357
+        ],
+        "observed_shared_words": 3,
+        "expected_shared_mean": 5.26,
+        "expected_shared_std": 1.56,
+        "expected_shared_median": 5.0,
+        "expected_shared_95pct_interval": [
+          3.0,
+          8.02
+        ],
+        "expected_jaccard_mean": 0.0139,
+        "expected_group_a_vocab_mean": 108.8,
+        "expected_group_b_vocab_mean": 274.9,
+        "z_score": -1.45,
+        "p_one_sided_le": 0.116883
+      },
+      "proportional_gate_passed": false,
+      "site_matched_gate_passed": false,
+      "verdict": "NULL",
+      "interpretation": "Observed shared-word count does not fall significantly below site-stratified random splits."
+    },
+    "linear_b_reference": {
+      "religious_series": [
+        "Fp",
+        "Fr",
+        "Fs",
+        "Gg",
+        "Tn"
+      ],
+      "n_religious_tablets": 116,
+      "n_administrative_tablets": 4328,
+      "religious_sites": {
+        "Knossos": 63,
+        "Pylos": 53
+      },
+      "religious_unique_words": 189,
+      "administrative_unique_words": 4618,
+      "full_observed_shared_words": 69,
+      "full_observed_jaccard": 0.0146,
+      "full_site_matched_null": {
+        "mode": "observed_site_matched",
+        "n_splits": 1000,
+        "group_sizes": [
+          116,
+          4328
+        ],
+        "observed_shared_words": 69,
+        "expected_shared_mean": 193.5,
+        "expected_shared_std": 25.74,
+        "expected_shared_median": 192.0,
+        "expected_shared_95pct_interval": [
+          146.0,
+          248.0
+        ],
+        "expected_jaccard_mean": 0.0408,
+        "expected_group_a_vocab_mean": 308.3,
+        "expected_group_b_vocab_mean": 4623.2,
+        "z_score": -4.84,
+        "p_one_sided_le": 0.000999
+      },
+      "downsampled_90_322_observed": {
+        "n_subsamples": 100,
+        "mean_shared_words": 17.65,
+        "std_shared_words": 3.79,
+        "mean_jaccard": 0.0238,
+        "mean_rel_vocab": 154.3,
+        "mean_admin_vocab": 604.4
+      },
+      "downsampled_90_322_proportional_site_null": {
+        "mode": "proportional_site_stratified",
+        "n_splits": 1000,
+        "group_sizes": [
+          90,
+          322
+        ],
+        "observed_shared_words": 18,
+        "expected_shared_mean": 49.76,
+        "expected_shared_std": 8.46,
+        "expected_shared_median": 49.0,
+        "expected_shared_95pct_interval": [
+          34.0,
+          67.0
+        ],
+        "expected_jaccard_mean": 0.0669,
+        "expected_group_a_vocab_mean": 192.9,
+        "expected_group_b_vocab_mean": 602.0,
+        "z_score": -3.75,
+        "p_one_sided_le": 0.000999
+      },
+      "sample_shared_words": [
+        "*56-ti",
+        "a-ke",
+        "a-ko-ro",
+        "a-mi-ni-so",
+        "a-mi-ni-so-de",
+        "a-re",
+        "da-nwa",
+        "di-ka-ta-de",
+        "di-u-ja",
+        "di-we",
+        "di-wo",
+        "do-e-ra",
+        "e-ma-a2",
+        "e-pi",
+        "e-ra",
+        "e-ra-wo",
+        "e-re-de",
+        "e-re-u-ti-ja",
+        "e-ri-nu",
+        "i-je-re-ja"
+      ]
+    }
+  },
+  "audit_2_word_length": {
+    "n_permutations": 2000,
+    "published_90_322": {
+      "split": "published_90_322",
+      "note_phase11_unit": "Phase 11 `analyze_ritual_vs_clay_grammar` already computed syllable lengths on unique word types (not tokens).",
+      "token_weighted_reference": {
+        "stone_token_count": 152,
+        "stone_token_mean_syllables": 3.803,
+        "clay_token_count": 783,
+        "clay_token_mean_syllables": 2.725
+      },
+      "all_unique_types": {
+        "label": "published_90_322_all_unique_types",
+        "n_stone_types": 117,
+        "n_clay_types": 554,
+        "stone_mean_syllables": 3.624,
+        "stone_median_syllables": 3.0,
+        "clay_mean_syllables": 2.856,
+        "clay_median_syllables": 3.0,
+        "diff_stone_minus_clay": 0.768,
+        "mann_whitney_u": 40765.5,
+        "mann_whitney_p_two_sided": 3.13126e-06,
+        "mann_whitney_p_one_sided_gt": 1.56563e-06,
+        "perm_null_mean": -0.0008,
+        "perm_null_std": 0.1097,
+        "perm_z": 7.01,
+        "perm_p_one_sided_gt": 0.0005,
+        "perm_p_two_sided": 0.0005,
+        "gate_passed": true
+      },
+      "excluding_libation_formula_types": {
+        "label": "published_90_322_excluding_libation_formula",
+        "n_stone_types": 60,
+        "n_clay_types": 472,
+        "stone_mean_syllables": 3.217,
+        "stone_median_syllables": 3.0,
+        "clay_mean_syllables": 2.852,
+        "clay_median_syllables": 3.0,
+        "diff_stone_minus_clay": 0.365,
+        "mann_whitney_u": 15698.0,
+        "mann_whitney_p_two_sided": 0.14268,
+        "mann_whitney_p_one_sided_gt": 0.0713399,
+        "perm_null_mean": 0.0003,
+        "perm_null_std": 0.1332,
+        "perm_z": 2.74,
+        "perm_p_one_sided_gt": 0.003998,
+        "perm_p_two_sided": 0.007496,
+        "gate_passed": false
+      },
+      "n_stone_formula_types_excluded": 57,
+      "excluded_formula_words_sample": [
+        "*301-WA",
+        "A-DI-KI-TE",
+        "A-DI-KI-TE-TE",
+        "A-NA-TI-*301-WA-JA",
+        "A-RO-TE",
+        "A-SA-SA-*802-ME",
+        "A-SA-SA-RA",
+        "A-TA-I-*301-WA-E",
+        "A-TA-I-*301-WA-JA",
+        "DA-MA-TE",
+        "I-DA",
+        "I-DA-A",
+        "I-DA-DA",
+        "I-DA-MI",
+        "I-JA",
+        "I-NA",
+        "I-NA-I-DA",
+        "I-PI",
+        "I-PI-NA-MA",
+        "I-PI-NA-MI-NA",
+        "JA-DI-KI-TE-TE-*307-PU₂-RE",
+        "JA-DI-KI-TE-TE-DU-PU₂-RE",
+        "JA-DI-KI-TU",
+        "JA-SA",
+        "JA-SA-JA",
+        "JA-SA-SA",
+        "JA-SA-SA-RA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-SA-RA-ME",
+        "JA-SA-U-NA-KA-NA-SI"
+      ],
+      "verdict": "SUGGESTIVE"
+    },
+    "corrected_true_support": {
+      "split": "corrected_true_support",
+      "note_phase11_unit": "Phase 11 `analyze_ritual_vs_clay_grammar` already computed syllable lengths on unique word types (not tokens).",
+      "token_weighted_reference": {
+        "stone_token_count": 139,
+        "stone_token_mean_syllables": 3.863,
+        "clay_token_count": 896,
+        "clay_token_mean_syllables": 2.754
+      },
+      "all_unique_types": {
+        "label": "corrected_true_support_all_unique_types",
+        "n_stone_types": 107,
+        "n_clay_types": 643,
+        "stone_mean_syllables": 3.682,
+        "stone_median_syllables": 3.0,
+        "clay_mean_syllables": 2.872,
+        "clay_median_syllables": 3.0,
+        "diff_stone_minus_clay": 0.81,
+        "mann_whitney_u": 44148.5,
+        "mann_whitney_p_two_sided": 6.06982e-07,
+        "mann_whitney_p_one_sided_gt": 3.03491e-07,
+        "perm_null_mean": 0.0034,
+        "perm_null_std": 0.1123,
+        "perm_z": 7.18,
+        "perm_p_one_sided_gt": 0.0005,
+        "perm_p_two_sided": 0.0005,
+        "gate_passed": true
+      },
+      "excluding_libation_formula_types": {
+        "label": "corrected_true_support_excluding_libation_formula",
+        "n_stone_types": 53,
+        "n_clay_types": 545,
+        "stone_mean_syllables": 3.189,
+        "stone_median_syllables": 3.0,
+        "clay_mean_syllables": 2.866,
+        "clay_median_syllables": 3.0,
+        "diff_stone_minus_clay": 0.323,
+        "mann_whitney_u": 15863.5,
+        "mann_whitney_p_two_sided": 0.206482,
+        "mann_whitney_p_one_sided_gt": 0.103241,
+        "perm_null_mean": -0.003,
+        "perm_null_std": 0.1381,
+        "perm_z": 2.36,
+        "perm_p_one_sided_gt": 0.016992,
+        "perm_p_two_sided": 0.01949,
+        "gate_passed": false
+      },
+      "n_stone_formula_types_excluded": 54,
+      "excluded_formula_words_sample": [
+        "*301-WA",
+        "A-DI-KI-TE",
+        "A-DI-KI-TE-TE",
+        "A-NA-TI-*301-WA-JA",
+        "A-RO-TE",
+        "A-SA-SA-*802-ME",
+        "A-SA-SA-RA",
+        "A-TA-I-*301-WA-E",
+        "A-TA-I-*301-WA-JA",
+        "DA-MA-TE",
+        "I-DA",
+        "I-DA-A",
+        "I-DA-DA",
+        "I-DA-MI",
+        "I-JA",
+        "I-NA",
+        "I-NA-I-DA",
+        "I-PI",
+        "I-PI-NA-MA",
+        "I-PI-NA-MI-NA",
+        "JA-DI-KI-TE-TE-*307-PU₂-RE",
+        "JA-DI-KI-TE-TE-DU-PU₂-RE",
+        "JA-DI-KI-TU",
+        "JA-SA",
+        "JA-SA-JA",
+        "JA-SA-SA",
+        "JA-SA-SA-RA",
+        "JA-SA-SA-RA-MA",
+        "JA-SA-SA-RA-ME",
+        "JA-SA-U-NA-KA-NA-SI"
+      ],
+      "verdict": "SUGGESTIVE"
+    }
+  },
+  "audit_3_stone_affixes": {
+    "n_permutations": 2000,
+    "published_90_322": {
+      "split": "published_90_322",
+      "baseline_all_stone": {
+        "n_unique_words": 117,
+        "prefix_shared_pairs": 508.0,
+        "prefix_null_mean": 234.7,
+        "prefix_null_std": 29.01,
+        "prefix_z": 9.42,
+        "prefix_p_raw": 0.0005,
+        "suffix_shared_pairs": 214.0,
+        "suffix_null_mean": 235.3,
+        "suffix_null_std": 29.43,
+        "suffix_z": -0.72,
+        "suffix_p_raw": 0.755622,
+        "prefix_to_suffix_pair_ratio": 2.374,
+        "top_prefixes": [
+          {
+            "sign": "JA",
+            "word_count": 20,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "I",
+            "word_count": 18,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "A",
+            "word_count": 14,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "U",
+            "word_count": 7,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 11,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "TE",
+            "word_count": 10,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "ME",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SI",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "TI",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NA",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "MI",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          }
+        ]
+      },
+      "excluding_formula_words": {
+        "n_unique_words": 60,
+        "prefix_shared_pairs": 94.0,
+        "prefix_null_mean": 56.2,
+        "prefix_null_std": 12.09,
+        "prefix_z": 3.13,
+        "prefix_p_raw": 0.004998,
+        "suffix_shared_pairs": 38.0,
+        "suffix_null_mean": 55.8,
+        "suffix_null_std": 12.06,
+        "suffix_z": -1.47,
+        "suffix_p_raw": 0.961519,
+        "prefix_to_suffix_pair_ratio": 2.474,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "JA",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "A",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA₃",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PU₂",
+            "word_count": 2,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "QA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ]
+      },
+      "collapsing_ja_a_variants": {
+        "n_unique_words": 115,
+        "prefix_shared_pairs": 471.0,
+        "prefix_null_mean": 223.8,
+        "prefix_null_std": 29.01,
+        "prefix_z": 8.52,
+        "prefix_p_raw": 0.0005,
+        "suffix_shared_pairs": 208.0,
+        "suffix_null_mean": 224.6,
+        "suffix_null_std": 28.47,
+        "suffix_z": -0.58,
+        "suffix_p_raw": 0.70065,
+        "prefix_to_suffix_pair_ratio": 2.264,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 18,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "JA",
+            "word_count": 18,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "A",
+            "word_count": 14,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "U",
+            "word_count": 7,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 11,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "TE",
+            "word_count": 10,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "RE",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SI",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "ME",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "TI",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NA",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "MI",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          }
+        ],
+        "n_variant_families_collapsed": 2,
+        "collapsed_families": [
+          {
+            "canonical": "A-SA-SA-RA",
+            "collapsed_variants": [
+              "A-SA-SA-RA",
+              "JA-SA-SA-RA"
+            ]
+          },
+          {
+            "canonical": "SA-SA-RA-ME",
+            "collapsed_variants": [
+              "JA-SA-SA-RA-ME",
+              "SA-SA-RA-ME"
+            ]
+          }
+        ]
+      },
+      "strict_excluding_formula_and_collapsing_ja_a": {
+        "n_unique_words": 60,
+        "prefix_shared_pairs": 94.0,
+        "prefix_null_mean": 56.3,
+        "prefix_null_std": 12.3,
+        "prefix_z": 3.07,
+        "prefix_p_raw": 0.007496,
+        "suffix_shared_pairs": 38.0,
+        "suffix_null_mean": 55.6,
+        "suffix_null_std": 12.26,
+        "suffix_z": -1.44,
+        "suffix_p_raw": 0.954023,
+        "prefix_to_suffix_pair_ratio": 2.474,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "JA",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "A",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA₃",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PU₂",
+            "word_count": 2,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "QA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "n_variant_families_collapsed": 0,
+        "collapsed_families": []
+      },
+      "strict_plus_excluding_all_ja_a_initials": {
+        "n_unique_words": 46,
+        "prefix_shared_pairs": 51.0,
+        "prefix_null_mean": 29.7,
+        "prefix_null_std": 7.06,
+        "prefix_z": 3.01,
+        "prefix_p_raw": 0.007996,
+        "suffix_shared_pairs": 24.0,
+        "suffix_null_mean": 29.7,
+        "suffix_null_std": 6.96,
+        "suffix_z": -0.82,
+        "suffix_p_raw": 0.82009,
+        "prefix_to_suffix_pair_ratio": 2.125,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA₃",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PU₂",
+            "word_count": 2,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "RE",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "JA",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "TE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RA₂",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "QA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "I",
+            "word_count": 2,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "KE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ]
+      },
+      "baseline_prefix_passed": true,
+      "strict_prefix_passed": true,
+      "verdict": "CONFIRMED"
+    },
+    "corrected_true_support": {
+      "split": "corrected_true_support",
+      "baseline_all_stone": {
+        "n_unique_words": 107,
+        "prefix_shared_pairs": 489.0,
+        "prefix_null_mean": 208.4,
+        "prefix_null_std": 27.69,
+        "prefix_z": 10.14,
+        "prefix_p_raw": 0.0005,
+        "suffix_shared_pairs": 175.0,
+        "suffix_null_mean": 209.2,
+        "suffix_null_std": 27.72,
+        "suffix_z": -1.23,
+        "suffix_p_raw": 0.908546,
+        "prefix_to_suffix_pair_ratio": 2.794,
+        "top_prefixes": [
+          {
+            "sign": "JA",
+            "word_count": 20,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "I",
+            "word_count": 18,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "A",
+            "word_count": 13,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "U",
+            "word_count": 7,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 10,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "TE",
+            "word_count": 8,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "ME",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SI",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NA",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "WA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          }
+        ]
+      },
+      "excluding_formula_words": {
+        "n_unique_words": 53,
+        "prefix_shared_pairs": 86.0,
+        "prefix_null_mean": 44.1,
+        "prefix_null_std": 10.39,
+        "prefix_z": 4.03,
+        "prefix_p_raw": 0.001999,
+        "suffix_shared_pairs": 27.0,
+        "suffix_null_mean": 44.3,
+        "suffix_null_std": 10.25,
+        "suffix_z": -1.69,
+        "suffix_p_raw": 0.97901,
+        "prefix_to_suffix_pair_ratio": 3.185,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "JA",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "A",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA₃",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "QA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "WA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ]
+      },
+      "collapsing_ja_a_variants": {
+        "n_unique_words": 105,
+        "prefix_shared_pairs": 452.0,
+        "prefix_null_mean": 198.1,
+        "prefix_null_std": 26.71,
+        "prefix_z": 9.5,
+        "prefix_p_raw": 0.0005,
+        "suffix_shared_pairs": 169.0,
+        "suffix_null_mean": 197.4,
+        "suffix_null_std": 26.43,
+        "suffix_z": -1.07,
+        "suffix_p_raw": 0.868566,
+        "prefix_to_suffix_pair_ratio": 2.675,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 18,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "JA",
+            "word_count": 18,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "A",
+            "word_count": 13,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "U",
+            "word_count": 7,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 6,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 10,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "TE",
+            "word_count": 8,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "SI",
+            "word_count": 6,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "SA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "ME",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "RE",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NA",
+            "word_count": 4,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "WA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "n_variant_families_collapsed": 2,
+        "collapsed_families": [
+          {
+            "canonical": "A-SA-SA-RA",
+            "collapsed_variants": [
+              "A-SA-SA-RA",
+              "JA-SA-SA-RA"
+            ]
+          },
+          {
+            "canonical": "SA-SA-RA-ME",
+            "collapsed_variants": [
+              "JA-SA-SA-RA-ME",
+              "SA-SA-RA-ME"
+            ]
+          }
+        ]
+      },
+      "strict_excluding_formula_and_collapsing_ja_a": {
+        "n_unique_words": 53,
+        "prefix_shared_pairs": 86.0,
+        "prefix_null_mean": 44.0,
+        "prefix_null_std": 10.43,
+        "prefix_z": 4.02,
+        "prefix_p_raw": 0.003498,
+        "suffix_shared_pairs": 27.0,
+        "suffix_null_mean": 44.3,
+        "suffix_null_std": 10.54,
+        "suffix_z": -1.64,
+        "suffix_p_raw": 0.98001,
+        "prefix_to_suffix_pair_ratio": 3.185,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "JA",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "A",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA₃",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "JA",
+            "word_count": 4,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "QA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "WA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "n_variant_families_collapsed": 0,
+        "collapsed_families": []
+      },
+      "strict_plus_excluding_all_ja_a_initials": {
+        "n_unique_words": 40,
+        "prefix_shared_pairs": 48.0,
+        "prefix_null_mean": 22.7,
+        "prefix_null_std": 6.08,
+        "prefix_z": 4.17,
+        "prefix_p_raw": 0.001,
+        "suffix_shared_pairs": 17.0,
+        "suffix_null_mean": 22.5,
+        "suffix_null_std": 5.96,
+        "suffix_z": -0.92,
+        "suffix_p_raw": 0.865067,
+        "prefix_to_suffix_pair_ratio": 2.824,
+        "top_prefixes": [
+          {
+            "sign": "I",
+            "word_count": 8,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DA",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "DU",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "PA₃",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TU",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "*118",
+            "word_count": 1,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "*188",
+            "word_count": 1,
+            "bare_stem_alternations": 0
+          }
+        ],
+        "top_suffixes": [
+          {
+            "sign": "TE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RE",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "JA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "TI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "RA₂",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "QA",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "MI",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "I",
+            "word_count": 2,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "KE",
+            "word_count": 2,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "NA",
+            "word_count": 1,
+            "bare_stem_alternations": 0
+          }
+        ]
+      },
+      "baseline_prefix_passed": true,
+      "strict_prefix_passed": true,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "audit_4_and_5_role_clusters_and_coverage": {
+    "site_stratified_holdout_split": {
+      "holdout_fraction_target": 0.2,
+      "n_train": 1377,
+      "n_holdout": 344,
+      "actual_holdout_fraction": 0.1999
+    },
+    "published_19feat_with_support_flags": {
+      "config_name": "published_19feat_with_support_flags",
+      "n_features": 19,
+      "features_used": [
+        "line_initial_rate",
+        "line_medial_rate",
+        "line_final_rate",
+        "tablet_header_rate",
+        "followed_by_num_rate",
+        "preceded_by_num_rate",
+        "numeral_free_doc_rate",
+        "stone_ritual_rate",
+        "clay_tablet_rate",
+        "nodule_roundel_rate",
+        "co_VIN",
+        "co_OLE",
+        "co_GRA",
+        "co_NI",
+        "co_VIR",
+        "co_VESSEL",
+        "co_KURO",
+        "co_KIRO",
+        "syllable_length"
+      ],
+      "n_total_clean_words": 958,
+      "n_recurring_words_ge2": 153,
+      "shuffle_null_gate": {
+        "observed_silhouette": 0.18,
+        "null_mean_silhouette": 0.0692,
+        "null_std_silhouette": 0.0154,
+        "z_score": 7.21,
+        "p_raw": 0.000999,
+        "passed": true
+      },
+      "holdout_gate": {
+        "n_train_inscriptions": 1377,
+        "n_holdout_inscriptions": 344,
+        "n_train_recurring_words": 119,
+        "n_holdout_words_evaluated": 243,
+        "n_overlap_words_train_ge2_holdout_ge1": 37,
+        "n_overlap_words_both_ge2": 17,
+        "holdout_silhouette": 0.2011,
+        "holdout_null_mean_silhouette": 0.0152,
+        "holdout_null_std_silhouette": 0.0063,
+        "holdout_sil_z": 29.59,
+        "holdout_sil_p": 0.000999,
+        "train_vs_holdout_overlap_ari": 0.3571,
+        "train_vs_holdout_overlap_ari_z": 7.73,
+        "train_vs_holdout_overlap_ari_p": 0.001998,
+        "train_vs_holdout_exact_match_rate": 0.6486,
+        "train_vs_holdout_both_ge2_ari": 0.2568,
+        "train_vs_holdout_both_ge2_exact_match": 0.5882,
+        "passed": true
+      },
+      "stability_gate": {
+        "n_bootstraps": 100,
+        "inscription_bootstrap_ari_mean": 0.4344,
+        "inscription_bootstrap_ari_std": 0.0772,
+        "inscription_bootstrap_ari_p05": 0.3339,
+        "inscription_bootstrap_ari_median": 0.4235,
+        "inscription_bootstrap_ari_p95": 0.577,
+        "word_bootstrap_ari_mean": 0.5532,
+        "word_bootstrap_ari_p05": 0.347,
+        "passed": false
+      },
+      "all_three_gates_passed": false,
+      "verdict": "SUGGESTIVE",
+      "ablation_alignment_vs_full": null,
+      "cluster_profiles": [
+        {
+          "cluster_id": 2,
+          "n_recurring_words": 63,
+          "n_confident_words": 35,
+          "stone_ritual_rate_mean": 0.169,
+          "clay_tablet_rate_mean": 0.82,
+          "nodule_roundel_rate_mean": 0.008,
+          "tablet_header_rate_mean": 0.182,
+          "followed_by_num_rate_mean": 0.824,
+          "numeral_free_doc_rate_mean": 0.036,
+          "co_KURO_mean": 0.067,
+          "syllable_length_mean": 2.68,
+          "top_words": [
+            "KI-RO",
+            "A-DU",
+            "KU-PA₃-NU",
+            "DI-NA-U",
+            "KA-PA",
+            "MA-DI",
+            "SA-RU",
+            "KU-NI-SU"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "n_recurring_words": 31,
+          "n_confident_words": 23,
+          "stone_ritual_rate_mean": 0.218,
+          "clay_tablet_rate_mean": 0.207,
+          "nodule_roundel_rate_mean": 0.395,
+          "tablet_header_rate_mean": 0.823,
+          "followed_by_num_rate_mean": 0.106,
+          "numeral_free_doc_rate_mean": 0.827,
+          "co_KURO_mean": 0.005,
+          "syllable_length_mean": 2.74,
+          "top_words": [
+            "A-TA-I-*301-WA-JA",
+            "I-RA₂",
+            "SI-KA",
+            "DA-KA",
+            "I-DA",
+            "*86-RO",
+            "JA-SA",
+            "*188-DU"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "n_recurring_words": 27,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.001,
+          "clay_tablet_rate_mean": 0.999,
+          "nodule_roundel_rate_mean": 0.0,
+          "tablet_header_rate_mean": 0.047,
+          "followed_by_num_rate_mean": 0.903,
+          "numeral_free_doc_rate_mean": 0.0,
+          "co_KURO_mean": 0.38,
+          "syllable_length_mean": 2.52,
+          "top_words": [
+            "KU-RO",
+            "DA-RE",
+            "*306-TU",
+            "DA-RI-DA",
+            "DA-SI-*118",
+            "SA-RO",
+            "*324-DI-RA",
+            "PA-DE"
+          ]
+        },
+        {
+          "cluster_id": 0,
+          "n_recurring_words": 21,
+          "n_confident_words": 2,
+          "stone_ritual_rate_mean": 0.525,
+          "clay_tablet_rate_mean": 0.325,
+          "nodule_roundel_rate_mean": 0.048,
+          "tablet_header_rate_mean": 0.392,
+          "followed_by_num_rate_mean": 0.27,
+          "numeral_free_doc_rate_mean": 0.524,
+          "co_KURO_mean": 0.06,
+          "syllable_length_mean": 2.86,
+          "top_words": [
+            "JA-SA-SA-RA-ME",
+            "SI-RU-TE",
+            "I-PI-NA-MA",
+            "U-NA-KA-NA-SI",
+            "*21F-*118",
+            "A-NE",
+            "AU-SI-RE",
+            "I-JA"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_recurring_words": 11,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 1.0,
+          "nodule_roundel_rate_mean": 0.0,
+          "tablet_header_rate_mean": 0.555,
+          "followed_by_num_rate_mean": 0.512,
+          "numeral_free_doc_rate_mean": 0.005,
+          "co_KURO_mean": 0.059,
+          "syllable_length_mean": 2.73,
+          "top_words": [
+            "SA-RA₂",
+            "A-KA-RU",
+            "A-PA-RA-NE",
+            "A-SI-JA-KA",
+            "I-KA",
+            "I-QA-*118",
+            "JA-*21F",
+            "KI-RI-TA₂"
+          ]
+        }
+      ],
+      "coverage": {
+        "total_clean_lexical_words": 958,
+        "hapax_words_count1_unreliable": 805,
+        "hapax_pct": 84.03,
+        "recurring_words_ge2": 153,
+        "recurring_ge2_pct": 15.97,
+        "recurring_words_ge3": 64,
+        "confident_role_words_strict": 60,
+        "confident_role_pct_of_958": 6.26,
+        "confident_role_pct_of_recurring_ge2": 39.22,
+        "sensitivity_ge2_cons80_no_margin": 63,
+        "sensitivity_ge2_cons70_margin050": 72,
+        "sensitivity_ge3_strict": 24,
+        "confident_words_attested_in_holdout": 14,
+        "confident_words_holdout_consistent": 13,
+        "confident_holdout_consistency_rate": 0.9286,
+        "top_confident_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "count": 11,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.97,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.223,
+            "holdout_consistent": true
+          },
+          {
+            "word": "I-RA₂",
+            "count": 8,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.95,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.404,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MA-DI",
+            "count": 6,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.97,
+            "bootstraps_seen": 100,
+            "centroid_margin": 0.572,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SI-KA",
+            "count": 6,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.95,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.404,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KU-NI-SU",
+            "count": 5,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.96,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.659,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-KA",
+            "count": 5,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.949,
+            "bootstraps_seen": 99,
+            "centroid_margin": 3.404,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KU-PA",
+            "count": 5,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.816,
+            "bootstraps_seen": 98,
+            "centroid_margin": 0.922,
+            "holdout_consistent": false
+          },
+          {
+            "word": "JA-SA",
+            "count": 4,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.98,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.146,
+            "holdout_consistent": true
+          },
+          {
+            "word": "TA-NA-TI",
+            "count": 4,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.979,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.294,
+            "holdout_consistent": null
+          },
+          {
+            "word": "QA-*310-I",
+            "count": 4,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.969,
+            "bootstraps_seen": 98,
+            "centroid_margin": 1.071,
+            "holdout_consistent": null
+          },
+          {
+            "word": "SA-MA",
+            "count": 4,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.959,
+            "bootstraps_seen": 98,
+            "centroid_margin": 1.905,
+            "holdout_consistent": true
+          },
+          {
+            "word": "*86-RO",
+            "count": 4,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.949,
+            "bootstraps_seen": 99,
+            "centroid_margin": 3.404,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MI-NU-TE",
+            "count": 4,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.939,
+            "bootstraps_seen": 99,
+            "centroid_margin": 1.623,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DA-ME",
+            "count": 4,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.848,
+            "bootstraps_seen": 99,
+            "centroid_margin": 1.272,
+            "holdout_consistent": null
+          },
+          {
+            "word": "PA-JA-RE",
+            "count": 4,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.823,
+            "bootstraps_seen": 96,
+            "centroid_margin": 1.14,
+            "holdout_consistent": true
+          },
+          {
+            "word": "A-MA",
+            "count": 3,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.989,
+            "bootstraps_seen": 94,
+            "centroid_margin": 2.281,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DI-DE-RU",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.979,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.518,
+            "holdout_consistent": null
+          },
+          {
+            "word": "MA-RU-ME",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.967,
+            "bootstraps_seen": 61,
+            "centroid_margin": 1.5,
+            "holdout_consistent": null
+          },
+          {
+            "word": "KA-KU-PA",
+            "count": 3,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.891,
+            "bootstraps_seen": 92,
+            "centroid_margin": 2.946,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DU-RE-ZA-SE",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.863,
+            "bootstraps_seen": 95,
+            "centroid_margin": 1.426,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SI-PI-KI",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.859,
+            "bootstraps_seen": 92,
+            "centroid_margin": 1.417,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DA-QE-RA",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.839,
+            "bootstraps_seen": 93,
+            "centroid_margin": 1.738,
+            "holdout_consistent": null
+          },
+          {
+            "word": "QE-RA₂-U",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.838,
+            "bootstraps_seen": 99,
+            "centroid_margin": 1.661,
+            "holdout_consistent": null
+          },
+          {
+            "word": "*21F-TU-NE",
+            "count": 3,
+            "cluster_id": 2,
+            "bootstrap_consensus": 0.8,
+            "bootstraps_seen": 95,
+            "centroid_margin": 0.571,
+            "holdout_consistent": null
+          },
+          {
+            "word": "I-DA-MA-TE",
+            "count": 2,
+            "cluster_id": 4,
+            "bootstrap_consensus": 0.989,
+            "bootstraps_seen": 88,
+            "centroid_margin": 2.589,
+            "holdout_consistent": null
+          }
+        ]
+      }
+    },
+    "corrected_19feat_with_support_flags": {
+      "config_name": "corrected_19feat_with_support_flags",
+      "n_features": 19,
+      "features_used": [
+        "line_initial_rate",
+        "line_medial_rate",
+        "line_final_rate",
+        "tablet_header_rate",
+        "followed_by_num_rate",
+        "preceded_by_num_rate",
+        "numeral_free_doc_rate",
+        "stone_ritual_rate",
+        "clay_tablet_rate",
+        "nodule_roundel_rate",
+        "co_VIN",
+        "co_OLE",
+        "co_GRA",
+        "co_NI",
+        "co_VIR",
+        "co_VESSEL",
+        "co_KURO",
+        "co_KIRO",
+        "syllable_length"
+      ],
+      "n_total_clean_words": 958,
+      "n_recurring_words_ge2": 153,
+      "shuffle_null_gate": {
+        "observed_silhouette": 0.1971,
+        "null_mean_silhouette": 0.0745,
+        "null_std_silhouette": 0.0179,
+        "z_score": 6.86,
+        "p_raw": 0.000999,
+        "passed": true
+      },
+      "holdout_gate": {
+        "n_train_inscriptions": 1377,
+        "n_holdout_inscriptions": 344,
+        "n_train_recurring_words": 119,
+        "n_holdout_words_evaluated": 243,
+        "n_overlap_words_train_ge2_holdout_ge1": 37,
+        "n_overlap_words_both_ge2": 17,
+        "holdout_silhouette": 0.2252,
+        "holdout_null_mean_silhouette": 0.0316,
+        "holdout_null_std_silhouette": 0.0065,
+        "holdout_sil_z": 29.71,
+        "holdout_sil_p": 0.000999,
+        "train_vs_holdout_overlap_ari": 0.3925,
+        "train_vs_holdout_overlap_ari_z": 9.25,
+        "train_vs_holdout_overlap_ari_p": 0.000999,
+        "train_vs_holdout_exact_match_rate": 0.7027,
+        "train_vs_holdout_both_ge2_ari": 0.3418,
+        "train_vs_holdout_both_ge2_exact_match": 0.7059,
+        "passed": true
+      },
+      "stability_gate": {
+        "n_bootstraps": 100,
+        "inscription_bootstrap_ari_mean": 0.4597,
+        "inscription_bootstrap_ari_std": 0.0895,
+        "inscription_bootstrap_ari_p05": 0.332,
+        "inscription_bootstrap_ari_median": 0.4532,
+        "inscription_bootstrap_ari_p95": 0.5898,
+        "word_bootstrap_ari_mean": 0.5633,
+        "word_bootstrap_ari_p05": 0.3685,
+        "passed": false
+      },
+      "all_three_gates_passed": false,
+      "verdict": "SUGGESTIVE",
+      "ablation_alignment_vs_full": {
+        "n_common_recurring_words": 153,
+        "ari_vs_full_features": 0.8277,
+        "hungarian_agreement_rate": 0.9346,
+        "per_reference_cluster_recovery": {
+          "ref_cluster_0": 0.714,
+          "ref_cluster_1": 1.0,
+          "ref_cluster_2": 0.968,
+          "ref_cluster_3": 0.963,
+          "ref_cluster_4": 0.968
+        }
+      },
+      "cluster_profiles": [
+        {
+          "cluster_id": 3,
+          "n_recurring_words": 68,
+          "n_confident_words": 36,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 0.981,
+          "nodule_roundel_rate_mean": 0.015,
+          "tablet_header_rate_mean": 0.198,
+          "followed_by_num_rate_mean": 0.803,
+          "numeral_free_doc_rate_mean": 0.041,
+          "co_KURO_mean": 0.065,
+          "syllable_length_mean": 2.69,
+          "top_words": [
+            "KI-RO",
+            "A-DU",
+            "KU-PA₃-NU",
+            "KA-PA",
+            "MA-DI",
+            "SA-RU",
+            "KU-NI-SU",
+            "KU-PA"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_recurring_words": 31,
+          "n_confident_words": 22,
+          "stone_ritual_rate_mean": 0.113,
+          "clay_tablet_rate_mean": 0.279,
+          "nodule_roundel_rate_mean": 0.427,
+          "tablet_header_rate_mean": 0.839,
+          "followed_by_num_rate_mean": 0.106,
+          "numeral_free_doc_rate_mean": 0.827,
+          "co_KURO_mean": 0.005,
+          "syllable_length_mean": 2.74,
+          "top_words": [
+            "A-TA-I-*301-WA-JA",
+            "I-RA₂",
+            "SI-KA",
+            "DA-KA",
+            "I-DA",
+            "*86-RO",
+            "JA-SA",
+            "*188-DU"
+          ]
+        },
+        {
+          "cluster_id": 0,
+          "n_recurring_words": 28,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 0.994,
+          "nodule_roundel_rate_mean": 0.0,
+          "tablet_header_rate_mean": 0.069,
+          "followed_by_num_rate_mean": 0.907,
+          "numeral_free_doc_rate_mean": 0.0,
+          "co_KURO_mean": 0.375,
+          "syllable_length_mean": 2.46,
+          "top_words": [
+            "KU-RO",
+            "DA-RE",
+            "DI-NA-U",
+            "*306-TU",
+            "DA-RI-DA",
+            "DA-SI-*118",
+            "SA-RO",
+            "*324-DI-RA"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "n_recurring_words": 15,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.524,
+          "clay_tablet_rate_mean": 0.233,
+          "nodule_roundel_rate_mean": 0.033,
+          "tablet_header_rate_mean": 0.338,
+          "followed_by_num_rate_mean": 0.133,
+          "numeral_free_doc_rate_mean": 0.7,
+          "co_KURO_mean": 0.05,
+          "syllable_length_mean": 3.0,
+          "top_words": [
+            "JA-SA-SA-RA-ME",
+            "SI-RU-TE",
+            "I-PI-NA-MA",
+            "U-NA-KA-NA-SI",
+            "A-NE",
+            "I-JA",
+            "I-PI-NA-MI-NA",
+            "I-TI"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "n_recurring_words": 11,
+          "n_confident_words": 1,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 1.0,
+          "nodule_roundel_rate_mean": 0.0,
+          "tablet_header_rate_mean": 0.555,
+          "followed_by_num_rate_mean": 0.512,
+          "numeral_free_doc_rate_mean": 0.005,
+          "co_KURO_mean": 0.059,
+          "syllable_length_mean": 2.73,
+          "top_words": [
+            "SA-RA₂",
+            "A-KA-RU",
+            "A-PA-RA-NE",
+            "A-SI-JA-KA",
+            "I-KA",
+            "I-QA-*118",
+            "JA-*21F",
+            "KI-RI-TA₂"
+          ]
+        }
+      ],
+      "coverage": {
+        "total_clean_lexical_words": 958,
+        "hapax_words_count1_unreliable": 805,
+        "hapax_pct": 84.03,
+        "recurring_words_ge2": 153,
+        "recurring_ge2_pct": 15.97,
+        "recurring_words_ge3": 64,
+        "confident_role_words_strict": 59,
+        "confident_role_pct_of_958": 6.16,
+        "confident_role_pct_of_recurring_ge2": 38.56,
+        "sensitivity_ge2_cons80_no_margin": 62,
+        "sensitivity_ge2_cons70_margin050": 76,
+        "sensitivity_ge3_strict": 24,
+        "confident_words_attested_in_holdout": 13,
+        "confident_words_holdout_consistent": 12,
+        "confident_holdout_consistency_rate": 0.9231,
+        "top_confident_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "count": 11,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.87,
+            "bootstraps_seen": 100,
+            "centroid_margin": 0.519,
+            "holdout_consistent": true
+          },
+          {
+            "word": "I-RA₂",
+            "count": 8,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.96,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.616,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MA-DI",
+            "count": 6,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.99,
+            "bootstraps_seen": 100,
+            "centroid_margin": 0.612,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SI-KA",
+            "count": 6,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.96,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.616,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-KA",
+            "count": 5,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.959,
+            "bootstraps_seen": 97,
+            "centroid_margin": 3.616,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KU-NI-SU",
+            "count": 5,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.939,
+            "bootstraps_seen": 99,
+            "centroid_margin": 1.726,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SA-MA",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.714,
+            "holdout_consistent": true
+          },
+          {
+            "word": "TA-NA-TI",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.387,
+            "holdout_consistent": null
+          },
+          {
+            "word": "QA-*310-I",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.99,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.096,
+            "holdout_consistent": null
+          },
+          {
+            "word": "JA-SA",
+            "count": 4,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.969,
+            "bootstraps_seen": 98,
+            "centroid_margin": 3.222,
+            "holdout_consistent": true
+          },
+          {
+            "word": "*86-RO",
+            "count": 4,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.96,
+            "bootstraps_seen": 99,
+            "centroid_margin": 3.616,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MI-NU-TE",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.96,
+            "bootstraps_seen": 99,
+            "centroid_margin": 1.668,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DA-ME",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.816,
+            "bootstraps_seen": 98,
+            "centroid_margin": 1.306,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DI-DE-RU",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.546,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DU-RE-ZA-SE",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 93,
+            "centroid_margin": 1.526,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MA-RU-ME",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 65,
+            "centroid_margin": 1.562,
+            "holdout_consistent": null
+          },
+          {
+            "word": "SI-PI-KI",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 95,
+            "centroid_margin": 1.479,
+            "holdout_consistent": null
+          },
+          {
+            "word": "*28B-NU-MA-RE",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.989,
+            "bootstraps_seen": 95,
+            "centroid_margin": 1.625,
+            "holdout_consistent": null
+          },
+          {
+            "word": "A-MA",
+            "count": 3,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.946,
+            "bootstraps_seen": 93,
+            "centroid_margin": 2.191,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-QE-RA",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.9,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.84,
+            "holdout_consistent": null
+          },
+          {
+            "word": "QE-RA₂-U",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.882,
+            "bootstraps_seen": 93,
+            "centroid_margin": 1.727,
+            "holdout_consistent": null
+          },
+          {
+            "word": "KA-KU-PA",
+            "count": 3,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.849,
+            "bootstraps_seen": 93,
+            "centroid_margin": 3.155,
+            "holdout_consistent": true
+          },
+          {
+            "word": "A-RA",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.832,
+            "bootstraps_seen": 95,
+            "centroid_margin": 1.388,
+            "holdout_consistent": false
+          },
+          {
+            "word": "*21F-TU-NE",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.812,
+            "bootstraps_seen": 96,
+            "centroid_margin": 0.707,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DI-KI-SE",
+            "count": 2,
+            "cluster_id": 3,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 88,
+            "centroid_margin": 1.479,
+            "holdout_consistent": null
+          }
+        ]
+      }
+    },
+    "ablated_16feat_no_support_flags": {
+      "config_name": "ablated_16feat_no_support_flags",
+      "n_features": 16,
+      "features_used": [
+        "line_initial_rate",
+        "line_medial_rate",
+        "line_final_rate",
+        "tablet_header_rate",
+        "followed_by_num_rate",
+        "preceded_by_num_rate",
+        "numeral_free_doc_rate",
+        "co_VIN",
+        "co_OLE",
+        "co_GRA",
+        "co_NI",
+        "co_VIR",
+        "co_VESSEL",
+        "co_KURO",
+        "co_KIRO",
+        "syllable_length"
+      ],
+      "n_total_clean_words": 958,
+      "n_recurring_words_ge2": 153,
+      "shuffle_null_gate": {
+        "observed_silhouette": 0.2603,
+        "null_mean_silhouette": 0.0874,
+        "null_std_silhouette": 0.0187,
+        "z_score": 9.27,
+        "p_raw": 0.000999,
+        "passed": true
+      },
+      "holdout_gate": {
+        "n_train_inscriptions": 1377,
+        "n_holdout_inscriptions": 344,
+        "n_train_recurring_words": 119,
+        "n_holdout_words_evaluated": 243,
+        "n_overlap_words_train_ge2_holdout_ge1": 37,
+        "n_overlap_words_both_ge2": 17,
+        "holdout_silhouette": 0.2455,
+        "holdout_null_mean_silhouette": 0.0356,
+        "holdout_null_std_silhouette": 0.0074,
+        "holdout_sil_z": 28.31,
+        "holdout_sil_p": 0.000999,
+        "train_vs_holdout_overlap_ari": 0.1148,
+        "train_vs_holdout_overlap_ari_z": 2.91,
+        "train_vs_holdout_overlap_ari_p": 0.016983,
+        "train_vs_holdout_exact_match_rate": 0.5405,
+        "train_vs_holdout_both_ge2_ari": -0.0325,
+        "train_vs_holdout_both_ge2_exact_match": 0.4706,
+        "passed": false
+      },
+      "stability_gate": {
+        "n_bootstraps": 100,
+        "inscription_bootstrap_ari_mean": 0.5124,
+        "inscription_bootstrap_ari_std": 0.0967,
+        "inscription_bootstrap_ari_p05": 0.3426,
+        "inscription_bootstrap_ari_median": 0.5169,
+        "inscription_bootstrap_ari_p95": 0.6665,
+        "word_bootstrap_ari_mean": 0.6791,
+        "word_bootstrap_ari_p05": 0.4535,
+        "passed": true
+      },
+      "all_three_gates_passed": false,
+      "verdict": "SUGGESTIVE",
+      "ablation_alignment_vs_full": {
+        "n_common_recurring_words": 153,
+        "ari_vs_full_features": 0.4934,
+        "hungarian_agreement_rate": 0.7582,
+        "per_reference_cluster_recovery": {
+          "ref_cluster_0": 0.286,
+          "ref_cluster_1": 0.903,
+          "ref_cluster_2": 0.909,
+          "ref_cluster_3": 0.824,
+          "ref_cluster_4": 0.933
+        }
+      },
+      "cluster_profiles": [
+        {
+          "cluster_id": 0,
+          "n_recurring_words": 77,
+          "n_confident_words": 49,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 0.973,
+          "nodule_roundel_rate_mean": 0.022,
+          "tablet_header_rate_mean": 0.141,
+          "followed_by_num_rate_mean": 0.89,
+          "numeral_free_doc_rate_mean": 0.019,
+          "co_KURO_mean": 0.16,
+          "syllable_length_mean": 2.65,
+          "top_words": [
+            "KU-RO",
+            "KI-RO",
+            "KU-PA₃-NU",
+            "DA-RE",
+            "DI-NA-U",
+            "KA-PA",
+            "MA-DI",
+            "SA-RU"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_recurring_words": 35,
+          "n_confident_words": 28,
+          "stone_ritual_rate_mean": 0.129,
+          "clay_tablet_rate_mean": 0.385,
+          "nodule_roundel_rate_mean": 0.326,
+          "tablet_header_rate_mean": 0.768,
+          "followed_by_num_rate_mean": 0.079,
+          "numeral_free_doc_rate_mean": 0.764,
+          "co_KURO_mean": 0.003,
+          "syllable_length_mean": 2.77,
+          "top_words": [
+            "A-TA-I-*301-WA-JA",
+            "A-DU",
+            "I-RA₂",
+            "SI-KA",
+            "DA-KA",
+            "I-DA",
+            "*86-RO",
+            "JA-SA"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "n_recurring_words": 22,
+          "n_confident_words": 1,
+          "stone_ritual_rate_mean": 0.312,
+          "clay_tablet_rate_mean": 0.5,
+          "nodule_roundel_rate_mean": 0.045,
+          "tablet_header_rate_mean": 0.397,
+          "followed_by_num_rate_mean": 0.318,
+          "numeral_free_doc_rate_mean": 0.47,
+          "co_KURO_mean": 0.057,
+          "syllable_length_mean": 2.73,
+          "top_words": [
+            "JA-SA-SA-RA-ME",
+            "SI-RU-TE",
+            "I-PI-NA-MA",
+            "*21F-*118",
+            "A-RA",
+            "A-NE",
+            "AU-SI-RE",
+            "I-JA"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "n_recurring_words": 10,
+          "n_confident_words": 1,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 1.0,
+          "nodule_roundel_rate_mean": 0.0,
+          "tablet_header_rate_mean": 0.51,
+          "followed_by_num_rate_mean": 0.53,
+          "numeral_free_doc_rate_mean": 0.005,
+          "co_KURO_mean": 0.065,
+          "syllable_length_mean": 2.7,
+          "top_words": [
+            "SA-RA₂",
+            "A-PA-RA-NE",
+            "A-SI-JA-KA",
+            "I-KA",
+            "I-QA-*118",
+            "JA-*21F",
+            "KI-RI-TA₂",
+            "PA-SE"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "n_recurring_words": 9,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 0.926,
+          "nodule_roundel_rate_mean": 0.074,
+          "tablet_header_rate_mean": 0.111,
+          "followed_by_num_rate_mean": 0.815,
+          "numeral_free_doc_rate_mean": 0.037,
+          "co_KURO_mean": 0.245,
+          "syllable_length_mean": 2.67,
+          "top_words": [
+            "DA-RI-DA",
+            "PA-SE-JA",
+            "PA₃-NI-NA",
+            "QA-QA-RU",
+            "DI-RI-NA",
+            "KU-RE",
+            "KU-RE-JU",
+            "PA₃-NI"
+          ]
+        }
+      ],
+      "coverage": {
+        "total_clean_lexical_words": 958,
+        "hapax_words_count1_unreliable": 805,
+        "hapax_pct": 84.03,
+        "recurring_words_ge2": 153,
+        "recurring_ge2_pct": 15.97,
+        "recurring_words_ge3": 64,
+        "confident_role_words_strict": 79,
+        "confident_role_pct_of_958": 8.25,
+        "confident_role_pct_of_recurring_ge2": 51.63,
+        "sensitivity_ge2_cons80_no_margin": 81,
+        "sensitivity_ge2_cons70_margin050": 95,
+        "sensitivity_ge3_strict": 34,
+        "confident_words_attested_in_holdout": 18,
+        "confident_words_holdout_consistent": 16,
+        "confident_holdout_consistency_rate": 0.8889,
+        "top_confident_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "count": 11,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.049,
+            "holdout_consistent": true
+          },
+          {
+            "word": "I-RA₂",
+            "count": 8,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.352,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KU-PA₃-NU",
+            "count": 8,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.82,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.867,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DA-RE",
+            "count": 7,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.89,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.898,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SI-KA",
+            "count": 6,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.352,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MA-DI",
+            "count": 6,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.99,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.979,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DI-NA-U",
+            "count": 6,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.929,
+            "bootstraps_seen": 99,
+            "centroid_margin": 2.707,
+            "holdout_consistent": null
+          },
+          {
+            "word": "SA-RU",
+            "count": 6,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.85,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.645,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-KA",
+            "count": 5,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 3.352,
+            "holdout_consistent": true
+          },
+          {
+            "word": "I-DA",
+            "count": 5,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.94,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.48,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KU-NI-SU",
+            "count": 5,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.93,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.557,
+            "holdout_consistent": false
+          },
+          {
+            "word": "KU-PA",
+            "count": 5,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.887,
+            "bootstraps_seen": 97,
+            "centroid_margin": 2.015,
+            "holdout_consistent": false
+          },
+          {
+            "word": "*86-RO",
+            "count": 4,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 98,
+            "centroid_margin": 3.352,
+            "holdout_consistent": true
+          },
+          {
+            "word": "JA-SA",
+            "count": 4,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 98,
+            "centroid_margin": 3.197,
+            "holdout_consistent": true
+          },
+          {
+            "word": "QA-*310-I",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.99,
+            "bootstraps_seen": 99,
+            "centroid_margin": 3.01,
+            "holdout_consistent": null
+          },
+          {
+            "word": "TA-NA-TI",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.99,
+            "bootstraps_seen": 99,
+            "centroid_margin": 2.524,
+            "holdout_consistent": null
+          },
+          {
+            "word": "SA-MA",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.979,
+            "bootstraps_seen": 97,
+            "centroid_margin": 1.887,
+            "holdout_consistent": true
+          },
+          {
+            "word": "PA-JA-RE",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.929,
+            "bootstraps_seen": 98,
+            "centroid_margin": 2.998,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MI-NU-TE",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.9,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.947,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DA-SI-*118",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.889,
+            "bootstraps_seen": 99,
+            "centroid_margin": 2.483,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-ME",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.857,
+            "bootstraps_seen": 98,
+            "centroid_margin": 1.021,
+            "holdout_consistent": null
+          },
+          {
+            "word": "*306-TU",
+            "count": 4,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.806,
+            "bootstraps_seen": 98,
+            "centroid_margin": 2.091,
+            "holdout_consistent": null
+          },
+          {
+            "word": "A-MA",
+            "count": 3,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 98,
+            "centroid_margin": 3.352,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SI-PI-KI",
+            "count": 3,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.99,
+            "bootstraps_seen": 96,
+            "centroid_margin": 2.693,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DI-DE-RU",
+            "count": 3,
+            "cluster_id": 0,
+            "bootstrap_consensus": 0.989,
+            "bootstraps_seen": 92,
+            "centroid_margin": 2.586,
+            "holdout_consistent": null
+          }
+        ]
+      }
+    },
+    "strict_15feat_text_only_no_support_or_numfree": {
+      "config_name": "strict_15feat_text_only_no_support_or_numfree",
+      "n_features": 15,
+      "features_used": [
+        "line_initial_rate",
+        "line_medial_rate",
+        "line_final_rate",
+        "tablet_header_rate",
+        "followed_by_num_rate",
+        "preceded_by_num_rate",
+        "co_VIN",
+        "co_OLE",
+        "co_GRA",
+        "co_NI",
+        "co_VIR",
+        "co_VESSEL",
+        "co_KURO",
+        "co_KIRO",
+        "syllable_length"
+      ],
+      "n_total_clean_words": 958,
+      "n_recurring_words_ge2": 153,
+      "shuffle_null_gate": {
+        "observed_silhouette": 0.236,
+        "null_mean_silhouette": 0.0943,
+        "null_std_silhouette": 0.0216,
+        "z_score": 6.55,
+        "p_raw": 0.000999,
+        "passed": true
+      },
+      "holdout_gate": {
+        "n_train_inscriptions": 1377,
+        "n_holdout_inscriptions": 344,
+        "n_train_recurring_words": 119,
+        "n_holdout_words_evaluated": 243,
+        "n_overlap_words_train_ge2_holdout_ge1": 37,
+        "n_overlap_words_both_ge2": 17,
+        "holdout_silhouette": 0.235,
+        "holdout_null_mean_silhouette": 0.0474,
+        "holdout_null_std_silhouette": 0.0077,
+        "holdout_sil_z": 24.45,
+        "holdout_sil_p": 0.000999,
+        "train_vs_holdout_overlap_ari": 0.2368,
+        "train_vs_holdout_overlap_ari_z": 6.02,
+        "train_vs_holdout_overlap_ari_p": 0.000999,
+        "train_vs_holdout_exact_match_rate": 0.5946,
+        "train_vs_holdout_both_ge2_ari": 0.1267,
+        "train_vs_holdout_both_ge2_exact_match": 0.5294,
+        "passed": false
+      },
+      "stability_gate": {
+        "n_bootstraps": 100,
+        "inscription_bootstrap_ari_mean": 0.4986,
+        "inscription_bootstrap_ari_std": 0.1152,
+        "inscription_bootstrap_ari_p05": 0.3035,
+        "inscription_bootstrap_ari_median": 0.5232,
+        "inscription_bootstrap_ari_p95": 0.6955,
+        "word_bootstrap_ari_mean": 0.7752,
+        "word_bootstrap_ari_p05": 0.5054,
+        "passed": false
+      },
+      "all_three_gates_passed": false,
+      "verdict": "SUGGESTIVE",
+      "ablation_alignment_vs_full": {
+        "n_common_recurring_words": 153,
+        "ari_vs_full_features": 0.4303,
+        "hungarian_agreement_rate": 0.7255,
+        "per_reference_cluster_recovery": {
+          "ref_cluster_0": 0.286,
+          "ref_cluster_1": 0.935,
+          "ref_cluster_2": 0.909,
+          "ref_cluster_3": 0.721,
+          "ref_cluster_4": 1.0
+        }
+      },
+      "cluster_profiles": [
+        {
+          "cluster_id": 3,
+          "n_recurring_words": 69,
+          "n_confident_words": 38,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 0.983,
+          "nodule_roundel_rate_mean": 0.015,
+          "tablet_header_rate_mean": 0.086,
+          "followed_by_num_rate_mean": 0.917,
+          "numeral_free_doc_rate_mean": 0.017,
+          "co_KURO_mean": 0.172,
+          "syllable_length_mean": 2.68,
+          "top_words": [
+            "KU-RO",
+            "KI-RO",
+            "KU-PA₃-NU",
+            "DA-RE",
+            "DI-NA-U",
+            "MA-DI",
+            "SA-RU",
+            "KU-NI-SU"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_recurring_words": 42,
+          "n_confident_words": 32,
+          "stone_ritual_rate_mean": 0.084,
+          "clay_tablet_rate_mean": 0.49,
+          "nodule_roundel_rate_mean": 0.288,
+          "tablet_header_rate_mean": 0.757,
+          "followed_by_num_rate_mean": 0.191,
+          "numeral_free_doc_rate_mean": 0.62,
+          "co_KURO_mean": 0.013,
+          "syllable_length_mean": 2.64,
+          "top_words": [
+            "A-TA-I-*301-WA-JA",
+            "A-DU",
+            "I-RA₂",
+            "KA-PA",
+            "SI-KA",
+            "DA-KA",
+            "I-DA",
+            "*86-RO"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "n_recurring_words": 23,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.342,
+          "clay_tablet_rate_mean": 0.478,
+          "nodule_roundel_rate_mean": 0.043,
+          "tablet_header_rate_mean": 0.38,
+          "followed_by_num_rate_mean": 0.304,
+          "numeral_free_doc_rate_mean": 0.493,
+          "co_KURO_mean": 0.054,
+          "syllable_length_mean": 2.83,
+          "top_words": [
+            "JA-SA-SA-RA-ME",
+            "SI-RU-TE",
+            "I-PI-NA-MA",
+            "U-NA-KA-NA-SI",
+            "*21F-*118",
+            "A-RA",
+            "A-NE",
+            "AU-SI-RE"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "n_recurring_words": 10,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 1.0,
+          "nodule_roundel_rate_mean": 0.0,
+          "tablet_header_rate_mean": 0.51,
+          "followed_by_num_rate_mean": 0.53,
+          "numeral_free_doc_rate_mean": 0.005,
+          "co_KURO_mean": 0.065,
+          "syllable_length_mean": 2.7,
+          "top_words": [
+            "SA-RA₂",
+            "A-PA-RA-NE",
+            "A-SI-JA-KA",
+            "I-KA",
+            "I-QA-*118",
+            "JA-*21F",
+            "KI-RI-TA₂",
+            "PA-SE"
+          ]
+        },
+        {
+          "cluster_id": 0,
+          "n_recurring_words": 9,
+          "n_confident_words": 0,
+          "stone_ritual_rate_mean": 0.0,
+          "clay_tablet_rate_mean": 0.926,
+          "nodule_roundel_rate_mean": 0.074,
+          "tablet_header_rate_mean": 0.111,
+          "followed_by_num_rate_mean": 0.815,
+          "numeral_free_doc_rate_mean": 0.037,
+          "co_KURO_mean": 0.245,
+          "syllable_length_mean": 2.67,
+          "top_words": [
+            "DA-RI-DA",
+            "PA-SE-JA",
+            "PA₃-NI-NA",
+            "QA-QA-RU",
+            "DI-RI-NA",
+            "KU-RE",
+            "KU-RE-JU",
+            "PA₃-NI"
+          ]
+        }
+      ],
+      "coverage": {
+        "total_clean_lexical_words": 958,
+        "hapax_words_count1_unreliable": 805,
+        "hapax_pct": 84.03,
+        "recurring_words_ge2": 153,
+        "recurring_ge2_pct": 15.97,
+        "recurring_words_ge3": 64,
+        "confident_role_words_strict": 70,
+        "confident_role_pct_of_958": 7.31,
+        "confident_role_pct_of_recurring_ge2": 45.75,
+        "sensitivity_ge2_cons80_no_margin": 71,
+        "sensitivity_ge2_cons70_margin050": 83,
+        "sensitivity_ge3_strict": 33,
+        "confident_words_attested_in_holdout": 19,
+        "confident_words_holdout_consistent": 17,
+        "confident_holdout_consistency_rate": 0.8947,
+        "top_confident_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "count": 11,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.536,
+            "holdout_consistent": true
+          },
+          {
+            "word": "A-DU",
+            "count": 10,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.92,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.156,
+            "holdout_consistent": true
+          },
+          {
+            "word": "I-RA₂",
+            "count": 8,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.874,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-RE",
+            "count": 7,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.85,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.944,
+            "holdout_consistent": true
+          },
+          {
+            "word": "SI-KA",
+            "count": 6,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.874,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MA-DI",
+            "count": 6,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.96,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.329,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DI-NA-U",
+            "count": 6,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.87,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.134,
+            "holdout_consistent": null
+          },
+          {
+            "word": "SA-RU",
+            "count": 6,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.838,
+            "bootstraps_seen": 99,
+            "centroid_margin": 2.042,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-KA",
+            "count": 5,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 99,
+            "centroid_margin": 2.874,
+            "holdout_consistent": true
+          },
+          {
+            "word": "I-DA",
+            "count": 5,
+            "cluster_id": 1,
+            "bootstrap_consensus": 0.95,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.327,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KU-NI-SU",
+            "count": 5,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.87,
+            "bootstraps_seen": 100,
+            "centroid_margin": 0.73,
+            "holdout_consistent": false
+          },
+          {
+            "word": "KU-PA",
+            "count": 5,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.85,
+            "bootstraps_seen": 100,
+            "centroid_margin": 1.673,
+            "holdout_consistent": false
+          },
+          {
+            "word": "*86-RO",
+            "count": 4,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 99,
+            "centroid_margin": 2.874,
+            "holdout_consistent": true
+          },
+          {
+            "word": "JA-SA",
+            "count": 4,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 96,
+            "centroid_margin": 2.874,
+            "holdout_consistent": true
+          },
+          {
+            "word": "QA-*310-I",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.98,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.41,
+            "holdout_consistent": null
+          },
+          {
+            "word": "TA-NA-TI",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.979,
+            "bootstraps_seen": 96,
+            "centroid_margin": 1.833,
+            "holdout_consistent": null
+          },
+          {
+            "word": "SA-MA",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.918,
+            "bootstraps_seen": 98,
+            "centroid_margin": 0.969,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MI-NU-TE",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.899,
+            "bootstraps_seen": 99,
+            "centroid_margin": 1.179,
+            "holdout_consistent": null
+          },
+          {
+            "word": "PA-JA-RE",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.88,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.568,
+            "holdout_consistent": true
+          },
+          {
+            "word": "DA-SI-*118",
+            "count": 4,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.85,
+            "bootstraps_seen": 100,
+            "centroid_margin": 2.64,
+            "holdout_consistent": true
+          },
+          {
+            "word": "*21F-TU-NE",
+            "count": 3,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 98,
+            "centroid_margin": 1.935,
+            "holdout_consistent": null
+          },
+          {
+            "word": "A-MA",
+            "count": 3,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 97,
+            "centroid_margin": 2.874,
+            "holdout_consistent": true
+          },
+          {
+            "word": "KA-KU-PA",
+            "count": 3,
+            "cluster_id": 1,
+            "bootstrap_consensus": 1.0,
+            "bootstraps_seen": 97,
+            "centroid_margin": 2.64,
+            "holdout_consistent": true
+          },
+          {
+            "word": "MA-RU-ME",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.982,
+            "bootstraps_seen": 57,
+            "centroid_margin": 1.667,
+            "holdout_consistent": null
+          },
+          {
+            "word": "DI-DE-RU",
+            "count": 3,
+            "cluster_id": 3,
+            "bootstrap_consensus": 0.979,
+            "bootstraps_seen": 96,
+            "centroid_margin": 1.967,
+            "holdout_consistent": null
+          }
+        ]
+      }
+    }
+  },
+  "summary_verdicts": {
+    "overlap_published_90_322": "NULL",
+    "overlap_corrected_true_support": "NULL",
+    "word_length_published_90_322": "SUGGESTIVE",
+    "word_length_corrected_true_support": "SUGGESTIVE",
+    "stone_affixes_published_90_322": "CONFIRMED",
+    "stone_affixes_corrected_true_support": "CONFIRMED",
+    "role_clusters_published_19feat": "SUGGESTIVE",
+    "role_clusters_corrected_19feat": "SUGGESTIVE",
+    "role_clusters_ablated_16feat_no_support": "SUGGESTIVE",
+    "role_clusters_strict_15feat_text_only": "SUGGESTIVE"
+  }
+}

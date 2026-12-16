@@ -208,6 +208,23 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "bounded_underdetermined_suggestive": p3["summary"]["bounded_underdetermined_ledgers_suggestive"],
         }
 
+    if dest_name == "11b_internal_structure_audit.json":
+        sv = data["summary_verdicts"]
+        a1 = data["audit_1_overlap_null"]
+        a45 = data["audit_4_and_5_role_clusters_and_coverage"]
+        return {
+            "thresholds_sha256": data["preregistered_thresholds_sha256"][:16],
+            "zakros_misclassified_records": a1["zakros_support_bug_finding"]["n_misclassified_zakros_records"],
+            "overlap_verdict_90_322": sv["overlap_published_90_322"],
+            "overlap_verdict_corrected": sv["overlap_corrected_true_support"],
+            "length_verdict_corrected": sv["word_length_corrected_true_support"],
+            "stone_affixes_verdict_corrected": sv["stone_affixes_corrected_true_support"],
+            "role_clusters_verdict_19feat": sv["role_clusters_corrected_19feat"],
+            "role_clusters_verdict_no_support": sv["role_clusters_ablated_16feat_no_support"],
+            "confident_role_coverage_19feat": a45["corrected_19feat_with_support_flags"]["coverage"]["confident_role_words_strict"],
+            "confident_role_coverage_no_support": a45["ablated_16feat_no_support_flags"]["coverage"]["confident_role_words_strict"],
+        }
+
     return {}
 
 
@@ -356,8 +373,8 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "phase": "Phase 11",
         "source": "data/processed/internal_structure_report.json",
         "dest": "11_internal_structural_decipherment.json",
-        "title": "Internal Structural Sprint: Functional Role Glossary, Stone vs. Clay Grammar & Joint Ledger Audit",
-        "status": "CONFIRMED",
+        "title": "Internal Structural Sprint (Zakros ZA Fix Applied — See 11B Audit for Null/Suggestive Gates)",
+        "status": "AUDITED (SEE 11B)",
         "reproduce_command": "glypheion internal-structure",
         "figure": None,
         "test_suite": "tests/test_internal_structure.py",
@@ -366,11 +383,31 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "phase": "Phase 11 (TXT)",
         "source": "outputs/internal_structure_report.txt",
         "dest": "11_internal_structural_decipherment.txt",
-        "title": "Plain-Text Internal Structural Decipherment Sprint Report",
-        "status": "CONFIRMED",
+        "title": "Plain-Text Internal Structural Decipherment Sprint Report (Zakros ZA Fix Applied)",
+        "status": "AUDITED (SEE 11B)",
         "reproduce_command": "glypheion internal-structure",
         "figure": None,
         "test_suite": "tests/test_internal_structure.py",
+    },
+    {
+        "phase": "Phase 11B (Audit)",
+        "source": "data/processed/internal_structure_audit_report.json",
+        "dest": "11b_internal_structure_audit.json",
+        "title": "Pre-Registered Audit of Phase 11 (Overlap Null, Non-Formula Length/Affixes, Role Holdout/ARI & Coverage)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-internal-structure",
+        "figure": None,
+        "test_suite": "tests/test_internal_structure_audit.py",
+    },
+    {
+        "phase": "Phase 11B (Audit TXT)",
+        "source": "outputs/internal_structure_audit_report.txt",
+        "dest": "11b_internal_structure_audit.txt",
+        "title": "Plain-Text Pre-Registered Methodological Audit of Phase 11",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-internal-structure",
+        "figure": None,
+        "test_suite": "tests/test_internal_structure_audit.py",
     },
 ]
 

@@ -20,18 +20,18 @@
       "hapax_words_projected_to_centroids": 805,
       "n_clusters": 5,
       "full_vocab_role_distribution": {
-        "Recipient / Line-Entry & Total-Linked Ledger Words": 419,
-        "Sealing, Nodule & Short-Tag Words": 244,
-        "Stone Ritual Formula Words": 126,
-        "Clay Ledger Headers & Administrative Operators": 113,
-        "Commodity-Context & Personnel/Vessel Modifiers": 56
+        "Recipient / Line-Entry & Total-Linked Ledger Words": 471,
+        "Clay Ledger Headers & Administrative Operators": 211,
+        "Stone Ritual Formula Words": 148,
+        "Sealing, Nodule & Short-Tag Words": 71,
+        "Commodity-Context & Personnel/Vessel Modifiers": 57
       }
     },
     "global_cluster_separation_gate": {
-      "observed_silhouette": 0.2333,
-      "null_mean_silhouette": 0.0693,
-      "null_std_silhouette": 0.016,
-      "z_score": 10.22,
+      "observed_silhouette": 0.2679,
+      "null_mean_silhouette": 0.0739,
+      "null_std_silhouette": 0.0183,
+      "z_score": 10.62,
       "p_raw": 0.0005,
       "p_holm": 0.0005,
       "verdict": "CONFIRMED"
@@ -42,48 +42,48 @@
         "role_name": "Recipient / Line-Entry & Total-Linked Ledger Words",
         "plain_english_description": "Words appearing directly before quantities on clay ledgers and frequently co-occurring with totals (KU-RO) and staples.",
         "verdict": "CONFIRMED",
-        "n_recurring_words": 71,
-        "total_token_occurrences": 255,
-        "top_z_score": 7.87,
+        "n_recurring_words": 87,
+        "total_token_occurrences": 308,
+        "top_z_score": 8.3,
         "best_p_holm": 0.00668,
         "confirmed_enrichments": [
           {
             "axis": "followed_by_num_rate",
             "description": "Followed immediately by numeral",
-            "observed": 0.8781,
-            "null_mean": 0.5942,
-            "z_score": 7.87,
+            "observed": 0.8369,
+            "null_mean": 0.5945,
+            "z_score": 8.3,
             "p_holm": 0.00668
           },
           {
             "axis": "clay_tablet_rate",
             "description": "Clay tablet concentration",
-            "observed": 0.8468,
-            "null_mean": 0.672,
-            "z_score": 4.74,
+            "observed": 0.9891,
+            "null_mean": 0.7694,
+            "z_score": 8.06,
             "p_holm": 0.00668
           }
         ],
         "feature_profile": {
-          "line_initial_rate": 0.9852,
-          "line_medial_rate": 0.0038,
-          "line_final_rate": 0.011,
-          "tablet_header_rate": 0.1072,
-          "followed_by_num_rate": 0.8781,
-          "preceded_by_num_rate": 0.7239,
-          "numeral_free_doc_rate": 0.0258,
-          "stone_ritual_rate": 0.1433,
-          "clay_tablet_rate": 0.8468,
-          "nodule_roundel_rate": 0.0075,
-          "co_VIN": 0.0638,
-          "co_OLE": 0.0167,
-          "co_GRA": 0.0768,
-          "co_NI": 0.0429,
-          "co_VIR": 0.041,
-          "co_VESSEL": 0.0045,
-          "co_KURO": 0.1581,
-          "co_KIRO": 0.0601,
-          "syllable_length": 2.662
+          "line_initial_rate": 0.9554,
+          "line_medial_rate": 0.0184,
+          "line_final_rate": 0.0262,
+          "tablet_header_rate": 0.1732,
+          "followed_by_num_rate": 0.8369,
+          "preceded_by_num_rate": 0.6668,
+          "numeral_free_doc_rate": 0.0261,
+          "stone_ritual_rate": 0.0,
+          "clay_tablet_rate": 0.9891,
+          "nodule_roundel_rate": 0.0061,
+          "co_VIN": 0.0695,
+          "co_OLE": 0.042,
+          "co_GRA": 0.0974,
+          "co_NI": 0.0655,
+          "co_VIR": 0.0463,
+          "co_VESSEL": 0.0037,
+          "co_KURO": 0.1465,
+          "co_KIRO": 0.0573,
+          "syllable_length": 2.6322
         },
         "top_exemplar_words": [
           {
@@ -106,6 +106,17 @@
               "HT15",
               "HT30",
               "HT34"
+            ]
+          },
+          {
+            "word": "A-DU",
+            "count": 10,
+            "sites": 3,
+            "sample_inscriptions": [
+              "HT85a",
+              "HT86a",
+              "HT88",
+              "HT92"
             ]
           },
           {
@@ -139,6 +150,17 @@
               "HT9b",
               "HT16",
               "HT25a"
+            ]
+          },
+          {
+            "word": "KA-PA",
+            "count": 6,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HT6a",
+              "HT8b",
+              "HT94a",
+              "HT102"
             ]
           },
           {
@@ -195,99 +217,66 @@
               "HT119",
               "HT122a"
             ]
-          },
-          {
-            "word": "A-SE",
-            "count": 4,
-            "sites": 2,
-            "sample_inscriptions": [
-              "HT81",
-              "HT93a",
-              "HT132",
-              "ZAZb3"
-            ]
-          },
-          {
-            "word": "DA-ME",
-            "count": 4,
-            "sites": 1,
-            "sample_inscriptions": [
-              "HT86a",
-              "HT95a",
-              "HT95b",
-              "HT120"
-            ]
           }
         ]
       },
       {
-        "cluster_id": 4,
-        "role_name": "Sealing, Nodule & Short-Tag Words",
-        "plain_english_description": "Words predominantly stamped or incised on clay nodules, roundels, and brief administrative sealings.",
+        "cluster_id": 2,
+        "role_name": "Clay Ledger Headers & Administrative Operators",
+        "plain_english_description": "Words concentrated at tablet openings and line-initial positions, framing palace accounting lists.",
         "verdict": "CONFIRMED",
-        "n_recurring_words": 31,
-        "total_token_occurrences": 96,
-        "top_z_score": 8.89,
+        "n_recurring_words": 29,
+        "total_token_occurrences": 80,
+        "top_z_score": 8.44,
         "best_p_holm": 0.00668,
         "confirmed_enrichments": [
           {
             "axis": "numeral_free_doc_rate",
             "description": "Numeral-free inscription context",
-            "observed": 0.8266,
-            "null_mean": 0.2546,
-            "z_score": 8.89,
-            "p_holm": 0.00668
-          },
-          {
-            "axis": "tablet_header_rate",
-            "description": "Tablet-opening header position",
-            "observed": 0.8226,
-            "null_mean": 0.3443,
-            "z_score": 7.69,
+            "observed": 0.8247,
+            "null_mean": 0.2555,
+            "z_score": 8.44,
             "p_holm": 0.00668
           },
           {
             "axis": "nodule_roundel_rate",
             "description": "Nodule / roundel concentration",
-            "observed": 0.3952,
-            "null_mean": 0.0904,
-            "z_score": 7.23,
+            "observed": 0.4569,
+            "null_mean": 0.0972,
+            "z_score": 7.9,
+            "p_holm": 0.00668
+          },
+          {
+            "axis": "tablet_header_rate",
+            "description": "Tablet-opening header position",
+            "observed": 0.8103,
+            "null_mean": 0.3435,
+            "z_score": 7.21,
             "p_holm": 0.00668
           }
         ],
         "feature_profile": {
-          "line_initial_rate": 0.9935,
-          "line_medial_rate": 0.0065,
+          "line_initial_rate": 1.0,
+          "line_medial_rate": 0.0,
           "line_final_rate": 0.0,
-          "tablet_header_rate": 0.8226,
-          "followed_by_num_rate": 0.1062,
-          "preceded_by_num_rate": 0.0484,
-          "numeral_free_doc_rate": 0.8266,
-          "stone_ritual_rate": 0.2177,
-          "clay_tablet_rate": 0.207,
-          "nodule_roundel_rate": 0.3952,
+          "tablet_header_rate": 0.8103,
+          "followed_by_num_rate": 0.1034,
+          "preceded_by_num_rate": 0.0517,
+          "numeral_free_doc_rate": 0.8247,
+          "stone_ritual_rate": 0.0661,
+          "clay_tablet_rate": 0.2845,
+          "nodule_roundel_rate": 0.4569,
           "co_VIN": 0.0,
           "co_OLE": 0.0,
-          "co_GRA": 0.0065,
+          "co_GRA": 0.0,
           "co_NI": 0.0,
-          "co_VIR": 0.043,
-          "co_VESSEL": 0.0054,
-          "co_KURO": 0.0054,
-          "co_KIRO": 0.0054,
-          "syllable_length": 2.7419
+          "co_VIR": 0.046,
+          "co_VESSEL": 0.0057,
+          "co_KURO": 0.0057,
+          "co_KIRO": 0.0057,
+          "syllable_length": 2.6552
         },
         "top_exemplar_words": [
-          {
-            "word": "A-TA-I-*301-WA-JA",
-            "count": 11,
-            "sites": 5,
-            "sample_inscriptions": [
-              "IOZa2",
-              "IOZa3",
-              "IOZa7",
-              "KOZa1"
-            ]
-          },
           {
             "word": "I-RA₂",
             "count": 8,
@@ -319,17 +308,6 @@
               "HTWa1002",
               "HTWa1003",
               "HTWa1004"
-            ]
-          },
-          {
-            "word": "I-DA",
-            "count": 5,
-            "sites": 3,
-            "sample_inscriptions": [
-              "NEZa1",
-              "PKZa17",
-              "PKZa18",
-              "ZA21b"
             ]
           },
           {
@@ -403,6 +381,24 @@
               "HTWc3001",
               "HTWc3002"
             ]
+          },
+          {
+            "word": "*301-*301",
+            "count": 2,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HTWa1029",
+              "HTWa1030"
+            ]
+          },
+          {
+            "word": "*306-TA-JE",
+            "count": 2,
+            "sites": 2,
+            "sample_inscriptions": [
+              "ARKHZc8",
+              "FOZc1"
+            ]
           }
         ]
       },
@@ -411,42 +407,61 @@
         "role_name": "Stone Ritual Formula Words",
         "plain_english_description": "Words concentrated on numeral-free carved stone offering tables and ritual supports rather than clay receipts.",
         "verdict": "CONFIRMED",
-        "n_recurring_words": 22,
-        "total_token_occurrences": 61,
-        "top_z_score": 4.7,
+        "n_recurring_words": 18,
+        "total_token_occurrences": 64,
+        "top_z_score": 8.91,
         "best_p_holm": 0.00668,
         "confirmed_enrichments": [
           {
             "axis": "stone_ritual_rate",
             "description": "Stone / ritual support concentration",
-            "observed": 0.5011,
-            "null_mean": 0.1856,
-            "z_score": 4.7,
+            "observed": 0.5254,
+            "null_mean": 0.074,
+            "z_score": 8.91,
+            "p_holm": 0.00668
+          },
+          {
+            "axis": "numeral_free_doc_rate",
+            "description": "Numeral-free inscription context",
+            "observed": 0.7061,
+            "null_mean": 0.2555,
+            "z_score": 5.07,
             "p_holm": 0.00668
           }
         ],
         "feature_profile": {
-          "line_initial_rate": 0.3988,
-          "line_medial_rate": 0.2592,
-          "line_final_rate": 0.342,
-          "tablet_header_rate": 0.3972,
-          "followed_by_num_rate": 0.303,
-          "preceded_by_num_rate": 0.1742,
-          "numeral_free_doc_rate": 0.5,
-          "stone_ritual_rate": 0.5011,
-          "clay_tablet_rate": 0.3561,
-          "nodule_roundel_rate": 0.0455,
-          "co_VIN": 0.0682,
-          "co_OLE": 0.0227,
-          "co_GRA": 0.0795,
-          "co_NI": 0.0492,
-          "co_VIR": 0.0455,
+          "line_initial_rate": 0.4115,
+          "line_medial_rate": 0.2538,
+          "line_final_rate": 0.3347,
+          "tablet_header_rate": 0.4206,
+          "followed_by_num_rate": 0.1551,
+          "preceded_by_num_rate": 0.0833,
+          "numeral_free_doc_rate": 0.7061,
+          "stone_ritual_rate": 0.5254,
+          "clay_tablet_rate": 0.2444,
+          "nodule_roundel_rate": 0.0556,
+          "co_VIN": 0.0833,
+          "co_OLE": 0.0278,
+          "co_GRA": 0.0528,
+          "co_NI": 0.0417,
+          "co_VIR": 0.0556,
           "co_VESSEL": 0.0,
-          "co_KURO": 0.0568,
-          "co_KIRO": 0.0568,
-          "syllable_length": 2.8636
+          "co_KURO": 0.0417,
+          "co_KIRO": 0.0417,
+          "syllable_length": 3.0556
         },
         "top_exemplar_words": [
+          {
+            "word": "A-TA-I-*301-WA-JA",
+            "count": 11,
+            "sites": 5,
+            "sample_inscriptions": [
+              "IOZa2",
+              "IOZa3",
+              "IOZa7",
+              "KOZa1"
+            ]
+          },
           {
             "word": "JA-SA-SA-RA-ME",
             "count": 7,
@@ -481,6 +496,17 @@
             ]
           },
           {
+            "word": "I-DA",
+            "count": 5,
+            "sites": 3,
+            "sample_inscriptions": [
+              "NEZa1",
+              "PKZa17",
+              "PKZa18",
+              "ZA21b"
+            ]
+          },
+          {
             "word": "U-NA-KA-NA-SI",
             "count": 4,
             "sites": 3,
@@ -492,31 +518,12 @@
             ]
           },
           {
-            "word": "*21F-*118",
-            "count": 3,
-            "sites": 2,
-            "sample_inscriptions": [
-              "KH88",
-              "ZA5a",
-              "ZA14"
-            ]
-          },
-          {
             "word": "A-NE",
             "count": 2,
             "sites": 2,
             "sample_inscriptions": [
               "PKZa12",
               "THEZb3"
-            ]
-          },
-          {
-            "word": "AU-SI-RE",
-            "count": 2,
-            "sites": 1,
-            "sample_inscriptions": [
-              "PH(?)31a",
-              "PH(?)31b"
             ]
           },
           {
@@ -538,14 +545,6 @@
             ]
           },
           {
-            "word": "I-SE",
-            "count": 2,
-            "sites": 1,
-            "sample_inscriptions": [
-              "ZA6a"
-            ]
-          },
-          {
             "word": "I-SI",
             "count": 2,
             "sites": 2,
@@ -562,56 +561,57 @@
               "HT25b",
               "IOZa12"
             ]
+          },
+          {
+            "word": "JA-JA",
+            "count": 2,
+            "sites": 2,
+            "sample_inscriptions": [
+              "PKZa18",
+              "SYZa8"
+            ]
           }
         ]
       },
       {
-        "cluster_id": 3,
-        "role_name": "Clay Ledger Headers & Administrative Operators",
-        "plain_english_description": "Words concentrated at tablet openings and line-initial positions, framing palace accounting lists.",
+        "cluster_id": 4,
+        "role_name": "Sealing, Nodule & Short-Tag Words",
+        "plain_english_description": "Words predominantly stamped or incised on clay nodules, roundels, and brief administrative sealings.",
         "verdict": "CONFIRMED",
-        "n_recurring_words": 21,
-        "total_token_occurrences": 81,
-        "top_z_score": 9.66,
+        "n_recurring_words": 11,
+        "total_token_occurrences": 41,
+        "top_z_score": 10.0,
         "best_p_holm": 0.00668,
         "confirmed_enrichments": [
           {
             "axis": "co_staples_mean",
             "description": "Co-occurrence with staple commodities (VIN/OLE/GRA/NI)",
-            "observed": 0.3643,
-            "null_mean": 0.0829,
-            "z_score": 9.66,
-            "p_holm": 0.00668
-          },
-          {
-            "axis": "clay_tablet_rate",
-            "description": "Clay tablet concentration",
-            "observed": 0.9762,
-            "null_mean": 0.6735,
-            "z_score": 3.55,
+            "observed": 0.5062,
+            "null_mean": 0.0838,
+            "z_score": 10.0,
             "p_holm": 0.00668
           }
         ],
         "feature_profile": {
-          "line_initial_rate": 0.9762,
-          "line_medial_rate": 0.0238,
+          "line_initial_rate": 0.9545,
+          "line_medial_rate": 0.0455,
           "line_final_rate": 0.0,
-          "tablet_header_rate": 0.4944,
-          "followed_by_num_rate": 0.5683,
-          "preceded_by_num_rate": 0.3706,
-          "numeral_free_doc_rate": 0.023,
-          "stone_ritual_rate": 0.0238,
-          "clay_tablet_rate": 0.9762,
+          "tablet_header_rate": 0.5545,
+          "followed_by_num_rate": 0.5121,
+          "preceded_by_num_rate": 0.3182,
+          "numeral_free_doc_rate": 0.0045,
+          "stone_ritual_rate": 0.0,
+          "clay_tablet_rate": 1.0,
           "nodule_roundel_rate": 0.0,
-          "co_VIN": 0.2365,
-          "co_OLE": 0.3933,
-          "co_GRA": 0.4956,
-          "co_NI": 0.3317,
-          "co_VIR": 0.0972,
-          "co_VESSEL": 0.0036,
-          "co_KURO": 0.0794,
-          "co_KIRO": 0.0127,
-          "syllable_length": 2.5714
+          "co_VIN": 0.3136,
+          "co_OLE": 0.5258,
+          "co_GRA": 0.7629,
+          "co_NI": 0.4227,
+          "co_VIR": 0.0841,
+          "co_VESSEL": 0.0068,
+          "co_KURO": 0.0591,
+          "co_KIRO": 0.0045,
+          "syllable_length": 2.7273
         },
         "top_exemplar_words": [
           {
@@ -626,61 +626,6 @@
             ]
           },
           {
-            "word": "A-DU",
-            "count": 10,
-            "sites": 3,
-            "sample_inscriptions": [
-              "HT85a",
-              "HT86a",
-              "HT88",
-              "HT92"
-            ]
-          },
-          {
-            "word": "KA-PA",
-            "count": 6,
-            "sites": 1,
-            "sample_inscriptions": [
-              "HT6a",
-              "HT8b",
-              "HT94a",
-              "HT102"
-            ]
-          },
-          {
-            "word": "JE-DI",
-            "count": 4,
-            "sites": 1,
-            "sample_inscriptions": [
-              "HT8a",
-              "HT36",
-              "HT122b",
-              "HT140"
-            ]
-          },
-          {
-            "word": "KI-RE-TA-NA",
-            "count": 4,
-            "sites": 1,
-            "sample_inscriptions": [
-              "HT2",
-              "HT8a",
-              "HT108",
-              "HT120"
-            ]
-          },
-          {
-            "word": "SA-RO",
-            "count": 4,
-            "sites": 1,
-            "sample_inscriptions": [
-              "HT9a",
-              "HT17",
-              "HT19",
-              "HT42+59"
-            ]
-          },
-          {
             "word": "A-KA-RU",
             "count": 3,
             "sites": 1,
@@ -688,25 +633,6 @@
               "HT2",
               "HT86a",
               "HT86b"
-            ]
-          },
-          {
-            "word": "TE-RI",
-            "count": 3,
-            "sites": 3,
-            "sample_inscriptions": [
-              "HT91",
-              "PH(?)31b",
-              "ARKH6"
-            ]
-          },
-          {
-            "word": "U-*34-SI",
-            "count": 3,
-            "sites": 1,
-            "sample_inscriptions": [
-              "HT15",
-              "HT140"
             ]
           },
           {
@@ -735,18 +661,72 @@
               "HT91",
               "HT102"
             ]
+          },
+          {
+            "word": "I-QA-*118",
+            "count": 2,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HT44a",
+              "HT131a"
+            ]
+          },
+          {
+            "word": "JA-*21F",
+            "count": 2,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HT28a",
+              "HT28b"
+            ]
+          },
+          {
+            "word": "KI-RI-TA₂",
+            "count": 2,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HT114a",
+              "HT121"
+            ]
+          },
+          {
+            "word": "PA-SE",
+            "count": 2,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HT18",
+              "HT27b"
+            ]
+          },
+          {
+            "word": "PU-RA₂",
+            "count": 2,
+            "sites": 1,
+            "sample_inscriptions": [
+              "HT28b",
+              "HT116a"
+            ]
+          },
+          {
+            "word": "QA-NU-MA",
+            "count": 2,
+            "sites": 2,
+            "sample_inscriptions": [
+              "HT116a",
+              "KH88"
+            ]
           }
         ]
       },
       {
-        "cluster_id": 2,
+        "cluster_id": 3,
         "role_name": "Commodity-Context & Personnel/Vessel Modifiers",
         "plain_english_description": "Words disproportionately paired with staple commodities (wine, grain, oil, figs), personnel (VIR), or vessel ideograms.",
         "verdict": "SUGGESTIVE",
         "n_recurring_words": 8,
         "total_token_occurrences": 20,
-        "top_z_score": 2.8,
-        "best_p_holm": 0.23496,
+        "top_z_score": 2.81,
+        "best_p_holm": 0.237615,
         "confirmed_enrichments": [],
         "feature_profile": {
           "line_initial_rate": 1.0,
@@ -861,11 +841,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.521,
+        "centroid_margin": 1.486,
         "header_rate": 0.027,
         "followed_by_num_rate": 0.946,
-        "stone_ritual_rate": 0.027,
-        "clay_tablet_rate": 0.973,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT9a",
           "HT9b",
@@ -879,9 +859,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 2.252,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 1.334,
         "header_rate": 0.1,
         "followed_by_num_rate": 0.8,
         "stone_ritual_rate": 0.0,
@@ -901,7 +881,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.616,
+        "centroid_margin": 2.258,
         "header_rate": 0.188,
         "followed_by_num_rate": 0.875,
         "stone_ritual_rate": 0.0,
@@ -923,9 +903,9 @@
           "Syme",
           "Troullos"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 1.246,
+        "assigned_cluster_id": 0,
+        "assigned_role": "Stone Ritual Formula Words",
+        "centroid_margin": 0.122,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.091,
         "stone_ritual_rate": 1.0,
@@ -945,9 +925,9 @@
           "Khania",
           "Tylissos"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.49,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 1.126,
         "header_rate": 0.7,
         "followed_by_num_rate": 0.3,
         "stone_ritual_rate": 0.0,
@@ -965,9 +945,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.427,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.675,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -988,7 +968,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.97,
+        "centroid_margin": 2.84,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1010,7 +990,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.992,
+        "centroid_margin": 2.038,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.857,
         "stone_ritual_rate": 0.0,
@@ -1034,7 +1014,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 2.0,
+        "centroid_margin": 3.174,
         "header_rate": 0.286,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.857,
@@ -1058,7 +1038,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.803,
+        "centroid_margin": 2.844,
         "header_rate": 0.286,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 1.0,
@@ -1079,7 +1059,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.558,
+        "centroid_margin": 3.177,
         "header_rate": 0.167,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1103,7 +1083,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.711,
+        "centroid_margin": 2.973,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 1.0,
@@ -1121,9 +1101,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.309,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 1.234,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -1144,7 +1124,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 3.164,
+        "centroid_margin": 3.09,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1164,7 +1144,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.157,
+        "centroid_margin": 2.789,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1182,9 +1162,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.427,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.675,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -1202,9 +1182,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.427,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.675,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -1224,13 +1204,13 @@
           "Palaikastro",
           "Zakros"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.374,
+        "assigned_cluster_id": 0,
+        "assigned_role": "Stone Ritual Formula Words",
+        "centroid_margin": 0.158,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.2,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.6,
+        "clay_tablet_rate": 0.4,
         "sample_inscriptions": [
           "NEZa1",
           "PKZa17",
@@ -1246,7 +1226,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.373,
+        "centroid_margin": 2.566,
         "header_rate": 0.2,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1268,11 +1248,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.575,
+        "centroid_margin": 2.768,
         "header_rate": 0.2,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.4,
-        "clay_tablet_rate": 0.4,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 0.8,
         "sample_inscriptions": [
           "HT110a",
           "HTWa1020",
@@ -1288,7 +1268,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.121,
+        "centroid_margin": 2.022,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1306,9 +1286,9 @@
         "sites": [
           "Khania"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.427,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.675,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -1329,10 +1309,10 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.444,
+        "centroid_margin": 1.021,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
-        "stone_ritual_rate": 0.25,
+        "stone_ritual_rate": 0.0,
         "clay_tablet_rate": 0.75,
         "sample_inscriptions": [
           "HT81",
@@ -1349,7 +1329,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.495,
+        "centroid_margin": 1.506,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1367,9 +1347,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 3.17,
+        "centroid_margin": 3.207,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1389,7 +1369,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.552,
+        "centroid_margin": 2.429,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1410,9 +1390,9 @@
           "Phaistos",
           "Samothrace"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.414,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.046,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.25,
@@ -1430,9 +1410,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.384,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 1.064,
         "header_rate": 0.75,
         "followed_by_num_rate": 0.75,
         "stone_ritual_rate": 0.0,
@@ -1450,9 +1430,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.149,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.848,
         "header_rate": 0.25,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1472,7 +1452,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.602,
+        "centroid_margin": 2.85,
         "header_rate": 0.25,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1493,11 +1473,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 3.097,
+        "centroid_margin": 3.024,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.25,
-        "clay_tablet_rate": 0.75,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT8b",
           "HT29",
@@ -1513,7 +1493,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.85,
+        "centroid_margin": 3.316,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1534,11 +1514,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.494,
+        "centroid_margin": 2.813,
         "header_rate": 0.25,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.25,
-        "clay_tablet_rate": 0.75,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT6b",
           "HT10a",
@@ -1552,9 +1532,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.09,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.801,
         "header_rate": 0.25,
         "followed_by_num_rate": 0.75,
         "stone_ritual_rate": 0.0,
@@ -1574,7 +1554,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.932,
+        "centroid_margin": 3.023,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1596,7 +1576,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.498,
+        "centroid_margin": 1.781,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 1.0,
@@ -1614,9 +1594,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.692,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.92,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1634,13 +1614,13 @@
           "Khania",
           "Zakros"
         ],
-        "assigned_cluster_id": 0,
-        "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.847,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 1.233,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.667,
-        "stone_ritual_rate": 0.667,
-        "clay_tablet_rate": 0.333,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "KH88",
           "ZA5a",
@@ -1655,7 +1635,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.265,
+        "centroid_margin": 0.535,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1674,11 +1654,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.97,
+        "centroid_margin": 2.586,
         "header_rate": 0.333,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA4a",
           "ZA5b",
@@ -1693,7 +1673,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.598,
+        "centroid_margin": 2.475,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1712,9 +1692,9 @@
           "Petras",
           "Syme"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.631,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.701,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.333,
         "stone_ritual_rate": 0.333,
@@ -1731,9 +1711,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 1.406,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 0.54,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.333,
         "stone_ritual_rate": 0.0,
@@ -1752,13 +1732,13 @@
           "Malia",
           "Zakros"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.296,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 2.071,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
-        "stone_ritual_rate": 0.667,
-        "clay_tablet_rate": 0.333,
+        "stone_ritual_rate": 0.333,
+        "clay_tablet_rate": 0.667,
         "sample_inscriptions": [
           "MA1b",
           "ZA7b",
@@ -1775,7 +1755,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.252,
+        "centroid_margin": 1.196,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.333,
         "stone_ritual_rate": 0.0,
@@ -1795,7 +1775,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.268,
+        "centroid_margin": 0.368,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -1813,7 +1793,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.6,
+        "centroid_margin": 1.726,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1832,7 +1812,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.366,
+        "centroid_margin": 3.115,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1851,11 +1831,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.3,
+        "centroid_margin": 2.878,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA10a",
           "ZA10b",
@@ -1868,9 +1848,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.21,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.435,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.333,
         "stone_ritual_rate": 0.0,
@@ -1889,7 +1869,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.902,
+        "centroid_margin": 3.091,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1906,7 +1886,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.763,
+        "centroid_margin": 2.443,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -1923,9 +1903,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.696,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.834,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1944,7 +1924,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.356,
+        "centroid_margin": 1.223,
         "header_rate": 0.333,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1961,9 +1941,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 3.416,
+        "centroid_margin": 3.37,
         "header_rate": 0.333,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -1979,9 +1959,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 2.137,
+        "centroid_margin": 2.185,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2000,7 +1980,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.099,
+        "centroid_margin": 2.562,
         "header_rate": 0.333,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2020,7 +2000,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.371,
+        "centroid_margin": 1.733,
         "header_rate": 0.333,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -2039,11 +2019,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.665,
+        "centroid_margin": 3.282,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA4a",
           "ZA5b",
@@ -2058,7 +2038,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.495,
+        "centroid_margin": 0.477,
         "header_rate": 0.333,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2077,9 +2057,9 @@
           "Haghia Triada",
           "Phaistos"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.307,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 1.158,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.333,
         "stone_ritual_rate": 0.0,
@@ -2098,7 +2078,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.678,
+        "centroid_margin": 2.618,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2117,7 +2097,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.712,
+        "centroid_margin": 2.599,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2133,9 +2113,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.74,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.415,
         "header_rate": 0.667,
         "followed_by_num_rate": 0.667,
         "stone_ritual_rate": 0.0,
@@ -2151,9 +2131,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.427,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.675,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2170,9 +2150,9 @@
           "Arkhalkhori",
           "Fourni"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.918,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 2.782,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2188,9 +2168,9 @@
         "sites": [
           "Khania"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.427,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.675,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2207,9 +2187,9 @@
           "Khania",
           "Phaistos"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 1.907,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 1.689,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2228,7 +2208,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.335,
+        "centroid_margin": 1.969,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.5,
@@ -2247,7 +2227,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.749,
+        "centroid_margin": 0.838,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2263,9 +2243,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.744,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 1.507,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2284,11 +2264,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.897,
+        "centroid_margin": 2.705,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT25a",
           "ZA8"
@@ -2302,7 +2282,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.344,
+        "centroid_margin": 2.406,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2318,9 +2298,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 3.418,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 4.123,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2336,12 +2316,12 @@
         "sites": [
           "Zakros"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.872,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 1.879,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
-        "stone_ritual_rate": 1.0,
+        "stone_ritual_rate": 0.0,
         "clay_tablet_rate": 0.0,
         "sample_inscriptions": [
           "ZAWc2"
@@ -2353,9 +2333,9 @@
         "sites": [
           "Phaistos"
         ],
-        "assigned_cluster_id": 0,
-        "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.408,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.55,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2374,7 +2354,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.188,
+        "centroid_margin": 2.629,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2392,11 +2372,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.547,
+        "centroid_margin": 2.941,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA8",
           "ZA10a"
@@ -2410,7 +2390,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.437,
+        "centroid_margin": 1.407,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2427,7 +2407,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 3.066,
+        "centroid_margin": 3.282,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2446,7 +2426,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.745,
+        "centroid_margin": 3.017,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2462,9 +2442,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 3.291,
+        "centroid_margin": 3.282,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2480,9 +2460,9 @@
         "sites": [
           "Arkhalkhori"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.639,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 2.44,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2501,7 +2481,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 3.46,
+        "centroid_margin": 3.877,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.5,
@@ -2517,9 +2497,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 1.566,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 0.882,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2537,7 +2517,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.43,
+        "centroid_margin": 2.562,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 1.0,
@@ -2553,9 +2533,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 3.42,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 4.357,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2571,13 +2551,13 @@
         "sites": [
           "Zakros"
         ],
-        "assigned_cluster_id": 0,
-        "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.986,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 1.244,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA6a"
         ]
@@ -2591,7 +2571,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.769,
+        "centroid_margin": 0.34,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2610,7 +2590,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 2.584,
+        "centroid_margin": 2.484,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.5,
@@ -2626,9 +2606,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 3.033,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 3.638,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2647,7 +2627,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 2.546,
+        "centroid_margin": 3.192,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 1.0,
@@ -2666,7 +2646,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 2.992,
+        "centroid_margin": 2.82,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2684,11 +2664,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.055,
+        "centroid_margin": 2.289,
         "header_rate": 0.5,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA4a",
           "ZA15b"
@@ -2702,7 +2682,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.462,
+        "centroid_margin": 1.478,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2719,7 +2699,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.759,
+        "centroid_margin": 2.123,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2735,9 +2715,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.996,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.793,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2755,7 +2735,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 3.066,
+        "centroid_margin": 2.952,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2772,13 +2752,13 @@
           "Haghia Triada",
           "Zakros"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.109,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.887,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT103",
           "ZA8"
@@ -2790,9 +2770,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 1.1,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.141,
         "header_rate": 0.5,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2808,9 +2788,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 3.68,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 4.503,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2826,9 +2806,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.791,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 2.848,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2846,7 +2826,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.944,
+        "centroid_margin": 1.925,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2865,11 +2845,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.286,
+        "centroid_margin": 3.017,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA20",
           "ARKH2"
@@ -2881,9 +2861,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 2.618,
+        "centroid_margin": 2.637,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -2899,9 +2879,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 0.598,
+        "centroid_margin": 0.626,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2919,7 +2899,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.59,
+        "centroid_margin": 1.512,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2938,11 +2918,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.511,
+        "centroid_margin": 2.956,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "PK1",
           "ZA5b"
@@ -2954,9 +2934,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 0,
-        "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.669,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.092,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -2974,7 +2954,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.966,
+        "centroid_margin": 3.221,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -2992,7 +2972,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.991,
+        "centroid_margin": 2.911,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3010,7 +2990,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.557,
+        "centroid_margin": 2.507,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3027,9 +3007,9 @@
           "Inatos",
           "Kamilari"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.859,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 2.83,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -3046,13 +3026,13 @@
           "Haghia Triada",
           "Zakros"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 1.001,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.329,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT84",
           "ZA9"
@@ -3066,7 +3046,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.587,
+        "centroid_margin": 1.896,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3085,7 +3065,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.49,
+        "centroid_margin": 1.025,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -3101,9 +3081,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 0,
-        "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.406,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.643,
         "header_rate": 0.5,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3119,9 +3099,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 3.138,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 3.311,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3137,9 +3117,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 1.122,
+        "centroid_margin": 1.11,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3158,7 +3138,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.991,
+        "centroid_margin": 2.911,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3176,7 +3156,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.712,
+        "centroid_margin": 1.131,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3192,9 +3172,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 2.69,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 3.129,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3212,7 +3192,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 0.352,
+        "centroid_margin": 1.249,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3229,9 +3209,9 @@
           "Haghia Triada",
           "Khania"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 1.789,
+        "assigned_cluster_id": 4,
+        "assigned_role": "Sealing, Nodule & Short-Tag Words",
+        "centroid_margin": 0.736,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3247,9 +3227,9 @@
         "sites": [
           "Malia"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.624,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.478,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -3267,7 +3247,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.929,
+        "centroid_margin": 2.955,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3285,7 +3265,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.344,
+        "centroid_margin": 2.406,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3303,11 +3283,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.144,
+        "centroid_margin": 2.716,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA4a",
           "ZA15a"
@@ -3320,9 +3300,9 @@
           "Palaikastro",
           "Traostalos"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.185,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 1.248,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.5,
@@ -3339,9 +3319,9 @@
           "Malia",
           "Milos"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 1.325,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 1.263,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3359,7 +3339,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.011,
+        "centroid_margin": 2.552,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3378,10 +3358,10 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.758,
+        "centroid_margin": 0.687,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.0,
-        "stone_ritual_rate": 0.5,
+        "stone_ritual_rate": 0.0,
         "clay_tablet_rate": 0.5,
         "sample_inscriptions": [
           "HT141",
@@ -3396,7 +3376,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.329,
+        "centroid_margin": 2.494,
         "header_rate": 0.5,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3414,11 +3394,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.111,
+        "centroid_margin": 2.565,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
-        "stone_ritual_rate": 1.0,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "ZA5a",
           "ZA15a"
@@ -3433,7 +3413,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 0.88,
+        "centroid_margin": 0.464,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3450,9 +3430,9 @@
           "Knossos",
           "Palaikastro"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 1.993,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.938,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.5,
@@ -3469,13 +3449,13 @@
           "Haghia Triada",
           "Zakros"
         ],
-        "assigned_cluster_id": 0,
-        "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.312,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.446,
         "header_rate": 1.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT114b",
           "ZA15a"
@@ -3488,9 +3468,9 @@
           "Haghia Triada",
           "Khania"
         ],
-        "assigned_cluster_id": 3,
-        "assigned_role": "Clay Ledger Headers & Administrative Operators",
-        "centroid_margin": 0.441,
+        "assigned_cluster_id": 1,
+        "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
+        "centroid_margin": 0.362,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3508,7 +3488,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.691,
+        "centroid_margin": 3.076,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3527,7 +3507,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.513,
+        "centroid_margin": 1.49,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.5,
@@ -3544,13 +3524,13 @@
           "Miletos",
           "Zakros"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 2.273,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 1.888,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 0.5,
         "sample_inscriptions": [
           "ZA26a",
           "MILZb3"
@@ -3563,13 +3543,13 @@
           "Haghia Triada",
           "Zakros"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 0.616,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 0.214,
         "header_rate": 0.0,
         "followed_by_num_rate": 0.5,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.0,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 0.5,
         "sample_inscriptions": [
           "HTWa1019",
           "ZA20"
@@ -3581,9 +3561,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.466,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.642,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -3599,9 +3579,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 2,
+        "assigned_cluster_id": 3,
         "assigned_role": "Commodity-Context & Personnel/Vessel Modifiers",
-        "centroid_margin": 3.259,
+        "centroid_margin": 3.252,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3619,7 +3599,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 1.954,
+        "centroid_margin": 3.068,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3637,7 +3617,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.344,
+        "centroid_margin": 2.406,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3656,10 +3636,10 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.412,
+        "centroid_margin": 0.804,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.0,
-        "stone_ritual_rate": 0.5,
+        "stone_ritual_rate": 0.0,
         "clay_tablet_rate": 0.5,
         "sample_inscriptions": [
           "HT35",
@@ -3675,11 +3655,11 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.742,
+        "centroid_margin": 3.221,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
-        "stone_ritual_rate": 0.5,
-        "clay_tablet_rate": 0.5,
+        "stone_ritual_rate": 0.0,
+        "clay_tablet_rate": 1.0,
         "sample_inscriptions": [
           "HT126a",
           "ZA10b"
@@ -3693,7 +3673,7 @@
         ],
         "assigned_cluster_id": 0,
         "assigned_role": "Stone Ritual Formula Words",
-        "centroid_margin": 1.387,
+        "centroid_margin": 1.014,
         "header_rate": 0.5,
         "followed_by_num_rate": 0.5,
         "stone_ritual_rate": 0.0,
@@ -3709,9 +3689,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.466,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.642,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -3729,7 +3709,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.055,
+        "centroid_margin": 2.194,
         "header_rate": 0.5,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3745,9 +3725,9 @@
         "sites": [
           "Haghia Triada"
         ],
-        "assigned_cluster_id": 4,
-        "assigned_role": "Sealing, Nodule & Short-Tag Words",
-        "centroid_margin": 3.466,
+        "assigned_cluster_id": 2,
+        "assigned_role": "Clay Ledger Headers & Administrative Operators",
+        "centroid_margin": 3.642,
         "header_rate": 1.0,
         "followed_by_num_rate": 0.0,
         "stone_ritual_rate": 0.0,
@@ -3765,7 +3745,7 @@
         ],
         "assigned_cluster_id": 1,
         "assigned_role": "Recipient / Line-Entry & Total-Linked Ledger Words",
-        "centroid_margin": 2.966,
+        "centroid_margin": 3.221,
         "header_rate": 0.0,
         "followed_by_num_rate": 1.0,
         "stone_ritual_rate": 0.0,
@@ -3780,34 +3760,34 @@
   "pillar_2_ritual_vs_clay_grammar": {
     "n_permutations": 2000,
     "corpus_split": {
-      "stone_ritual_numeral_free_inscriptions": 90,
-      "stone_with_numerals_excluded_from_ritual": 41,
-      "clay_accounting_ledger_inscriptions": 322,
-      "other_supports_nodules_roundels_misc": 1268,
-      "stone_unique_words": 117,
-      "clay_unique_words": 554,
+      "stone_ritual_numeral_free_inscriptions": 74,
+      "stone_with_numerals_excluded_from_ritual": 5,
+      "clay_accounting_ledger_inscriptions": 357,
+      "other_supports_nodules_roundels_misc": 1285,
+      "stone_unique_words": 107,
+      "clay_unique_words": 643,
       "shared_vocabulary_count": 3,
       "shared_vocabulary_words": [
+        "I-DA",
         "I-TI",
-        "RU-DI",
         "SI-RU"
       ],
-      "jaccard_lexical_overlap": 0.0045
+      "jaccard_lexical_overlap": 0.004
     },
     "stone_ritual_subcorpus": {
       "affix_morphology": {
-        "n_unique_words": 117,
-        "prefix_shared_pairs": 508.0,
-        "prefix_null_mean": 234.8,
-        "prefix_null_std": 29.63,
-        "prefix_z": 9.22,
+        "n_unique_words": 107,
+        "prefix_shared_pairs": 489.0,
+        "prefix_null_mean": 206.9,
+        "prefix_null_std": 28.19,
+        "prefix_z": 10.01,
         "prefix_p_raw": 0.0005,
-        "suffix_shared_pairs": 214.0,
-        "suffix_null_mean": 235.5,
-        "suffix_null_std": 29.67,
-        "suffix_z": -0.72,
-        "suffix_p_raw": 0.764118,
-        "prefix_to_suffix_pair_ratio": 2.374,
+        "suffix_shared_pairs": 175.0,
+        "suffix_null_mean": 210.0,
+        "suffix_null_std": 28.84,
+        "suffix_z": -1.21,
+        "suffix_p_raw": 0.908046,
+        "prefix_to_suffix_pair_ratio": 2.794,
         "top_prefixes": [
           {
             "sign": "JA",
@@ -3821,7 +3801,7 @@
           },
           {
             "sign": "A",
-            "word_count": 14,
+            "word_count": 13,
             "bare_stem_alternations": 0
           },
           {
@@ -3840,17 +3820,17 @@
             "bare_stem_alternations": 0
           },
           {
-            "sign": "SE",
-            "word_count": 4,
-            "bare_stem_alternations": 0
-          },
-          {
             "sign": "DU",
             "word_count": 3,
             "bare_stem_alternations": 0
           },
           {
             "sign": "PI",
+            "word_count": 3,
+            "bare_stem_alternations": 0
+          },
+          {
+            "sign": "SE",
             "word_count": 3,
             "bare_stem_alternations": 0
           },
@@ -3863,23 +3843,18 @@
         "top_suffixes": [
           {
             "sign": "JA",
-            "word_count": 11,
-            "bare_stem_alternations": 2
+            "word_count": 10,
+            "bare_stem_alternations": 1
           },
           {
             "sign": "TE",
-            "word_count": 10,
+            "word_count": 8,
             "bare_stem_alternations": 2
           },
           {
             "sign": "ME",
             "word_count": 6,
             "bare_stem_alternations": 1
-          },
-          {
-            "sign": "RE",
-            "word_count": 6,
-            "bare_stem_alternations": 0
           },
           {
             "sign": "SI",
@@ -3897,6 +3872,11 @@
             "bare_stem_alternations": 1
           },
           {
+            "sign": "RE",
+            "word_count": 5,
+            "bare_stem_alternations": 0
+          },
+          {
             "sign": "TI",
             "word_count": 5,
             "bare_stem_alternations": 0
@@ -3907,25 +3887,25 @@
             "bare_stem_alternations": 1
           },
           {
-            "sign": "MI",
-            "word_count": 4,
-            "bare_stem_alternations": 1
+            "sign": "WA",
+            "word_count": 3,
+            "bare_stem_alternations": 0
           }
         ]
       },
       "syntax_and_templates": {
-        "n_multiword_inscriptions": 37,
+        "n_multiword_inscriptions": 33,
         "recurring_words_evaluated": 5,
         "mean_positional_entropy_bits": 1.119,
-        "null_mean_positional_entropy_bits": 1.4886,
-        "null_std_positional_entropy_bits": 0.1499,
-        "positional_rigidity_z": 2.47,
-        "positional_rigidity_p_raw": 0.013493,
+        "null_mean_positional_entropy_bits": 1.4938,
+        "null_std_positional_entropy_bits": 0.1504,
+        "positional_rigidity_z": 2.49,
+        "positional_rigidity_p_raw": 0.012494,
         "recurring_bigram_tokens": 10,
         "null_mean_recurring_bigram_tokens": 4.94,
-        "null_std_recurring_bigram_tokens": 2.07,
-        "bigram_rigidity_z": 2.45,
-        "bigram_rigidity_p_raw": 0.014493,
+        "null_std_recurring_bigram_tokens": 2.05,
+        "bigram_rigidity_z": 2.47,
+        "bigram_rigidity_p_raw": 0.011494,
         "recurring_trigram_tokens": 2,
         "top_2word_templates": [
           {
@@ -3951,140 +3931,144 @@
     },
     "clay_accounting_subcorpus": {
       "affix_morphology": {
-        "n_unique_words": 554,
-        "prefix_shared_pairs": 4439.0,
-        "prefix_null_mean": 3162.8,
-        "prefix_null_std": 104.32,
-        "prefix_z": 12.23,
+        "n_unique_words": 643,
+        "prefix_shared_pairs": 6105.0,
+        "prefix_null_mean": 4235.1,
+        "prefix_null_std": 131.15,
+        "prefix_z": 14.26,
         "prefix_p_raw": 0.0005,
-        "suffix_shared_pairs": 3663.0,
-        "suffix_null_mean": 3168.5,
-        "suffix_null_std": 106.68,
-        "suffix_z": 4.64,
+        "suffix_shared_pairs": 4777.0,
+        "suffix_null_mean": 4228.8,
+        "suffix_null_std": 129.75,
+        "suffix_z": 4.23,
         "suffix_p_raw": 0.0005,
-        "prefix_to_suffix_pair_ratio": 1.212,
+        "prefix_to_suffix_pair_ratio": 1.278,
         "top_prefixes": [
           {
             "sign": "A",
-            "word_count": 54,
-            "bare_stem_alternations": 5
+            "word_count": 65,
+            "bare_stem_alternations": 7
           },
           {
             "sign": "KU",
-            "word_count": 28,
-            "bare_stem_alternations": 2
+            "word_count": 31,
+            "bare_stem_alternations": 3
           },
           {
             "sign": "DA",
-            "word_count": 25,
-            "bare_stem_alternations": 2
-          },
-          {
-            "sign": "KA",
-            "word_count": 23,
+            "word_count": 27,
             "bare_stem_alternations": 2
           },
           {
             "sign": "I",
-            "word_count": 20,
-            "bare_stem_alternations": 3
+            "word_count": 27,
+            "bare_stem_alternations": 4
           },
           {
-            "sign": "KI",
-            "word_count": 20,
+            "sign": "KA",
+            "word_count": 26,
             "bare_stem_alternations": 3
           },
           {
             "sign": "SA",
-            "word_count": 20,
+            "word_count": 23,
             "bare_stem_alternations": 0
           },
           {
-            "sign": "PA",
-            "word_count": 18,
-            "bare_stem_alternations": 2
+            "sign": "KI",
+            "word_count": 22,
+            "bare_stem_alternations": 4
           },
           {
             "sign": "MA",
-            "word_count": 17,
+            "word_count": 21,
             "bare_stem_alternations": 1
           },
           {
-            "sign": "U",
-            "word_count": 17,
-            "bare_stem_alternations": 0
+            "sign": "PA",
+            "word_count": 20,
+            "bare_stem_alternations": 2
+          },
+          {
+            "sign": "SI",
+            "word_count": 20,
+            "bare_stem_alternations": 5
           }
         ],
         "top_suffixes": [
           {
             "sign": "NA",
-            "word_count": 29,
+            "word_count": 34,
             "bare_stem_alternations": 1
           },
           {
-            "sign": "TI",
-            "word_count": 28,
-            "bare_stem_alternations": 4
-          },
-          {
             "sign": "RE",
-            "word_count": 28,
+            "word_count": 32,
             "bare_stem_alternations": 3
           },
           {
+            "sign": "TI",
+            "word_count": 29,
+            "bare_stem_alternations": 4
+          },
+          {
             "sign": "RA",
-            "word_count": 25,
+            "word_count": 26,
             "bare_stem_alternations": 2
           },
           {
             "sign": "JA",
-            "word_count": 25,
+            "word_count": 26,
             "bare_stem_alternations": 4
           },
           {
             "sign": "TA",
-            "word_count": 22,
+            "word_count": 24,
             "bare_stem_alternations": 3
+          },
+          {
+            "sign": "TE",
+            "word_count": 24,
+            "bare_stem_alternations": 3
+          },
+          {
+            "sign": "RU",
+            "word_count": 19,
+            "bare_stem_alternations": 1
+          },
+          {
+            "sign": "MI",
+            "word_count": 18,
+            "bare_stem_alternations": 1
           },
           {
             "sign": "NE",
             "word_count": 18,
             "bare_stem_alternations": 3
-          },
-          {
-            "sign": "TE",
-            "word_count": 18,
-            "bare_stem_alternations": 2
-          },
-          {
-            "sign": "RU",
-            "word_count": 17,
-            "bare_stem_alternations": 1
-          },
-          {
-            "sign": "SI",
-            "word_count": 16,
-            "bare_stem_alternations": 0
           }
         ]
       },
       "syntax_and_templates": {
-        "n_multiword_inscriptions": 154,
-        "recurring_words_evaluated": 38,
-        "mean_positional_entropy_bits": 1.2313,
-        "null_mean_positional_entropy_bits": 1.4097,
-        "null_std_positional_entropy_bits": 0.0607,
-        "positional_rigidity_z": 2.94,
-        "positional_rigidity_p_raw": 0.002499,
-        "recurring_bigram_tokens": 23,
-        "null_mean_recurring_bigram_tokens": 16.1,
-        "null_std_recurring_bigram_tokens": 4.44,
-        "bigram_rigidity_z": 1.55,
-        "bigram_rigidity_p_raw": 0.076462,
+        "n_multiword_inscriptions": 175,
+        "recurring_words_evaluated": 43,
+        "mean_positional_entropy_bits": 1.2369,
+        "null_mean_positional_entropy_bits": 1.3968,
+        "null_std_positional_entropy_bits": 0.0574,
+        "positional_rigidity_z": 2.78,
+        "positional_rigidity_p_raw": 0.004498,
+        "recurring_bigram_tokens": 26,
+        "null_mean_recurring_bigram_tokens": 16.55,
+        "null_std_recurring_bigram_tokens": 4.54,
+        "bigram_rigidity_z": 2.08,
+        "bigram_rigidity_p_raw": 0.033983,
         "recurring_trigram_tokens": 4,
         "top_2word_templates": [
           {
             "template": "DA-ME -> MI-NU-TE",
+            "count": 3
+          },
+          {
+            "template": "*28B-NU-MA-RE -> SI-PI-KI",
             "count": 3
           },
           {
@@ -4118,10 +4102,6 @@
           {
             "template": "KI-RI-TA₂ -> SA-RA₂",
             "count": 2
-          },
-          {
-            "template": "KU-RO -> KU-RO",
-            "count": 2
           }
         ],
         "top_3word_templates": [
@@ -4137,75 +4117,75 @@
       }
     },
     "regime_contrast": {
-      "stone_mean_syllables_per_word": 3.624,
-      "clay_mean_syllables_per_word": 2.856,
-      "syllable_length_gap_stone_minus_clay": 0.768,
-      "null_mean_gap": 0.0034,
-      "null_std_gap": 0.108,
-      "z_score": 7.08,
+      "stone_mean_syllables_per_word": 3.682,
+      "clay_mean_syllables_per_word": 2.872,
+      "syllable_length_gap_stone_minus_clay": 0.81,
+      "null_mean_gap": 0.0016,
+      "null_std_gap": 0.1102,
+      "z_score": 7.33,
       "p_raw": 0.0005,
-      "entropy_gap_clay_minus_stone_bits": 0.1123
+      "entropy_gap_clay_minus_stone_bits": 0.1179
     },
     "holm_verdict_table": [
       {
         "test": "stone_prefix_productivity",
-        "z_score": 9.22,
+        "z_score": 10.01,
         "p_raw": 0.0005,
         "p_holm": 0.004498,
         "verdict": "CONFIRMED"
       },
       {
         "test": "stone_suffix_productivity",
-        "z_score": -0.72,
-        "p_raw": 0.764118,
-        "p_holm": 0.764118,
+        "z_score": -1.21,
+        "p_raw": 0.908046,
+        "p_holm": 0.908046,
         "verdict": "NULL"
       },
       {
         "test": "stone_positional_rigidity",
-        "z_score": 2.47,
-        "p_raw": 0.013493,
-        "p_holm": 0.053972,
-        "verdict": "NULL"
+        "z_score": 2.49,
+        "p_raw": 0.012494,
+        "p_holm": 0.045976,
+        "verdict": "SUGGESTIVE"
       },
       {
         "test": "stone_template_recurrence",
-        "z_score": 2.45,
-        "p_raw": 0.014493,
-        "p_holm": 0.053972,
-        "verdict": "NULL"
+        "z_score": 2.47,
+        "p_raw": 0.011494,
+        "p_holm": 0.045976,
+        "verdict": "SUGGESTIVE"
       },
       {
         "test": "clay_prefix_productivity",
-        "z_score": 12.23,
+        "z_score": 14.26,
         "p_raw": 0.0005,
         "p_holm": 0.004498,
         "verdict": "CONFIRMED"
       },
       {
         "test": "clay_suffix_productivity",
-        "z_score": 4.64,
+        "z_score": 4.23,
         "p_raw": 0.0005,
         "p_holm": 0.004498,
         "verdict": "CONFIRMED"
       },
       {
         "test": "clay_positional_rigidity",
-        "z_score": 2.94,
-        "p_raw": 0.002499,
-        "p_holm": 0.012495,
+        "z_score": 2.78,
+        "p_raw": 0.004498,
+        "p_holm": 0.02249,
         "verdict": "SUGGESTIVE"
       },
       {
         "test": "clay_template_recurrence",
-        "z_score": 1.55,
-        "p_raw": 0.076462,
-        "p_holm": 0.152924,
+        "z_score": 2.08,
+        "p_raw": 0.033983,
+        "p_holm": 0.067966,
         "verdict": "NULL"
       },
       {
         "test": "stone_vs_clay_word_length_gap",
-        "z_score": 7.08,
+        "z_score": 7.33,
         "p_raw": 0.0005,
         "p_holm": 0.004498,
         "verdict": "CONFIRMED"

@@ -3176,6 +3176,7 @@ h3 {
 .tech-proof-body {
   padding: 1.15rem 1.3rem 1.25rem;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.75rem;
   font-size: 0.91rem;
   line-height: 1.62;

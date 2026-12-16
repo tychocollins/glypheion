@@ -120,11 +120,16 @@ def _is_numeral_token(tok: str) -> bool:
 
 
 def _support_bucket(rec: dict[str, Any]) -> str:
-    """Classify an inscription's physical support into stone_ritual / clay_tablet / nodule_roundel / other."""
+    """Classify an inscription's physical support into stone_ritual / clay_tablet / nodule_roundel / other.
+
+    Uses case-sensitive ``"Za" in iid`` (stone libation-table document class, e.g. ``PKZa11``)
+    rather than case-insensitive ``"za"``, preventing Zakros clay tablets (``ZA1a``..``ZA29``)
+    from being misclassified as ``stone_ritual``.
+    """
     meta = rec.get("metadata") or {}
     sup = str(meta.get("support") or "").strip().lower()
     iid = str(rec.get("inscription_id") or "")
-    if "stone" in sup or "za" in iid.lower():
+    if "stone" in sup or "Za" in iid:
         return "stone_ritual"
     if "tablet" in sup or "lames" in sup or "bar" in sup:
         return "clay_tablet"

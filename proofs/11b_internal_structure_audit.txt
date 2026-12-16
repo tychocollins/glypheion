@@ -1,0 +1,77 @@
+====================================================================================
+GLYPHEION PHASE 11 METHODOLOGICAL AUDIT (PRE-REGISTERED, ZERO-LLM)
+Pre-Registered Thresholds SHA-256: ebca6a58f8717ee5b9f69f39a88d875994dd238242116e573f4e93022a7ef76d
+====================================================================================
+
+0. DATA-HYGIENE AUDIT FINDING (ZAKROS `ZA` vs. STONE `Za` BUG)
+------------------------------------------------------------------------------------
+  Misclassified Zakros records: 52 (16 dumped into Phase 11's 90 'stone' set; 36 excluded from Phase 11's 322 'clay' set).
+  Cause: Phase 11's `_support_bucket` used `'za' in iid.lower()`, which matched the Zakros site prefix `ZA` (52 clay tablets/nodules/labels) instead of case-sensitive `Za` stone libation tables.
+
+1. OVERLAP NULL (1,000 SITE-STRATIFIED SPLITS + LINEAR B REFERENCE)
+------------------------------------------------------------------------------------
+  [published_phase11_90_vs_322] Stone=90 (117 words) vs. Clay=322 (554 words)
+    Observed shared words: 3 (Jaccard=0.0045; words=['I-TI', 'RU-DI', 'SI-RU'])
+    Proportional site-stratified null: expected 10.11 +/- 3.75 (95% [4.0, 18.0]) -> z=-1.90, p_le=0.018981
+    Observed-site-matched null:        expected 5.61 +/- 2.09 (95% [2.0, 10.0]) -> z=-1.25, p_le=0.153846
+    Verdict: [NULL] Observed shared-word count does not fall significantly below site-stratified random splits.
+  [corrected_true_support_no_zakros_bug] Stone=74 (107 words) vs. Clay=357 (643 words)
+    Observed shared words: 3 (Jaccard=0.0040; words=['I-DA', 'I-TI', 'SI-RU'])
+    Proportional site-stratified null: expected 8.69 +/- 3.81 (95% [2.98, 17.0]) -> z=-1.49, p_le=0.063936
+    Observed-site-matched null:        expected 5.26 +/- 1.56 (95% [3.0, 8.02]) -> z=-1.45, p_le=0.116883
+    Verdict: [NULL] Observed shared-word count does not fall significantly below site-stratified random splits.
+  [Linear B Reference: Fp, Fr, Fs, Gg, Tn (116 rel) vs. 4328 admin]
+    Full LB: observed 69 shared (Jaccard=0.0146) vs. site-matched null 193.5 +/- 25.74 (z=-4.84, p_le=0.000999)
+    LB at 90/322 scale: observed 17.65 +/- 3.79 shared (Jaccard=0.0238) vs. proportional site-stratified null 49.76 +/- 8.46 (z=-3.75, p_le=0.000999)
+
+2. WORD LENGTH (UNIQUE WORD TYPES + EXCLUDING LIBATION FORMULA)
+------------------------------------------------------------------------------------
+  [published_90_322] Verdict: [SUGGESTIVE] (excluded 57 formula types)
+    All unique types:        Stone 3.624 (117) vs. Clay 2.856 (554) | diff=+0.768 | MW p=3.131e-06 | perm z=+7.01, p=0.000500
+    Excl. libation formula:  Stone 3.217 (60) vs. Clay 2.852 (472) | diff=+0.365 | MW p=0.1427 | perm z=+2.74, p=0.007496
+  [corrected_true_support] Verdict: [SUGGESTIVE] (excluded 54 formula types)
+    All unique types:        Stone 3.682 (107) vs. Clay 2.872 (643) | diff=+0.810 | MW p=6.07e-07 | perm z=+7.18, p=0.000500
+    Excl. libation formula:  Stone 3.189 (53) vs. Clay 2.866 (545) | diff=+0.323 | MW p=0.2065 | perm z=+2.36, p=0.019490
+
+3. STONE AFFIX TEST (EXCLUDING FORMULA WORDS + COLLAPSING JA-/A- VARIANTS)
+------------------------------------------------------------------------------------
+  [published_90_322] Verdict: [CONFIRMED]
+    All stone types                    (n=117): prefix z= +9.42 (p=0.00050) | suffix z= -0.72 (p=0.75562)
+    Excl. formula words                (n= 60): prefix z= +3.13 (p=0.00500) | suffix z= -1.47 (p=0.96152)
+    Collapse JA-/A- stems              (n=115): prefix z= +8.52 (p=0.00050) | suffix z= -0.58 (p=0.70065)
+    Excl. formula + collapse JA-/A-    (n= 60): prefix z= +3.07 (p=0.00750) | suffix z= -1.44 (p=0.95402)
+    Strict + drop all JA-/A- initials  (n= 46): prefix z= +3.01 (p=0.00800) | suffix z= -0.82 (p=0.82009)
+  [corrected_true_support] Verdict: [CONFIRMED]
+    All stone types                    (n=107): prefix z=+10.14 (p=0.00050) | suffix z= -1.23 (p=0.90855)
+    Excl. formula words                (n= 53): prefix z= +4.03 (p=0.00200) | suffix z= -1.69 (p=0.97901)
+    Collapse JA-/A- stems              (n=105): prefix z= +9.50 (p=0.00050) | suffix z= -1.07 (p=0.86857)
+    Excl. formula + collapse JA-/A-    (n= 53): prefix z= +4.02 (p=0.00350) | suffix z= -1.64 (p=0.98001)
+    Strict + drop all JA-/A- initials  (n= 40): prefix z= +4.17 (p=0.00100) | suffix z= -0.92 (p=0.86507)
+
+4 & 5. ROLE CLUSTERS (HOLDOUT, 100-BOOTSTRAP ARI, SHUFFLE NULL, ABLATION) & COVERAGE
+------------------------------------------------------------------------------------
+  [published_19feat_with_support_flags] (19 features) -> Verdict: [SUGGESTIVE]
+    Shuffle null (PASS): sil=0.1800 vs null 0.0692 +/- 0.0154 (z=+7.21, p=0.00100)
+    20% Holdout  (PASS): sil=0.2011 (z=+29.59, p=0.00100) | overlap ARI=0.3571 (n=37, p=0.00200, match=64.9%)
+    100x BootARI (FAIL): inscr ARI=0.4344 +/- 0.0772 (p05=0.3339) | word ARI=0.5532
+    Coverage (of 958 words): CONFIDENT = 60/958 (6.3%) | recurring >=2: 153 (16.0%) | hapax (count=1, unassignable): 805 (84.0%)
+  [corrected_19feat_with_support_flags] (19 features) -> Verdict: [SUGGESTIVE]
+    Shuffle null (PASS): sil=0.1971 vs null 0.0745 +/- 0.0179 (z=+6.86, p=0.00100)
+    20% Holdout  (PASS): sil=0.2252 (z=+29.71, p=0.00100) | overlap ARI=0.3925 (n=37, p=0.00100, match=70.3%)
+    100x BootARI (FAIL): inscr ARI=0.4597 +/- 0.0895 (p05=0.3320) | word ARI=0.5633
+    vs. Full 19f: ARI=0.8277, Hungarian agreement=93.5%, per-cluster recall={'ref_cluster_0': 0.714, 'ref_cluster_1': 1.0, 'ref_cluster_2': 0.968, 'ref_cluster_3': 0.963, 'ref_cluster_4': 0.968}
+    Coverage (of 958 words): CONFIDENT = 59/958 (6.2%) | recurring >=2: 153 (16.0%) | hapax (count=1, unassignable): 805 (84.0%)
+  [ablated_16feat_no_support_flags] (16 features) -> Verdict: [SUGGESTIVE]
+    Shuffle null (PASS): sil=0.2603 vs null 0.0874 +/- 0.0187 (z=+9.27, p=0.00100)
+    20% Holdout  (FAIL): sil=0.2455 (z=+28.31, p=0.00100) | overlap ARI=0.1148 (n=37, p=0.01698, match=54.0%)
+    100x BootARI (PASS): inscr ARI=0.5124 +/- 0.0967 (p05=0.3426) | word ARI=0.6791
+    vs. Full 19f: ARI=0.4934, Hungarian agreement=75.8%, per-cluster recall={'ref_cluster_0': 0.286, 'ref_cluster_1': 0.903, 'ref_cluster_2': 0.909, 'ref_cluster_3': 0.824, 'ref_cluster_4': 0.933}
+    Coverage (of 958 words): CONFIDENT = 79/958 (8.2%) | recurring >=2: 153 (16.0%) | hapax (count=1, unassignable): 805 (84.0%)
+  [strict_15feat_text_only_no_support_or_numfree] (15 features) -> Verdict: [SUGGESTIVE]
+    Shuffle null (PASS): sil=0.2360 vs null 0.0943 +/- 0.0216 (z=+6.55, p=0.00100)
+    20% Holdout  (FAIL): sil=0.2350 (z=+24.45, p=0.00100) | overlap ARI=0.2368 (n=37, p=0.00100, match=59.5%)
+    100x BootARI (FAIL): inscr ARI=0.4986 +/- 0.1152 (p05=0.3035) | word ARI=0.7752
+    vs. Full 19f: ARI=0.4303, Hungarian agreement=72.5%, per-cluster recall={'ref_cluster_0': 0.286, 'ref_cluster_1': 0.935, 'ref_cluster_2': 0.909, 'ref_cluster_3': 0.721, 'ref_cluster_4': 1.0}
+    Coverage (of 958 words): CONFIDENT = 70/958 (7.3%) | recurring >=2: 153 (16.0%) | hapax (count=1, unassignable): 805 (84.0%)
+
+====================================================================================

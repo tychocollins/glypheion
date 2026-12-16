@@ -22,8 +22,10 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Phase 9 (Lock) | [`09_preregistered.json`](./09_preregistered.json) — SHA-256 Pre-Registration Lockfile (Corpus, 8 IPA Lexicons, 20% Site Holdout) | `PROVENANCE` | `f934a3bf571d` | 31.8 KB | `glypheion cognate` |
 | Phase 10 | [`10_structural_slots_and_motifs.json`](./10_structural_slots_and_motifs.json) — Ideogram & Commodity Slot Enrichment, Scribal Motifs & Damaged-Tablet Restorations | `CONFIRMED` | `e52938041da3` | 127.9 KB | `glypheion structural` |
 | Phase 10 (TXT) | [`10_structural_slots_and_motifs.txt`](./10_structural_slots_and_motifs.txt) — Plain-Text Ideogram Slots, Motifs & Broken-Clay Restoration Report | `CONFIRMED` | `19e5748dacb5` | 17.7 KB | `glypheion structural` |
-| Phase 11 | [`11_internal_structural_decipherment.json`](./11_internal_structural_decipherment.json) — Internal Structural Sprint: Functional Role Glossary, Stone vs. Clay Grammar & Joint Ledger Audit | `CONFIRMED` | `0e4a74de2d4e` | 136.1 KB | `glypheion internal-structure` |
-| Phase 11 (TXT) | [`11_internal_structural_decipherment.txt`](./11_internal_structural_decipherment.txt) — Plain-Text Internal Structural Decipherment Sprint Report | `CONFIRMED` | `ec589e8c4581` | 3.2 KB | `glypheion internal-structure` |
+| Phase 11 | [`11_internal_structural_decipherment.json`](./11_internal_structural_decipherment.json) — Internal Structural Sprint (Zakros ZA Fix Applied — See 11B Audit for Null/Suggestive Gates) | `AUDITED (SEE 11B)` | `f731b70647a7` | 136.1 KB | `glypheion internal-structure` |
+| Phase 11 (TXT) | [`11_internal_structural_decipherment.txt`](./11_internal_structural_decipherment.txt) — Plain-Text Internal Structural Decipherment Sprint Report (Zakros ZA Fix Applied) | `AUDITED (SEE 11B)` | `f098ffa010cf` | 3.2 KB | `glypheion internal-structure` |
+| Phase 11B (Audit) | [`11b_internal_structure_audit.json`](./11b_internal_structure_audit.json) — Pre-Registered Audit of Phase 11 (Overlap Null, Non-Formula Length/Affixes, Role Holdout/ARI & Coverage) | `AUDITED` | `7c6b60cfcb55` | 97.9 KB | `glypheion audit-internal-structure` |
+| Phase 11B (Audit TXT) | [`11b_internal_structure_audit.txt`](./11b_internal_structure_audit.txt) — Plain-Text Pre-Registered Methodological Audit of Phase 11 | `AUDITED` | `fbc6147b3945` | 7.0 KB | `glypheion audit-internal-structure` |
 
 ## How to Verify Integrity
 
