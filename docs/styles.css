@@ -1801,6 +1801,98 @@ h3 {
   transform: scale(1.038);
 }
 
+.editorial-card-media.is-diptych {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  background: radial-gradient(circle at 50% 45%, rgba(28, 44, 72, 0.42), #070b12 82%);
+}
+
+.editorial-card-media.is-diptych::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 11, 18, 0.02) 55%, rgba(7, 11, 18, 0.62) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.diptych-pane {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 0.75rem;
+  overflow: hidden;
+}
+
+.diptych-pane + .diptych-pane {
+  border-inline-start: 1px solid rgba(56, 189, 248, 0.16);
+  background: radial-gradient(circle at 50% 45%, rgba(56, 189, 248, 0.10), rgba(7, 11, 18, 0.92) 78%);
+}
+
+.diptych-pane img {
+  height: 184px;
+  width: auto;
+  max-width: 90%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.72));
+  transition: transform 0.35s ease;
+}
+
+.editorial-card:hover .diptych-pane img {
+  transform: scale(1.035);
+}
+
+.editorial-hero-media .figure-frame.is-archival-diptych .archival-diptych-stage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  background: radial-gradient(circle at 30% 48%, rgba(36, 48, 70, 0.45), #070b12 78%);
+}
+
+.archival-diptych-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1.25rem 2.75rem;
+}
+
+.archival-diptych-col + .archival-diptych-col {
+  border-inline-start: 1px solid rgba(56, 189, 248, 0.18);
+  background: radial-gradient(circle at 50% 48%, rgba(56, 189, 248, 0.10), rgba(7, 11, 18, 0.96) 76%);
+}
+
+.archival-diptych-col img {
+  height: clamp(220px, 30vw, 355px);
+  width: auto;
+  max-width: 86%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.78));
+}
+
+.archival-diptych-tag {
+  position: absolute;
+  inset-block-end: 0.75rem;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #cbd5e1;
+  background: rgba(7, 11, 18, 0.84);
+  border: 1px solid var(--border);
+  padding: 0.16rem 0.52rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
 .editorial-card-media img.clay-hero-img {
   max-height: 186px;
   width: auto;

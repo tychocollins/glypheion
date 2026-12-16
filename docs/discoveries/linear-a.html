@@ -160,20 +160,25 @@
         `;
       }
 
-      // 2. Clean Museum Artifact Visual per Discovery Card (Uniform full-bleed dark-slate gallery)
+      // 2. Clean Visual Header per Discovery Card (Real HM 7 archival diptych + clearly labeled conceptual visuals)
       const renderCardVisual = (it) => {
         if (it.id === "ht13-wine-ledger") {
           return `
-            <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/ht13_wine_ledger.jpg" alt="Minoan terracotta clay wine tablet with a chipped upper-right edge beside a bronze stylus on dark slate">
-              <span class="clay-stage-caption">Wine receipt · 130.5 balanced</span>
+            <div class="editorial-card-media is-diptych">
+              <div class="diptych-pane">
+                <img src="/assets/ht13_clay_cutout.png" alt="Real excavated photograph of Minoan wine tablet HT 13 (HM 7, Hagia Triada)">
+              </div>
+              <div class="diptych-pane">
+                <img src="/assets/ht13_blueprint_cutout.png" alt="GORILA I paleographic facsimile drawing of Minoan wine tablet HT 13">
+              </div>
+              <span class="clay-stage-caption">Real HT 13 (HM 7) · 130.5 balanced</span>
             </div>
           `;
         }
         if (it.id === "no-language-match") {
           return `
             <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/no_language_match.jpg" alt="Minoan Linear A clay tablet compared beside ancient Mediterranean script fragments">
+              <img class="card-artifact-img" src="/img/discoveries/no_language_match.jpg" alt="Conceptual illustration of a Linear A clay tablet compared beside ancient Mediterranean script fragments">
               <span class="clay-stage-caption is-rose">6 ancient languages · 0 matched</span>
             </div>
           `;
@@ -181,7 +186,7 @@
         if (it.id === "rosetta-limit") {
           return `
             <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/rosetta_limit.jpg" alt="Three small Minoan clay tablet fragments beside a dark basalt bilingual stele" loading="lazy">
+              <img class="card-artifact-img" src="/img/discoveries/rosetta_limit.jpg" alt="Conceptual illustration of small clay fragments beside a hypothetical bilingual stone" loading="lazy">
               <span class="clay-stage-caption is-cyan">~10 pages survive · ~40× blind target</span>
             </div>
           `;
@@ -189,7 +194,7 @@
         if (it.id === "mountain-prayers") {
           return `
             <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/mountain_prayers.jpg" alt="Minoan carved serpentine stone libation table incised with a Linear A prayer" loading="lazy">
+              <img class="card-artifact-img" src="/img/discoveries/mountain_prayers.jpg" alt="Conceptual illustration of a carved Minoan mountain sanctuary stone offering table" loading="lazy">
               <span class="clay-stage-caption is-amber">59 stone altars · 7-word prayer</span>
             </div>
           `;
