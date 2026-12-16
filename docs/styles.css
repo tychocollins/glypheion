@@ -1846,6 +1846,84 @@ h3 {
   transform: scale(1.035);
 }
 
+/* Full-Bleed Split Photo Diptych (e.g., Stone Offerings vs. Clay Receipts) */
+.editorial-card-media.is-split-photo {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  background: #070b12;
+}
+
+.editorial-card-media.is-split-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 11, 18, 0.04) 48%, rgba(7, 11, 18, 0.72) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.split-photo-pane {
+  position: relative;
+  overflow: hidden;
+}
+
+.split-photo-pane + .split-photo-pane {
+  border-inline-start: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+.split-photo-pane img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.38s ease;
+}
+
+.editorial-card:hover .split-photo-pane img {
+  transform: scale(1.04);
+}
+
+.editorial-hero-media .figure-frame.is-split-photo-hero .split-photo-hero-stage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  aspect-ratio: 16 / 9;
+  background: #070b12;
+}
+
+.editorial-hero-media .figure-frame.is-split-photo-hero .split-photo-hero-col {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.editorial-hero-media .figure-frame.is-split-photo-hero .split-photo-hero-col::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(7, 11, 18, 0.02) 55%, rgba(7, 11, 18, 0.72) 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.editorial-hero-media .figure-frame.is-split-photo-hero .split-photo-hero-col + .split-photo-hero-col {
+  border-inline-start: 1px solid rgba(56, 189, 248, 0.24);
+}
+
+.editorial-hero-media .figure-frame.is-split-photo-hero .split-photo-hero-col img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.editorial-hero-media .figure-frame.is-split-photo-hero .archival-diptych-tag {
+  z-index: 2;
+}
+
 .editorial-hero-media .figure-frame.is-archival-diptych .archival-diptych-stage {
   display: grid;
   grid-template-columns: 1fr 1fr;

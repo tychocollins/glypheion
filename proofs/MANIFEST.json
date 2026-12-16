@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T04:12:45Z",
+  "generated_utc": "2026-12-16T05:09:18Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 14,
-  "total_bytes": 1245807,
+  "total_proof_files": 16,
+  "total_bytes": 1388471,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -288,6 +288,45 @@
       "reproduce_command": "glypheion structural",
       "figure": null,
       "test_suite": "tests/test_structural_slots.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Phase 11",
+      "file": "11_internal_structural_decipherment.json",
+      "source_path": "data/processed/internal_structure_report.json",
+      "title": "Internal Structural Sprint: Functional Role Glossary, Stone vs. Clay Grammar & Joint Ledger Audit",
+      "status": "CONFIRMED",
+      "bytes": 139349,
+      "sha256": "0e4a74de2d4ea9a79848736356ae080694425a6736ef666078e2e331fc0f67e7",
+      "reproduce_command": "glypheion internal-structure",
+      "figure": null,
+      "test_suite": "tests/test_internal_structure.py",
+      "headline_metrics": {
+        "clean_lexical_words_mapped": 958,
+        "recurring_words_clustered": 153,
+        "role_cluster_silhouette": 0.2333,
+        "role_cluster_z_score": 10.22,
+        "role_cluster_verdict": "CONFIRMED",
+        "confirmed_role_enrichment_tests": 8,
+        "stone_ritual_inscriptions": 90,
+        "clay_ledger_inscriptions": 322,
+        "stone_clay_jaccard_overlap": 0.0045,
+        "target_reconciled_ledgers_confirmed": 10,
+        "joint_math_sharp_sequence_intersections": 2,
+        "bounded_underdetermined_suggestive": 3
+      }
+    },
+    {
+      "phase": "Phase 11 (TXT)",
+      "file": "11_internal_structural_decipherment.txt",
+      "source_path": "outputs/internal_structure_report.txt",
+      "title": "Plain-Text Internal Structural Decipherment Sprint Report",
+      "status": "CONFIRMED",
+      "bytes": 3315,
+      "sha256": "ec589e8c45811a6985e81dcd6199c88eaa49c0de3e69828af6b8b13943164538",
+      "reproduce_command": "glypheion internal-structure",
+      "figure": null,
+      "test_suite": "tests/test_internal_structure.py",
       "headline_metrics": {}
     }
   ]

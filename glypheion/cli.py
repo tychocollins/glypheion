@@ -650,6 +650,21 @@ def structural_cmd(
     console.print(format_structural_report(report))
 
 
+@app.command("internal-structure")
+def internal_structure_cmd(
+    n_permutations: int = typer.Option(2000, "--n-permutations", help="Monte Carlo shuffles per null test."),
+    seed: int = typer.Option(20261215, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Phase 11 zero-LLM internal structural discovery sprint (roles, stone vs clay grammar, joint ledger audit)."""
+    from glypheion.engine.internal_structure import (
+        format_internal_structure_report,
+        run_internal_structure_sprint,
+    )
+
+    report = run_internal_structure_sprint(n_permutations=n_permutations, seed=seed)
+    console.print(format_internal_structure_report(report))
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

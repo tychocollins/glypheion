@@ -175,6 +175,19 @@
             </div>
           `;
         }
+        if (it.id === "two-vocabularies") {
+          return `
+            <div class="editorial-card-media is-split-photo">
+              <div class="split-photo-pane">
+                <img src="/img/discoveries/minoan_stone_offering_amh.jpg" alt="Carved Minoan stone ritual offering vessels at the Heraklion Archaeological Museum">
+              </div>
+              <div class="split-photo-pane">
+                <img src="/img/scripts/linear_a_amh.jpg" alt="Excavated Minoan Linear A clay accounting tablets at the Heraklion Archaeological Museum">
+              </div>
+              <span class="clay-stage-caption">3 of 668 words shared · 4 word roles</span>
+            </div>
+          `;
+        }
         if (it.id === "no-language-match") {
           return `
             <div class="editorial-card-media is-photo">
@@ -196,6 +209,14 @@
             <div class="editorial-card-media is-photo">
               <img class="card-artifact-img" src="/img/discoveries/minoan_stone_offering_amh.jpg" alt="Carved Minoan stone ritual offering vessels (kernoi) at the Heraklion Archaeological Museum" loading="lazy">
               <span class="clay-stage-caption is-amber">59 stone altars · 7-word prayer</span>
+            </div>
+          `;
+        }
+        if (it.id === "palace-economy") {
+          return `
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/civ/minoan_knossos.jpg" alt="North Portico at the Palace of Knossos on Crete" loading="lazy">
+              <span class="clay-stage-caption">13 Cretan cities · 2-to-1 rations</span>
             </div>
           `;
         }

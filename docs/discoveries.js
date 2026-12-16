@@ -158,6 +158,21 @@ window.GLYPHEION_DISCOVERIES = [
     stats: "130.5 = 130.5 exact · 44.1% top-5 missing-sign accuracy"
   },
   {
+    id: "two-vocabularies",
+    script: "linear-a",
+    date: "2026-12-16",
+    title: "Stone prayers vs. clay receipts: Minoans used two separate vocabularies",
+    status: "CONFIRMED",
+    featured: true,
+    image: "/img/discoveries/minoan_stone_offering_amh.jpg",
+    image_alt: "Carved Minoan stone ritual offering vessels beside excavated Linear A clay accounting tablets from the Heraklion Archaeological Museum",
+    summary: "Sorting surviving Linear A inscriptions by how and where words appear splits 958 words into four clear job roles—and reveals that temple stone carvings and palace clay receipts share only 3 words out of 668 and use different word-building rules.",
+    why_it_matters: "Even without a dictionary, splitting ceremonial stone prayers from everyday clay ledgers turns a blur of unread signs into two sharply distinct worlds.",
+    evidence_link: "/discoveries/two-vocabularies",
+    cta: "Read story ->",
+    stats: "3 of 668 words shared · 4 confirmed word roles"
+  },
+  {
     id: "no-language-match",
     script: "linear-a",
     date: "2026-12-15",
@@ -222,15 +237,15 @@ window.GLYPHEION_DISCOVERIES = [
     id: "palace-economy",
     script: "linear-a",
     date: "2026-12-11",
-    title: "Cretan cities & rations",
+    title: "Cretan cities & palace rations",
     status: "CONFIRMED",
-    featured: false,
+    featured: true,
     image: "/img/civ/minoan_knossos.jpg",
     image_alt: "The ancient Minoan palace of Knossos on Crete",
-    summary: "Confirms known Cretan town names shared with later Greek tablets at Knossos (like Phaistos and Kydonia) and reveals a steady 2-to-1 grain-to-olive-oil ration rule at Hagia Triada.",
+    summary: "Cross-checking Minoan tablets against later Knossos Greek records confirms 13 shared Cretan town names (like Phaistos and Kydonia) and uncovers a steady 2-to-1 grain-to-olive-oil ration rule at Hagia Triada.",
     why_it_matters: "Even without a dictionary, repeating names and food ratios show how ancient Cretan storerooms worked day to day.",
     evidence_link: "/discoveries/palace-economy",
-    cta: "Read note ->",
+    cta: "Read story ->",
     stats: "13 shared Cretan names · 2-to-1 grain-to-oil ratio"
   },
   {

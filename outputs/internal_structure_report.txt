@@ -1,0 +1,36 @@
+==============================================================================
+GLYPHEION PHASE 11 — ZERO-LLM INTERNAL STRUCTURAL DECIPHERMENT SPRINT
+==============================================================================
+Inscriptions: 1721 | Shuffles: 2,000 | FWER: Holm-Bonferroni | Zero LLM calls: True
+
+1. FUNCTIONAL ROLE MAPPING ACROSS THE CLEAN LINEAR A VOCABULARY
+------------------------------------------------------------------------------
+Clean lexical words: 958 (recurring >=2 clustered: 153, hapax projected: 805)
+Global Cluster Separation: silhouette=0.2333 vs null 0.0693 +/- 0.0160 (z=+10.22σ, p=0.000500) -> CONFIRMED
+Enrichment Gates Passed (CONFIRMED): 8/40
+  [CONFIRMED ] Recipient / Line-Entry & Total-Linked Ledger Words (71 recurring words, max z=+7.87σ, p_holm=0.006680) | e.g. KU-RO, KI-RO, KU-PA₃-NU, DA-RE, DI-NA-U
+  [CONFIRMED ] Sealing, Nodule & Short-Tag Words (31 recurring words, max z=+8.89σ, p_holm=0.006680) | e.g. A-TA-I-*301-WA-JA, I-RA₂, SI-KA, DA-KA, I-DA
+  [CONFIRMED ] Stone Ritual Formula Words (22 recurring words, max z=+4.70σ, p_holm=0.006680) | e.g. JA-SA-SA-RA-ME, SI-RU-TE, I-PI-NA-MA, U-NA-KA-NA-SI, *21F-*118
+  [CONFIRMED ] Clay Ledger Headers & Administrative Operators (21 recurring words, max z=+9.66σ, p_holm=0.006680) | e.g. SA-RA₂, A-DU, KA-PA, JE-DI, KI-RE-TA-NA
+  [SUGGESTIVE] Commodity-Context & Personnel/Vessel Modifiers (8 recurring words, max z=+2.80σ, p_holm=0.234960) | e.g. DA-RI-DA, PA₃-NI-NA, QA-QA-RU, DI-RI-NA, KU-RE
+
+2. STONE LIBATION VESSELS (NUMERAL-FREE) VS. CLAY ACCOUNTING LEDGERS
+------------------------------------------------------------------------------
+Stone/Ritual (numeral-free): 90 inscriptions (117 unique words) | Clay Ledgers: 322 inscriptions (554 unique words) | Shared vocabulary: 3 (Jaccard=0.0045)
+  [CONFIRMED ] stone_prefix_productivity        z= +9.22σ p_raw=0.000500 p_holm=0.004498
+  [NULL      ] stone_suffix_productivity        z= -0.72σ p_raw=0.764118 p_holm=0.764118
+  [NULL      ] stone_positional_rigidity        z= +2.47σ p_raw=0.013493 p_holm=0.053972
+  [NULL      ] stone_template_recurrence        z= +2.45σ p_raw=0.014493 p_holm=0.053972
+  [CONFIRMED ] clay_prefix_productivity         z=+12.23σ p_raw=0.000500 p_holm=0.004498
+  [CONFIRMED ] clay_suffix_productivity         z= +4.64σ p_raw=0.000500 p_holm=0.004498
+  [SUGGESTIVE] clay_positional_rigidity         z= +2.94σ p_raw=0.002499 p_holm=0.012495
+  [NULL      ] clay_template_recurrence         z= +1.55σ p_raw=0.076462 p_holm=0.152924
+  [CONFIRMED ] stone_vs_clay_word_length_gap    z= +7.08σ p_raw=0.000500 p_holm=0.004498
+Mean word length: Stone=3.62 syl vs Clay=2.86 syl (gap=+0.768, z=+7.08σ)
+
+3. JOINT ALGEBRAIC + SHARP SEQUENCE RECONCILIATION AUDIT
+------------------------------------------------------------------------------
+Target reconciled ledgers audited: 10 (10 CONFIRMED exact algebra) | Joint math + sharp sequence (H<0.30 bits) intersections: 2
+Bounded underdetermined ledgers (strictly SUGGESTIVE): 3 | Total sharp slots (H<0.30 bits) corpus-wide: 12
+  [JOINT] HT11a: algebra=10 - 3 = 7 (CONFIRMED) | slot=<NUM> · VIR+ [?] <NUM> · TA₂ -> I (p=0.9886, H=0.136b, SUGGESTIVE)
+  [JOINT] HT39: algebra=100 - 18 = 82 (CONFIRMED) | slot=<NUM> · KU [?] KU-RO -> RO (p=0.9998, H=0.003b, SUGGESTIVE)

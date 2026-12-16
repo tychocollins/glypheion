@@ -189,6 +189,25 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "null_count": sum(1 for r in vl if r["verdict"] == "NULL"),
         }
 
+    if dest_name == "11_internal_structural_decipherment.json":
+        p1 = data["pillar_1_functional_roles"]
+        p2 = data["pillar_2_ritual_vs_clay_grammar"]
+        p3 = data["pillar_3_joint_ledger_sequence_audit"]
+        return {
+            "clean_lexical_words_mapped": p1["vocabulary_summary"]["total_clean_lexical_words"],
+            "recurring_words_clustered": p1["vocabulary_summary"]["recurring_words_clustered_ge2"],
+            "role_cluster_silhouette": p1["global_cluster_separation_gate"]["observed_silhouette"],
+            "role_cluster_z_score": p1["global_cluster_separation_gate"]["z_score"],
+            "role_cluster_verdict": p1["global_cluster_separation_gate"]["verdict"],
+            "confirmed_role_enrichment_tests": p1["n_confirmed_enrichment_tests"],
+            "stone_ritual_inscriptions": p2["corpus_split"]["stone_ritual_numeral_free_inscriptions"],
+            "clay_ledger_inscriptions": p2["corpus_split"]["clay_accounting_ledger_inscriptions"],
+            "stone_clay_jaccard_overlap": p2["corpus_split"]["jaccard_lexical_overlap"],
+            "target_reconciled_ledgers_confirmed": p3["summary"]["target_ledgers_confirmed_exact_algebra"],
+            "joint_math_sharp_sequence_intersections": p3["summary"]["joint_math_and_sharp_sequence_intersections"],
+            "bounded_underdetermined_suggestive": p3["summary"]["bounded_underdetermined_ledgers_suggestive"],
+        }
+
     return {}
 
 
@@ -332,6 +351,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion structural",
         "figure": None,
         "test_suite": "tests/test_structural_slots.py",
+    },
+    {
+        "phase": "Phase 11",
+        "source": "data/processed/internal_structure_report.json",
+        "dest": "11_internal_structural_decipherment.json",
+        "title": "Internal Structural Sprint: Functional Role Glossary, Stone vs. Clay Grammar & Joint Ledger Audit",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion internal-structure",
+        "figure": None,
+        "test_suite": "tests/test_internal_structure.py",
+    },
+    {
+        "phase": "Phase 11 (TXT)",
+        "source": "outputs/internal_structure_report.txt",
+        "dest": "11_internal_structural_decipherment.txt",
+        "title": "Plain-Text Internal Structural Decipherment Sprint Report",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion internal-structure",
+        "figure": None,
+        "test_suite": "tests/test_internal_structure.py",
     },
 ]
 
