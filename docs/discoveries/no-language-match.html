@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>No Known Language Matches Linear A | GLYPHEION</title>
-  <meta name="description" content="Pre-registered blind cognate decipherment test across 6 candidate Bronze Age languages and 2 decoys. No tested language matched Linear A; this does not prove it is an isolate.">
+  <meta name="description" content="We tested six proposed ancient languages against Linear A using the same blind method that matches 91.8% of Linear B Greek. None of the six matched above decoys.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.glypheion.com/discoveries/no-language-match">
   <meta property="og:title" content="No Known Language Matches Linear A | GLYPHEION">
-  <meta property="og:description" content="Our solver recovered 91.8% of Linear B Greek blind, yet 0 of 6 tested Bronze Age languages passed on Linear A. Power audit in progress.">
+  <meta property="og:description" content="Our solver matched 91.8% of solved Greek blind, yet none of 6 tested ancient languages passed on Linear A. Power audit in progress.">
   <meta property="og:image" content="https://www.glypheion.com/assets/cognate_decipher_dashboard.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.glypheion.com/assets/cognate_decipher_dashboard.png">
@@ -34,65 +34,81 @@
   <main id="main">
     <article class="article-wrap">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="/discoveries">← All Scripts</a> <span>·</span> <a href="/discoveries/linear-a">Linear A</a> <span>·</span> <span>Pre-Registered Cognate Study</span>
+        <a href="/discoveries">← All Scripts</a> <span>·</span> <a href="/discoveries/linear-a">Linear A</a> <span>·</span> <span>Testing 6 Ancient Languages</span>
       </nav>
 
       <div class="article-header">
         <div class="proof-row" style="margin-bottom:0.85rem">
-          <span class="proof-pill rose">NULL · 0 / 6 Candidate Families Passed</span>
+          <span class="proof-pill rose">NULL · 0 of 6 Languages Matched</span>
           <span class="proof-pill amber">Power audit in progress</span>
         </div>
         <h1>No known language matches Linear A</h1>
         <p class="lead">
-          We tested six proposed Bronze Age languages against Linear A using the exact same blind cognate solver that recovers 91.8% of Linear B Greek. No tested language matched above decoys and held-out checks; this does not prove Minoan is an isolate, only that none of these six families clears the bar.
+          For over a century, writers have claimed Minoan was really Hebrew, Phoenician, Hittite, Egyptian, Hurrian, or early Greek. We put six proposed languages through the exact same blind test that easily spots Greek in Linear B, and none of them cleared the bar.
         </p>
       </div>
 
+      <!-- PLAIN-ENGLISH 3-PART FRONT DOOR -->
+      <div class="plain-trio">
+        <section class="plain-card is-did">
+          <h2>What we did</h2>
+          <p>
+            We built equal-sized dictionaries for six ancient Mediterranean languages (Hattic, Hurrian, Hittite/Luwian, Northwest Semitic, Egyptian, and Pre-Greek) plus two fake decoys (Basque and random made-up words), and tested whether Linear A words genuinely line up with any of them.
+          </p>
+        </section>
+
+        <section class="plain-card is-found">
+          <h2>What we found</h2>
+          <ul>
+            <li><strong>The test works when the right language is present:</strong> On solved Linear B (with all Greek answers hidden), our matcher immediately nailed <strong>91.8%</strong> of known Greek words (844 out of 919).</li>
+            <li><strong>None of the six candidates matched Linear A:</strong> Not a single tested language beat our fake decoys on held-out tablets, and proposed word matches did not fit their tablet roles (like wine, grain, people, or totals).</li>
+            <li><strong>What this does NOT prove:</strong> Failing to match these six dictionaries does <em>not</em> prove Minoan is unrelated to every language on Earth. A power audit is in progress to check how strong a real relationship would have to be to show up in such a small surviving text.</li>
+          </ul>
+        </section>
+
+        <section class="plain-card is-how">
+          <h2>How we did it</h2>
+          <p>
+            Think of it like a blind taste test with two decoys slipped into the lineup. Before looking at any Linear A score, we locked our rules and sealed away 20% of the tablets so the computer could not peek or overfit. Even when we allowed sound shifts (like Minoan blending "o" and "u", or "r" and "l"), no real language beat the decoys once checked on the sealed tablets and against what each line on the clay was actually counting.
+          </p>
+        </section>
+      </div>
+
       <figure class="figure-frame">
-        <button type="button" class="figure-btn" data-lightbox-src="/assets/cognate_decipher_dashboard.png" data-lightbox-title="Phase 9 Pre-Registered Cognate Decipherment Dashboard (Blind Linear B Control vs. 6 Candidate Languages + 2 Decoys)">
-          <img src="/assets/cognate_decipher_dashboard.png" alt="Cognate decipherment dashboard showing 91.8% blind recovery on Linear B Greek and null results across all six candidate language families on Linear A">
+        <button type="button" class="figure-btn" data-lightbox-src="/assets/cognate_decipher_dashboard.png" data-lightbox-title="Blind Greek Control (91.8%) vs. 6 Ancient Candidate Languages and 2 Decoys on Linear A">
+          <img src="/assets/cognate_decipher_dashboard.png" alt="Cognate test dashboard showing 91.8% blind recovery on Linear B Greek and null results across all six candidate language families on Linear A">
           <span class="figure-bar">
-            <span>Blind Linear B Greek control hits 91.8% (+58.52σ), while all 6 Linear A candidates fail holdout and meaning checks</span>
+            <span>Blind Greek control hits 91.8%, while all 6 ancient candidates fail holdout and meaning-slot checks</span>
             <span class="zoom-badge">Click to zoom ⤢</span>
           </span>
         </button>
       </figure>
 
-      <div class="article-prose">
-        <h2>Step 1: Prove the solver works on Greek first</h2>
-        <p>
-          To avoid building a broken test that rejects everything, we started with a strict blind exam on Linear B (following Luo, Cao &amp; Barzilay's minimum-cost flow decipherment framework). We hid the true Greek sign sounds during training and asked the solver to align Linear B words to an ancient Greek lexicon.
-        </p>
-        <p>
-          The solver cleared our pre-registered gate easily, recovering <strong>91.8% of known Linear B to Greek cognates</strong> (844 of 919 words, <code>z = +58.52σ</code>, <code>p = 0.000999</code> against 1,000 shuffled lexicons). Only after passing that control did we run the model on Linear A.
-        </p>
-
-        <h2>Step 2: Lock predictions before looking at Linear A</h2>
-        <p>
-          Before running a single Linear A score, we saved our rules, lexicon sizes, and a site-stratified 80% / 20% train-and-holdout split to <code>preregistered.json</code> with SHA-256 hashes. We built six equal-sized source-cited IPA lexicons (<code>N = 120</code> words each) for <strong>Hattic, Hurrian, Hittite/Luwian, Northwest Semitic (Ugaritic/Phoenician), Egyptian,</strong> and the <strong>Pre-Greek substrate (Beekes)</strong>, plus two decoys that cannot be Minoan: <strong>Basque</strong> and a <strong>length-matched random phoneme list</strong>.
-        </p>
-
-        <h2>Step 3: What happened on Linear A (and why we stay cautious)</h2>
-        <ul>
-          <li><strong>No language beat both decoys on held-out tablets:</strong> While Hurrian, Hittite/Luwian, and Pre-Greek showed weak suggestive bumps on the 80% development split when vowel/liquid shifts were allowed, none beat the Basque and random decoys after Holm multiple-testing correction on the untouched 20% holdout tablets.</li>
-          <li><strong>Meaning-slot cross-check was <code>NULL</code> everywhere:</strong> Checking whether proposed word matches actually fit their tablet context (commodity, person, place, or total from our ledger solver) gave <code>p_holm = 1.0000</code> across all six real languages.</li>
-          <li><strong>What this does NOT prove (Power audit in progress):</strong> A clean null result means no tested language matched under this model and lexicon size. It does <em>not</em> prove that Minoan is a language isolate, nor that a deeper sound-shift or larger vocabulary list could never find a cousin. A formal statistical power audit measuring the exact minimum cognate rate detectable at Linear A's tiny corpus size is currently in progress.</li>
-        </ul>
-      </div>
-
-      <div class="proof-box">
-        <div class="proof-box-title">Pre-Registered Summary · SHA-256 Locked · N = 1,000 Shuffles per Test</div>
-        <p>
-          <strong>Step 1 Blind Linear B -> Greek Control:</strong> <code>91.84%</code> (844/919), <code>z = +58.52σ</code>, <code>p = 0.000999</code> -> <strong>CONFIRMED</strong>.<br>
-          <strong>Step 3 Linear A vs. 6 Real Families + 2 Decoys (20% Holdout):</strong> 0/6 real languages beat both decoys after Holm correction -> <strong>NULL</strong>.<br>
-          <strong>Step 4 Tablet Semantic-Slot Fit Check:</strong> <code>p_holm = 1.0000</code> across all 6 families -> <strong>NULL</strong>.<br>
-          <strong>Status Note:</strong> Power audit in progress to quantify exact sensitivity at Linear A's ~5,948-token scale.
-        </p>
-      </div>
+      <!-- COLLAPSIBLE TECHNICAL PROOF & BENCHMARKS DRAWER -->
+      <details class="tech-proof-drawer">
+        <summary>
+          <span class="tech-proof-title">Technical Proof, Pre-Registration &amp; Exact Scores</span>
+          <span class="tech-proof-toggle">Show statistical details</span>
+        </summary>
+        <div class="tech-proof-body">
+          <p>
+            <strong>Step 1 (Blind Linear B -> Greek Positive Control):</strong> Implemented a minimum-cost flow / Expectation-Maximization character-to-phoneme decipherment solver (following Luo, Cao &amp; Barzilay, ACL 2019) on MIT CSAIL's 919-pair Linear B to Greek benchmark with true sign values hidden. Recovered <strong>91.84%</strong> (844/919), <code>z = +58.52σ</code>, <code>p = 0.000999</code> vs. 1,000 shuffled lexicons -> <strong>CONFIRMED</strong> (cleared the pre-registered &ge;60% gate).
+          </p>
+          <p>
+            <strong>Step 2 (Pre-Registration &amp; Equal-Sized Lexicons):</strong> All scoring rules, equal lexicon sizes (<code>N = 120</code> IPA words per language), and the 80% / 20% site-stratified train/holdout split were written and SHA-256 hashed to <code>preregistered.json</code> before running Linear A.
+          </p>
+          <p>
+            <strong>Step 3 (Linear A Holdout &amp; Decoy Margin):</strong> Weak development-split bumps for Hurrian, Hittite/Luwian, and Pre-Greek failed to beat the Basque and length-matched random decoys after Holm-Bonferroni correction on the 20% holdout tablets -> <strong>NULL</strong>.
+          </p>
+          <p>
+            <strong>Step 4 (Semantic-Slot Cross-Check):</strong> Checking whether proposed cognates matched their independent accounting-slot roles (commodity, person, place, total) yielded <code>p_holm = 1.0000</code> across all 6 candidate families -> <strong>NULL</strong>. Formal statistical power audit in progress.
+          </p>
+        </div>
+      </details>
 
       <nav class="article-pager" aria-label="Discovery navigation">
-        <a href="/discoveries/ht13-wine-ledger">← Previous: Balancing a 3,500-Year-Old Wine Receipt</a>
-        <a href="/discoveries/blind-linear-b">Next: How We Know the Method Works →</a>
+        <a href="/discoveries/ht13-wine-ledger">← Previous: Balancing Wine Receipt HT 13</a>
+        <a href="/discoveries/rosetta-limit">Next: What It Will Take to Read Linear A →</a>
       </nav>
     </article>
   </main>

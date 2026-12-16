@@ -8,18 +8,18 @@ window.GLYPHEION_SCRIPTS = [
     id: "linear-a",
     name: "Linear A",
     subtitle: "Minoan Crete · c. 1800 to 1450 BCE · 1,721 inscriptions",
-    role: "PRIMARY CORPUS",
+    role: "MAIN TARGET",
     status: "UNDECIPHERED",
     status_tone: "rose",
     href: "/discoveries/linear-a",
     image: "/img/scripts/linear_a_tablet.webp",
     image_alt: "Page-shaped Minoan Linear A clay tablet with horizontal ruled lines and carved syllabic signs",
-    summary: "Europe's oldest unread writing system. Open this hub for the strictly Linear A progress meter, the exact HT 13 wine-receipt proof, our pre-registered test of six candidate languages, what it will take to read the full archive, and Lab Notebook notes.",
-    progress_label: "Linear A Decipher Progress",
+    summary: "Europe's oldest unread writing system. Click inside to see our Linear A progress tracker, how simple receipt math balanced a 3,500-year-old wine tablet, what happened when we tested six ancient languages, and what it will take to read the rest.",
+    progress_label: "Linear A Progress",
     progress_items: [
-      { label: "Known meanings", value: "12 / 944", pct: 2.5, tone: "cyan" },
-      { label: "Confirmed signs", value: "15 / 92", pct: 16.3, tone: "emerald" },
-      { label: "Balanced ledgers", value: "18 / 35", pct: 51.4, tone: "amber" },
+      { label: "Words with known meaning", value: "12 / 944", pct: 2.5, tone: "cyan" },
+      { label: "Signs with confirmed values", value: "15 / 92", pct: 16.3, tone: "emerald" },
+      { label: "Tablets balanced", value: "18 / 35", pct: 51.4, tone: "amber" },
       { label: "Languages tested", value: "6 tested (none matched)", pct: null, tone: "violet" }
     ],
     cta: "Explore Linear A Discoveries ->"
@@ -28,37 +28,37 @@ window.GLYPHEION_SCRIPTS = [
     id: "linear-b",
     name: "Linear B",
     subtitle: "Mycenaean Greece & Knossos · c. 1450 to 1200 BCE · 5,832 tablets",
-    role: "BLIND VALIDATION CONTROL",
+    role: "BLIND ANSWER-KEY TEST",
     status: "DECIPHERED (1952)",
     status_tone: "emerald",
     href: "/discoveries/linear-b",
     image: "/img/scripts/linear_b_tablet.webp",
     image_alt: "Elongated Mycenaean Linear B palm-leaf clay tablet with carved syllabograms and vessel ideograms",
-    summary: "Our blind positive control on solved Mycenaean Greek. Before making any claim on unread Linear A, we wipe every Greek letter off 5,832 Linear B tablets and prove our algorithms recover the vowel grid and Greek cognates from scratch.",
-    progress_label: "Linear B Control Benchmarks",
+    summary: "Our honest test run on solved ancient Greek. Before trusting any finding on unread Linear A, we erase every Greek letter from 5,832 Linear B tablets and check if our math can rebuild the script completely blind.",
+    progress_label: "Blind Test Results on Solved Greek",
     progress_items: [
-      { label: "Control corpus", value: "5,832 tablets", pct: null, tone: "cyan" },
-      { label: "Blind vowel grid", value: "71.4% (+13.44σ)", pct: 71.4, tone: "emerald" },
-      { label: "Blind Greek cognates", value: "91.8% (+58.52σ)", pct: 91.8, tone: "emerald" }
+      { label: "Tablets tested", value: "5,832 tablets", pct: null, tone: "cyan" },
+      { label: "Vowel chart rebuilt blind", value: "71.4% (50/70 signs)", pct: 71.4, tone: "emerald" },
+      { label: "Greek words matched blind", value: "91.8% (844/919 words)", pct: 91.8, tone: "emerald" }
     ],
-    cta: "Explore Linear B Validation ->"
+    cta: "See How We Test Our Math ->"
   },
   {
     id: "cretan-hieroglyphic",
     name: "Cretan Hieroglyphic & Future Scripts",
-    subtitle: "Early Minoan Crete (CHIC) & Upcoming Multi-Script Runs",
-    role: "SISTER SCRIPT + ROADMAP",
+    subtitle: "Early Minoan Seals & Clay Bars · Plus Upcoming Scripts",
+    role: "EARLIER SCRIPT + ROADMAP",
     status: "UNDECIPHERED",
     status_tone: "amber",
     href: "/discoveries/cretan-hieroglyphic",
     image: "/img/scripts/cretan_hieroglyphic_bar.webp",
     image_alt: "Four-sided Cretan Hieroglyphic clay bar and stamped seal medallions showing pictorial signs",
-    summary: "Crete's earlier pictorial script (331 seals and clay bars in the CHIC archive) plus our pipeline roadmap for Cypro-Minoan and Proto-Elamite. Each new script earns its own hub once its corpus passes our blind control and permutation gates.",
-    progress_label: "Corpus & Pipeline Status",
+    summary: "Crete's earlier picture writing (331 surviving seals and clay bars), plus the next unread scripts on our roadmap. Each new script gets its own page only after passing the same blind tests.",
+    progress_label: "Current Status",
     progress_items: [
-      { label: "CHIC archive", value: "331 records", pct: null, tone: "cyan" },
-      { label: "Linear A shape bridge", value: "NULL (p = 0.365)", pct: null, tone: "rose" },
-      { label: "Upcoming scripts", value: "Cypro-Minoan · Proto-Elamite", pct: null, tone: "amber" }
+      { label: "Surviving records", value: "331 seals & clay bars", pct: null, tone: "cyan" },
+      { label: "Shape link to Linear A", value: "Not confirmed (NULL)", pct: null, tone: "rose" },
+      { label: "Up next", value: "Cypro-Minoan · Proto-Elamite", pct: null, tone: "amber" }
     ],
     cta: "Explore Script & Roadmap ->"
   }
@@ -150,12 +150,12 @@ window.GLYPHEION_DISCOVERIES = [
     featured: true,
     lead: true,
     image: "/assets/ht13_tablet_decoded_overlay.png",
-    image_alt: "Tablet HT 13 wine receipt computer vision and algebra overlay",
-    summary: "Confirms the long-assumed balance on Tablet HT 13 with an exact algebraic proof: the disputed fraction sign cancels on both sides, showing RE-ZA must be integer 5 (not a scribe error), while our classical probability model predicts chipped-edge signs at 44.1% Top-5.",
-    why_it_matters: "It is concrete, visual, and checkable by hand in 30 seconds, proving a famous 131 vs. 130.5 mismatch was cracked clay rather than bad ancient math.",
+    image_alt: "Tablet HT 13 wine receipt clay scan and balance proof",
+    summary: "Historians long wondered why a famous Cretan wine tablet (HT 13) seemed to add up to 131 while its carved total said 130.5. Simple receipt math proves a chipped corner created the extra half mark, and a lightweight pattern model guesses missing broken-edge signs right 44.1% of the time in its top 5 picks.",
+    why_it_matters: "Anyone can verify the receipt math by hand in 30 seconds, proving the clerk was right and showing why simpler math beats heavy AI on scarce clay.",
     evidence_link: "/discoveries/ht13-wine-ledger",
-    cta: "Read the HT 13 Proof ->",
-    stats: "130.5 = 130.5 exact · 44.1% Top-5 edge fill-in"
+    cta: "Read the HT 13 Story ->",
+    stats: "130.5 = 130.5 exact · 44.1% top-5 missing-sign accuracy"
   },
   {
     id: "no-language-match",
@@ -166,12 +166,12 @@ window.GLYPHEION_DISCOVERIES = [
     extra_pill: "Power audit in progress",
     featured: true,
     image: "/assets/cognate_decipher_dashboard.png",
-    image_alt: "Pre-registered cognate decipherment dashboard comparing blind Linear B Greek recovery against six candidate languages on Linear A",
-    summary: "We tested six proposed Bronze Age languages (Hattic, Hurrian, Hittite/Luwian, NW Semitic, Egyptian, Pre-Greek) plus two decoys using a pre-registered blind cognate solver. No tested language matched; this does not prove it is an isolate.",
-    why_it_matters: "A tested, pre-registered null explains why decades of cherry-picked translations fail when held to the same math that solves Greek.",
+    image_alt: "Blind Greek test vs. six ancient candidate languages on Linear A",
+    summary: "We tested six proposed ancient languages (Hattic, Hurrian, Hittite/Luwian, Semitic, Egyptian, and Pre-Greek) plus two fake decoys using the same matcher that nails 91.8% of Greek. No tested language matched; this does not prove Minoan has no relatives.",
+    why_it_matters: "A fair blind test explains why decades of claimed translations fall apart when held to the same standard that easily recognizes Greek.",
     evidence_link: "/discoveries/no-language-match",
-    cta: "Inspect Cognate Study ->",
-    stats: "0/6 families pass holdout + slot check (p_holm = 1.00)"
+    cta: "Read the Language Test ->",
+    stats: "0 of 6 ancient languages matched above decoys"
   },
   {
     id: "rosetta-limit",
@@ -181,12 +181,12 @@ window.GLYPHEION_DISCOVERIES = [
     status: "CONFIRMED",
     featured: true,
     image: "/assets/thumb_shannon_ceiling.png",
-    image_alt: "Scaling curve measuring how much text blind decipherment requires versus today's 5,948-symbol Linear A archive",
-    summary: "Our model shows how much text a blind decipherment needs. Today's archive (~5,948 symbols) is about 40x short of a fully blind read. That gap can close: new tablets are excavated regularly, and a single bilingual inscription would change everything.",
-    why_it_matters: "It turns 'unsolvable' into a measurable target, and tells us exactly what new evidence would unlock it.",
+    image_alt: "Chart showing how much surviving text blind decipherment needs compared to Linear A",
+    summary: "All readable Linear A today (about 5,948 symbols) is roughly 40 times smaller than a computer needs to crack a script blind. That gap can close: new tablets are dug up regularly, and a single bilingual stone would change everything.",
+    why_it_matters: "It turns 'unsolvable' into a clear, measurable target and shows exactly what new discovery would unlock the language.",
     evidence_link: "/discoveries/rosetta-limit",
-    cta: "Read the Roadmap Target ->",
-    stats: "R² = 0.976 · ~239k symbols for blind read (or 1 bilingual)"
+    cta: "See the Roadmap ->",
+    stats: "~239,000 symbols for a blind read (or 1 bilingual stone)"
   },
   {
     id: "mountain-prayers",
@@ -196,12 +196,12 @@ window.GLYPHEION_DISCOVERIES = [
     status: "CONFIRMED",
     featured: false,
     image: "/assets/minoan_grammar_and_lexicon.png",
-    image_alt: "MDL grammar compression, 118 word families, and missing -o vowel deficit",
-    summary: "Across 59 stone offering tables, Minoan follows a strict 7-word slot order, compresses into 15 prefixes and 18 suffixes (+275 bits), and almost never ends words in -o.",
-    why_it_matters: "Even before translation, math recovers Minoan word order and how the language bends stems with prefixes and suffixes.",
+    image_alt: "Minoan grammar patterns and missing -o vowel endings",
+    summary: "Across 59 carved stone altars from Crete's mountain shrines, Minoan follows one strict 7-word order, builds words with 15 beginnings and 18 endings, and almost never ends a word in '-o'.",
+    why_it_matters: "Even before translating every word, we can map how Minoan built sentences and sounded different from Greek.",
     evidence_link: "/discoveries/mountain-prayers",
     cta: "Read note ->",
-    stats: "100% 7-slot order (p = 0.0005) · +275 bits saved"
+    stats: "100% 7-word order · 118 word families · rare -o endings"
   },
   {
     id: "trade-cups-vs-isolate",
@@ -211,12 +211,12 @@ window.GLYPHEION_DISCOVERIES = [
     status: "SUGGESTIVE",
     featured: false,
     image: "/assets/thumb_trade_vs_isolate.png",
-    image_alt: "Exploratory comparison of HT 31 vessel words against Eastern Mediterranean trade lists",
-    summary: "Picture-labeled luxury vessel names on Tablet HT 31 show a suggestive resemblance to Eastern Mediterranean trade terms, though the sample is small.",
-    why_it_matters: "Borrowed trade words for luxury vessels can create misleading false leads if mixed with native grammar.",
+    image_alt: "Comparison of picture-labeled cup names on Tablet HT 31 against ancient Mediterranean trade words",
+    summary: "On Tablet HT 31, names written right above drawings of fancy cups and jars show a suggestive resemblance to neighboring Mediterranean trade words, though only a small handful survive.",
+    why_it_matters: "Just like English borrows 'carafe' or 'coffee', imported luxury names can be a tempting false trail if mistaken for native grammar.",
     evidence_link: "/discoveries/trade-cups-vs-isolate",
     cta: "Read note ->",
-    stats: "Exploratory split: p = 0.0025 (small vessel sample)"
+    stats: "Small sample (suggestive trade overlap on HT 31 cups)"
   },
   {
     id: "palace-economy",
@@ -226,12 +226,12 @@ window.GLYPHEION_DISCOVERIES = [
     status: "CONFIRMED",
     featured: false,
     image: "/assets/cretan_bridge_network.png",
-    image_alt: "Linear A to Knossos Linear B city bridges and Hagia Triada network",
-    summary: "Confirms previously known Cretan place names shared with Knossos Linear B (like Phaistos and Kydonia) and measures a steady 2:1 grain-to-olive-oil ration ratio at Hagia Triada.",
-    why_it_matters: "Accounting ratios reveal how Minoan storerooms functioned day to day even without translating every word.",
+    image_alt: "Shared Cretan city names across Linear A and Knossos Linear B",
+    summary: "Confirms known Cretan town names shared with later Greek tablets at Knossos (like Phaistos and Kydonia) and reveals a steady 2-to-1 grain-to-olive-oil ration rule at Hagia Triada.",
+    why_it_matters: "Even without a dictionary, repeating names and food ratios show how ancient Cretan storerooms worked day to day.",
     evidence_link: "/discoveries/palace-economy",
     cta: "Read note ->",
-    stats: "13 shared Cretan anchors (+8.72σ) · 2:1 GRA:OLE (p = 0.003)"
+    stats: "13 shared Cretan names · 2-to-1 grain-to-oil ratio"
   },
   {
     id: "blind-linear-b",
@@ -239,15 +239,15 @@ window.GLYPHEION_DISCOVERIES = [
     date: "2026-12-08",
     title: "How we know the method works",
     status: "METHOD",
-    status_label: "METHOD VALIDATION",
+    status_label: "PROOF OF METHOD",
     featured: true,
     lead: true,
     image: "/assets/linear_b_validation_grid.png",
     image_alt: "Blind Linear B validation control scorecard",
-    summary: "Not a discovery about Minoan, but our proof of method: after wiping every Greek sound off 5,832 Linear B tablets, our blind solvers recovered 71.4% of Ventris's vowel chart (+13.44 sigma) and 91.8% of Greek cognates (+58.52 sigma).",
-    why_it_matters: "Passing a blind exam on solved Greek is what makes our roadmap targets and null results on unread Linear A trustworthy.",
+    summary: "Before touching unread Linear A, we erased every Greek letter from 5,832 solved Linear B tablets and proved our math recovers 71.4% of the vowel chart and 91.8% of Greek words completely blind.",
+    why_it_matters: "Passing a blind exam on solved Greek is the only reason to trust our roadmap and null results on unread Linear A.",
     evidence_link: "/discoveries/blind-linear-b",
-    cta: "See Proof of Method ->",
-    stats: "71.4% vowel grid (+13.44σ) · 91.8% cognates (+58.52σ)"
+    cta: "See How We Tested It ->",
+    stats: "71.4% vowel chart blind · 91.8% Greek words blind"
   }
 ];

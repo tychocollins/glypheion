@@ -1953,9 +1953,9 @@ window.GLYPHEION_DATA = {
     {
       "id": "HT 123+124a",
       "site": "Hagia Triada",
-      "kind": "Damaged Summary Line (SigLA)",
+      "kind": "Missing total word after numbers",
       "context": "<NUM> · [?]-RO · <NUM>",
-      "explain": "Automatically restores KU-RO (“Total”) right after a column of numbers at 53.4% top-1 confidence.",
+      "explain": "Right after a column of numbers, the model picks KU (53.4%) to complete KU-RO, the Minoan word for 'Total'.",
       "preds": [
         {
           "sign": "KU",
@@ -1974,9 +1974,9 @@ window.GLYPHEION_DATA = {
     {
       "id": "HT 6b",
       "site": "Hagia Triada",
-      "kind": "Damaged Word Stem (SigLA)",
+      "kind": "Missing middle letter in a word",
       "context": "WA-[?]-NI-MI · <NUM>",
-      "explain": "Predicts medial syllable DI (46.0%) from bilateral left+right skip-frame context.",
+      "explain": "Looking at the letters on both sides of the chip, the model strongly favors DI (46.0%) to complete WA-DI-NI-MI.",
       "preds": [
         {
           "sign": "DI",
@@ -1995,9 +1995,9 @@ window.GLYPHEION_DATA = {
     {
       "id": "KH 26",
       "site": "Khania",
-      "kind": "Chipped Clay Edge",
+      "kind": "Missing starting sign before 'person'",
       "context": "[?] · VIR+ · <NUM>",
-      "explain": "Before the MAN/PERSON ideogram and a number, predicts header sign KA (38.1%).",
+      "explain": "Right before the stick-figure 'person' sign (VIR) and a count, the top pick is opening sign KA (38.1%).",
       "preds": [
         {
           "sign": "KA",
@@ -2016,9 +2016,9 @@ window.GLYPHEION_DATA = {
     {
       "id": "ARKH 6",
       "site": "Arkhanes / Arkhalkhori",
-      "kind": "Chipped Clay Edge",
+      "kind": "Missing ending letter on a broken edge",
       "context": "TE-RI · [?]",
-      "explain": "On a broken right edge after TE-RI, predicts continuation vowel I (37.2%) ahead of SI and KU.",
+      "explain": "Where the clay snapped off after TE-RI, the model's top pick is the sign I (37.2%), far ahead of SI and KU.",
       "preds": [
         {
           "sign": "I",
@@ -2037,9 +2037,9 @@ window.GLYPHEION_DATA = {
     {
       "id": "KH 95",
       "site": "Khania",
-      "kind": "Chipped Clay Edge",
+      "kind": "Missing starting sign before a number",
       "context": "[?] · SE · <NUM>",
-      "explain": "Predicts opening prefix KA (37.0%) before SE + numeral.",
+      "explain": "Before the sign SE and a number, the model points to opening sign KA (37.0%) as the likeliest missing piece.",
       "preds": [
         {
           "sign": "KA",
@@ -2058,9 +2058,9 @@ window.GLYPHEION_DATA = {
     {
       "id": "HT 12",
       "site": "Hagia Triada",
-      "kind": "Chipped Commodity Slot",
+      "kind": "Missing food symbol before a number",
       "context": "QE-TU-NE · [?] · <NUM>",
-      "explain": "Right between an account name and a number, predicts the GRAIN ideogram GRA (36.5%)!",
+      "explain": "Sitting right between a name and a quantity, the model predicts the picture sign for GRAIN (GRA, 36.5%).",
       "preds": [
         {
           "sign": "GRA",
