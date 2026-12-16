@@ -2554,6 +2554,53 @@ h3 {
 .town-pair strong { color: var(--cyan); }
 .town-pair span { color: var(--muted); }
 
+/* Closing "What We Solved / What This Proves" Editorial Takeaway (Borderless Accent) */
+.solved-closer {
+  margin-block: 2.25rem 1.75rem;
+  padding: 0.2rem 0 0.2rem 1.25rem;
+  border-inline-start: 3px solid var(--emerald);
+  max-inline-size: 68ch;
+}
+
+.solved-closer.is-cyan { border-inline-start-color: var(--cyan); }
+.solved-closer.is-amber { border-inline-start-color: var(--amber); }
+.solved-closer.is-rose { border-inline-start-color: var(--rose); }
+
+.solved-closer-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--emerald);
+  margin: 0 0 0.45rem;
+}
+
+.solved-closer.is-cyan .solved-closer-kicker { color: var(--cyan); }
+.solved-closer.is-amber .solved-closer-kicker { color: var(--amber); }
+.solved-closer.is-rose .solved-closer-kicker { color: var(--rose); }
+
+.solved-closer h2 {
+  font-size: 1.22rem;
+  color: #f8fafc;
+  margin: 0 0 0.7rem;
+  letter-spacing: -0.015em;
+}
+
+.solved-closer ul {
+  margin: 0;
+  padding-inline-start: 1.15rem;
+  display: grid;
+  gap: 0.55rem;
+  font-size: 0.96rem;
+  line-height: 1.62;
+  color: #cbd5e1;
+}
+
+.solved-closer li strong {
+  color: #f8fafc;
+}
+
 /* Collapsible Technical Proof & Benchmarks Drawer */
 .tech-proof-drawer {
   margin-block: 1.85rem 2rem;
