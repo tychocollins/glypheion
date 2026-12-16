@@ -1754,6 +1754,33 @@ h3 {
   margin-block: 1.5rem 2.25rem;
 }
 
+.stat-bar-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.85rem 1.5rem;
+  border-block-end: 1px solid var(--border);
+  background: rgba(7, 11, 18, 0.38);
+}
+
+.stat-bar-header-title {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #e2e8f0;
+}
+
+.stat-bar-header-link {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--cyan);
+}
+
 .stat-bar-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
