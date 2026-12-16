@@ -3063,6 +3063,59 @@ h3 {
 .town-pair strong { color: var(--cyan); }
 .town-pair span { color: var(--muted); }
 
+/* 2x2 Summary Pillar / Audit Cards inside Discovery Articles */
+.restoration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block: 1.75rem 2rem;
+}
+
+@media (max-width: 680px) {
+  .restoration-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.restoration-card {
+  background: rgba(14, 21, 37, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.05rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.restoration-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.restoration-id {
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: #f8fafc;
+}
+
+.restoration-slot {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.restoration-note {
+  margin: 0;
+  font-size: 0.89rem;
+  line-height: 1.56;
+  color: var(--muted);
+}
+
 /* Closing "What We Solved / What This Proves" Editorial Takeaway (Borderless Accent) */
 .solved-closer {
   margin-block: 2.35rem 1.85rem;

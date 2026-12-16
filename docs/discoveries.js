@@ -158,6 +158,22 @@ window.GLYPHEION_DISCOVERIES = [
     stats: "130.5 = 130.5 exact · 41%–51% top-5 missing-sign recovery (5-fold CV)"
   },
   {
+    id: "palace-rosters",
+    script: "linear-a",
+    date: "2026-12-16",
+    title: "Inside Minoan palace payrolls: repeating work rosters & 16 blind tests",
+    status: "CONFIRMED",
+    extra_pill: "16-Test Ledger",
+    featured: true,
+    image: "/img/scripts/linear_a_amh.jpg",
+    image_alt: "Excavated Minoan Linear A clay accounting tablets and Cretan Hieroglyphic clay bars at the Heraklion Archaeological Museum",
+    summary: "Mapping 3,880 clay lines uncovers five repeating palace work rosters—including a direct bridge into our HT 13 wine tablet—strict clerk bookkeeping habits (7/13 explicit totals vs. 0/40 unmarked), self-gating sign checks, and a clay-only bridge to Cretan Hieroglyphic archives.",
+    why_it_matters: "Unifies all 16 structural and cross-script tests into one deterministic, zero-LLM ledger (8 confirmed, 4 suggestive, 4 null) backed by 30 SHA-256 verified proof files.",
+    evidence_link: "/discoveries/palace-rosters",
+    cta: "Read the 16-Test Story ->",
+    stats: "5 palace rosters · 7/13 totals vs. 0/40 unmarked · 8 CONFIRMED / 4 SUGGESTIVE / 4 NULL"
+  },
+  {
     id: "two-vocabularies",
     script: "linear-a",
     date: "2026-12-16",
