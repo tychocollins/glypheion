@@ -5,14 +5,22 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from glypheion.data.candidate_lexicons import build_all_candidate_lexicons, lexicon_digest
+from glypheion.data.candidate_lexicons import (
+    build_all_candidate_lexicons,
+    build_greek_distractor_lexicon,
+    lexicon_digest,
+)
 from glypheion.engine.cognate_decipher import (
+    NULL_RESULT_CAVEAT,
     UNIVERSAL_CV_VOCAB,
     build_lb_homomorph_prior,
     build_site_stratified_split,
+    format_plain_text_report,
     holm_bonferroni,
     ipa_to_cv_classes,
     run_blind_linear_b_control,
+    run_linear_a_scale_power_analysis,
+    run_step1_padded_lexicon_audit,
 )
 
 
@@ -90,3 +98,81 @@ def test_step1_blind_linear_b_control_scramble_invariance() -> None:
     assert r2["mcf_cognate_accuracy"] >= 0.80
     # Different random sign-ID permutations produce identical blind recovery!
     assert abs(r1["mcf_cognate_accuracy"] - r2["mcf_cognate_accuracy"]) < 0.02
+
+
+def test_greek_distractor_lexicon_is_five_x_and_disjoint() -> None:
+    cog = Path("data/raw/mit_neurodecipher/data/linear_b-greek.cog")
+    if not cog.exists():
+        return
+    existing = set()
+    for line in cog.read_text(encoding="utf-8").splitlines()[1:]:
+        _, gr_s = line.split("\t")
+        existing.update(gr_s.split("|"))
+    distractors = build_greek_distractor_lexicon(existing, n_distractors=4600, seed=20261215)
+    assert len(distractors) == 4600
+    assert len(distractors) >= 5 * 919
+    assert len(set(distractors)) == 4600
+    assert set(distractors).isdisjoint({w.lower() for w in existing})
+
+
+def test_step1_padded_lexicon_audit_no_leakage_and_comparison() -> None:
+    cog = Path("data/raw/mit_neurodecipher/data/linear_b-greek.cog")
+    if not cog.exists():
+        return
+    audit = run_step1_padded_lexicon_audit(
+        n_distractors=4600,
+        n_em_rounds=4,
+        n_null_shuffles=20,
+        seed=20261215,
+    )
+    la = audit["leakage_audit"]
+    assert la["true_sign_mapping_exposed_in_training"] is False
+    assert la["cognate_pairs_exposed_in_training"] is False
+    assert la["opaque_sign_permutation_verified"] is True
+    pc = audit["padding_config"]
+    assert pc["unrelated_greek_distractors_added"] >= 4595
+    assert pc["zero_distractor_cognate_overlap"] is True
+    cmp = audit["comparison_to_original_and_luo_2019"]
+    assert cmp["luo_et_al_2019_published_accuracy"] == 0.673
+    assert 0.0 <= cmp["padded_5x_open_world_mcf_accuracy"] <= 1.0
+
+
+def test_linear_a_scale_power_analysis_structure() -> None:
+    cog = Path("data/raw/mit_neurodecipher/data/linear_b-greek.cog")
+    lb = Path("data/processed/linear_b.jsonl")
+    if not (cog.exists() and lb.exists()):
+        return
+    pwr = run_linear_a_scale_power_analysis(
+        cognate_shares=(0.05, 0.40),
+        n_repeats=2,
+        n_lex_corp_shuffles=20,
+        n_hold_shuffles=20,
+        n_sem_shuffles=20,
+        seed=42,
+        max_workers=1,
+    )
+    assert pwr["null_result_caveat"] == NULL_RESULT_CAVEAT
+    assert pwr["config"]["dev_tablets"] == 1377
+    assert pwr["config"]["lexicon_size"] == 120
+    assert pwr["config"]["sign_perturbation_rate"] == 0.15
+    assert len(pwr["power_table"]) == 2
+    for row in pwr["power_table"]:
+        assert 0.0 <= row["all_gates_power"] <= 1.0
+        assert row["n_repeats"] == 2
+        assert row["all_gates_power"] <= row["lexicon_null_pass_rate"] + 1e-9
+    assert isinstance(pwr["plain_english_verdict"], str) and len(pwr["plain_english_verdict"]) > 40
+
+
+def test_report_wording_not_rejected_and_verbatim_caveat() -> None:
+    report_path = Path("data/processed/cognate_decipher_report.json")
+    if not report_path.exists():
+        return
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    if "null_result_caveat" not in report:
+        return
+    assert report["null_result_caveat"] == NULL_RESULT_CAVEAT
+    assert report["findings_verdicts"]["H0_aegean_isolate_consistent"] == "NOT REJECTED"
+    txt = format_plain_text_report(report)
+    assert NULL_RESULT_CAVEAT in txt
+    assert "Aegean Language Isolate         : NOT REJECTED" in txt
+    assert "Consistent w/ Aegean Isolate    : CONFIRMED" not in txt

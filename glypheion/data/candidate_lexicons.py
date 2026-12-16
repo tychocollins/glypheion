@@ -1152,3 +1152,133 @@ def lexicon_digest(lexicons: dict[str, list[LexiconEntry]]) -> str:
         for lang, entries in sorted(lexicons.items())
     }
     return hashlib.sha256(json.dumps(payload, sort_keys=True).encode("utf-8")).hexdigest()
+
+
+# =============================================================================
+# ANCIENT / HOMERIC GREEK NON-COGNATE DISTRACTOR LEXICON (STEP 1 PADDING AUDIT)
+# =============================================================================
+_GREEK_CV_TO_ORTHO: dict[str, tuple[str, ...]] = {
+    "a": ("α",),
+    "e": ("ε", "η"),
+    "i": ("ι",),
+    "o": ("ο", "ω"),
+    "u": ("υ",),
+    "Pa": ("πα", "βα", "φα"),
+    "Pe": ("πε", "βε", "φε"),
+    "Pi": ("πι", "βι", "φι"),
+    "Po": ("πο", "βο", "φο"),
+    "Pu": ("πυ", "βυ", "φυ"),
+    "Ta": ("τα", "δα", "θα"),
+    "Te": ("τε", "δε", "θε"),
+    "Ti": ("τι", "δι", "θι"),
+    "To": ("το", "δο", "θο"),
+    "Tu": ("τυ", "δυ", "θυ"),
+    "Ka": ("κα", "γα", "χα"),
+    "Ke": ("κε", "γε", "χε"),
+    "Ki": ("κι", "γι", "χι"),
+    "Ko": ("κο", "γο", "χο"),
+    "Ku": ("κυ", "γυ", "χυ"),
+    "Ma": ("μα",),
+    "Me": ("με", "μη"),
+    "Mi": ("μι",),
+    "Mo": ("μο", "μω"),
+    "Mu": ("μυ",),
+    "Na": ("να",),
+    "Ne": ("νε", "νη"),
+    "Ni": ("νι",),
+    "No": ("νο", "νω"),
+    "Nu": ("νυ",),
+    "La": ("ρα", "λα"),
+    "Le": ("ρε", "λε", "ρη"),
+    "Li": ("ρι", "λι"),
+    "Lo": ("ρο", "λο", "ρω"),
+    "Lu": ("ρυ", "λυ"),
+    "Sa": ("σα",),
+    "Se": ("σε", "ση"),
+    "Si": ("σι",),
+    "So": ("σο", "σω"),
+    "Su": ("συ",),
+    "Za": ("ζα",),
+    "Ze": ("ζε",),
+    "Zi": ("ζι",),
+    "Zo": ("ζο",),
+    "Zu": ("ζυ",),
+    "Wa": ("fα",),
+    "We": ("fε",),
+    "Wi": ("fι",),
+    "Wo": ("fο",),
+    "Wu": ("fυ",),
+    "Ja": ("yα",),
+    "Je": ("yε",),
+    "Ji": ("yι",),
+    "Jo": ("yο",),
+    "Ju": ("yυ",),
+}
+
+_GREEK_CODA_ENDINGS: tuple[str, ...] = ("", "", "", "ς", "ν", "ρ", "ς", "ν")
+
+
+def build_greek_distractor_lexicon(
+    existing_greek_words: set[str],
+    n_distractors: int = 4600,
+    seed: int = 20261215,
+) -> list[str]:
+    """Generate >= 4,595 phonotactically authentic Ancient Greek distractors disjoint from cognates.
+
+    Matches real Ancient/Homeric Greek word-length, initial, and syllable-bigram phonotactics
+    estimated from Greek orthography (WITHOUT using any Linear B signs or cognate pairings!),
+    and strictly excludes every orthographic form AND every CV-class sequence present in
+    `existing_greek_words`.
+    """
+    from collections import defaultdict
+
+    from glypheion.engine.cognate_decipher import greek_word_to_cv_classes
+
+    rng = np.random.default_rng(seed)
+    excluded_words = {w.strip().lower() for w in existing_greek_words}
+
+    # Learn empirical Greek syllable length, initial, and bigram transitions from Greek orthography ONLY
+    cog_cv_seqs = [tuple(greek_word_to_cv_classes(w)) for w in sorted(excluded_words)]
+    cog_cv_seqs = [s for s in cog_cv_seqs if len(s) >= 2]
+    excluded_cv_set = set(cog_cv_seqs)
+
+    starts = [s[0] for s in cog_cv_seqs]
+    lens = [len(s) for s in cog_cv_seqs]
+    trans: dict[str, list[str]] = defaultdict(list)
+    for seq in cog_cv_seqs:
+        for a, b in zip(seq, seq[1:], strict=False):
+            trans[a].append(b)
+
+    distractors: set[str] = set()
+    used_cv: set[tuple[str, ...]] = set()
+    max_attempts = n_distractors * 40
+    attempts = 0
+    while len(distractors) < n_distractors and attempts < max_attempts:
+        attempts += 1
+        L = int(rng.choice(lens))
+        cur = str(rng.choice(starts))
+        cv_seq = [cur]
+        for _ in range(L - 1):
+            nxts = trans.get(cur)
+            cur = str(rng.choice(nxts)) if nxts else str(rng.choice(starts))
+            cv_seq.append(cur)
+        tseq = tuple(cv_seq)
+        if tseq in excluded_cv_set or tseq in used_cv:
+            continue
+        # Realize as authentic Ancient Greek orthography
+        parts = [str(rng.choice(_GREEK_CV_TO_ORTHO.get(u, ("α",)))) for u in cv_seq]
+        coda = str(rng.choice(_GREEK_CODA_ENDINGS))
+        word = "".join(parts) + coda
+        if word in excluded_words or word in distractors:
+            continue
+        # Confirm CV round-trip stays strictly disjoint from all cognate CV sequences
+        rt_cv = tuple(greek_word_to_cv_classes(word))
+        if rt_cv in excluded_cv_set:
+            continue
+        distractors.add(word)
+        used_cv.add(tseq)
+
+    if len(distractors) < n_distractors:
+        raise ValueError(f"Only generated {len(distractors)} Greek distractors; need {n_distractors}")
+
+    return sorted(distractors)

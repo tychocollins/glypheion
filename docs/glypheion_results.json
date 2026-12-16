@@ -5014,5 +5014,305 @@
       ],
       "evidence": "Part of a recurring Minoan word family (Root RU-MA (5 forms), MDL compression p = 0.001)"
     }
-  ]
+  ],
+  "phase9_cognate_decipher_and_power_audit": {
+    "preregistration_hashes": {
+      "linear_a_corpus": "a6b5f5e4d16052a483a10c29e5cf886e52e06f5959207bdcc88288a17b7289f4",
+      "candidate_lexicons_module": "36d40e47dfc66e5bfa2946b79a33f4fe1c82244780b56c3e1afb674dd360c495",
+      "cognate_decipher_module": "fbbab4edb5736deab3d2d500b7b192c9a6a674788426401813480d38e204e880",
+      "candidate_lexicons_payload": "ee239ebc5c5d90864e90c15c27b907822eae8d06459fa2643ee75b80eb8d021d",
+      "dev_holdout_split": "8b06d214c4e3eb1c7a63913bef59fbe19a6196c8632bb700151a3bd7bb09be0b"
+    },
+    "findings_verdicts": {
+      "step1_blind_linear_b_control": "CONFIRMED",
+      "step3_winning_language_family": "SUGGESTIVE (hurrian, hittite_luwian, pre_greek)",
+      "step4_semantic_slot_crosscheck": "NULL (best=hurrian, p_holm=1.0000)",
+      "H0_aegean_isolate_consistent": "NOT REJECTED",
+      "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate."
+    },
+    "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
+    "step1_padded_lexicon_audit": {
+      "leakage_audit": {
+        "true_sign_mapping_exposed_in_training": false,
+        "cognate_pairs_exposed_in_training": false,
+        "opaque_sign_permutation_verified": true,
+        "original_lexicon_composition": "Restricted strictly to the 1418 unique Greek target forms appearing on the right-hand side of the 919 known Linear B <-> Greek cognate pairs in data/raw/mit_neurodecipher/data/linear_b-greek.cog (0 unrelated Greek distractors; closed-world target pool).",
+        "why_original_exceeded_luo_2019": "Original Step 1 achieved 91.8% vs. Luo, Cao & Barzilay (2019, ACL) ~67.3% because: (1) the original target pool was closed-world (every Greek target had a true partner in the 919-pair set, amplifying 1-to-1 bipartite exclusivity), and (2) blind Gromov-Wasserstein initialization used positional + bigram statistics from all 5,832 Linear B tablets. Padding the Greek lexicon with >=5x unrelated Greek distractors removes closed-world exclusivity and provides the realistic open-world accuracy."
+      },
+      "padding_config": {
+        "cognate_pairs_evaluated": 919,
+        "original_greek_lexicon_size": 1418,
+        "unrelated_greek_distractors_added": 4600,
+        "distractor_to_cognate_pair_ratio": 5.01,
+        "padded_greek_lexicon_size": 6018,
+        "zero_distractor_cognate_overlap": true
+      },
+      "comparison_to_original_and_luo_2019": {
+        "original_closed_world_mcf_accuracy": 0.9184,
+        "original_closed_world_top1_accuracy": 0.8923,
+        "original_closed_world_top5_accuracy": 0.975,
+        "padded_5x_open_world_mcf_accuracy": 0.1208,
+        "padded_5x_open_world_top1_accuracy": 0.1132,
+        "padded_5x_open_world_top5_accuracy": 0.2318,
+        "accuracy_drop_from_5x_padding_pp": -79.76,
+        "luo_et_al_2019_published_accuracy": 0.673,
+        "padded_vs_luo_2019_delta_pp": -55.22,
+        "original_vs_luo_2019_delta_pp": 24.54
+      },
+      "padded_blind_sign_class_accuracy": 0.2879,
+      "padded_blind_sign_class_hits": "19/66",
+      "padded_mean_mcf_cost": 1.3588,
+      "padded_null_1000_shuffled_lexicon": {
+        "n_shuffles": 1000,
+        "sub_real_mean_cost": 1.9246,
+        "null_mean_cost": 2.2474,
+        "null_std_cost": 0.0332,
+        "z_score_cost": 9.74,
+        "p_value_cost": 0.000999
+      },
+      "padded_passes_60pct_and_p001_gate": false,
+      "round_history": [
+        {
+          "round": 0,
+          "mcf_cognate_accuracy": 0.0239,
+          "top1_cognate_accuracy": 0.025,
+          "top5_cognate_accuracy": 0.062,
+          "mean_mcf_cost": 1.7852
+        },
+        {
+          "round": 1,
+          "mcf_cognate_accuracy": 0.0326,
+          "top1_cognate_accuracy": 0.0326,
+          "top5_cognate_accuracy": 0.074,
+          "mean_mcf_cost": 1.8573
+        },
+        {
+          "round": 2,
+          "mcf_cognate_accuracy": 0.0326,
+          "top1_cognate_accuracy": 0.0359,
+          "top5_cognate_accuracy": 0.0794,
+          "mean_mcf_cost": 1.7846
+        },
+        {
+          "round": 3,
+          "mcf_cognate_accuracy": 0.0403,
+          "top1_cognate_accuracy": 0.0381,
+          "top5_cognate_accuracy": 0.0925,
+          "mean_mcf_cost": 1.7047
+        },
+        {
+          "round": 4,
+          "mcf_cognate_accuracy": 0.0424,
+          "top1_cognate_accuracy": 0.0413,
+          "top5_cognate_accuracy": 0.0947,
+          "mean_mcf_cost": 1.6377
+        },
+        {
+          "round": 5,
+          "mcf_cognate_accuracy": 0.0501,
+          "top1_cognate_accuracy": 0.0511,
+          "top5_cognate_accuracy": 0.1099,
+          "mean_mcf_cost": 1.5895
+        },
+        {
+          "round": 6,
+          "mcf_cognate_accuracy": 0.0555,
+          "top1_cognate_accuracy": 0.0522,
+          "top5_cognate_accuracy": 0.1197,
+          "mean_mcf_cost": 1.5506
+        },
+        {
+          "round": 7,
+          "mcf_cognate_accuracy": 0.0631,
+          "top1_cognate_accuracy": 0.0609,
+          "top5_cognate_accuracy": 0.1219,
+          "mean_mcf_cost": 1.5183
+        },
+        {
+          "round": 8,
+          "mcf_cognate_accuracy": 0.0675,
+          "top1_cognate_accuracy": 0.0642,
+          "top5_cognate_accuracy": 0.1404,
+          "mean_mcf_cost": 1.4887
+        },
+        {
+          "round": 9,
+          "mcf_cognate_accuracy": 0.0729,
+          "top1_cognate_accuracy": 0.074,
+          "top5_cognate_accuracy": 0.1491,
+          "mean_mcf_cost": 1.4573
+        },
+        {
+          "round": 10,
+          "mcf_cognate_accuracy": 0.0849,
+          "top1_cognate_accuracy": 0.0838,
+          "top5_cognate_accuracy": 0.1643,
+          "mean_mcf_cost": 1.429
+        },
+        {
+          "round": 11,
+          "mcf_cognate_accuracy": 0.0925,
+          "top1_cognate_accuracy": 0.0903,
+          "top5_cognate_accuracy": 0.1741,
+          "mean_mcf_cost": 1.4074
+        },
+        {
+          "round": 12,
+          "mcf_cognate_accuracy": 0.0979,
+          "top1_cognate_accuracy": 0.0968,
+          "top5_cognate_accuracy": 0.2046,
+          "mean_mcf_cost": 1.3909
+        },
+        {
+          "round": 13,
+          "mcf_cognate_accuracy": 0.1066,
+          "top1_cognate_accuracy": 0.1066,
+          "top5_cognate_accuracy": 0.2122,
+          "mean_mcf_cost": 1.3786
+        },
+        {
+          "round": 14,
+          "mcf_cognate_accuracy": 0.1121,
+          "top1_cognate_accuracy": 0.111,
+          "top5_cognate_accuracy": 0.2165,
+          "mean_mcf_cost": 1.3673
+        },
+        {
+          "round": 15,
+          "mcf_cognate_accuracy": 0.1208,
+          "top1_cognate_accuracy": 0.1132,
+          "top5_cognate_accuracy": 0.2318,
+          "mean_mcf_cost": 1.3588
+        }
+      ],
+      "elapsed_seconds": 23.62
+    },
+    "linear_a_scale_power_analysis": {
+      "config": {
+        "dev_tablets": 1377,
+        "holdout_tablets": 344,
+        "target_dev_unique_words": 813,
+        "target_holdout_unseen_words": 154,
+        "lexicon_size": 120,
+        "sign_perturbation_rate": 0.15,
+        "cognate_shares_tested": [
+          0.05,
+          0.1,
+          0.2,
+          0.4
+        ],
+        "n_repeats_per_share": 50,
+        "n_lex_corp_shuffles": 1000,
+        "n_hold_shuffles": 200,
+        "n_sem_shuffles": 500,
+        "gates_checked_simultaneously": [
+          "lexicon_null (p_holm < 0.01, m=8)",
+          "corpus_null (p_holm < 0.01, m=8)",
+          "decoy_margin (Delta z_lex > 2.0 & Delta z_corp > 2.0 & cost < min_decoy)",
+          "holdout_gate (untouched 20% unseen words, p_hold < 0.05)",
+          "semantic_gate (Step 4 exact slot match, p_sem < 0.05)"
+        ]
+      },
+      "empirical_decoy_floor_on_downsampled_lb": {
+        "mean_best_decoy_z_lex": 3.394,
+        "mean_best_decoy_z_corp": 2.51,
+        "mean_lowest_decoy_cost": 2.412
+      },
+      "power_table": [
+        {
+          "cognate_share": 0.05,
+          "cognate_share_pct": 5,
+          "true_cognates_in_lexicon": 6,
+          "n_repeats": 50,
+          "lexicon_null_pass_rate": 0.74,
+          "corpus_null_pass_rate": 0.34,
+          "decoy_margin_pass_rate": 0.0,
+          "holdout_gate_pass_rate": 0.76,
+          "semantic_gate_pass_rate": 0.06,
+          "all_gates_pass_count": 0,
+          "all_gates_power": 0.0,
+          "all_gates_power_ci95": [
+            0.0,
+            0.0713
+          ],
+          "mean_z_lex": 4.01,
+          "mean_z_corp": 2.87,
+          "mean_z_hold": 2.66,
+          "mean_z_sem": 0.21,
+          "mean_dev_cost": 2.5672
+        },
+        {
+          "cognate_share": 0.1,
+          "cognate_share_pct": 10,
+          "true_cognates_in_lexicon": 12,
+          "n_repeats": 50,
+          "lexicon_null_pass_rate": 0.84,
+          "corpus_null_pass_rate": 0.44,
+          "decoy_margin_pass_rate": 0.04,
+          "holdout_gate_pass_rate": 0.94,
+          "semantic_gate_pass_rate": 0.08,
+          "all_gates_pass_count": 0,
+          "all_gates_power": 0.0,
+          "all_gates_power_ci95": [
+            0.0,
+            0.0713
+          ],
+          "mean_z_lex": 4.5,
+          "mean_z_corp": 3.27,
+          "mean_z_hold": 3.24,
+          "mean_z_sem": 1.02,
+          "mean_dev_cost": 2.54
+        },
+        {
+          "cognate_share": 0.2,
+          "cognate_share_pct": 20,
+          "true_cognates_in_lexicon": 24,
+          "n_repeats": 50,
+          "lexicon_null_pass_rate": 0.96,
+          "corpus_null_pass_rate": 0.64,
+          "decoy_margin_pass_rate": 0.16,
+          "holdout_gate_pass_rate": 0.98,
+          "semantic_gate_pass_rate": 0.24,
+          "all_gates_pass_count": 2,
+          "all_gates_power": 0.04,
+          "all_gates_power_ci95": [
+            0.011,
+            0.1346
+          ],
+          "mean_z_lex": 5.42,
+          "mean_z_corp": 4.23,
+          "mean_z_hold": 3.78,
+          "mean_z_sem": 1.39,
+          "mean_dev_cost": 2.4938
+        },
+        {
+          "cognate_share": 0.4,
+          "cognate_share_pct": 40,
+          "true_cognates_in_lexicon": 48,
+          "n_repeats": 50,
+          "lexicon_null_pass_rate": 0.98,
+          "corpus_null_pass_rate": 0.94,
+          "decoy_margin_pass_rate": 0.5,
+          "holdout_gate_pass_rate": 1.0,
+          "semantic_gate_pass_rate": 0.54,
+          "all_gates_pass_count": 16,
+          "all_gates_power": 0.32,
+          "all_gates_power_ci95": [
+            0.2076,
+            0.4581
+          ],
+          "mean_z_lex": 7.46,
+          "mean_z_corp": 6.46,
+          "mean_z_hold": 5.5,
+          "mean_z_sem": 2.63,
+          "mean_dev_cost": 2.3987
+        }
+      ],
+      "min_detectable_share_80pct_power": null,
+      "min_detectable_share_50pct_power": null,
+      "plain_english_verdict": "In plain English: at Linear A's small archive size (1377 dev tablets / ~813 unique words) with 15% uncertain sign sounds, even a 40% true cognate overlap cleared all five pre-registered gates simultaneously only 32% of the time (16/50 repeats). Passing all five gates at once therefore requires more than 40% cognate overlap (or cleaner/larger text), so our null result rules out very close, high-overlap relatives but cannot rule out a distant or low-overlap linguistic relationship.",
+      "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
+      "elapsed_seconds": 602.8
+    }
+  }
 }

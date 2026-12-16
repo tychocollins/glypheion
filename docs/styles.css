@@ -3130,6 +3130,61 @@ h3 {
   display: block;
 }
 
+.audit-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: rgba(7, 11, 18, 0.72);
+  margin-block: 0.35rem 0.25rem;
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: #cbd5e1;
+}
+
+.audit-table th,
+.audit-table td {
+  padding: 0.46rem 0.52rem;
+  text-align: left;
+  border-block-end: 1px solid rgba(30, 43, 66, 0.75);
+  white-space: nowrap;
+}
+
+.audit-table th {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cyan);
+  background: rgba(14, 21, 37, 0.88);
+  white-space: normal;
+  vertical-align: bottom;
+}
+
+.audit-table tbody tr:last-child td {
+  border-block-end: none;
+}
+
+.audit-table td strong {
+  color: #f8fafc;
+}
+
+.caveat-quote {
+  margin: 0.25rem 0;
+  padding: 0.75rem 1rem;
+  border-inline-start: 3px solid var(--amber);
+  background: rgba(251, 191, 36, 0.07);
+  border-radius: 0 8px 8px 0;
+  color: #f1f5f9;
+  font-size: 0.94rem;
+  line-height: 1.58;
+}
+
 .plain-help-note {
   margin: 0 0 1.2rem;
   font-size: 0.94rem;

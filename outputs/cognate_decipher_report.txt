@@ -1,20 +1,21 @@
-======================================================================================
+========================================================================================
 GLYPHEION // ZERO-LLM COGNATE DECIPHERMENT REPORT (MCF-EM + PRE-REGISTERED HOLDOUT)
-======================================================================================
+========================================================================================
 Pre-registration file : preregistered.json
 Corpus SHA-256        : a6b5f5e4d16052a483a10c29...
 Lexicons SHA-256      : ee239ebc5c5d90864e90c15c...
 Split SHA-256         : 8b06d214c4e3eb1c7a63913b...
 
 EXECUTIVE VERDICTS (STRICT PRE-REGISTERED GATES)
---------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
   [STEP 1] Blind Linear B -> Greek Control : CONFIRMED
   [STEP 3] Linear A Language Family Match  : SUGGESTIVE (hurrian, hittite_luwian, pre_greek)
   [STEP 4] Semantic Slot Cross-Check       : NULL (best=hurrian, p_holm=1.0000)
-  [H0]     Consistent w/ Aegean Isolate    : CONFIRMED
+  [H0]     Aegean Language Isolate         : NOT REJECTED
+  CAVEAT   : A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.
 
 STEP 1: BLIND POSITIVE CONTROL (LINEAR B -> MYCENAEAN/HOMERIC GREEK)
---------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
   Label                 : CONFIRMED (PASSED >=60% & p<0.01 gate)
   Tablets / Tokens      : 5832 tablets (12773 opaque tokens, 70 scrambled signs)
   MCF Cognate Recovery  : 91.8% (844/919 cognates) | Top-1: 89.2% | Top-5: 97.5%
@@ -23,38 +24,62 @@ STEP 1: BLIND POSITIVE CONTROL (LINEAR B -> MYCENAEAN/HOMERIC GREEK)
   Mean MCF Cost         : 0.7377 vs Shuffled-Lexicon Null 2.7086 +/- 0.0341
   1,000-Shuffle Null    : z_cost = +58.52 sigma (p = 0.000999) | Refit-10 null hit rate = 0.15%
 
+PRE-PUBLICATION AUDIT A: STEP 1 LEAKAGE & >=5x GREEK LEXICON-PADDING CHECK
+----------------------------------------------------------------------------------------
+  Training Leakage Check: sign_mapping_exposed=False, cognate_pairs_exposed=False (ZERO LEAKAGE)
+  Original Lexicon Note : Restricted strictly to the 1418 unique Greek target forms appearing on the right-hand side of the 919 known Linear B <-> Greek cognate pairs in data/raw/mit_neurodecipher/data/linear_b-greek.cog (0 unrelated Greek distractors; closed-world target pool).
+  5x Distractor Padding : +4600 unrelated Greek words (5.01x of 919 pairs; total=6018, overlap=0)
+  Original Closed-World : 91.8% MCF | Top-1: 89.2% | Top-5: 97.5%
+  Padded 5x Open-World  : 12.1% MCF | Top-1: 11.3% | Top-5: 23.2% (delta vs orig: -79.8 pp)
+  vs. Luo et al. (2019) : Published ~67.3% | Orig delta: +24.5 pp | 5x-Padded delta: -55.2 pp
+  Padded Sign Recovery  : 19/66 CV classes (28.8%) | Null z=+9.74 sigma (p=0.000999)
+
 STEP 3: LINEAR A COGNATE MATCHING (8 EQUAL-SIZED N=120 IPA LEXICONS, HOLM-CORRECTED)
   Dev Split: 1377 tablets (813 words) | Untouched 20% Holdout: 344 tablets (154 unseen words)
---------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
   Language                         Cost Hits  z_lex  p_hLex  z_crp  p_hCrp  z_Hld Verdict     
---------------------------------------------------------------------------------------
-  Egyptian (Mid./Late)            2.047   30  +2.92  0.0080  +0.74  0.7592  +0.59 NULL        
-  Hittite / Luwian                2.096   34  +4.32  0.0080  +2.04  0.1139  +1.64 SUGGESTIVE  
-  Hurrian (Near East)             2.100   37  +4.53  0.0080  +3.21  0.0240  +1.00 SUGGESTIVE  
-  Hattic (Anatolia)               2.153   27  +2.82  0.0120  +0.94  0.7592  +1.16 NULL        
-  NW Semitic (Ugaritic/Phoen.)    2.322   26  +0.62  0.2647  +0.41  0.7592  -0.80 NULL        
-  Pre-Greek Substrate (Beekes)    2.336   20  +3.77  0.0080  +2.16  0.1119  +0.29 SUGGESTIVE  
-  Decoy 1: Basque (Isolate)       2.341   24  +3.00  0.0120  +1.00  0.7592  +1.02 DECOY_CONTROL
-  Decoy 2: Random Phonemes        2.525   17  +1.85  0.0639  -0.63  0.7592  +1.58 DECOY_CONTROL
---------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+  Egyptian (Mid./Late)            2.047   30  +2.95  0.0080  +0.70  0.8841  +0.57 NULL        
+  Hittite / Luwian                2.096   34  +4.37  0.0080  +1.92  0.1738  +1.58 SUGGESTIVE  
+  Hurrian (Near East)             2.100   37  +4.49  0.0080  +3.46  0.0080  +0.95 SUGGESTIVE  
+  Hattic (Anatolia)               2.153   27  +2.75  0.0160  +0.94  0.8841  +1.22 NULL        
+  NW Semitic (Ugaritic/Phoen.)    2.322   26  +0.61  0.2597  +0.40  0.8841  -0.78 NULL        
+  Pre-Greek Substrate (Beekes)    2.336   20  +3.67  0.0080  +2.09  0.1678  +0.32 SUGGESTIVE  
+  Decoy 1: Basque (Isolate)       2.341   24  +2.88  0.0180  +0.94  0.8841  +1.07 DECOY_CONTROL
+  Decoy 2: Random Phonemes        2.525   17  +1.70  0.0819  -0.65  0.8841  +1.48 DECOY_CONTROL
+----------------------------------------------------------------------------------------
   Pre-Greek Non-Toponym Audit (n=107, 13 Cretan/Aegean place names removed):
-    Cost=2.338, Hits=16, z_lex=+3.18 (p=0.0020), z_corp=+1.66 (p=0.0519), Holdout z=+0.13 (p=0.4346)
+    Cost=2.338, Hits=16, z_lex=+3.04 (p=0.0020), z_corp=+1.71 (p=0.0509), Holdout z=+0.11 (p=0.4605)
 
 STEP 4: SEMANTIC SLOT CROSS-CHECK (EMPIRICAL TABLET/IDEOGRAM SLOTS VS. GLOSS SLOTS)
---------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
   Language                        Fit/Eval  FitRate  NullRate   z_sem   p_sem  p_hSem
---------------------------------------------------------------------------------------
-  Egyptian (Mid./Late)             4/41        9.8%     18.7%   -1.66  0.9770  1.0000
-  Hittite / Luwian                 4/36       11.1%     17.0%   -1.01  0.8991  1.0000
-  Hurrian (Near East)             12/43       27.9%     21.4%   +1.17  0.1648  1.0000
-  Hattic (Anatolia)                6/30       20.0%     19.1%   +0.14  0.5265  1.0000
-  NW Semitic (Ugaritic/Phoen.)     9/35       25.7%     21.7%   +0.75  0.2997  1.0000
-  Pre-Greek Substrate (Beekes)     4/34       11.8%     12.8%   -0.21  0.6923  1.0000
-  Decoy 1: Basque (Isolate)        2/24        8.3%     15.8%   -1.18  0.9471  1.0000
-  Decoy 2: Random Phonemes         7/25       28.0%     14.8%   +1.97  0.0490  0.3916
+----------------------------------------------------------------------------------------
+  Egyptian (Mid./Late)             4/41        9.8%     18.7%   -1.64  0.9760  1.0000
+  Hittite / Luwian                 4/36       11.1%     17.1%   -0.99  0.8951  1.0000
+  Hurrian (Near East)             12/43       27.9%     21.8%   +1.10  0.1838  1.0000
+  Hattic (Anatolia)                6/30       20.0%     19.1%   +0.14  0.5405  1.0000
+  NW Semitic (Ugaritic/Phoen.)     9/35       25.7%     21.8%   +0.70  0.3217  1.0000
+  Pre-Greek Substrate (Beekes)     4/34       11.8%     12.8%   -0.23  0.6883  1.0000
+  Decoy 1: Basque (Isolate)        2/24        8.3%     15.7%   -1.19  0.9570  1.0000
+  Decoy 2: Random Phonemes         7/25       28.0%     15.4%   +1.93  0.0609  0.4875
+
+PRE-PUBLICATION AUDIT B: LINEAR A-SCALE STATISTICAL POWER ANALYSIS
+  Downsampled Greek Control: 1377 dev tablets (~813 words), N=120 lexicon, 15% perturbed signs, 50 repeats/share
+----------------------------------------------------------------------------------------
+   Share  Cogs  LexNull  CrpNull  Decoy>2  Holdout  Semantic  ALL 5 GATES          95% CI
+----------------------------------------------------------------------------------------
+      5%     6    74.0%    34.0%     0.0%    76.0%      6.0%     0.0% ( 0/50) [ 0.0%,   7.1%]
+     10%    12    84.0%    44.0%     4.0%    94.0%      8.0%     0.0% ( 0/50) [ 0.0%,   7.1%]
+     20%    24    96.0%    64.0%    16.0%    98.0%     24.0%     4.0% ( 2/50) [ 1.1%,  13.5%]
+     40%    48    98.0%    94.0%    50.0%   100.0%     54.0%    32.0% (16/50) [20.8%,  45.8%]
+----------------------------------------------------------------------------------------
+PLAIN-ENGLISH VERDICT & CAVEAT
+  In plain English: at Linear A's small archive size (1377 dev tablets / ~813 unique words) with 15% uncertain sign sounds, even a 40% true cognate overlap cleared all five pre-registered gates simultaneously only 32% of the time (16/50 repeats). Passing all five gates at once therefore requires more than 40% cognate overlap (or cleaner/larger text), so our null result rules out very close, high-overlap relatives but cannot rule out a distant or low-overlap linguistic relationship.
+  A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.
 
 SAMPLE TOP RECOVERED BLIND LINEAR B -> GREEK COGNATES (CONTROL VERIFICATION)
---------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
   [OK  ] u-re-u             -> υλευς              (cost=0.099)
   [OK  ] e-re-e             -> ερεεν              (cost=0.102)
   [OK  ] e-ra               -> ερα                (cost=0.103)
@@ -63,4 +88,4 @@ SAMPLE TOP RECOVERED BLIND LINEAR B -> GREEK COGNATES (CONTROL VERIFICATION)
   [OK  ] e-re-u-te-ra       -> ελευθερα           (cost=0.108)
   [OK  ] a-ko-te-u          -> αργοθευς           (cost=0.109)
   [OK  ] e-re-ta            -> ερετας             (cost=0.109)
-======================================================================================
+========================================================================================

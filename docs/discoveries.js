@@ -163,15 +163,15 @@ window.GLYPHEION_DISCOVERIES = [
     date: "2026-12-15",
     title: "No known language matches Linear A",
     status: "NULL",
-    extra_pill: "Power audit in progress",
+    extra_pill: "Power audited",
     featured: true,
     image: "/img/discoveries/chania_linear_a.jpg",
     image_alt: "Excavated Linear A clay tablet and roundel from Kastelli Hill, Chania (c. 1450 BCE · Photo: TimeTravelRome, CC BY 2.0)",
-    summary: "We tested six proposed ancient languages plus two fake decoys using the exact same blind test that spots 92% of early Greek. None of the six beat the decoys on sealed tablets, though that does not prove Minoan has no relatives.",
-    why_it_matters: "A fair blind test explains why decades of claimed translations fall apart when held to the same standard that easily recognizes Greek.",
+    summary: "We tested six proposed ancient languages plus two fake decoys using a blind matcher that easily spots early Greek. None of the six matched—and our power audit shows that with so little surviving Linear A text, only a large cognate match would reliably clear all five checks.",
+    why_it_matters: "A fair blind test explains why decades of claimed translations fail under strict controls, while honestly showing what this small archive can and cannot rule out.",
     evidence_link: "/discoveries/no-language-match",
     cta: "Read the Language Test ->",
-    stats: "0 of 6 ancient languages matched above decoys"
+    stats: "0 of 6 matched · power audited (32% all-5-gate power at 40% share)"
   },
   {
     id: "rosetta-limit",

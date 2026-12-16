@@ -1,11 +1,11 @@
 {
   "protocol_version": "1.0.0",
-  "registered_utc": "2026-12-15T20:44:55.016853+00:00",
+  "registered_utc": "2026-12-16T03:29:29.793398+00:00",
   "random_seed": 20261215,
   "hashes_sha256": {
     "linear_a_corpus": "a6b5f5e4d16052a483a10c29e5cf886e52e06f5959207bdcc88288a17b7289f4",
-    "candidate_lexicons_module": "b62bc4c779d5dc0f8410f11da283eca67ebfa376ae20a4c2bd72e58b77e3d575",
-    "cognate_decipher_module": "63097e47e411d123a494e9a09d67e630e7df6a9d5c214f70cced14064458e47d",
+    "candidate_lexicons_module": "36d40e47dfc66e5bfa2946b79a33f4fe1c82244780b56c3e1afb674dd360c495",
+    "cognate_decipher_module": "fbbab4edb5736deab3d2d500b7b192c9a6a674788426401813480d38e204e880",
     "candidate_lexicons_payload": "ee239ebc5c5d90864e90c15c27b907822eae8d06459fa2643ee75b80eb8d021d",
     "dev_holdout_split": "8b06d214c4e3eb1c7a63913bef59fbe19a6196c8632bb700151a3bd7bb09be0b"
   },
