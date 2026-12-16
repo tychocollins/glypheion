@@ -161,17 +161,17 @@ window.GLYPHEION_DISCOVERIES = [
     id: "palace-rosters",
     script: "linear-a",
     date: "2026-12-16",
-    title: "Inside Minoan palace payrolls: repeating work rosters & 16 blind tests",
+    title: "Inside Minoan palace payrolls: repeating work rosters & regional hubs",
     status: "CONFIRMED",
     extra_pill: "16-Test Ledger",
     featured: true,
     image: "/img/scripts/linear_a_amh.jpg",
     image_alt: "Excavated Minoan Linear A clay accounting tablets and Cretan Hieroglyphic clay bars at the Heraklion Archaeological Museum",
-    summary: "Mapping 3,880 clay lines uncovers five repeating palace work rosters—including a direct bridge into our HT 13 wine tablet—strict clerk bookkeeping habits (7/13 explicit totals vs. 0/40 unmarked), self-gating sign checks, and a clay-only bridge to Cretan Hieroglyphic archives.",
-    why_it_matters: "Unifies all 16 structural and cross-script tests into one deterministic, zero-LLM ledger (8 confirmed, 4 suggestive, 4 null) backed by 30 SHA-256 verified proof files.",
+    summary: "Mapping 3,880 clay lines uncovers five repeating palace rosters (linking HT 13 and a 3-name Zakros group), proves Khania, Zakros, and Hagia Triada specialized in different commodities even without HT's shadow, and catches a Khania clay sealing tag before it can be misread as a ledger total.",
+    why_it_matters: "Unifies Steps 1A–5C into one deterministic, zero-LLM ledger backed by 34 SHA-256 verified proof files—showing both what survived strict shuffles and what our boundary stress tests caught.",
     evidence_link: "/discoveries/palace-rosters",
-    cta: "Read the 16-Test Story ->",
-    stats: "5 palace rosters · 7/13 totals vs. 0/40 unmarked · 8 CONFIRMED / 4 SUGGESTIVE / 4 NULL"
+    cta: "Read the Palace Payroll Story ->",
+    stats: "5 palace rosters · regional commodity hubs · 34 SHA-256 proofs"
   },
   {
     id: "two-vocabularies",
