@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0",
+  "generated_utc": "2026-12-16T04:12:45Z",
+  "zero_llm_policy": true,
+  "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
+  "total_proof_files": 14,
+  "total_bytes": 1245807,
+  "proofs": [
+    {
+      "phase": "Phase 1",
+      "file": "01_corpus_stats.json",
+      "source_path": "data/processed/corpus_stats.json",
+      "title": "Normalized Aegean Corpus Provenance (Linear A & Linear B)",
+      "status": "PROVENANCE",
+      "bytes": 1245,
+      "sha256": "3636b6d39d1d7e4be1d27395d40379a0746f78990bd70626470efb7b5572cf6e",
+      "reproduce_command": "glypheion ingest",
+      "figure": null,
+      "test_suite": "tests/test_ingest.py",
+      "headline_metrics": {
+        "linear_a_inscriptions": 1721,
+        "linear_a_tokens": 5948,
+        "linear_a_unique_signs": 339,
+        "linear_b_inscriptions": 5832,
+        "linear_b_tokens": 60929,
+        "linear_b_unique_syllabograms": 120
+      }
+    },
+    {
+      "phase": "Phase 2",
+      "file": "02_linear_b_blind_benchmark.json",
+      "source_path": "metrics/linear_b_blind_report.json",
+      "title": "Blind Linear B 5-Vowel Ventris Grid & MIT NeuroDecipher Benchmark",
+      "status": "CONFIRMED",
+      "bytes": 29780,
+      "sha256": "7467be58757df234a13e71737e5c5824690b2b9434484c441651f70a0c7a659b",
+      "reproduce_command": "glypheion benchmark linear-b",
+      "figure": "outputs/linear_b_validation_grid.png",
+      "test_suite": "tests/test_blind_benchmark.py & tests/test_zero_phonetic_leakage.py",
+      "headline_metrics": {
+        "gate_passed": true,
+        "vowel_column_accuracy": 0.7143,
+        "vowel_column_z_score": 13.44,
+        "vowel_column_p_value": 0.000999,
+        "kober_productive_triplets": 190,
+        "mit_neurodecipher_vowel_acc": 0.6774,
+        "mit_neurodecipher_z_score": 11.14,
+        "n_permutations": 1000
+      }
+    },
+    {
+      "phase": "Phase 3A",
+      "file": "03a_linear_a_accounting_ht13.json",
+      "source_path": "metrics/linear_a_accounting.json",
+      "title": "HT 13 Chipped-Clay Algebra Solve (RE-ZA = 5) & Minoan Fractions (J=1/2, B=1/5)",
+      "status": "CONFIRMED",
+      "bytes": 250727,
+      "sha256": "815960e3fb3eedc963b79e5adeeb0b19f92041949dd32cb3cfcd756946ea1d19",
+      "reproduce_command": "glypheion analyze",
+      "figure": "outputs/ht13_tablet_decoded_overlay.png",
+      "test_suite": "tests/test_engine.py",
+      "headline_metrics": {
+        "kuro_tablets": 35,
+        "kiro_tablets": 13,
+        "exact_sum_matches": 7,
+        "uniquely_solved_damaged_entries": 8,
+        "fraction_signs_solved": 10,
+        "ht13_solved_re_za": "5",
+        "ht13_kuro_total": "130 1/2",
+        "ht13_symbolic_proof": "x(RE-ZA) = (130 + J) - (56 + 27 + J + 18 + 19 + 5) = (130 + J) - (125 + J) = 5 (J cancels identically!)"
+      }
+    },
+    {
+      "phase": "Phase 3B",
+      "file": "03b_linear_a_lacuna_inpainting.json",
+      "source_path": "metrics/linear_a_inpaint.json",
+      "title": "Broken-Clay Lacuna Sign Restoration (SigLA Certainty-Masked)",
+      "status": "CONFIRMED",
+      "bytes": 145141,
+      "sha256": "7a70d05e01430622c1c2de6bd291f5b0c5efcf75fc999ac22544d96c0eec4911",
+      "reproduce_command": "glypheion analyze",
+      "figure": "outputs/ht13_tablet_decoded_overlay.png",
+      "test_suite": "tests/test_engine.py",
+      "headline_metrics": {
+        "held_out_masked_signs": 998,
+        "markov_top5_accuracy": 0.4409,
+        "ensemble_top5_accuracy": 0.4329,
+        "ensemble_top1_accuracy": 0.1884,
+        "transformer_top5_accuracy": 0.2004,
+        "frequency_baseline_top5": 0.1974,
+        "broken_lacuna_slots_restored": 507
+      }
+    },
+    {
+      "phase": "Phase 3C",
+      "file": "03c_linear_a_allographs.json",
+      "source_path": "metrics/linear_a_allographs.json",
+      "title": "Visual + Contextual Allograph Discovery & 3D Glyph Galaxy Coordinates",
+      "status": "SUGGESTIVE",
+      "bytes": 155590,
+      "sha256": "1a9f6465a540a400e558c1e5b3db253c20f01c61b29583562b364d77a719980c",
+      "reproduce_command": "glypheion analyze",
+      "figure": "outputs/glyph_galaxy.html",
+      "test_suite": "tests/test_engine.py",
+      "headline_metrics": {
+        "signs_analyzed": 92,
+        "signs_with_visual_crops": 83,
+        "total_glyph_crops_extracted": 971,
+        "significant_candidates_p01": 0,
+        "significant_candidates_p05": 12,
+        "mantel_vis_ctx_r": 0.0378,
+        "mantel_p_value": 0.013986
+      }
+    },
+    {
+      "phase": "Phase 5",
+      "file": "05_linear_a_b_bridge.json",
+      "source_path": "data/processed/linear_a_bridge.json",
+      "title": "Linear A <-> Knossos Linear B City Bridge, Affixes & HT 13 Cliques",
+      "status": "CONFIRMED",
+      "bytes": 86515,
+      "sha256": "6dfc184a5b3b3bfc51370b8633b529a5298ccff3088008c029c1727ec8ad21c8",
+      "reproduce_command": "glypheion bridge",
+      "figure": "outputs/cretan_bridge_network.png",
+      "test_suite": "tests/test_cross_reference.py",
+      "headline_metrics": {
+        "tier1_exact_ge3_matches": 13,
+        "tier1_z_score": 8.72,
+        "tier1_p_value": 0.000999,
+        "tier1_cretan_z_score": 7.39,
+        "global_suffix_z_score": 11.09,
+        "global_prefix_z_score": 6.72,
+        "recurring_ht_word_pairs_ge2": 49
+      }
+    },
+    {
+      "phase": "Phase 6",
+      "file": "06_deep_decipher_za_prayers.json",
+      "source_path": "data/processed/linear_a_deep_decipher.json",
+      "title": "7-Slot Za Stone Altar Libation Alignment & Typological Fingerprint",
+      "status": "CONFIRMED",
+      "bytes": 43264,
+      "sha256": "2a823911f2d756266670c660f4aa0bdd34072b90ec6a8f1b1e9295cd2c77c6bb",
+      "reproduce_command": "glypheion decipher",
+      "figure": "outputs/minoan_structural_decipherment.png",
+      "test_suite": "tests/test_deep_decipher.py",
+      "headline_metrics": {
+        "za_stone_libation_tables": 59,
+        "aligned_formula_inscriptions": 68,
+        "order_concordance_observed": 1.0,
+        "order_concordance_z_score": 6.76,
+        "order_concordance_p_value": 0.0005,
+        "semantic_anchors_tested": 32,
+        "note": "Pre-audit semantic anchor test included toponyms; see Phase 7 & Phase 9 for toponym-stripped and pre-registered audits."
+      }
+    },
+    {
+      "phase": "Phase 7",
+      "file": "07_minoan_lexicon_and_grammar.json",
+      "source_path": "data/processed/minoan_lexicon_and_grammar.json",
+      "title": "MDL Paradigm Grammar, Functional Headers, -o Deficit & Pre-Greek Non-Toponym Audit",
+      "status": "CONFIRMED",
+      "bytes": 222755,
+      "sha256": "d36df2a453418e7d07b5c0d6ba3a361e7a14df60e49d60c3db59e6b6e0a993fa",
+      "reproduce_command": "glypheion lexicon",
+      "figure": "outputs/minoan_grammar_and_lexicon.png",
+      "test_suite": "tests/test_minoan_lexicon.py",
+      "headline_metrics": {
+        "mdl_compression_gain_bits": 275.04,
+        "mdl_z_score": 5.91,
+        "mdl_p_value": 0.000999,
+        "induced_multi_form_paradigms": 118,
+        "header_cluster_z_score": 3.44,
+        "header_cluster_p_value": 0.004995,
+        "la_final_o_rate": 0.0304,
+        "lb_final_o_rate": 0.4786,
+        "final_o_deficit_gap": 0.4482,
+        "pregreek_pure_vocab_p": 0.125437,
+        "pregreek_toponym_z": 2.98
+      }
+    },
+    {
+      "phase": "Phase 8",
+      "file": "08_linear_a_bedrock_shannon.json",
+      "source_path": "data/processed/linear_a_bedrock.json",
+      "title": "Bedrock Synthesis: Shannon ~239k Decipherability Limit, CHIC, Rations & Trade Split",
+      "status": "CONFIRMED",
+      "bytes": 60898,
+      "sha256": "6b28a66ecee7ae8e8453af1b49c1d8d958304dbe8c22abee8cd2078c459efd56",
+      "reproduce_command": "glypheion bedrock",
+      "figure": "outputs/minoan_bedrock_synthesis.png",
+      "test_suite": "tests/test_bedrock.py",
+      "headline_metrics": {
+        "shannon_r_squared": 0.9756,
+        "threshold_85_tokens": 239376,
+        "corpus_deficit_multiplier": 40.2,
+        "empirical_triplets_at_la_tokens": 0.0,
+        "ht_admin_tablets": 199,
+        "kiro_deficit_tablets": 12
+      }
+    },
+    {
+      "phase": "Phase 9",
+      "file": "09_cognate_decipher_audit.json",
+      "source_path": "data/processed/cognate_decipher_report.json",
+      "title": "Pre-Registered MCF-EM Cognate Study, 5x Greek Padding Audit & 50-Repeat Power Analysis",
+      "status": "NOT REJECTED",
+      "bytes": 60676,
+      "sha256": "d1a01b5eb0ae8751cbf2e4583bdbebd008136ce864783d913c4efc4f0ec32d8f",
+      "reproduce_command": "glypheion cognate",
+      "figure": "outputs/cognate_decipher_dashboard.png",
+      "test_suite": "tests/test_cognate_decipher.py",
+      "headline_metrics": {
+        "step1_closed_world_mcf_acc": 0.9184,
+        "step1_closed_world_z": 58.52,
+        "step1_padded_5x_mcf_acc": 0.1208,
+        "step1_padded_5x_z": 9.74,
+        "step3_verdict": "SUGGESTIVE (hurrian, hittite_luwian, pre_greek)",
+        "step4_semantic_verdict": "NULL (best=hurrian, p_holm=1.0000)",
+        "H0_aegean_isolate": "NOT REJECTED",
+        "power_at_40pct_cognates": 0.32,
+        "min_detectable_share_80pct": ">40%"
+      }
+    },
+    {
+      "phase": "Phase 9 (TXT)",
+      "file": "09_cognate_decipher_audit.txt",
+      "source_path": "outputs/cognate_decipher_report.txt",
+      "title": "Plain-Text Cognate Decipherment & Pre-Publication Audit Report",
+      "status": "NOT REJECTED",
+      "bytes": 7564,
+      "sha256": "4cacb2fac4f2fd34ab85dec802ac4142be58347ef7fc56578a746e4ad58324bf",
+      "reproduce_command": "glypheion cognate",
+      "figure": "outputs/cognate_decipher_dashboard.png",
+      "test_suite": "tests/test_cognate_decipher.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Phase 9 (Lock)",
+      "file": "09_preregistered.json",
+      "source_path": "preregistered.json",
+      "title": "SHA-256 Pre-Registration Lockfile (Corpus, 8 IPA Lexicons, 20% Site Holdout)",
+      "status": "PROVENANCE",
+      "bytes": 32532,
+      "sha256": "f934a3bf571d028dfadbeb279d6b6b1a733f0be264c9b55319946e2b7b71448a",
+      "reproduce_command": "glypheion cognate",
+      "figure": "outputs/cognate_decipher_dashboard.png",
+      "test_suite": "tests/test_cognate_decipher.py",
+      "headline_metrics": {
+        "protocol_version": "1.0.0",
+        "registered_utc": "2026-12-16T03:29:29.793398+00:00",
+        "random_seed": 20261215,
+        "hashes_sha256": {
+          "linear_a_corpus": "a6b5f5e4d16052a483a10c29e5cf886e52e06f5959207bdcc88288a17b7289f4",
+          "candidate_lexicons_module": "36d40e47dfc66e5bfa2946b79a33f4fe1c82244780b56c3e1afb674dd360c495",
+          "cognate_decipher_module": "fbbab4edb5736deab3d2d500b7b192c9a6a674788426401813480d38e204e880",
+          "candidate_lexicons_payload": "ee239ebc5c5d90864e90c15c27b907822eae8d06459fa2643ee75b80eb8d021d",
+          "dev_holdout_split": "8b06d214c4e3eb1c7a63913bef59fbe19a6196c8632bb700151a3bd7bb09be0b"
+        }
+      }
+    },
+    {
+      "phase": "Phase 10",
+      "file": "10_structural_slots_and_motifs.json",
+      "source_path": "data/processed/structural_slots_report.json",
+      "title": "Ideogram & Commodity Slot Enrichment, Scribal Motifs & Damaged-Tablet Restorations",
+      "status": "CONFIRMED",
+      "bytes": 130997,
+      "sha256": "e52938041da3922b6c0951f182348a90143714f56d17a129183b73bfd45275cf",
+      "reproduce_command": "glypheion structural",
+      "figure": null,
+      "test_suite": "tests/test_structural_slots.py",
+      "headline_metrics": {
+        "total_verdicts": 10,
+        "confirmed_count": 6,
+        "suggestive_count": 4,
+        "null_count": 0
+      }
+    },
+    {
+      "phase": "Phase 10 (TXT)",
+      "file": "10_structural_slots_and_motifs.txt",
+      "source_path": "outputs/structural_slots_report.txt",
+      "title": "Plain-Text Ideogram Slots, Motifs & Broken-Clay Restoration Report",
+      "status": "CONFIRMED",
+      "bytes": 18123,
+      "sha256": "19e5748dacb5c690a87b31a6c012815d49944d5e7b93d2b5d562e7662b3605b1",
+      "reproduce_command": "glypheion structural",
+      "figure": null,
+      "test_suite": "tests/test_structural_slots.py",
+      "headline_metrics": {}
+    }
+  ]
+}

@@ -650,5 +650,18 @@ def structural_cmd(
     console.print(format_structural_report(report))
 
 
+@app.command("export-proofs")
+def export_proofs_cmd() -> None:
+    """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""
+    from glypheion.proofs import build_proofs_archive, verify_proofs_manifest
+
+    manifest = build_proofs_archive(Path("."))
+    res = verify_proofs_manifest(Path("proofs"))
+    console.print(
+        f"[bold green]Proof archive built & verified:[/bold green] "
+        f"{res['files_checked']} files ({manifest['total_bytes'] / 1024:.1f} KB) -> proofs/MANIFEST.json"
+    )
+
+
 if __name__ == "__main__":
     app()

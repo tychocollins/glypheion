@@ -1,0 +1,54 @@
+{
+  "linear_b": {
+    "inscriptions": 5832,
+    "unique_syllabograms": 120,
+    "unique_unicode_glyphs": 240,
+    "total_tokens": 60929,
+    "damaged_tokens": 18504,
+    "images_available": 2449,
+    "sites": {
+      "Knossos": 4223,
+      "Pylos": 986,
+      "Thebes": 363,
+      "Mycenae": 87,
+      "Vases - Thebes": 61,
+      "Vases - Tiryns": 24,
+      "Tiryns": 24,
+      "Vases - Khania": 23,
+      "Vases - Mycenae": 14,
+      "Khania": 7
+    },
+    "insiderphd_cross_check": {
+      "tablets_csv_rows": 7370,
+      "words_csv_rows": 2330,
+      "inflection_csv_rows": 288
+    }
+  },
+  "linear_a": {
+    "inscriptions": 1721,
+    "unique_signs": 339,
+    "unique_unicode_glyphs": 357,
+    "total_tokens": 5948,
+    "damaged_tokens": 1991,
+    "inscriptions_with_images": 1720,
+    "total_image_files": 3481,
+    "mapped_glyph_images": 3086,
+    "sites": {
+      "Haghia Triada": 1110,
+      "Khania": 226,
+      "Phaistos": 66,
+      "Knossos": 59,
+      "Zakros": 53,
+      "Palaikastro": 25,
+      "Malia": 22,
+      "Thera": 18,
+      "Iouktas": 16,
+      "Arkhalkhori": 15
+    },
+    "kaphtor_cross_check": {
+      "kaphtor_inscriptions": 1719,
+      "reconciled_overlap": 1699,
+      "kaphtor_sign_registry_entries": 386
+    }
+  }
+}

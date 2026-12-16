@@ -1,0 +1,1974 @@
+{
+  "status": "COMPLETED",
+  "elapsed_seconds": 771.24,
+  "preregistration_path": "preregistered.json",
+  "preregistration_hashes": {
+    "linear_a_corpus": "a6b5f5e4d16052a483a10c29e5cf886e52e06f5959207bdcc88288a17b7289f4",
+    "candidate_lexicons_module": "36d40e47dfc66e5bfa2946b79a33f4fe1c82244780b56c3e1afb674dd360c495",
+    "cognate_decipher_module": "fbbab4edb5736deab3d2d500b7b192c9a6a674788426401813480d38e204e880",
+    "candidate_lexicons_payload": "ee239ebc5c5d90864e90c15c27b907822eae8d06459fa2643ee75b80eb8d021d",
+    "dev_holdout_split": "8b06d214c4e3eb1c7a63913bef59fbe19a6196c8632bb700151a3bd7bb09be0b"
+  },
+  "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
+  "step1_linear_b_control": {
+    "control_passed": true,
+    "gate_thresholds": {
+      "min_cognate_accuracy": 0.6,
+      "max_null_p": 0.01,
+      "n_null_shuffles": 1000
+    },
+    "tablets_loaded": 5832,
+    "corpus_opaque_tokens": 12773,
+    "cognate_pairs_evaluated": 919,
+    "greek_lexicon_size": 1418,
+    "opaque_sign_count": 70,
+    "mcf_cognate_accuracy": 0.9184,
+    "top1_cognate_accuracy": 0.8923,
+    "top5_cognate_accuracy": 0.975,
+    "noisy_tablet_stress_accuracy": 0.9129,
+    "noisy_distractors_added": 400,
+    "blind_sign_class_accuracy": 0.8182,
+    "blind_sign_class_hits": "54/66",
+    "mean_mcf_cost": 0.7377,
+    "null_1000_shuffled_lexicon": {
+      "n_shuffles": 1000,
+      "sub_real_mean_cost": 0.713,
+      "null_mean_cost": 2.7086,
+      "null_std_cost": 0.0341,
+      "z_score_cost": 58.52,
+      "p_value_cost": 0.000999,
+      "sub_real_hit_rate": 0.9867,
+      "null_hit_rate_mean": 0.0059,
+      "z_score_hits": 151.16,
+      "p_value_hits": 0.000999,
+      "refit_10_null_mean_cost": 1.8985,
+      "refit_10_null_mean_hit_rate": 0.0015
+    },
+    "round_history": [
+      {
+        "round": 0,
+        "mcf_cognate_accuracy": 0.3384,
+        "top1_cognate_accuracy": 0.296,
+        "top5_cognate_accuracy": 0.4668,
+        "mean_mcf_cost": 1.7264
+      },
+      {
+        "round": 1,
+        "mcf_cognate_accuracy": 0.5419,
+        "top1_cognate_accuracy": 0.4831,
+        "top5_cognate_accuracy": 0.6975,
+        "mean_mcf_cost": 1.6367
+      },
+      {
+        "round": 2,
+        "mcf_cognate_accuracy": 0.7508,
+        "top1_cognate_accuracy": 0.6964,
+        "top5_cognate_accuracy": 0.8803,
+        "mean_mcf_cost": 1.3682
+      },
+      {
+        "round": 3,
+        "mcf_cognate_accuracy": 0.876,
+        "top1_cognate_accuracy": 0.8292,
+        "top5_cognate_accuracy": 0.9489,
+        "mean_mcf_cost": 1.0655
+      },
+      {
+        "round": 4,
+        "mcf_cognate_accuracy": 0.8988,
+        "top1_cognate_accuracy": 0.8662,
+        "top5_cognate_accuracy": 0.9684,
+        "mean_mcf_cost": 0.8811
+      },
+      {
+        "round": 5,
+        "mcf_cognate_accuracy": 0.9129,
+        "top1_cognate_accuracy": 0.8792,
+        "top5_cognate_accuracy": 0.9739,
+        "mean_mcf_cost": 0.8096
+      },
+      {
+        "round": 6,
+        "mcf_cognate_accuracy": 0.9162,
+        "top1_cognate_accuracy": 0.8868,
+        "top5_cognate_accuracy": 0.9739,
+        "mean_mcf_cost": 0.7763
+      },
+      {
+        "round": 7,
+        "mcf_cognate_accuracy": 0.9162,
+        "top1_cognate_accuracy": 0.8836,
+        "top5_cognate_accuracy": 0.9728,
+        "mean_mcf_cost": 0.7617
+      },
+      {
+        "round": 8,
+        "mcf_cognate_accuracy": 0.9173,
+        "top1_cognate_accuracy": 0.8868,
+        "top5_cognate_accuracy": 0.9717,
+        "mean_mcf_cost": 0.7511
+      },
+      {
+        "round": 9,
+        "mcf_cognate_accuracy": 0.9184,
+        "top1_cognate_accuracy": 0.8923,
+        "top5_cognate_accuracy": 0.975,
+        "mean_mcf_cost": 0.7377
+      }
+    ],
+    "sample_recovered_cognates": [
+      {
+        "linear_b_translit": "u-re-u",
+        "matched_greek": "υλευς",
+        "is_true_cognate": true,
+        "mcf_cost": 0.0986
+      },
+      {
+        "linear_b_translit": "e-re-e",
+        "matched_greek": "ερεεν",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1016
+      },
+      {
+        "linear_b_translit": "e-ra",
+        "matched_greek": "ερα",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1028
+      },
+      {
+        "linear_b_translit": "e-ko",
+        "matched_greek": "εγχος",
+        "is_true_cognate": true,
+        "mcf_cost": 0.106
+      },
+      {
+        "linear_b_translit": "e-te",
+        "matched_greek": "ενθεν",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1072
+      },
+      {
+        "linear_b_translit": "e-re-u-te-ra",
+        "matched_greek": "ελευθερα",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1077
+      },
+      {
+        "linear_b_translit": "a-ko-te-u",
+        "matched_greek": "αργοθευς",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1088
+      },
+      {
+        "linear_b_translit": "e-re-ta",
+        "matched_greek": "ερετας",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1092
+      },
+      {
+        "linear_b_translit": "a-ke-u",
+        "matched_greek": "αλκευς",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1095
+      },
+      {
+        "linear_b_translit": "re-u-ko",
+        "matched_greek": "λευκος",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1102
+      },
+      {
+        "linear_b_translit": "e-u-me-ta",
+        "matched_greek": "ευμετας",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1102
+      },
+      {
+        "linear_b_translit": "ta-ta-ro",
+        "matched_greek": "τανταλος",
+        "is_true_cognate": true,
+        "mcf_cost": 0.1121
+      }
+    ],
+    "elapsed_seconds": 16.3
+  },
+  "step1_padded_lexicon_audit": {
+    "leakage_audit": {
+      "true_sign_mapping_exposed_in_training": false,
+      "cognate_pairs_exposed_in_training": false,
+      "opaque_sign_permutation_verified": true,
+      "original_lexicon_composition": "Restricted strictly to the 1418 unique Greek target forms appearing on the right-hand side of the 919 known Linear B <-> Greek cognate pairs in data/raw/mit_neurodecipher/data/linear_b-greek.cog (0 unrelated Greek distractors; closed-world target pool).",
+      "why_original_exceeded_luo_2019": "Original Step 1 achieved 91.8% vs. Luo, Cao & Barzilay (2019, ACL) ~67.3% because: (1) the original target pool was closed-world (every Greek target had a true partner in the 919-pair set, amplifying 1-to-1 bipartite exclusivity), and (2) blind Gromov-Wasserstein initialization used positional + bigram statistics from all 5,832 Linear B tablets. Padding the Greek lexicon with >=5x unrelated Greek distractors removes closed-world exclusivity and provides the realistic open-world accuracy."
+    },
+    "padding_config": {
+      "cognate_pairs_evaluated": 919,
+      "original_greek_lexicon_size": 1418,
+      "unrelated_greek_distractors_added": 4600,
+      "distractor_to_cognate_pair_ratio": 5.01,
+      "padded_greek_lexicon_size": 6018,
+      "zero_distractor_cognate_overlap": true
+    },
+    "comparison_to_original_and_luo_2019": {
+      "original_closed_world_mcf_accuracy": 0.9184,
+      "original_closed_world_top1_accuracy": 0.8923,
+      "original_closed_world_top5_accuracy": 0.975,
+      "padded_5x_open_world_mcf_accuracy": 0.1208,
+      "padded_5x_open_world_top1_accuracy": 0.1132,
+      "padded_5x_open_world_top5_accuracy": 0.2318,
+      "accuracy_drop_from_5x_padding_pp": -79.76,
+      "luo_et_al_2019_published_accuracy": 0.673,
+      "padded_vs_luo_2019_delta_pp": -55.22,
+      "original_vs_luo_2019_delta_pp": 24.54
+    },
+    "padded_blind_sign_class_accuracy": 0.2879,
+    "padded_blind_sign_class_hits": "19/66",
+    "padded_mean_mcf_cost": 1.3588,
+    "padded_null_1000_shuffled_lexicon": {
+      "n_shuffles": 1000,
+      "sub_real_mean_cost": 1.9246,
+      "null_mean_cost": 2.2474,
+      "null_std_cost": 0.0332,
+      "z_score_cost": 9.74,
+      "p_value_cost": 0.000999
+    },
+    "padded_passes_60pct_and_p001_gate": false,
+    "round_history": [
+      {
+        "round": 0,
+        "mcf_cognate_accuracy": 0.0239,
+        "top1_cognate_accuracy": 0.025,
+        "top5_cognate_accuracy": 0.062,
+        "mean_mcf_cost": 1.7852
+      },
+      {
+        "round": 1,
+        "mcf_cognate_accuracy": 0.0326,
+        "top1_cognate_accuracy": 0.0326,
+        "top5_cognate_accuracy": 0.074,
+        "mean_mcf_cost": 1.8573
+      },
+      {
+        "round": 2,
+        "mcf_cognate_accuracy": 0.0326,
+        "top1_cognate_accuracy": 0.0359,
+        "top5_cognate_accuracy": 0.0794,
+        "mean_mcf_cost": 1.7846
+      },
+      {
+        "round": 3,
+        "mcf_cognate_accuracy": 0.0403,
+        "top1_cognate_accuracy": 0.0381,
+        "top5_cognate_accuracy": 0.0925,
+        "mean_mcf_cost": 1.7047
+      },
+      {
+        "round": 4,
+        "mcf_cognate_accuracy": 0.0424,
+        "top1_cognate_accuracy": 0.0413,
+        "top5_cognate_accuracy": 0.0947,
+        "mean_mcf_cost": 1.6377
+      },
+      {
+        "round": 5,
+        "mcf_cognate_accuracy": 0.0501,
+        "top1_cognate_accuracy": 0.0511,
+        "top5_cognate_accuracy": 0.1099,
+        "mean_mcf_cost": 1.5895
+      },
+      {
+        "round": 6,
+        "mcf_cognate_accuracy": 0.0555,
+        "top1_cognate_accuracy": 0.0522,
+        "top5_cognate_accuracy": 0.1197,
+        "mean_mcf_cost": 1.5506
+      },
+      {
+        "round": 7,
+        "mcf_cognate_accuracy": 0.0631,
+        "top1_cognate_accuracy": 0.0609,
+        "top5_cognate_accuracy": 0.1219,
+        "mean_mcf_cost": 1.5183
+      },
+      {
+        "round": 8,
+        "mcf_cognate_accuracy": 0.0675,
+        "top1_cognate_accuracy": 0.0642,
+        "top5_cognate_accuracy": 0.1404,
+        "mean_mcf_cost": 1.4887
+      },
+      {
+        "round": 9,
+        "mcf_cognate_accuracy": 0.0729,
+        "top1_cognate_accuracy": 0.074,
+        "top5_cognate_accuracy": 0.1491,
+        "mean_mcf_cost": 1.4573
+      },
+      {
+        "round": 10,
+        "mcf_cognate_accuracy": 0.0849,
+        "top1_cognate_accuracy": 0.0838,
+        "top5_cognate_accuracy": 0.1643,
+        "mean_mcf_cost": 1.429
+      },
+      {
+        "round": 11,
+        "mcf_cognate_accuracy": 0.0925,
+        "top1_cognate_accuracy": 0.0903,
+        "top5_cognate_accuracy": 0.1741,
+        "mean_mcf_cost": 1.4074
+      },
+      {
+        "round": 12,
+        "mcf_cognate_accuracy": 0.0979,
+        "top1_cognate_accuracy": 0.0968,
+        "top5_cognate_accuracy": 0.2046,
+        "mean_mcf_cost": 1.3909
+      },
+      {
+        "round": 13,
+        "mcf_cognate_accuracy": 0.1066,
+        "top1_cognate_accuracy": 0.1066,
+        "top5_cognate_accuracy": 0.2122,
+        "mean_mcf_cost": 1.3786
+      },
+      {
+        "round": 14,
+        "mcf_cognate_accuracy": 0.1121,
+        "top1_cognate_accuracy": 0.111,
+        "top5_cognate_accuracy": 0.2165,
+        "mean_mcf_cost": 1.3673
+      },
+      {
+        "round": 15,
+        "mcf_cognate_accuracy": 0.1208,
+        "top1_cognate_accuracy": 0.1132,
+        "top5_cognate_accuracy": 0.2318,
+        "mean_mcf_cost": 1.3588
+      }
+    ],
+    "elapsed_seconds": 23.62
+  },
+  "linear_a_corpus_split": {
+    "dev_inscriptions": 1377,
+    "holdout_inscriptions": 344,
+    "dev_unique_words": 813,
+    "holdout_unseen_words": 154,
+    "dev_slot_counts": {
+      "total": 3,
+      "commodity": 47,
+      "other": 283,
+      "ritual": 172,
+      "place": 13,
+      "person": 292,
+      "vessel": 3
+    }
+  },
+  "decoy_benchmarks": {
+    "best_decoy_z_lex": 2.877,
+    "best_decoy_z_corp": 0.939,
+    "lowest_decoy_mcf_cost": 2.341
+  },
+  "step3_language_results": {
+    "hattic": {
+      "language": "hattic",
+      "display_name": "Hattic (Anatolia)",
+      "is_decoy": false,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 27,
+      "dev_full_matched_cognates": 67,
+      "dev_mean_mcf_cost": 2.1526,
+      "dev_full_mean_mcf_cost": 1.3805,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.3075,
+        "null_std_cost": 0.0564,
+        "null_mean_hits": 20.96,
+        "z_score": 2.748,
+        "p_value": 0.003996
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.2016,
+        "null_std_cost": 0.0522,
+        "null_mean_hits": 25.51,
+        "z_score": 0.939,
+        "p_value": 0.176823
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 21,
+        "mean_mcf_cost": 2.4945,
+        "null_mean_cost": 2.5609,
+        "z_score": 1.215,
+        "p_value": 0.106893
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 67,
+        "evaluable_non_generic": 30,
+        "exact_slot_fits": 6,
+        "fit_rate": 0.2,
+        "null_fit_rate": 0.1907,
+        "z_score": 0.142,
+        "p_value": 0.54046
+      },
+      "mean_ou_shift_mass": 0.2,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "A-RA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "hara",
+          "matched_gloss": "amphora/cask",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.1189,
+          "source": "Soysal 2004:279",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-RI",
+          "la_tablet_slot": "place",
+          "matched_ipa": "halin",
+          "matched_gloss": "bright",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1379,
+          "source": "Kassian 2010:395",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "I-RA2",
+          "la_tablet_slot": "other",
+          "matched_ipa": "hilam",
+          "matched_gloss": "gatekeeper",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1726,
+          "source": "Soysal 2004:281",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-RA2",
+          "la_tablet_slot": "other",
+          "matched_ipa": "kara",
+          "matched_gloss": "barley/grain",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1737,
+          "source": "Soysal 2004:288",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KU-RA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "kura",
+          "matched_gloss": "wine/drink",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2094,
+          "source": "Soysal 2004:296",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-PA-KI",
+          "la_tablet_slot": "ritual",
+          "matched_ipa": "hapalki",
+          "matched_gloss": "iron",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2122,
+          "source": "Soysal 2004:278",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PI-SA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "pisa",
+          "matched_gloss": "basin/dish",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2168,
+          "source": "Soysal 2004:308",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-RI",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sali",
+          "matched_gloss": "servant",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.2187,
+          "source": "Soysal 2004:312",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PA-RA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "pala",
+          "matched_gloss": "fruit/fig",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2243,
+          "source": "Soysal 2004:305",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KU-PI",
+          "la_tablet_slot": "person",
+          "matched_ipa": "kurpi",
+          "matched_gloss": "deep",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.2265,
+          "source": "Kassian 2010:397",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.015984,
+        "p_holm_corpus": 0.884115,
+        "p_holm_holdout": 0.641358,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": false,
+      "verdict": "NULL"
+    },
+    "hurrian": {
+      "language": "hurrian",
+      "display_name": "Hurrian (Near East)",
+      "is_decoy": false,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 37,
+      "dev_full_matched_cognates": 76,
+      "dev_mean_mcf_cost": 2.0999,
+      "dev_full_mean_mcf_cost": 1.3525,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.3205,
+        "null_std_cost": 0.0491,
+        "null_mean_hits": 20.6,
+        "z_score": 4.492,
+        "p_value": 0.000999
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.284,
+        "null_std_cost": 0.0532,
+        "null_mean_hits": 19.89,
+        "z_score": 3.456,
+        "p_value": 0.000999
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 17,
+        "mean_mcf_cost": 2.4636,
+        "null_mean_cost": 2.516,
+        "z_score": 0.949,
+        "p_value": 0.167832
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 76,
+        "evaluable_non_generic": 43,
+        "exact_slot_fits": 12,
+        "fit_rate": 0.2791,
+        "null_fit_rate": 0.2176,
+        "z_score": 1.099,
+        "p_value": 0.183816
+      },
+      "mean_ou_shift_mass": 0.1901,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "SA-RA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sara",
+          "matched_gloss": "queen/lady",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1578,
+          "source": "Richter 2012:364",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-RI",
+          "la_tablet_slot": "place",
+          "matched_ipa": "ari",
+          "matched_gloss": "ox/cattle",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1664,
+          "source": "Richter 2012:42",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-RI",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sari",
+          "matched_gloss": "wine/liquor",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1691,
+          "source": "Laroche 1980:218",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PI-SA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "pisa",
+          "matched_gloss": "honey",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1747,
+          "source": "Richter 2012:318",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "DA-RA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "tala",
+          "matched_gloss": "great/large",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1806,
+          "source": "Richter 2012:432",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-RA2",
+          "la_tablet_slot": "commodity",
+          "matched_ipa": "sala",
+          "matched_gloss": "daughter",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.2017,
+          "source": "Richter 2012:353",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "DA-KI",
+          "la_tablet_slot": "person",
+          "matched_ipa": "taki",
+          "matched_gloss": "official",
+          "lexicon_slot": "person",
+          "semantic_fit": true,
+          "mcf_cost": 0.2031,
+          "source": "Richter 2012:431",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KU-PA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "kupa",
+          "matched_gloss": "bread/loaf",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2055,
+          "source": "Richter 2012:225",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KU-RA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "kura",
+          "matched_gloss": "pot/jug",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2101,
+          "source": "Laroche 1980:155",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-DI",
+          "la_tablet_slot": "person",
+          "matched_ipa": "sati",
+          "matched_gloss": "measure/ration",
+          "lexicon_slot": "total",
+          "semantic_fit": false,
+          "mcf_cost": 0.2348,
+          "source": "Richter 2012:367",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.007992,
+        "p_holm_corpus": 0.007992,
+        "p_holm_holdout": 0.70929,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": true,
+      "verdict": "SUGGESTIVE"
+    },
+    "hittite_luwian": {
+      "language": "hittite_luwian",
+      "display_name": "Hittite / Luwian",
+      "is_decoy": false,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 34,
+      "dev_full_matched_cognates": 76,
+      "dev_mean_mcf_cost": 2.0961,
+      "dev_full_mean_mcf_cost": 1.2592,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.3273,
+        "null_std_cost": 0.053,
+        "null_mean_hits": 23.93,
+        "z_score": 4.365,
+        "p_value": 0.000999
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.197,
+        "null_std_cost": 0.0524,
+        "null_mean_hits": 25.72,
+        "z_score": 1.924,
+        "p_value": 0.028971
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 25,
+        "mean_mcf_cost": 2.4658,
+        "null_mean_cost": 2.5534,
+        "z_score": 1.584,
+        "p_value": 0.053946
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 76,
+        "evaluable_non_generic": 36,
+        "exact_slot_fits": 4,
+        "fit_rate": 0.1111,
+        "null_fit_rate": 0.1708,
+        "z_score": -0.991,
+        "p_value": 0.895105
+      },
+      "mean_ou_shift_mass": 0.1959,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "A-PA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "alpa",
+          "matched_gloss": "olive/oil-cake",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1208,
+          "source": "Kloekhorst 2008:170",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-PA",
+          "la_tablet_slot": "commodity",
+          "matched_ipa": "xapa",
+          "matched_gloss": "river",
+          "lexicon_slot": "place",
+          "semantic_fit": false,
+          "mcf_cost": 0.1283,
+          "source": "Melchert 1993:54",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PA-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "pata",
+          "matched_gloss": "foot-soldier",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1505,
+          "source": "Melchert 1993:171",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-MA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "arma",
+          "matched_gloss": "moon-god-Arma",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.1514,
+          "source": "Melchert 1993:27",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-KI",
+          "la_tablet_slot": "person",
+          "matched_ipa": "xalki",
+          "matched_gloss": "grain/barley",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1555,
+          "source": "Kloekhorst 2008:275",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-RU",
+          "la_tablet_slot": "other",
+          "matched_ipa": "kamru",
+          "matched_gloss": "goddess-Kamrusepa",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.1864,
+          "source": "Melchert 1993:98",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-SA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "xarsar",
+          "matched_gloss": "head",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1919,
+          "source": "Kloekhorst 2008:313",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "MI-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "mita",
+          "matched_gloss": "red",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1963,
+          "source": "Kloekhorst 2008:584",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KU-PA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "kupa",
+          "matched_gloss": "garment/cloak",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2051,
+          "source": "Melchert 1993:109",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-SI",
+          "la_tablet_slot": "other",
+          "matched_ipa": "xarsi",
+          "matched_gloss": "pithos/storage-jar",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2101,
+          "source": "Kloekhorst 2008:314",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.007992,
+        "p_holm_corpus": 0.173826,
+        "p_holm_holdout": 0.431568,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": true,
+      "verdict": "SUGGESTIVE"
+    },
+    "nw_semitic": {
+      "language": "nw_semitic",
+      "display_name": "NW Semitic (Ugaritic/Phoen.)",
+      "is_decoy": false,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 26,
+      "dev_full_matched_cognates": 61,
+      "dev_mean_mcf_cost": 2.3224,
+      "dev_full_mean_mcf_cost": 1.6274,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.3533,
+        "null_std_cost": 0.0507,
+        "null_mean_hits": 22.63,
+        "z_score": 0.609,
+        "p_value": 0.25974
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.3441,
+        "null_std_cost": 0.0543,
+        "null_mean_hits": 22.04,
+        "z_score": 0.4,
+        "p_value": 0.336663
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 19,
+        "mean_mcf_cost": 2.6594,
+        "null_mean_cost": 2.6204,
+        "z_score": -0.778,
+        "p_value": 0.786214
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 61,
+        "evaluable_non_generic": 35,
+        "exact_slot_fits": 9,
+        "fit_rate": 0.2571,
+        "null_fit_rate": 0.2177,
+        "z_score": 0.699,
+        "p_value": 0.321678
+      },
+      "mean_ou_shift_mass": 0.1927,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "A-TU",
+          "la_tablet_slot": "person",
+          "matched_ipa": "attu",
+          "matched_gloss": "woman/wife",
+          "lexicon_slot": "person",
+          "semantic_fit": true,
+          "mcf_cost": 0.1744,
+          "source": "DULAT 2015:118",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-NU",
+          "la_tablet_slot": "ritual",
+          "matched_ipa": "abnu",
+          "matched_gloss": "stone",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1853,
+          "source": "DULAT 2015:10",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "E-KA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "hekal",
+          "matched_gloss": "palace",
+          "lexicon_slot": "place",
+          "semantic_fit": false,
+          "mcf_cost": 0.1932,
+          "source": "DULAT 2015:336",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "MI-KA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "minxa",
+          "matched_gloss": "gift/tribute-offering",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.2255,
+          "source": "DULAT 2015:560",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-DU",
+          "la_tablet_slot": "place",
+          "matched_ipa": "ʕabdu",
+          "matched_gloss": "servant/slave",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.2354,
+          "source": "DULAT 2015:142",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PI-NU",
+          "la_tablet_slot": "person",
+          "matched_ipa": "binu",
+          "matched_gloss": "son",
+          "lexicon_slot": "person",
+          "semantic_fit": true,
+          "mcf_cost": 0.2955,
+          "source": "DULAT 2015:223",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-PU",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sapu",
+          "matched_gloss": "basin/bowl",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.3158,
+          "source": "DULAT 2015:765",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KU-RA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "qulla",
+          "matched_gloss": "pitcher/jug",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.3308,
+          "source": "DULAT 2015:695",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-KA-RU",
+          "la_tablet_slot": "other",
+          "matched_ipa": "axatu",
+          "matched_gloss": "sister",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.4368,
+          "source": "DULAT 2015:42",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SI-RU",
+          "la_tablet_slot": "ritual",
+          "matched_ipa": "siru",
+          "matched_gloss": "pot/cauldron",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.4661,
+          "source": "DULAT 2015:750",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.25974,
+        "p_holm_corpus": 0.884115,
+        "p_holm_holdout": 0.875124,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": false,
+      "verdict": "NULL"
+    },
+    "egyptian": {
+      "language": "egyptian",
+      "display_name": "Egyptian (Mid./Late)",
+      "is_decoy": false,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 30,
+      "dev_full_matched_cognates": 74,
+      "dev_mean_mcf_cost": 2.0475,
+      "dev_full_mean_mcf_cost": 1.2619,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.2032,
+        "null_std_cost": 0.0528,
+        "null_mean_hits": 26.61,
+        "z_score": 2.949,
+        "p_value": 0.000999
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.0849,
+        "null_std_cost": 0.0535,
+        "null_mean_hits": 30.44,
+        "z_score": 0.7,
+        "p_value": 0.237762
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 25,
+        "mean_mcf_cost": 2.481,
+        "null_mean_cost": 2.5095,
+        "z_score": 0.568,
+        "p_value": 0.291708
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 74,
+        "evaluable_non_generic": 41,
+        "exact_slot_fits": 4,
+        "fit_rate": 0.0976,
+        "null_fit_rate": 0.1868,
+        "z_score": -1.644,
+        "p_value": 0.976024
+      },
+      "mean_ou_shift_mass": 0.2038,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "A-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "hatap",
+          "matched_gloss": "offering/peace",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.0981,
+          "source": "Allen 2013:51",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sadam",
+          "matched_gloss": "hear",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1097,
+          "source": "Loprieno 1995:62",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "TA-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "dada",
+          "matched_gloss": "speak/say",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1192,
+          "source": "Loprieno 1995:62",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-RA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sara",
+          "matched_gloss": "son",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1308,
+          "source": "Allen 2013:38",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "TA-PA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "tapa",
+          "matched_gloss": "head",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1394,
+          "source": "Loprieno 1995:57",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PA-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "patax",
+          "matched_gloss": "god-Ptah",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.1394,
+          "source": "Loprieno 1995:59",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "TA-RA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "dara",
+          "matched_gloss": "hand",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1403,
+          "source": "Loprieno 1995:57",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-MA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "hama",
+          "matched_gloss": "salt",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.1479,
+          "source": "Allen 2013:47",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SA-MA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "sama",
+          "matched_gloss": "go/walk",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.1595,
+          "source": "Loprieno 1995:62",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PA-RA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "parʕa",
+          "matched_gloss": "palace/pharaoh",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1605,
+          "source": "Loprieno 1995:60",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.007992,
+        "p_holm_corpus": 0.884115,
+        "p_holm_holdout": 0.875124,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": false,
+      "verdict": "NULL"
+    },
+    "pre_greek": {
+      "language": "pre_greek",
+      "display_name": "Pre-Greek Substrate (Beekes)",
+      "is_decoy": false,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 20,
+      "dev_full_matched_cognates": 55,
+      "dev_mean_mcf_cost": 2.3355,
+      "dev_full_mean_mcf_cost": 1.7446,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.5004,
+        "null_std_cost": 0.0449,
+        "null_mean_hits": 13.52,
+        "z_score": 3.675,
+        "p_value": 0.000999
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.4231,
+        "null_std_cost": 0.042,
+        "null_mean_hits": 14.02,
+        "z_score": 2.086,
+        "p_value": 0.023976
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 11,
+        "mean_mcf_cost": 2.7234,
+        "null_mean_cost": 2.7379,
+        "z_score": 0.316,
+        "p_value": 0.383616
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 55,
+        "evaluable_non_generic": 34,
+        "exact_slot_fits": 4,
+        "fit_rate": 0.1176,
+        "null_fit_rate": 0.1284,
+        "z_score": -0.228,
+        "p_value": 0.688312
+      },
+      "mean_ou_shift_mass": 0.2399,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "MI-TA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "minta",
+          "matched_gloss": "mint",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2421,
+          "source": "Beekes 2014:155",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "TA-NE",
+          "la_tablet_slot": "person",
+          "matched_ipa": "daphne",
+          "matched_gloss": "laurel",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2523,
+          "source": "Beekes 2014:151",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "I-DA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "ida",
+          "matched_gloss": "Mount-Ida",
+          "lexicon_slot": "place",
+          "semantic_fit": true,
+          "mcf_cost": 0.2571,
+          "source": "Beekes 2014:153",
+          "is_toponym": true
+        },
+        {
+          "linear_a_word": "PA-TA-NE",
+          "la_tablet_slot": "person",
+          "matched_ipa": "patane",
+          "matched_gloss": "flat-dish",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2769,
+          "source": "Beekes 2010:1156",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PA-I-TO",
+          "la_tablet_slot": "person",
+          "matched_ipa": "phaistos",
+          "matched_gloss": "Phaistos",
+          "lexicon_slot": "place",
+          "semantic_fit": false,
+          "mcf_cost": 0.2904,
+          "source": "Beekes 2014:158",
+          "is_toponym": true
+        },
+        {
+          "linear_a_word": "RA-ME",
+          "la_tablet_slot": "ritual",
+          "matched_ipa": "drakhme",
+          "matched_gloss": "handful/unit",
+          "lexicon_slot": "total",
+          "semantic_fit": false,
+          "mcf_cost": 0.3067,
+          "source": "Beekes 2010:352",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "DI-DE",
+          "la_tablet_slot": "other",
+          "matched_ipa": "dikte",
+          "matched_gloss": "Mount-Dikte",
+          "lexicon_slot": "place",
+          "semantic_fit": false,
+          "mcf_cost": 0.3127,
+          "source": "Beekes 2014:151",
+          "is_toponym": true
+        },
+        {
+          "linear_a_word": "PU-KO",
+          "la_tablet_slot": "vessel",
+          "matched_ipa": "purgos",
+          "matched_gloss": "tower/fortress",
+          "lexicon_slot": "place",
+          "semantic_fit": false,
+          "mcf_cost": 0.3936,
+          "source": "Beekes 2014:159",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KO-RU",
+          "la_tablet_slot": "person",
+          "matched_ipa": "korus",
+          "matched_gloss": "helmet",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.5849,
+          "source": "Beekes 2010:758",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "DU-RA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "thoraks",
+          "matched_gloss": "breastplate",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.6126,
+          "source": "Beekes 2014:161",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.007992,
+        "p_holm_corpus": 0.167832,
+        "p_holm_holdout": 0.875124,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": true,
+      "verdict": "SUGGESTIVE"
+    },
+    "decoy_basque": {
+      "language": "decoy_basque",
+      "display_name": "Decoy 1: Basque (Isolate)",
+      "is_decoy": true,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 24,
+      "dev_full_matched_cognates": 56,
+      "dev_mean_mcf_cost": 2.341,
+      "dev_full_mean_mcf_cost": 1.5644,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.4856,
+        "null_std_cost": 0.0503,
+        "null_mean_hits": 16.22,
+        "z_score": 2.877,
+        "p_value": 0.005994
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.386,
+        "null_std_cost": 0.0479,
+        "null_mean_hits": 18.6,
+        "z_score": 0.939,
+        "p_value": 0.187812
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 14,
+        "mean_mcf_cost": 2.7255,
+        "null_mean_cost": 2.773,
+        "z_score": 1.067,
+        "p_value": 0.141858
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 56,
+        "evaluable_non_generic": 24,
+        "exact_slot_fits": 2,
+        "fit_rate": 0.0833,
+        "null_fit_rate": 0.1565,
+        "z_score": -1.194,
+        "p_value": 0.957043
+      },
+      "mean_ou_shift_mass": 0.2507,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "A-MA",
+          "la_tablet_slot": "place",
+          "matched_ipa": "ama",
+          "matched_gloss": "mother",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1588,
+          "source": "Trask 2008:88",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-RI",
+          "la_tablet_slot": "place",
+          "matched_ipa": "harri",
+          "matched_gloss": "rock/cliff",
+          "lexicon_slot": "place",
+          "semantic_fit": true,
+          "mcf_cost": 0.1674,
+          "source": "Trask 2008:214",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-RE",
+          "la_tablet_slot": "ritual",
+          "matched_ipa": "andre",
+          "matched_gloss": "lady/mistress",
+          "lexicon_slot": "person",
+          "semantic_fit": false,
+          "mcf_cost": 0.1968,
+          "source": "Trask 2008:92",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-TU",
+          "la_tablet_slot": "person",
+          "matched_ipa": "hartu",
+          "matched_gloss": "take",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.2063,
+          "source": "Trask 2008:214",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-TA-RE",
+          "la_tablet_slot": "other",
+          "matched_ipa": "aldare",
+          "matched_gloss": "altar",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.2209,
+          "source": "Trask 2008:84",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-RA2",
+          "la_tablet_slot": "other",
+          "matched_ipa": "xara",
+          "matched_gloss": "flask/jug",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2254,
+          "source": "Trask 2008:362",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "MA-RI",
+          "la_tablet_slot": "other",
+          "matched_ipa": "mari",
+          "matched_gloss": "goddess-Mari",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.2623,
+          "source": "Trask 2008:283",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "PI-O",
+          "la_tablet_slot": "other",
+          "matched_ipa": "bihotz",
+          "matched_gloss": "heart",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.2745,
+          "source": "Trask 2008:141",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-I",
+          "la_tablet_slot": "person",
+          "matched_ipa": "aitz",
+          "matched_gloss": "stone/crag",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.2941,
+          "source": "Trask 2008:82",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "RA-TE",
+          "la_tablet_slot": "other",
+          "matched_ipa": "plater",
+          "matched_gloss": "dish/plate",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2952,
+          "source": "Trask 2008:321",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.017982,
+        "p_holm_corpus": 0.884115,
+        "p_holm_holdout": 0.70929,
+        "p_holm_semantic": 1.0
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": false,
+      "verdict": "DECOY_CONTROL"
+    },
+    "decoy_random": {
+      "language": "decoy_random",
+      "display_name": "Decoy 2: Random Phonemes",
+      "is_decoy": true,
+      "lexicon_size": 120,
+      "dev_words_tested": 240,
+      "dev_matched_cognates": 17,
+      "dev_full_matched_cognates": 48,
+      "dev_mean_mcf_cost": 2.5252,
+      "dev_full_mean_mcf_cost": 1.8484,
+      "shuffled_lexicon_null": {
+        "null_mean_cost": 2.6066,
+        "null_std_cost": 0.0478,
+        "null_mean_hits": 11.26,
+        "z_score": 1.702,
+        "p_value": 0.040959
+      },
+      "shuffled_corpus_null": {
+        "null_mean_cost": 2.4965,
+        "null_std_cost": 0.044,
+        "null_mean_hits": 14.05,
+        "z_score": -0.653,
+        "p_value": 0.745255
+      },
+      "holdout_20pct": {
+        "holdout_words_tested": 151,
+        "matched_cognates": 9,
+        "mean_mcf_cost": 2.8016,
+        "null_mean_cost": 2.8769,
+        "z_score": 1.481,
+        "p_value": 0.074925
+      },
+      "semantic_crosscheck": {
+        "proposed_checked": 48,
+        "evaluable_non_generic": 25,
+        "exact_slot_fits": 7,
+        "fit_rate": 0.28,
+        "null_fit_rate": 0.154,
+        "z_score": 1.929,
+        "p_value": 0.060939
+      },
+      "mean_ou_shift_mass": 0.2317,
+      "top_proposed_cognates": [
+        {
+          "linear_a_word": "I-RA2",
+          "la_tablet_slot": "other",
+          "matched_ipa": "ira",
+          "matched_gloss": "random_ritual_024",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.2054,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-PA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "aban",
+          "matched_gloss": "random_commodity_042",
+          "lexicon_slot": "commodity",
+          "semantic_fit": false,
+          "mcf_cost": 0.2356,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "E-KA",
+          "la_tablet_slot": "other",
+          "matched_ipa": "ega",
+          "matched_gloss": "random_ritual_046",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.2437,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-SI",
+          "la_tablet_slot": "person",
+          "matched_ipa": "asit",
+          "matched_gloss": "random_other_096",
+          "lexicon_slot": "other",
+          "semantic_fit": false,
+          "mcf_cost": 0.2502,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "KA-DI",
+          "la_tablet_slot": "commodity",
+          "matched_ipa": "xati",
+          "matched_gloss": "random_vessel_051",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.2885,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "TE-KI",
+          "la_tablet_slot": "person",
+          "matched_ipa": "degi",
+          "matched_gloss": "random_person_095",
+          "lexicon_slot": "person",
+          "semantic_fit": true,
+          "mcf_cost": 0.3396,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "A-RU",
+          "la_tablet_slot": "person",
+          "matched_ipa": "alus",
+          "matched_gloss": "random_ritual_068",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.3486,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "TU-MA",
+          "la_tablet_slot": "person",
+          "matched_ipa": "duma",
+          "matched_gloss": "random_person_026",
+          "lexicon_slot": "person",
+          "semantic_fit": true,
+          "mcf_cost": 0.4136,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "U-KI",
+          "la_tablet_slot": "other",
+          "matched_ipa": "oxi",
+          "matched_gloss": "random_vessel_041",
+          "lexicon_slot": "vessel",
+          "semantic_fit": false,
+          "mcf_cost": 0.6859,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        },
+        {
+          "linear_a_word": "SU-PU2",
+          "la_tablet_slot": "other",
+          "matched_ipa": "sobus",
+          "matched_gloss": "random_ritual_021",
+          "lexicon_slot": "ritual",
+          "semantic_fit": false,
+          "mcf_cost": 0.7772,
+          "source": "Procedural Random-Phoneme Decoy (seed=20261215)",
+          "is_toponym": false
+        }
+      ],
+      "holm_corrected": {
+        "p_holm_lexicon": 0.081918,
+        "p_holm_corpus": 0.884115,
+        "p_holm_holdout": 0.524475,
+        "p_holm_semantic": 0.487512
+      },
+      "beats_both_decoys_strict": false,
+      "beats_both_decoys_modest": false,
+      "verdict": "DECOY_CONTROL"
+    }
+  },
+  "pre_greek_non_toponym_audit": {
+    "language": "pre_greek_non_toponym",
+    "display_name": "pre_greek_non_toponym",
+    "is_decoy": false,
+    "lexicon_size": 107,
+    "dev_words_tested": 240,
+    "dev_matched_cognates": 16,
+    "dev_full_matched_cognates": 47,
+    "dev_mean_mcf_cost": 2.3379,
+    "dev_full_mean_mcf_cost": 1.7646,
+    "shuffled_lexicon_null": {
+      "null_mean_cost": 2.485,
+      "null_std_cost": 0.0484,
+      "null_mean_hits": 11.96,
+      "z_score": 3.036,
+      "p_value": 0.001998
+    },
+    "shuffled_corpus_null": {
+      "null_mean_cost": 2.414,
+      "null_std_cost": 0.0445,
+      "null_mean_hits": 11.9,
+      "z_score": 1.708,
+      "p_value": 0.050949
+    },
+    "holdout_20pct": {
+      "holdout_words_tested": 151,
+      "matched_cognates": 9,
+      "mean_mcf_cost": 2.7039,
+      "null_mean_cost": 2.7089,
+      "z_score": 0.106,
+      "p_value": 0.460539
+    },
+    "semantic_crosscheck": {
+      "proposed_checked": 47,
+      "evaluable_non_generic": 27,
+      "exact_slot_fits": 3,
+      "fit_rate": 0.1111,
+      "null_fit_rate": 0.1461,
+      "z_score": -0.683,
+      "p_value": 0.86014
+    },
+    "mean_ou_shift_mass": 0.2376,
+    "top_proposed_cognates": [
+      {
+        "linear_a_word": "TA-NE",
+        "la_tablet_slot": "person",
+        "matched_ipa": "daphne",
+        "matched_gloss": "laurel",
+        "lexicon_slot": "commodity",
+        "semantic_fit": false,
+        "mcf_cost": 0.2492,
+        "source": "Beekes 2014:151",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "MI-TA",
+        "la_tablet_slot": "other",
+        "matched_ipa": "minta",
+        "matched_gloss": "mint",
+        "lexicon_slot": "commodity",
+        "semantic_fit": false,
+        "mcf_cost": 0.2508,
+        "source": "Beekes 2014:155",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "PA-TA-NE",
+        "la_tablet_slot": "person",
+        "matched_ipa": "patane",
+        "matched_gloss": "flat-dish",
+        "lexicon_slot": "vessel",
+        "semantic_fit": false,
+        "mcf_cost": 0.297,
+        "source": "Beekes 2010:1156",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "RA-ME",
+        "la_tablet_slot": "ritual",
+        "matched_ipa": "drakhme",
+        "matched_gloss": "handful/unit",
+        "lexicon_slot": "total",
+        "semantic_fit": false,
+        "mcf_cost": 0.3046,
+        "source": "Beekes 2010:352",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "PU-KO",
+        "la_tablet_slot": "vessel",
+        "matched_ipa": "purgos",
+        "matched_gloss": "tower/fortress",
+        "lexicon_slot": "place",
+        "semantic_fit": false,
+        "mcf_cost": 0.3902,
+        "source": "Beekes 2014:159",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "KO-RU",
+        "la_tablet_slot": "person",
+        "matched_ipa": "korus",
+        "matched_gloss": "helmet",
+        "lexicon_slot": "other",
+        "semantic_fit": false,
+        "mcf_cost": 0.5576,
+        "source": "Beekes 2010:758",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "TI-SA",
+        "la_tablet_slot": "vessel",
+        "matched_ipa": "tithas",
+        "matched_gloss": "nurse/caretaker",
+        "lexicon_slot": "person",
+        "semantic_fit": false,
+        "mcf_cost": 0.5752,
+        "source": "Beekes 2010:1485",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "DU-RA",
+        "la_tablet_slot": "person",
+        "matched_ipa": "thoraks",
+        "matched_gloss": "breastplate",
+        "lexicon_slot": "other",
+        "semantic_fit": false,
+        "mcf_cost": 0.6068,
+        "source": "Beekes 2014:161",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "SI-TU",
+        "la_tablet_slot": "person",
+        "matched_ipa": "sito",
+        "matched_gloss": "grain/wheat",
+        "lexicon_slot": "commodity",
+        "semantic_fit": false,
+        "mcf_cost": 0.6394,
+        "source": "Beekes 2010:1336",
+        "is_toponym": false
+      },
+      {
+        "linear_a_word": "KA-SA-RU",
+        "la_tablet_slot": "person",
+        "matched_ipa": "kantharos",
+        "matched_gloss": "drinking-cup",
+        "lexicon_slot": "vessel",
+        "semantic_fit": false,
+        "mcf_cost": 0.6428,
+        "source": "Beekes 2014:153",
+        "is_toponym": false
+      }
+    ]
+  },
+  "linear_a_scale_power_analysis": {
+    "config": {
+      "dev_tablets": 1377,
+      "holdout_tablets": 344,
+      "target_dev_unique_words": 813,
+      "target_holdout_unseen_words": 154,
+      "lexicon_size": 120,
+      "sign_perturbation_rate": 0.15,
+      "cognate_shares_tested": [
+        0.05,
+        0.1,
+        0.2,
+        0.4
+      ],
+      "n_repeats_per_share": 50,
+      "n_lex_corp_shuffles": 1000,
+      "n_hold_shuffles": 200,
+      "n_sem_shuffles": 500,
+      "gates_checked_simultaneously": [
+        "lexicon_null (p_holm < 0.01, m=8)",
+        "corpus_null (p_holm < 0.01, m=8)",
+        "decoy_margin (Delta z_lex > 2.0 & Delta z_corp > 2.0 & cost < min_decoy)",
+        "holdout_gate (untouched 20% unseen words, p_hold < 0.05)",
+        "semantic_gate (Step 4 exact slot match, p_sem < 0.05)"
+      ]
+    },
+    "empirical_decoy_floor_on_downsampled_lb": {
+      "mean_best_decoy_z_lex": 3.394,
+      "mean_best_decoy_z_corp": 2.51,
+      "mean_lowest_decoy_cost": 2.412
+    },
+    "power_table": [
+      {
+        "cognate_share": 0.05,
+        "cognate_share_pct": 5,
+        "true_cognates_in_lexicon": 6,
+        "n_repeats": 50,
+        "lexicon_null_pass_rate": 0.74,
+        "corpus_null_pass_rate": 0.34,
+        "decoy_margin_pass_rate": 0.0,
+        "holdout_gate_pass_rate": 0.76,
+        "semantic_gate_pass_rate": 0.06,
+        "all_gates_pass_count": 0,
+        "all_gates_power": 0.0,
+        "all_gates_power_ci95": [
+          0.0,
+          0.0713
+        ],
+        "mean_z_lex": 4.01,
+        "mean_z_corp": 2.87,
+        "mean_z_hold": 2.66,
+        "mean_z_sem": 0.21,
+        "mean_dev_cost": 2.5672
+      },
+      {
+        "cognate_share": 0.1,
+        "cognate_share_pct": 10,
+        "true_cognates_in_lexicon": 12,
+        "n_repeats": 50,
+        "lexicon_null_pass_rate": 0.84,
+        "corpus_null_pass_rate": 0.44,
+        "decoy_margin_pass_rate": 0.04,
+        "holdout_gate_pass_rate": 0.94,
+        "semantic_gate_pass_rate": 0.08,
+        "all_gates_pass_count": 0,
+        "all_gates_power": 0.0,
+        "all_gates_power_ci95": [
+          0.0,
+          0.0713
+        ],
+        "mean_z_lex": 4.5,
+        "mean_z_corp": 3.27,
+        "mean_z_hold": 3.24,
+        "mean_z_sem": 1.02,
+        "mean_dev_cost": 2.54
+      },
+      {
+        "cognate_share": 0.2,
+        "cognate_share_pct": 20,
+        "true_cognates_in_lexicon": 24,
+        "n_repeats": 50,
+        "lexicon_null_pass_rate": 0.96,
+        "corpus_null_pass_rate": 0.64,
+        "decoy_margin_pass_rate": 0.16,
+        "holdout_gate_pass_rate": 0.98,
+        "semantic_gate_pass_rate": 0.24,
+        "all_gates_pass_count": 2,
+        "all_gates_power": 0.04,
+        "all_gates_power_ci95": [
+          0.011,
+          0.1346
+        ],
+        "mean_z_lex": 5.42,
+        "mean_z_corp": 4.23,
+        "mean_z_hold": 3.78,
+        "mean_z_sem": 1.39,
+        "mean_dev_cost": 2.4938
+      },
+      {
+        "cognate_share": 0.4,
+        "cognate_share_pct": 40,
+        "true_cognates_in_lexicon": 48,
+        "n_repeats": 50,
+        "lexicon_null_pass_rate": 0.98,
+        "corpus_null_pass_rate": 0.94,
+        "decoy_margin_pass_rate": 0.5,
+        "holdout_gate_pass_rate": 1.0,
+        "semantic_gate_pass_rate": 0.54,
+        "all_gates_pass_count": 16,
+        "all_gates_power": 0.32,
+        "all_gates_power_ci95": [
+          0.2076,
+          0.4581
+        ],
+        "mean_z_lex": 7.46,
+        "mean_z_corp": 6.46,
+        "mean_z_hold": 5.5,
+        "mean_z_sem": 2.63,
+        "mean_dev_cost": 2.3987
+      }
+    ],
+    "min_detectable_share_80pct_power": null,
+    "min_detectable_share_50pct_power": null,
+    "plain_english_verdict": "In plain English: at Linear A's small archive size (1377 dev tablets / ~813 unique words) with 15% uncertain sign sounds, even a 40% true cognate overlap cleared all five pre-registered gates simultaneously only 32% of the time (16/50 repeats). Passing all five gates at once therefore requires more than 40% cognate overlap (or cleaner/larger text), so our null result rules out very close, high-overlap relatives but cannot rule out a distant or low-overlap linguistic relationship.",
+    "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
+    "elapsed_seconds": 602.8
+  },
+  "findings_verdicts": {
+    "step1_blind_linear_b_control": "CONFIRMED",
+    "step3_winning_language_family": "SUGGESTIVE (hurrian, hittite_luwian, pre_greek)",
+    "step4_semantic_slot_crosscheck": "NULL (best=hurrian, p_holm=1.0000)",
+    "H0_aegean_isolate_consistent": "NOT REJECTED",
+    "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate."
+  }
+}

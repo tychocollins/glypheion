@@ -1,0 +1,6654 @@
+{
+  "summary": {
+    "model_type": "bidirectional_transformer+markov_ensemble",
+    "vocab_signs": 164,
+    "train_tablets": 1462,
+    "held_out_tablets": 259,
+    "held_out_masked_signs": 998,
+    "sigla_documents_matched": 746,
+    "sigla_uncertain_or_erased_masked": 71,
+    "frequency_baseline_top1": 0.0371,
+    "frequency_baseline_top5": 0.1974,
+    "held_out_top1_accuracy": 0.1884,
+    "held_out_top5_accuracy": 0.4329,
+    "markov_top1_accuracy": 0.1884,
+    "markov_top5_accuracy": 0.4409,
+    "transformer_top1_accuracy": 0.0772,
+    "transformer_top5_accuracy": 0.2004,
+    "held_out_perplexity": 44.83,
+    "expected_calibration_error": 0.1089,
+    "broken_lacuna_slots_restored": 507,
+    "physical_lacuna_slots": 443,
+    "sigla_uncertain_slots": 64
+  },
+  "top_physical_lacuna_restorations": [
+    {
+      "inscription_id": "HT34",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 33,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "MI+JA+I"
+      ],
+      "display_context": "<MASK> · ≈ ¹⁄₆ · [?] · <NUM> · MI+JA+I",
+      "raw_tablet_excerpt": "DA-JU-TE SI-*516 · SA-RA₂ MI+JA+KA · [DAMAGED] · ¹⁄₃ · E GRA 200 · E+[ ] 2 𐝅𐝇",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3866
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0571
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0468
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0269
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0232
+        }
+      ],
+      "top1_confidence": 0.3866
+    },
+    {
+      "inscription_id": "KH26",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "VIR+",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "[?] · VIR+ · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · VIR+[?] 60 · NI 2 𐝃𐝋 · [DAMAGED] · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3811
+        },
+        {
+          "sign": "A",
+          "probability": 0.0566
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0474
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0284
+        },
+        {
+          "sign": "I",
+          "probability": 0.0272
+        }
+      ],
+      "top1_confidence": 0.3811
+    },
+    {
+      "inscription_id": "HT37",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 15,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "KI",
+        "*310",
+        "RE"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · KI-*310-RE",
+      "raw_tablet_excerpt": "MI+JA+I · KA-KI SU · RE-SU · [DAMAGED] · 6 · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3791
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0528
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0405
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0348
+        },
+        {
+          "sign": "SA",
+          "probability": 0.0261
+        }
+      ],
+      "top1_confidence": 0.3791
+    },
+    {
+      "inscription_id": "HT107",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "TE",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · TE · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · 3 · [DAMAGED] · TE 86 · *332 7",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3749
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0661
+        },
+        {
+          "sign": "—",
+          "probability": 0.0505
+        },
+        {
+          "sign": "SI",
+          "probability": 0.049
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0401
+        }
+      ],
+      "top1_confidence": 0.3749
+    },
+    {
+      "inscription_id": "ARKH6",
+      "site": "Arkhalkhori",
+      "slot_type": "physical_lacuna",
+      "position": 10,
+      "left_context": [
+        "<WB>",
+        "TE",
+        "RI",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "TE-RI · [?]",
+      "raw_tablet_excerpt": "DA-NA-TU KU · TE-RI · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.372
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0615
+        },
+        {
+          "sign": "KU",
+          "probability": 0.043
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0305
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0271
+        }
+      ],
+      "top1_confidence": 0.372
+    },
+    {
+      "inscription_id": "KH95",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "SE",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "[?] · SE · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · SE 7",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3702
+        },
+        {
+          "sign": "A",
+          "probability": 0.0554
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0279
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0264
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0205
+        }
+      ],
+      "top1_confidence": 0.3702
+    },
+    {
+      "inscription_id": "HT12",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 18,
+      "left_context": [
+        "QE",
+        "TU",
+        "NE",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "E"
+      ],
+      "display_context": "QE-TU-NE · [?] · <NUM> · E",
+      "raw_tablet_excerpt": "QA-TI-DA-TE OLE+DI 5 · *304 5 · QE-TU-NE QA2+[?]+PU 1 · E 30 · *560 *118 5 · CYP+E 3",
+      "top5_predictions": [
+        {
+          "sign": "GRA",
+          "probability": 0.3646
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0515
+        },
+        {
+          "sign": "SI",
+          "probability": 0.03
+        },
+        {
+          "sign": "A",
+          "probability": 0.0275
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0256
+        }
+      ],
+      "top1_confidence": 0.3646
+    },
+    {
+      "inscription_id": "HT53a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 6,
+      "left_context": [
+        "<WB>",
+        "SA",
+        "NE",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "OLE"
+      ],
+      "display_context": "SA-NE · [?] · <NUM> · OLE",
+      "raw_tablet_excerpt": "[DAMAGED] · SA-NE · [DAMAGED] · 40 · OLE · 100",
+      "top5_predictions": [
+        {
+          "sign": "GRA",
+          "probability": 0.363
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0475
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0305
+        },
+        {
+          "sign": "A",
+          "probability": 0.0284
+        }
+      ],
+      "top1_confidence": 0.363
+    },
+    {
+      "inscription_id": "ARKH3a",
+      "site": "Arkhalkhori",
+      "slot_type": "physical_lacuna",
+      "position": 24,
+      "left_context": [
+        "*317",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "KI",
+        "NU",
+        "<WB>"
+      ],
+      "display_context": "*317 · <NUM> · [?] · KI-NU",
+      "raw_tablet_excerpt": "KA-NE GRA · ¹⁄₅ · OLIV 3 ¹⁄₅ · *131B 2 · 2 · *317 2",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3602
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0407
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0252
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0244
+        },
+        {
+          "sign": "*21F",
+          "probability": 0.0238
+        }
+      ],
+      "top1_confidence": 0.3602
+    },
+    {
+      "inscription_id": "HT128a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 45,
+      "left_context": [
+        "<WB>",
+        "MA",
+        "RI",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "MA-RI · [?]",
+      "raw_tablet_excerpt": "*326 · PA-RA · TU-RU-NU-SE-ME GRA 10 · WA-TU-MA-RE GRA+KU 12 · MI-TA GRA+PA ¹⁄₂ · GRA+KU 6",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.357
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0571
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0474
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0255
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0192
+        }
+      ],
+      "top1_confidence": 0.357
+    },
+    {
+      "inscription_id": "KN22c",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "MA",
+        "SU",
+        "MI",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "NA",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "MA-SU-MI · [?] · NA · <MASK>",
+      "raw_tablet_excerpt": "MA-SU-MI [DAMAGED] NA · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "—",
+          "probability": 0.3497
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0369
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0345
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0338
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0322
+        }
+      ],
+      "top1_confidence": 0.3497
+    },
+    {
+      "inscription_id": "TY3a",
+      "site": "Tylissos",
+      "slot_type": "physical_lacuna",
+      "position": 38,
+      "left_context": [
+        "<WB>",
+        "A",
+        "DU",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "OLE+KI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "A-DU · [?] · OLE+KI · <NUM>",
+      "raw_tablet_excerpt": "ZA-*321 OLE+KI 15 ¹⁄₄ · OLE+U 22 · NE-KI 5 · OLE+QIf 3 ¹⁄₂ · OLE+MI · OLE+U 7 ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "GRA",
+          "probability": 0.3459
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0872
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0453
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0315
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0208
+        }
+      ],
+      "top1_confidence": 0.3459
+    },
+    {
+      "inscription_id": "HT12",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 40,
+      "left_context": [
+        "NI",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "DA"
+      ],
+      "display_context": "NI · <NUM> · [?] · <NUM> · DA",
+      "raw_tablet_excerpt": "QA-TI-DA-TE OLE+DI 5 · *304 5 · QE-TU-NE QA2+[?]+PU 1 · E 30 · *560 *118 5 · CYP+E 3",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3299
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0497
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "KU",
+          "probability": 0.031
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0247
+        }
+      ],
+      "top1_confidence": 0.3299
+    },
+    {
+      "inscription_id": "HT35",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 33,
+      "left_context": [
+        "E",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "VIN"
+      ],
+      "display_context": "E · <NUM> · [?] · <NUM> · VIN",
+      "raw_tablet_excerpt": "TI-TI-KU *326 · I-KU-TA CYP 1 · MI+JA+RU ¹⁄₃ · OLE+RI ¹⁄₃ · *308 ¹⁄₃ · OLE+TA",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3256
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.054
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0387
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0352
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0337
+        }
+      ],
+      "top1_confidence": 0.3256
+    },
+    {
+      "inscription_id": "HT53a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "SA",
+        "NE",
+        "<WB>"
+      ],
+      "display_context": "[?] · SA-NE",
+      "raw_tablet_excerpt": "[DAMAGED] · SA-NE · [DAMAGED] · 40 · OLE · 100",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.3234
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0984
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0851
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0285
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0278
+        }
+      ],
+      "top1_confidence": 0.3234
+    },
+    {
+      "inscription_id": "KN32b",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 13,
+      "left_context": [
+        "<WB>",
+        "JA",
+        "SU",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "JA-SU · [?]",
+      "raw_tablet_excerpt": "[DAMAGED] · TE · SA-PU · PA · JA-SU · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "SI",
+          "probability": 0.3209
+        },
+        {
+          "sign": "I",
+          "probability": 0.0951
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0607
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0336
+        },
+        {
+          "sign": "—",
+          "probability": 0.0271
+        }
+      ],
+      "top1_confidence": 0.3209
+    },
+    {
+      "inscription_id": "HT23a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 32,
+      "left_context": [
+        "VIN",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "VIN · <NUM> · [?] · <NUM> · <MASK>",
+      "raw_tablet_excerpt": "KA-NA CYP ¹⁄₃ · *308 ≈ ¹⁄₆ · OLE+NE ≈ ¹⁄₆ · OLE+TU ≈ ¹⁄₆ · OLE+RI ≈ ¹⁄₆ · MI+JA+RU ≈ ¹⁄₆",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3166
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0484
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0452
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0424
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.042
+        }
+      ],
+      "top1_confidence": 0.3166
+    },
+    {
+      "inscription_id": "GO2r",
+      "site": "Gournia",
+      "slot_type": "physical_lacuna",
+      "position": 23,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "SE",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "<NUM> · SE · [?]",
+      "raw_tablet_excerpt": "[DAMAGED] · SI · KA ¹⁄₈ · SI 2 · DA · SI-DA-RO ¹⁄₄",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3165
+        },
+        {
+          "sign": "SI",
+          "probability": 0.068
+        },
+        {
+          "sign": "CYP+D",
+          "probability": 0.0436
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0376
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0228
+        }
+      ],
+      "top1_confidence": 0.3165
+    },
+    {
+      "inscription_id": "PLZf1",
+      "site": "Platanos",
+      "slot_type": "physical_lacuna",
+      "position": 28,
+      "left_context": [
+        "NI",
+        "NU",
+        "NI",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "I"
+      ],
+      "display_context": "NI-NU-NI · [?] · I",
+      "raw_tablet_excerpt": "TA WI-TE-JA-MU U-QE-TI JA-SA-SA-RA-ME TA-NU-NI-KI-NA NI-NU-NI [DAMAGED] I",
+      "top5_predictions": [
+        {
+          "sign": "TE",
+          "probability": 0.3155
+        },
+        {
+          "sign": "NI",
+          "probability": 0.065
+        },
+        {
+          "sign": "A",
+          "probability": 0.0623
+        },
+        {
+          "sign": "RE",
+          "probability": 0.042
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0366
+        }
+      ],
+      "top1_confidence": 0.3155
+    },
+    {
+      "inscription_id": "ZA21a",
+      "site": "Zakros",
+      "slot_type": "physical_lacuna",
+      "position": 19,
+      "left_context": [
+        "<WB>",
+        "TA",
+        "KE",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "PA",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "TA-KE · [?] · PA · <NUM>",
+      "raw_tablet_excerpt": "ME · PI-MU 40 · [DAMAGED] · MA · TE 2 · TA-KE",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3146
+        },
+        {
+          "sign": "—",
+          "probability": 0.0772
+        },
+        {
+          "sign": "NA",
+          "probability": 0.053
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.052
+        },
+        {
+          "sign": "TA",
+          "probability": 0.031
+        }
+      ],
+      "top1_confidence": 0.3146
+    },
+    {
+      "inscription_id": "KH10",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "GRA"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · <NUM> · GRA",
+      "raw_tablet_excerpt": "[DAMAGED] · 2 · [DAMAGED] ¹⁄₂ · GRA 10 · I-PA-SA-JA QA-*118 · A-KI-PI-E-TE GRA 90",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3125
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0455
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0438
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0318
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0292
+        }
+      ],
+      "top1_confidence": 0.3125
+    },
+    {
+      "inscription_id": "HT23a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 36,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "E"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · <NUM> · E",
+      "raw_tablet_excerpt": "KA-NA CYP ¹⁄₃ · *308 ≈ ¹⁄₆ · OLE+NE ≈ ¹⁄₆ · OLE+TU ≈ ¹⁄₆ · OLE+RI ≈ ¹⁄₆ · MI+JA+RU ≈ ¹⁄₆",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3107
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0449
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0389
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0297
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0265
+        }
+      ],
+      "top1_confidence": 0.3107
+    },
+    {
+      "inscription_id": "KH8",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 39,
+      "left_context": [
+        "*312",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "*312 · <NUM> · [?] · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · RE · TA 2 · CYP+D ¹⁄₂ · [[NI]] [[¹⁄₂]] · GRA ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3101
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0539
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0404
+        },
+        {
+          "sign": "—",
+          "probability": 0.0343
+        },
+        {
+          "sign": "OLE+KI",
+          "probability": 0.0304
+        }
+      ],
+      "top1_confidence": 0.3101
+    },
+    {
+      "inscription_id": "HT34",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 29,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "𐝅𐝇",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "<NUM> · 𐝅𐝇 · [?] · ≈ ¹⁄₆ · <MASK>",
+      "raw_tablet_excerpt": "DA-JU-TE SI-*516 · SA-RA₂ MI+JA+KA · [DAMAGED] · ¹⁄₃ · E GRA 200 · E+[ ] 2 𐝅𐝇",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3084
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0966
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0736
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0301
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0259
+        }
+      ],
+      "top1_confidence": 0.3084
+    },
+    {
+      "inscription_id": "ARKH4b",
+      "site": "Arkhalkhori",
+      "slot_type": "physical_lacuna",
+      "position": 3,
+      "left_context": [
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "RE",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<MASK> · [?] · RE · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · RE 10 · U · DE-MI 10 · I-*47 9",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3081
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0948
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0314
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0298
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0272
+        }
+      ],
+      "top1_confidence": 0.3081
+    },
+    {
+      "inscription_id": "KN28b",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 3,
+      "left_context": [
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "TE",
+        "<WB>",
+        "𐝊"
+      ],
+      "display_context": "<MASK> · [?] · TE · 𐝊",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · TE 𐝊𐝫 · 3 · SU+MI 𐝊𐝫 · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.306
+        },
+        {
+          "sign": "—",
+          "probability": 0.067
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0642
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0417
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0266
+        }
+      ],
+      "top1_confidence": 0.306
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "MA",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "[?] · MA · <MASK>",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3043
+        },
+        {
+          "sign": "TE",
+          "probability": 0.126
+        },
+        {
+          "sign": "A",
+          "probability": 0.0593
+        },
+        {
+          "sign": "I",
+          "probability": 0.0372
+        },
+        {
+          "sign": "SI",
+          "probability": 0.03
+        }
+      ],
+      "top1_confidence": 0.3043
+    },
+    {
+      "inscription_id": "KH62",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "MA"
+      ],
+      "display_context": "[?] · MA",
+      "raw_tablet_excerpt": "[DAMAGED] · MA",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3036
+        },
+        {
+          "sign": "TE",
+          "probability": 0.1287
+        },
+        {
+          "sign": "A",
+          "probability": 0.0621
+        },
+        {
+          "sign": "I",
+          "probability": 0.0462
+        },
+        {
+          "sign": "*314",
+          "probability": 0.039
+        }
+      ],
+      "top1_confidence": 0.3036
+    },
+    {
+      "inscription_id": "PH18a",
+      "site": "Phaistos",
+      "slot_type": "physical_lacuna",
+      "position": 4,
+      "left_context": [
+        "WI",
+        "JA",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "WI-JA · [?]",
+      "raw_tablet_excerpt": "WI-JA · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3018
+        },
+        {
+          "sign": "JA",
+          "probability": 0.1205
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.04
+        },
+        {
+          "sign": "𐝃𐝃",
+          "probability": 0.0318
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0306
+        }
+      ],
+      "top1_confidence": 0.3018
+    },
+    {
+      "inscription_id": "HT32",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 20,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "MI+JA+RU"
+      ],
+      "display_context": "<NUM> · <NUM> · [?] · <NUM> · MI+JA+RU",
+      "raw_tablet_excerpt": "*307 · SA-RA₂ *308 ¹⁄₂ · OLE+NE 𐝆𐝇 · QA2+[?]+PU 1 ¹⁄₁₆ · QA2+[?]+RE 1 · MI+JA+RU 1",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3012
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0451
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0374
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0264
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0231
+        }
+      ],
+      "top1_confidence": 0.3012
+    },
+    {
+      "inscription_id": "KNZg57a",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 17,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "NI",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "<MASK> · <MASK> · [?] · NI · <MASK>",
+      "raw_tablet_excerpt": "*401+RU *652 *653 *401+RU *418+L2 [DAMAGED] [DAMAGED] [DAMAGED] [DAMAGED] NI [DAMAGED] [DAMAGED] [DAMAGED] [DAMAGED] VAS [DAMAGED] [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2991
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0523
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0338
+        },
+        {
+          "sign": "*304",
+          "probability": 0.0265
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0243
+        }
+      ],
+      "top1_confidence": 0.2991
+    },
+    {
+      "inscription_id": "KH41",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 7,
+      "left_context": [
+        "KA",
+        "TA",
+        "RE",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "KA-TA-RE · [?]",
+      "raw_tablet_excerpt": "3 · KA-TA-RE · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.2977
+        },
+        {
+          "sign": "JA",
+          "probability": 0.075
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0706
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0485
+        },
+        {
+          "sign": "DI",
+          "probability": 0.047
+        }
+      ],
+      "top1_confidence": 0.2977
+    },
+    {
+      "inscription_id": "PKZa11",
+      "site": "Palaikastro",
+      "slot_type": "physical_lacuna",
+      "position": 48,
+      "left_context": [
+        "<WB>",
+        "SI",
+        "RU",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "I",
+        "NA",
+        "JA"
+      ],
+      "display_context": "SI-RU · [?] · I-NA-JA",
+      "raw_tablet_excerpt": "A-TA-I-*301-WA-E A-DI-KI-TE-TE · RE PI-TE-RI A-KO-A-NE A · SA-SA-RA-ME U-NA-RU-KA-NA-TI · I-PI-NA-MI-NA SI-RU [DAMAGED] I-NA-JA-PA-QA",
+      "top5_predictions": [
+        {
+          "sign": "SI",
+          "probability": 0.2924
+        },
+        {
+          "sign": "I",
+          "probability": 0.0734
+        },
+        {
+          "sign": "TE",
+          "probability": 0.07
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0358
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0273
+        }
+      ],
+      "top1_confidence": 0.2924
+    },
+    {
+      "inscription_id": "HT45b",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 9,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "double mina",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "𐝉",
+        "<WB>",
+        "KU"
+      ],
+      "display_context": "<NUM> · double mina · [?] · 𐝉 · KU",
+      "raw_tablet_excerpt": "[DAMAGED] · — · 8 double mina · QA2+[?]+RE+PU 𐝉 · KU ¹⁄₄ · —",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2919
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.1193
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0868
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0423
+        },
+        {
+          "sign": "A",
+          "probability": 0.0383
+        }
+      ],
+      "top1_confidence": 0.2919
+    },
+    {
+      "inscription_id": "KH68+71",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 7,
+      "left_context": [
+        "*401+[ ",
+        "<WB>",
+        "𐝉",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "*401+[  · 𐝉 · [?] · <MASK>",
+      "raw_tablet_excerpt": "[DAMAGED] · *401+[ ] 𐝉𐝫 · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2914
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.1069
+        },
+        {
+          "sign": "—",
+          "probability": 0.0526
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0411
+        },
+        {
+          "sign": "A",
+          "probability": 0.0347
+        }
+      ],
+      "top1_confidence": 0.2914
+    },
+    {
+      "inscription_id": "HT49b",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 12,
+      "left_context": [
+        "TA",
+        "<WB>",
+        "—",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "KA",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "TA · — · [?] · KA · <MASK>",
+      "raw_tablet_excerpt": "[DAMAGED] · KU · I-KI TA · — · [DAMAGED] · KA",
+      "top5_predictions": [
+        {
+          "sign": "—",
+          "probability": 0.2908
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0453
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0406
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0371
+        },
+        {
+          "sign": "A",
+          "probability": 0.032
+        }
+      ],
+      "top1_confidence": 0.2908
+    },
+    {
+      "inscription_id": "HT51a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 18,
+      "left_context": [
+        "NI",
+        "<WB>",
+        "RE",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "NI · RE · [?]",
+      "raw_tablet_excerpt": "5 · NI TE · MA · SE 64 · TI-NI · RE",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.2898
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0747
+        },
+        {
+          "sign": "JA",
+          "probability": 0.074
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0531
+        },
+        {
+          "sign": "DI",
+          "probability": 0.0397
+        }
+      ],
+      "top1_confidence": 0.2898
+    },
+    {
+      "inscription_id": "HT47b",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "RA",
+        "NA",
+        "RE",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "RA-NA-RE · [?]",
+      "raw_tablet_excerpt": "RA-NA-RE · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.2894
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0769
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0541
+        },
+        {
+          "sign": "DI",
+          "probability": 0.0495
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0437
+        }
+      ],
+      "top1_confidence": 0.2894
+    },
+    {
+      "inscription_id": "ZA22",
+      "site": "Zakros",
+      "slot_type": "physical_lacuna",
+      "position": 13,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "RA",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "*22F",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<NUM> · RA · [?] · *22F · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · *22F · *22M 1 · 1 · RA [DAMAGED] *22F 1 · 6",
+      "top5_predictions": [
+        {
+          "sign": "TE",
+          "probability": 0.2893
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0733
+        },
+        {
+          "sign": "A",
+          "probability": 0.0499
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0411
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0302
+        }
+      ],
+      "top1_confidence": 0.2893
+    },
+    {
+      "inscription_id": "KH58",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 3,
+      "left_context": [
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "CYP",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<MASK> · [?] · CYP · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · CYP 4 · NI · CYP+E 1 ¹⁄₄ · A",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2883
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.1004
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0587
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0583
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0246
+        }
+      ],
+      "top1_confidence": 0.2883
+    }
+  ],
+  "top_sigla_uncertain_restorations": [
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 73,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · <NUM> · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.5345
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0277
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0204
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0187
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0185
+        }
+      ],
+      "top1_confidence": 0.5345
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 55,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · ≈ ¹⁄₆ · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4622
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0379
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.037
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0233
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0139
+        }
+      ],
+      "top1_confidence": 0.4622
+    },
+    {
+      "inscription_id": "HT6b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "WA"
+      ],
+      "right_context": [
+        "NI",
+        "MI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "WA-[?]-NI-MI · <NUM>",
+      "raw_tablet_excerpt": "WA-DU-NI-MI 3 ≈ ¹⁄₆ · RA-TI-SE 1 · MA-RI-RE-I 3 · DU-DA-MA 66 · DA-KI 3 ¹⁄₄ · SA-MA 35",
+      "top5_predictions": [
+        {
+          "sign": "DI",
+          "probability": 0.4603
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0305
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0266
+        },
+        {
+          "sign": "RI",
+          "probability": 0.0241
+        },
+        {
+          "sign": "RU",
+          "probability": 0.022
+        }
+      ],
+      "top1_confidence": 0.4603
+    },
+    {
+      "inscription_id": "KHWc2065",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "*805"
+      ],
+      "right_context": [],
+      "display_context": "*805-[?]",
+      "raw_tablet_excerpt": "*805-*351",
+      "top5_predictions": [
+        {
+          "sign": "MI",
+          "probability": 0.4524
+        },
+        {
+          "sign": "KA",
+          "probability": 0.05
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0404
+        },
+        {
+          "sign": "*301",
+          "probability": 0.0375
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0345
+        }
+      ],
+      "top1_confidence": 0.4524
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "TA",
+        "I",
+        "<WB>",
+        "OLIV"
+      ],
+      "display_context": "[?]-TA-I · OLIV",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.4435
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0446
+        },
+        {
+          "sign": "E",
+          "probability": 0.0223
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0218
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0198
+        }
+      ],
+      "top1_confidence": 0.4435
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 96,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<NUM> · ≈ ¹⁄₆ · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4429
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0467
+        },
+        {
+          "sign": "double mina",
+          "probability": 0.045
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0371
+        },
+        {
+          "sign": "RO",
+          "probability": 0.035
+        }
+      ],
+      "top1_confidence": 0.4429
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 37,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · <NUM> · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4395
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0255
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0239
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0218
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0184
+        }
+      ],
+      "top1_confidence": 0.4395
+    },
+    {
+      "inscription_id": "HT85b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 45,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "DU",
+        "NI",
+        "MI",
+        "<WB>"
+      ],
+      "display_context": "<MASK> · <NUM> · [?]-DU-NI-MI",
+      "raw_tablet_excerpt": "KI-KI-RA-JA · KI-RE-TA₂ 1 · QE-KA 1 · PA 1 · TE-TU 1 · KA 1",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.4389
+        },
+        {
+          "sign": "I",
+          "probability": 0.0433
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0358
+        },
+        {
+          "sign": "TU",
+          "probability": 0.0231
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0227
+        }
+      ],
+      "top1_confidence": 0.4389
+    },
+    {
+      "inscription_id": "HT39",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 22,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "KU"
+      ],
+      "right_context": [
+        "<WB>",
+        "KU",
+        "RO",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · KU-[?] · KU-RO",
+      "raw_tablet_excerpt": "TA-I-AROM 10 · KU-RE-JU 8 · KU · SA-MA-TI 10 · KU-RE · KU-RO *414+A 100",
+      "top5_predictions": [
+        {
+          "sign": "RO",
+          "probability": 0.4379
+        },
+        {
+          "sign": "KU",
+          "probability": 0.04
+        },
+        {
+          "sign": "RU",
+          "probability": 0.03
+        },
+        {
+          "sign": "I",
+          "probability": 0.0251
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0195
+        }
+      ],
+      "top1_confidence": 0.4379
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 15,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · <NUM> · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4246
+        },
+        {
+          "sign": "*305",
+          "probability": 0.0285
+        },
+        {
+          "sign": "DU",
+          "probability": 0.0226
+        },
+        {
+          "sign": "PU",
+          "probability": 0.0181
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0171
+        }
+      ],
+      "top1_confidence": 0.4246
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 61,
+      "left_context": [
+        "<WB>",
+        "<MASK>",
+        "<MASK>",
+        "WA"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "*309B"
+      ],
+      "display_context": "<MASK>-<MASK>-WA-[?] · <NUM> · *309B",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "JA",
+          "probability": 0.4212
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0306
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0246
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0228
+        },
+        {
+          "sign": "SE",
+          "probability": 0.0213
+        }
+      ],
+      "top1_confidence": 0.4212
+    },
+    {
+      "inscription_id": "KH92",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "DA",
+        "*21F",
+        "RI",
+        "<WB>"
+      ],
+      "display_context": "[?]-DA-*21F-RI",
+      "raw_tablet_excerpt": "A-DA-*21F-RI · KU-NI-TE 10 · NA-KI 1 [DAMAGED] · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3942
+        },
+        {
+          "sign": "SI",
+          "probability": 0.083
+        },
+        {
+          "sign": "A",
+          "probability": 0.0514
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0262
+        },
+        {
+          "sign": "U",
+          "probability": 0.021
+        }
+      ],
+      "top1_confidence": 0.3942
+    },
+    {
+      "inscription_id": "HT6b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 23,
+      "left_context": [
+        "I",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "DA",
+        "MA",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "I · <NUM> · [?]-DA-MA · <NUM>",
+      "raw_tablet_excerpt": "WA-DU-NI-MI 3 ≈ ¹⁄₆ · RA-TI-SE 1 · MA-RI-RE-I 3 · DU-DA-MA 66 · DA-KI 3 ¹⁄₄ · SA-MA 35",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3746
+        },
+        {
+          "sign": "A",
+          "probability": 0.0486
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0413
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0404
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0371
+        }
+      ],
+      "top1_confidence": 0.3746
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 10,
+      "left_context": [
+        "I",
+        "<WB>",
+        "GRA+BOSm",
+        "<WB>"
+      ],
+      "right_context": [
+        "TA",
+        "<MASK>",
+        "NU",
+        "WI"
+      ],
+      "display_context": "I · GRA+BOSm · [?]-TA-<MASK>-NU-WI",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.3709
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0392
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0354
+        },
+        {
+          "sign": "PI",
+          "probability": 0.0345
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0343
+        }
+      ],
+      "top1_confidence": 0.3709
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 3,
+      "left_context": [
+        "*47",
+        "NU"
+      ],
+      "right_context": [
+        "JA",
+        "<WB>",
+        "I",
+        "<WB>"
+      ],
+      "display_context": "*47-NU-[?]-JA · I",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "RI",
+          "probability": 0.3513
+        },
+        {
+          "sign": "SE",
+          "probability": 0.0533
+        },
+        {
+          "sign": "I",
+          "probability": 0.0456
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0429
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0337
+        }
+      ],
+      "top1_confidence": 0.3513
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 12,
+      "left_context": [
+        "GRA+BOSm",
+        "<WB>",
+        "<MASK>",
+        "TA"
+      ],
+      "right_context": [
+        "NU",
+        "WI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "GRA+BOSm · <MASK>-TA-[?]-NU-WI · <NUM>",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3475
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0469
+        },
+        {
+          "sign": "A",
+          "probability": 0.0422
+        },
+        {
+          "sign": "MI",
+          "probability": 0.0385
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0319
+        }
+      ],
+      "top1_confidence": 0.3475
+    },
+    {
+      "inscription_id": "HT4",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 7,
+      "left_context": [
+        "*306",
+        "TI",
+        "KA",
+        "A"
+      ],
+      "right_context": [
+        "<WB>",
+        "DU",
+        "RI",
+        "TE"
+      ],
+      "display_context": "*306-TI-KA-A-[?] · DU-RI-TE",
+      "raw_tablet_excerpt": "[DAMAGED] · *306-TI-KA-A-RE · DU-RI-TE 2 · PA-RE · TA-PI-SI-DI 1",
+      "top5_predictions": [
+        {
+          "sign": "DU",
+          "probability": 0.3438
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0693
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0451
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0365
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0365
+        }
+      ],
+      "top1_confidence": 0.3438
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 37,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "PA"
+      ],
+      "right_context": [
+        "NE",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · PA-[?]-NE · <NUM>",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "TA",
+          "probability": 0.338
+        },
+        {
+          "sign": "RA",
+          "probability": 0.1762
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0406
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0297
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0278
+        }
+      ],
+      "top1_confidence": 0.338
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "*309B"
+      ],
+      "right_context": [
+        "PU",
+        "PI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "*309B-[?]-PU-PI · <NUM>",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "KI",
+          "probability": 0.3377
+        },
+        {
+          "sign": "DA",
+          "probability": 0.055
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0523
+        },
+        {
+          "sign": "SI",
+          "probability": 0.048
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0354
+        }
+      ],
+      "top1_confidence": 0.3377
+    },
+    {
+      "inscription_id": "ARKH4b",
+      "site": "Arkhalkhori",
+      "slot_type": "sigla_uncertain",
+      "position": 27,
+      "left_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "SI",
+        "ZU",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "RO · <NUM> · [?]-SI-ZU · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · RE 10 · U · DE-MI 10 · I-*47 9",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.33
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0926
+        },
+        {
+          "sign": "I",
+          "probability": 0.066
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0372
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0313
+        }
+      ],
+      "top1_confidence": 0.33
+    },
+    {
+      "inscription_id": "HT49a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 77,
+      "left_context": [
+        "TU",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "TU · <NUM> · [?] · <NUM> · <MASK>",
+      "raw_tablet_excerpt": "[DAMAGED] · RA₂-DU · TA-NA-TI 1 · [DAMAGED] · RI 1 · SU-KI",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3247
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0496
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.047
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0385
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0273
+        }
+      ],
+      "top1_confidence": 0.3247
+    },
+    {
+      "inscription_id": "HT85b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 30,
+      "left_context": [
+        "KA",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "ME"
+      ],
+      "display_context": "KA · <NUM> · [?] · <NUM> · ME",
+      "raw_tablet_excerpt": "KI-KI-RA-JA · KI-RE-TA₂ 1 · QE-KA 1 · PA 1 · TE-TU 1 · KA 1",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3216
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0463
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0383
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0325
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0313
+        }
+      ],
+      "top1_confidence": 0.3216
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 48,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "*309C",
+        "DA"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "*309C"
+      ],
+      "display_context": "<NUM> · *309C-DA-[?] · <NUM> · *309C",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "RE",
+          "probability": 0.3177
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0821
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0459
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0429
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0365
+        }
+      ],
+      "top1_confidence": 0.3177
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 8,
+      "left_context": [
+        "PI",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "*309B"
+      ],
+      "display_context": "PI · <NUM> · [?] · <NUM> · *309B",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3167
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.046
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0357
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0353
+        }
+      ],
+      "top1_confidence": 0.3167
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 16,
+      "left_context": [
+        "JA",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "JA · <NUM> · [?] · <NUM> · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3149
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0457
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0383
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0324
+        },
+        {
+          "sign": "I",
+          "probability": 0.0239
+        }
+      ],
+      "top1_confidence": 0.3149
+    },
+    {
+      "inscription_id": "KH8",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 13,
+      "left_context": [
+        "CYP+D",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "GRA"
+      ],
+      "display_context": "CYP+D · <NUM> · [?] · <NUM> · GRA",
+      "raw_tablet_excerpt": "[DAMAGED] · RE · TA 2 · CYP+D ¹⁄₂ · [[NI]] [[¹⁄₂]] · GRA ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3103
+        },
+        {
+          "sign": "—",
+          "probability": 0.0591
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0471
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0277
+        }
+      ],
+      "top1_confidence": 0.3103
+    },
+    {
+      "inscription_id": "HT49a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 63,
+      "left_context": [
+        "PU₂",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "—"
+      ],
+      "display_context": "PU₂ · <NUM> · [?] · <NUM> · —",
+      "raw_tablet_excerpt": "[DAMAGED] · RA₂-DU · TA-NA-TI 1 · [DAMAGED] · RI 1 · SU-KI",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3052
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0444
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.037
+        },
+        {
+          "sign": "QA",
+          "probability": 0.03
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0291
+        }
+      ],
+      "top1_confidence": 0.3052
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 5,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "MA",
+        "<WB>"
+      ],
+      "right_context": [
+        "NA",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<MASK> · MA · [?]-NA · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3023
+        },
+        {
+          "sign": "TA",
+          "probability": 0.1088
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0617
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0416
+        },
+        {
+          "sign": "DI",
+          "probability": 0.0376
+        }
+      ],
+      "top1_confidence": 0.3023
+    },
+    {
+      "inscription_id": "KH97b",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "SE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<MASK>",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "SE-[?] · <MASK> · <MASK>",
+      "raw_tablet_excerpt": "SE-I · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "JA",
+          "probability": 0.3014
+        },
+        {
+          "sign": "NE",
+          "probability": 0.131
+        },
+        {
+          "sign": "SI",
+          "probability": 0.085
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0213
+        },
+        {
+          "sign": "*305",
+          "probability": 0.0201
+        }
+      ],
+      "top1_confidence": 0.3014
+    },
+    {
+      "inscription_id": "TY3a",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 95,
+      "left_context": [
+        "KU",
+        "TU",
+        "*361",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "OLE+TU"
+      ],
+      "display_context": "KU-TU-*361 · [?] · <NUM> · OLE+TU",
+      "raw_tablet_excerpt": "ZA-*321 OLE+KI 15 ¹⁄₄ · OLE+U 22 · NE-KI 5 · OLE+QIf 3 ¹⁄₂ · OLE+MI · OLE+U 7 ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2899
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0643
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0412
+        },
+        {
+          "sign": "—",
+          "probability": 0.039
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0307
+        }
+      ],
+      "top1_confidence": 0.2899
+    },
+    {
+      "inscription_id": "HT39",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 8,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "KU"
+      ],
+      "right_context": [
+        "JU",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · KU-[?]-JU · <NUM>",
+      "raw_tablet_excerpt": "TA-I-AROM 10 · KU-RE-JU 8 · KU · SA-MA-TI 10 · KU-RE · KU-RO *414+A 100",
+      "top5_predictions": [
+        {
+          "sign": "RE",
+          "probability": 0.2772
+        },
+        {
+          "sign": "MA",
+          "probability": 0.1724
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0337
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0261
+        },
+        {
+          "sign": "RA",
+          "probability": 0.024
+        }
+      ],
+      "top1_confidence": 0.2772
+    },
+    {
+      "inscription_id": "TY3a",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 15,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "NE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "OLE+QIf"
+      ],
+      "display_context": "<NUM> · NE-[?] · <NUM> · OLE+QIf",
+      "raw_tablet_excerpt": "ZA-*321 OLE+KI 15 ¹⁄₄ · OLE+U 22 · NE-KI 5 · OLE+QIf 3 ¹⁄₂ · OLE+MI · OLE+U 7 ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "MI",
+          "probability": 0.2634
+        },
+        {
+          "sign": "TE",
+          "probability": 0.1353
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0681
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0403
+        },
+        {
+          "sign": "OLE+KI",
+          "probability": 0.0382
+        }
+      ],
+      "top1_confidence": 0.2634
+    },
+    {
+      "inscription_id": "HT4",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 16,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "PA"
+      ],
+      "right_context": [
+        "<WB>",
+        "TA",
+        "PI",
+        "SI"
+      ],
+      "display_context": "<NUM> · PA-[?] · TA-PI-SI",
+      "raw_tablet_excerpt": "[DAMAGED] · *306-TI-KA-A-RE · DU-RI-TE 2 · PA-RE · TA-PI-SI-DI 1",
+      "top5_predictions": [
+        {
+          "sign": "JA",
+          "probability": 0.2496
+        },
+        {
+          "sign": "TA",
+          "probability": 0.2495
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0327
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0289
+        },
+        {
+          "sign": "MA",
+          "probability": 0.022
+        }
+      ],
+      "top1_confidence": 0.2496
+    },
+    {
+      "inscription_id": "HT44a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "QA",
+        "*118",
+        "<WB>",
+        "GRA"
+      ],
+      "display_context": "[?]-QA-*118 · GRA",
+      "raw_tablet_excerpt": "I-QA-*118 GRA · OLE+KI 3 · OLE+U 5 · OLE+RA 5 · OLIV 1 · NI 1",
+      "top5_predictions": [
+        {
+          "sign": "RO",
+          "probability": 0.2425
+        },
+        {
+          "sign": "I",
+          "probability": 0.0937
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0562
+        },
+        {
+          "sign": "*301",
+          "probability": 0.0527
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0491
+        }
+      ],
+      "top1_confidence": 0.2425
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 18,
+      "left_context": [
+        "PU",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "DA",
+        "PU",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "PU · <NUM> · [?]-DA-PU · <NUM>",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.2333
+        },
+        {
+          "sign": "A",
+          "probability": 0.1038
+        },
+        {
+          "sign": "KI",
+          "probability": 0.084
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0638
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0554
+        }
+      ],
+      "top1_confidence": 0.2333
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 45,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "MA"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "DA"
+      ],
+      "display_context": "<NUM> · MA-[?] · <NUM> · DA",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "RU",
+          "probability": 0.2223
+        },
+        {
+          "sign": "DI",
+          "probability": 0.1568
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0732
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0547
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0459
+        }
+      ],
+      "top1_confidence": 0.2223
+    },
+    {
+      "inscription_id": "HT85b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 53,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "MA"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "QA"
+      ],
+      "display_context": "<NUM> · MA-[?] · <NUM> · QA",
+      "raw_tablet_excerpt": "KI-KI-RA-JA · KI-RE-TA₂ 1 · QE-KA 1 · PA 1 · TE-TU 1 · KA 1",
+      "top5_predictions": [
+        {
+          "sign": "RU",
+          "probability": 0.2211
+        },
+        {
+          "sign": "DI",
+          "probability": 0.1564
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0731
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0504
+        },
+        {
+          "sign": "A",
+          "probability": 0.0481
+        }
+      ],
+      "top1_confidence": 0.2211
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 38,
+      "left_context": [
+        "<MASK>",
+        "<MASK>",
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "VIR+"
+      ],
+      "display_context": "<MASK>-<MASK>-<MASK> · [?] · <NUM> · VIR+",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2204
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.1221
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0494
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0328
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0321
+        }
+      ],
+      "top1_confidence": 0.2204
+    },
+    {
+      "inscription_id": "KH3",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 3,
+      "left_context": [
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "—"
+      ],
+      "display_context": "<MASK> · [?] · <NUM> · —",
+      "raw_tablet_excerpt": "[DAMAGED] · NU 1 · —",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2174
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.1189
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0518
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0344
+        },
+        {
+          "sign": "—",
+          "probability": 0.027
+        }
+      ],
+      "top1_confidence": 0.2174
+    },
+    {
+      "inscription_id": "HT79+83",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "*305",
+        "<WB>",
+        "KA"
+      ],
+      "display_context": "[?] · *305 · KA",
+      "raw_tablet_excerpt": "I *305 · KA · DA-PA₃ · TU-PA-RI 1 · TU 3 · KU-NI",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.2089
+        },
+        {
+          "sign": "A",
+          "probability": 0.1252
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0653
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0564
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0501
+        }
+      ],
+      "top1_confidence": 0.2089
+    }
+  ],
+  "top_lacuna_restorations": [
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 73,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · <NUM> · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.5345
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0277
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0204
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0187
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0185
+        }
+      ],
+      "top1_confidence": 0.5345
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 55,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · ≈ ¹⁄₆ · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4622
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0379
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.037
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0233
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0139
+        }
+      ],
+      "top1_confidence": 0.4622
+    },
+    {
+      "inscription_id": "HT6b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "WA"
+      ],
+      "right_context": [
+        "NI",
+        "MI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "WA-[?]-NI-MI · <NUM>",
+      "raw_tablet_excerpt": "WA-DU-NI-MI 3 ≈ ¹⁄₆ · RA-TI-SE 1 · MA-RI-RE-I 3 · DU-DA-MA 66 · DA-KI 3 ¹⁄₄ · SA-MA 35",
+      "top5_predictions": [
+        {
+          "sign": "DI",
+          "probability": 0.4603
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0305
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0266
+        },
+        {
+          "sign": "RI",
+          "probability": 0.0241
+        },
+        {
+          "sign": "RU",
+          "probability": 0.022
+        }
+      ],
+      "top1_confidence": 0.4603
+    },
+    {
+      "inscription_id": "KHWc2065",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "*805"
+      ],
+      "right_context": [],
+      "display_context": "*805-[?]",
+      "raw_tablet_excerpt": "*805-*351",
+      "top5_predictions": [
+        {
+          "sign": "MI",
+          "probability": 0.4524
+        },
+        {
+          "sign": "KA",
+          "probability": 0.05
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0404
+        },
+        {
+          "sign": "*301",
+          "probability": 0.0375
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0345
+        }
+      ],
+      "top1_confidence": 0.4524
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "TA",
+        "I",
+        "<WB>",
+        "OLIV"
+      ],
+      "display_context": "[?]-TA-I · OLIV",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.4435
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0446
+        },
+        {
+          "sign": "E",
+          "probability": 0.0223
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0218
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0198
+        }
+      ],
+      "top1_confidence": 0.4435
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 96,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<NUM> · ≈ ¹⁄₆ · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4429
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0467
+        },
+        {
+          "sign": "double mina",
+          "probability": 0.045
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0371
+        },
+        {
+          "sign": "RO",
+          "probability": 0.035
+        }
+      ],
+      "top1_confidence": 0.4429
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 37,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · <NUM> · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4395
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0255
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0239
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0218
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0184
+        }
+      ],
+      "top1_confidence": 0.4395
+    },
+    {
+      "inscription_id": "HT85b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 45,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "DU",
+        "NI",
+        "MI",
+        "<WB>"
+      ],
+      "display_context": "<MASK> · <NUM> · [?]-DU-NI-MI",
+      "raw_tablet_excerpt": "KI-KI-RA-JA · KI-RE-TA₂ 1 · QE-KA 1 · PA 1 · TE-TU 1 · KA 1",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.4389
+        },
+        {
+          "sign": "I",
+          "probability": 0.0433
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0358
+        },
+        {
+          "sign": "TU",
+          "probability": 0.0231
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0227
+        }
+      ],
+      "top1_confidence": 0.4389
+    },
+    {
+      "inscription_id": "HT39",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 22,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "KU"
+      ],
+      "right_context": [
+        "<WB>",
+        "KU",
+        "RO",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · KU-[?] · KU-RO",
+      "raw_tablet_excerpt": "TA-I-AROM 10 · KU-RE-JU 8 · KU · SA-MA-TI 10 · KU-RE · KU-RO *414+A 100",
+      "top5_predictions": [
+        {
+          "sign": "RO",
+          "probability": 0.4379
+        },
+        {
+          "sign": "KU",
+          "probability": 0.04
+        },
+        {
+          "sign": "RU",
+          "probability": 0.03
+        },
+        {
+          "sign": "I",
+          "probability": 0.0251
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0195
+        }
+      ],
+      "top1_confidence": 0.4379
+    },
+    {
+      "inscription_id": "HT123+124a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 15,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · <NUM> · [?]-RO · <NUM>",
+      "raw_tablet_excerpt": "KI-TA-I OLIV 31 · *308 8 ¹⁄₄ · KI-RO 1 .3 · PU-VIN OLIV 31 ¹⁄₂ · *308 8 ³⁄₄ · KI-RO .3",
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4246
+        },
+        {
+          "sign": "*305",
+          "probability": 0.0285
+        },
+        {
+          "sign": "DU",
+          "probability": 0.0226
+        },
+        {
+          "sign": "PU",
+          "probability": 0.0181
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0171
+        }
+      ],
+      "top1_confidence": 0.4246
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 61,
+      "left_context": [
+        "<WB>",
+        "<MASK>",
+        "<MASK>",
+        "WA"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "*309B"
+      ],
+      "display_context": "<MASK>-<MASK>-WA-[?] · <NUM> · *309B",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "JA",
+          "probability": 0.4212
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0306
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0246
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0228
+        },
+        {
+          "sign": "SE",
+          "probability": 0.0213
+        }
+      ],
+      "top1_confidence": 0.4212
+    },
+    {
+      "inscription_id": "KH92",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "DA",
+        "*21F",
+        "RI",
+        "<WB>"
+      ],
+      "display_context": "[?]-DA-*21F-RI",
+      "raw_tablet_excerpt": "A-DA-*21F-RI · KU-NI-TE 10 · NA-KI 1 [DAMAGED] · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3942
+        },
+        {
+          "sign": "SI",
+          "probability": 0.083
+        },
+        {
+          "sign": "A",
+          "probability": 0.0514
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0262
+        },
+        {
+          "sign": "U",
+          "probability": 0.021
+        }
+      ],
+      "top1_confidence": 0.3942
+    },
+    {
+      "inscription_id": "HT34",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 33,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "MI+JA+I"
+      ],
+      "display_context": "<MASK> · ≈ ¹⁄₆ · [?] · <NUM> · MI+JA+I",
+      "raw_tablet_excerpt": "DA-JU-TE SI-*516 · SA-RA₂ MI+JA+KA · [DAMAGED] · ¹⁄₃ · E GRA 200 · E+[ ] 2 𐝅𐝇",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3866
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0571
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0468
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0269
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0232
+        }
+      ],
+      "top1_confidence": 0.3866
+    },
+    {
+      "inscription_id": "KH26",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "VIR+",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "[?] · VIR+ · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · VIR+[?] 60 · NI 2 𐝃𐝋 · [DAMAGED] · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3811
+        },
+        {
+          "sign": "A",
+          "probability": 0.0566
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0474
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0284
+        },
+        {
+          "sign": "I",
+          "probability": 0.0272
+        }
+      ],
+      "top1_confidence": 0.3811
+    },
+    {
+      "inscription_id": "HT37",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 15,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "KI",
+        "*310",
+        "RE"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · KI-*310-RE",
+      "raw_tablet_excerpt": "MI+JA+I · KA-KI SU · RE-SU · [DAMAGED] · 6 · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3791
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0528
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0405
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0348
+        },
+        {
+          "sign": "SA",
+          "probability": 0.0261
+        }
+      ],
+      "top1_confidence": 0.3791
+    },
+    {
+      "inscription_id": "HT107",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "TE",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · TE · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · 3 · [DAMAGED] · TE 86 · *332 7",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3749
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0661
+        },
+        {
+          "sign": "—",
+          "probability": 0.0505
+        },
+        {
+          "sign": "SI",
+          "probability": 0.049
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0401
+        }
+      ],
+      "top1_confidence": 0.3749
+    },
+    {
+      "inscription_id": "HT6b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 23,
+      "left_context": [
+        "I",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "DA",
+        "MA",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "I · <NUM> · [?]-DA-MA · <NUM>",
+      "raw_tablet_excerpt": "WA-DU-NI-MI 3 ≈ ¹⁄₆ · RA-TI-SE 1 · MA-RI-RE-I 3 · DU-DA-MA 66 · DA-KI 3 ¹⁄₄ · SA-MA 35",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3746
+        },
+        {
+          "sign": "A",
+          "probability": 0.0486
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0413
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0404
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0371
+        }
+      ],
+      "top1_confidence": 0.3746
+    },
+    {
+      "inscription_id": "ARKH6",
+      "site": "Arkhalkhori",
+      "slot_type": "physical_lacuna",
+      "position": 10,
+      "left_context": [
+        "<WB>",
+        "TE",
+        "RI",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "TE-RI · [?]",
+      "raw_tablet_excerpt": "DA-NA-TU KU · TE-RI · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.372
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0615
+        },
+        {
+          "sign": "KU",
+          "probability": 0.043
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0305
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0271
+        }
+      ],
+      "top1_confidence": 0.372
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 10,
+      "left_context": [
+        "I",
+        "<WB>",
+        "GRA+BOSm",
+        "<WB>"
+      ],
+      "right_context": [
+        "TA",
+        "<MASK>",
+        "NU",
+        "WI"
+      ],
+      "display_context": "I · GRA+BOSm · [?]-TA-<MASK>-NU-WI",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.3709
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0392
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0354
+        },
+        {
+          "sign": "PI",
+          "probability": 0.0345
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0343
+        }
+      ],
+      "top1_confidence": 0.3709
+    },
+    {
+      "inscription_id": "KH95",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "SE",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "[?] · SE · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · SE 7",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3702
+        },
+        {
+          "sign": "A",
+          "probability": 0.0554
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0279
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0264
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0205
+        }
+      ],
+      "top1_confidence": 0.3702
+    },
+    {
+      "inscription_id": "HT12",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 18,
+      "left_context": [
+        "QE",
+        "TU",
+        "NE",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "E"
+      ],
+      "display_context": "QE-TU-NE · [?] · <NUM> · E",
+      "raw_tablet_excerpt": "QA-TI-DA-TE OLE+DI 5 · *304 5 · QE-TU-NE QA2+[?]+PU 1 · E 30 · *560 *118 5 · CYP+E 3",
+      "top5_predictions": [
+        {
+          "sign": "GRA",
+          "probability": 0.3646
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0515
+        },
+        {
+          "sign": "SI",
+          "probability": 0.03
+        },
+        {
+          "sign": "A",
+          "probability": 0.0275
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0256
+        }
+      ],
+      "top1_confidence": 0.3646
+    },
+    {
+      "inscription_id": "HT53a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 6,
+      "left_context": [
+        "<WB>",
+        "SA",
+        "NE",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "OLE"
+      ],
+      "display_context": "SA-NE · [?] · <NUM> · OLE",
+      "raw_tablet_excerpt": "[DAMAGED] · SA-NE · [DAMAGED] · 40 · OLE · 100",
+      "top5_predictions": [
+        {
+          "sign": "GRA",
+          "probability": 0.363
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0475
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0305
+        },
+        {
+          "sign": "A",
+          "probability": 0.0284
+        }
+      ],
+      "top1_confidence": 0.363
+    },
+    {
+      "inscription_id": "ARKH3a",
+      "site": "Arkhalkhori",
+      "slot_type": "physical_lacuna",
+      "position": 24,
+      "left_context": [
+        "*317",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "KI",
+        "NU",
+        "<WB>"
+      ],
+      "display_context": "*317 · <NUM> · [?] · KI-NU",
+      "raw_tablet_excerpt": "KA-NE GRA · ¹⁄₅ · OLIV 3 ¹⁄₅ · *131B 2 · 2 · *317 2",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3602
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0407
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0252
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0244
+        },
+        {
+          "sign": "*21F",
+          "probability": 0.0238
+        }
+      ],
+      "top1_confidence": 0.3602
+    },
+    {
+      "inscription_id": "HT128a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 45,
+      "left_context": [
+        "<WB>",
+        "MA",
+        "RI",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "MA-RI · [?]",
+      "raw_tablet_excerpt": "*326 · PA-RA · TU-RU-NU-SE-ME GRA 10 · WA-TU-MA-RE GRA+KU 12 · MI-TA GRA+PA ¹⁄₂ · GRA+KU 6",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.357
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0571
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0474
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0255
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0192
+        }
+      ],
+      "top1_confidence": 0.357
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 3,
+      "left_context": [
+        "*47",
+        "NU"
+      ],
+      "right_context": [
+        "JA",
+        "<WB>",
+        "I",
+        "<WB>"
+      ],
+      "display_context": "*47-NU-[?]-JA · I",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "RI",
+          "probability": 0.3513
+        },
+        {
+          "sign": "SE",
+          "probability": 0.0533
+        },
+        {
+          "sign": "I",
+          "probability": 0.0456
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0429
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0337
+        }
+      ],
+      "top1_confidence": 0.3513
+    },
+    {
+      "inscription_id": "KN22c",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "MA",
+        "SU",
+        "MI",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "NA",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "MA-SU-MI · [?] · NA · <MASK>",
+      "raw_tablet_excerpt": "MA-SU-MI [DAMAGED] NA · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "—",
+          "probability": 0.3497
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0369
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0345
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0338
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0322
+        }
+      ],
+      "top1_confidence": 0.3497
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 12,
+      "left_context": [
+        "GRA+BOSm",
+        "<WB>",
+        "<MASK>",
+        "TA"
+      ],
+      "right_context": [
+        "NU",
+        "WI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "GRA+BOSm · <MASK>-TA-[?]-NU-WI · <NUM>",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3475
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0469
+        },
+        {
+          "sign": "A",
+          "probability": 0.0422
+        },
+        {
+          "sign": "MI",
+          "probability": 0.0385
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0319
+        }
+      ],
+      "top1_confidence": 0.3475
+    },
+    {
+      "inscription_id": "TY3a",
+      "site": "Tylissos",
+      "slot_type": "physical_lacuna",
+      "position": 38,
+      "left_context": [
+        "<WB>",
+        "A",
+        "DU",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "OLE+KI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "A-DU · [?] · OLE+KI · <NUM>",
+      "raw_tablet_excerpt": "ZA-*321 OLE+KI 15 ¹⁄₄ · OLE+U 22 · NE-KI 5 · OLE+QIf 3 ¹⁄₂ · OLE+MI · OLE+U 7 ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "GRA",
+          "probability": 0.3459
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0872
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0453
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0315
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0208
+        }
+      ],
+      "top1_confidence": 0.3459
+    },
+    {
+      "inscription_id": "HT4",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 7,
+      "left_context": [
+        "*306",
+        "TI",
+        "KA",
+        "A"
+      ],
+      "right_context": [
+        "<WB>",
+        "DU",
+        "RI",
+        "TE"
+      ],
+      "display_context": "*306-TI-KA-A-[?] · DU-RI-TE",
+      "raw_tablet_excerpt": "[DAMAGED] · *306-TI-KA-A-RE · DU-RI-TE 2 · PA-RE · TA-PI-SI-DI 1",
+      "top5_predictions": [
+        {
+          "sign": "DU",
+          "probability": 0.3438
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0693
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0451
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0365
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0365
+        }
+      ],
+      "top1_confidence": 0.3438
+    },
+    {
+      "inscription_id": "HT115a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 37,
+      "left_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "PA"
+      ],
+      "right_context": [
+        "NE",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<NUM> · PA-[?]-NE · <NUM>",
+      "raw_tablet_excerpt": "*47-NU-RA-JA I GRA+BOSm · RI-TA-MA-NU-WI 2 · *301-U-RA · NA-*21F-NE-MI-NA 1 · SE-KU-TU ¹⁄₂ · PA-RA-NE 1",
+      "top5_predictions": [
+        {
+          "sign": "TA",
+          "probability": 0.338
+        },
+        {
+          "sign": "RA",
+          "probability": 0.1762
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0406
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0297
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0278
+        }
+      ],
+      "top1_confidence": 0.338
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "*309B"
+      ],
+      "right_context": [
+        "PU",
+        "PI",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "*309B-[?]-PU-PI · <NUM>",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "KI",
+          "probability": 0.3377
+        },
+        {
+          "sign": "DA",
+          "probability": 0.055
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0523
+        },
+        {
+          "sign": "SI",
+          "probability": 0.048
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0354
+        }
+      ],
+      "top1_confidence": 0.3377
+    },
+    {
+      "inscription_id": "ARKH4b",
+      "site": "Arkhalkhori",
+      "slot_type": "sigla_uncertain",
+      "position": 27,
+      "left_context": [
+        "RO",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "SI",
+        "ZU",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "RO · <NUM> · [?]-SI-ZU · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · RE 10 · U · DE-MI 10 · I-*47 9",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.33
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0926
+        },
+        {
+          "sign": "I",
+          "probability": 0.066
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0372
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0313
+        }
+      ],
+      "top1_confidence": 0.33
+    },
+    {
+      "inscription_id": "HT12",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 40,
+      "left_context": [
+        "NI",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "DA"
+      ],
+      "display_context": "NI · <NUM> · [?] · <NUM> · DA",
+      "raw_tablet_excerpt": "QA-TI-DA-TE OLE+DI 5 · *304 5 · QE-TU-NE QA2+[?]+PU 1 · E 30 · *560 *118 5 · CYP+E 3",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3299
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0497
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "KU",
+          "probability": 0.031
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0247
+        }
+      ],
+      "top1_confidence": 0.3299
+    },
+    {
+      "inscription_id": "HT35",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 33,
+      "left_context": [
+        "E",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "VIN"
+      ],
+      "display_context": "E · <NUM> · [?] · <NUM> · VIN",
+      "raw_tablet_excerpt": "TI-TI-KU *326 · I-KU-TA CYP 1 · MI+JA+RU ¹⁄₃ · OLE+RI ¹⁄₃ · *308 ¹⁄₃ · OLE+TA",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3256
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.054
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0387
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0352
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0337
+        }
+      ],
+      "top1_confidence": 0.3256
+    },
+    {
+      "inscription_id": "HT49a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 77,
+      "left_context": [
+        "TU",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "TU · <NUM> · [?] · <NUM> · <MASK>",
+      "raw_tablet_excerpt": "[DAMAGED] · RA₂-DU · TA-NA-TI 1 · [DAMAGED] · RI 1 · SU-KI",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3247
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0496
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.047
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0385
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0273
+        }
+      ],
+      "top1_confidence": 0.3247
+    },
+    {
+      "inscription_id": "HT53a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "SA",
+        "NE",
+        "<WB>"
+      ],
+      "display_context": "[?] · SA-NE",
+      "raw_tablet_excerpt": "[DAMAGED] · SA-NE · [DAMAGED] · 40 · OLE · 100",
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.3234
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0984
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0851
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0285
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0278
+        }
+      ],
+      "top1_confidence": 0.3234
+    },
+    {
+      "inscription_id": "HT85b",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 30,
+      "left_context": [
+        "KA",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "ME"
+      ],
+      "display_context": "KA · <NUM> · [?] · <NUM> · ME",
+      "raw_tablet_excerpt": "KI-KI-RA-JA · KI-RE-TA₂ 1 · QE-KA 1 · PA 1 · TE-TU 1 · KA 1",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3216
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0463
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0383
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0325
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0313
+        }
+      ],
+      "top1_confidence": 0.3216
+    },
+    {
+      "inscription_id": "KN32b",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 13,
+      "left_context": [
+        "<WB>",
+        "JA",
+        "SU",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "JA-SU · [?]",
+      "raw_tablet_excerpt": "[DAMAGED] · TE · SA-PU · PA · JA-SU · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "SI",
+          "probability": 0.3209
+        },
+        {
+          "sign": "I",
+          "probability": 0.0951
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0607
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0336
+        },
+        {
+          "sign": "—",
+          "probability": 0.0271
+        }
+      ],
+      "top1_confidence": 0.3209
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 48,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "*309C",
+        "DA"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "*309C"
+      ],
+      "display_context": "<NUM> · *309C-DA-[?] · <NUM> · *309C",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "RE",
+          "probability": 0.3177
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0821
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0459
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0429
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0365
+        }
+      ],
+      "top1_confidence": 0.3177
+    },
+    {
+      "inscription_id": "TY2",
+      "site": "Tylissos",
+      "slot_type": "sigla_uncertain",
+      "position": 8,
+      "left_context": [
+        "PI",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "*309B"
+      ],
+      "display_context": "PI · <NUM> · [?] · <NUM> · *309B",
+      "raw_tablet_excerpt": "*309B-*34-PU-PI 500 · *309 290 · *309B-KI-PU 50 · *309-DA-PU 10 · PA-DA-RU *309-JU-KI 100 · *309-RI-JU",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3167
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.046
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0357
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0353
+        }
+      ],
+      "top1_confidence": 0.3167
+    },
+    {
+      "inscription_id": "HT23a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 32,
+      "left_context": [
+        "VIN",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "VIN · <NUM> · [?] · <NUM> · <MASK>",
+      "raw_tablet_excerpt": "KA-NA CYP ¹⁄₃ · *308 ≈ ¹⁄₆ · OLE+NE ≈ ¹⁄₆ · OLE+TU ≈ ¹⁄₆ · OLE+RI ≈ ¹⁄₆ · MI+JA+RU ≈ ¹⁄₆",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3166
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0484
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0452
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0424
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.042
+        }
+      ],
+      "top1_confidence": 0.3166
+    },
+    {
+      "inscription_id": "GO2r",
+      "site": "Gournia",
+      "slot_type": "physical_lacuna",
+      "position": 23,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "SE",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "<NUM> · SE · [?]",
+      "raw_tablet_excerpt": "[DAMAGED] · SI · KA ¹⁄₈ · SI 2 · DA · SI-DA-RO ¹⁄₄",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3165
+        },
+        {
+          "sign": "SI",
+          "probability": 0.068
+        },
+        {
+          "sign": "CYP+D",
+          "probability": 0.0436
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0376
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0228
+        }
+      ],
+      "top1_confidence": 0.3165
+    },
+    {
+      "inscription_id": "PLZf1",
+      "site": "Platanos",
+      "slot_type": "physical_lacuna",
+      "position": 28,
+      "left_context": [
+        "NI",
+        "NU",
+        "NI",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "I"
+      ],
+      "display_context": "NI-NU-NI · [?] · I",
+      "raw_tablet_excerpt": "TA WI-TE-JA-MU U-QE-TI JA-SA-SA-RA-ME TA-NU-NI-KI-NA NI-NU-NI [DAMAGED] I",
+      "top5_predictions": [
+        {
+          "sign": "TE",
+          "probability": 0.3155
+        },
+        {
+          "sign": "NI",
+          "probability": 0.065
+        },
+        {
+          "sign": "A",
+          "probability": 0.0623
+        },
+        {
+          "sign": "RE",
+          "probability": 0.042
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0366
+        }
+      ],
+      "top1_confidence": 0.3155
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 16,
+      "left_context": [
+        "JA",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "JA · <NUM> · [?] · <NUM> · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3149
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0457
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0383
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0324
+        },
+        {
+          "sign": "I",
+          "probability": 0.0239
+        }
+      ],
+      "top1_confidence": 0.3149
+    },
+    {
+      "inscription_id": "ZA21a",
+      "site": "Zakros",
+      "slot_type": "physical_lacuna",
+      "position": 19,
+      "left_context": [
+        "<WB>",
+        "TA",
+        "KE",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "PA",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "TA-KE · [?] · PA · <NUM>",
+      "raw_tablet_excerpt": "ME · PI-MU 40 · [DAMAGED] · MA · TE 2 · TA-KE",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3146
+        },
+        {
+          "sign": "—",
+          "probability": 0.0772
+        },
+        {
+          "sign": "NA",
+          "probability": 0.053
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.052
+        },
+        {
+          "sign": "TA",
+          "probability": 0.031
+        }
+      ],
+      "top1_confidence": 0.3146
+    },
+    {
+      "inscription_id": "KH10",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 5,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "GRA"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · <NUM> · GRA",
+      "raw_tablet_excerpt": "[DAMAGED] · 2 · [DAMAGED] ¹⁄₂ · GRA 10 · I-PA-SA-JA QA-*118 · A-KI-PI-E-TE GRA 90",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3125
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0455
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0438
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0318
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0292
+        }
+      ],
+      "top1_confidence": 0.3125
+    },
+    {
+      "inscription_id": "HT23a",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 36,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "E"
+      ],
+      "display_context": "<MASK> · <NUM> · [?] · <NUM> · E",
+      "raw_tablet_excerpt": "KA-NA CYP ¹⁄₃ · *308 ≈ ¹⁄₆ · OLE+NE ≈ ¹⁄₆ · OLE+TU ≈ ¹⁄₆ · OLE+RI ≈ ¹⁄₆ · MI+JA+RU ≈ ¹⁄₆",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3107
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0449
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0389
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0297
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0265
+        }
+      ],
+      "top1_confidence": 0.3107
+    },
+    {
+      "inscription_id": "KH8",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 13,
+      "left_context": [
+        "CYP+D",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "GRA"
+      ],
+      "display_context": "CYP+D · <NUM> · [?] · <NUM> · GRA",
+      "raw_tablet_excerpt": "[DAMAGED] · RE · TA 2 · CYP+D ¹⁄₂ · [[NI]] [[¹⁄₂]] · GRA ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3103
+        },
+        {
+          "sign": "—",
+          "probability": 0.0591
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0471
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0378
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0277
+        }
+      ],
+      "top1_confidence": 0.3103
+    },
+    {
+      "inscription_id": "KH8",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 39,
+      "left_context": [
+        "*312",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "*312 · <NUM> · [?] · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · RE · TA 2 · CYP+D ¹⁄₂ · [[NI]] [[¹⁄₂]] · GRA ¹⁄₂",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3101
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0539
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0404
+        },
+        {
+          "sign": "—",
+          "probability": 0.0343
+        },
+        {
+          "sign": "OLE+KI",
+          "probability": 0.0304
+        }
+      ],
+      "top1_confidence": 0.3101
+    },
+    {
+      "inscription_id": "HT34",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 29,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "𐝅𐝇",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "≈ ¹⁄₆",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "<NUM> · 𐝅𐝇 · [?] · ≈ ¹⁄₆ · <MASK>",
+      "raw_tablet_excerpt": "DA-JU-TE SI-*516 · SA-RA₂ MI+JA+KA · [DAMAGED] · ¹⁄₃ · E GRA 200 · E+[ ] 2 𐝅𐝇",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3084
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0966
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0736
+        },
+        {
+          "sign": "MI+JA+RU",
+          "probability": 0.0301
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0259
+        }
+      ],
+      "top1_confidence": 0.3084
+    },
+    {
+      "inscription_id": "ARKH4b",
+      "site": "Arkhalkhori",
+      "slot_type": "physical_lacuna",
+      "position": 3,
+      "left_context": [
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "RE",
+        "<WB>",
+        "<NUM>"
+      ],
+      "display_context": "<MASK> · [?] · RE · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · RE 10 · U · DE-MI 10 · I-*47 9",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3081
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0948
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0314
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0298
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0272
+        }
+      ],
+      "top1_confidence": 0.3081
+    },
+    {
+      "inscription_id": "KN28b",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 3,
+      "left_context": [
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "TE",
+        "<WB>",
+        "𐝊"
+      ],
+      "display_context": "<MASK> · [?] · TE · 𐝊",
+      "raw_tablet_excerpt": "[DAMAGED] · [DAMAGED] · TE 𐝊𐝫 · 3 · SU+MI 𐝊𐝫 · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.306
+        },
+        {
+          "sign": "—",
+          "probability": 0.067
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0642
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0417
+        },
+        {
+          "sign": "RU",
+          "probability": 0.0266
+        }
+      ],
+      "top1_confidence": 0.306
+    },
+    {
+      "inscription_id": "HT49a",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 63,
+      "left_context": [
+        "PU₂",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "—"
+      ],
+      "display_context": "PU₂ · <NUM> · [?] · <NUM> · —",
+      "raw_tablet_excerpt": "[DAMAGED] · RA₂-DU · TA-NA-TI 1 · [DAMAGED] · RI 1 · SU-KI",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3052
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0444
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.037
+        },
+        {
+          "sign": "QA",
+          "probability": 0.03
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0291
+        }
+      ],
+      "top1_confidence": 0.3052
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "MA",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "[?] · MA · <MASK>",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3043
+        },
+        {
+          "sign": "TE",
+          "probability": 0.126
+        },
+        {
+          "sign": "A",
+          "probability": 0.0593
+        },
+        {
+          "sign": "I",
+          "probability": 0.0372
+        },
+        {
+          "sign": "SI",
+          "probability": 0.03
+        }
+      ],
+      "top1_confidence": 0.3043
+    },
+    {
+      "inscription_id": "KH62",
+      "site": "Khania",
+      "slot_type": "physical_lacuna",
+      "position": 1,
+      "left_context": [],
+      "right_context": [
+        "<WB>",
+        "MA"
+      ],
+      "display_context": "[?] · MA",
+      "raw_tablet_excerpt": "[DAMAGED] · MA",
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.3036
+        },
+        {
+          "sign": "TE",
+          "probability": 0.1287
+        },
+        {
+          "sign": "A",
+          "probability": 0.0621
+        },
+        {
+          "sign": "I",
+          "probability": 0.0462
+        },
+        {
+          "sign": "*314",
+          "probability": 0.039
+        }
+      ],
+      "top1_confidence": 0.3036
+    },
+    {
+      "inscription_id": "HT3",
+      "site": "Haghia Triada",
+      "slot_type": "sigla_uncertain",
+      "position": 5,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "MA",
+        "<WB>"
+      ],
+      "right_context": [
+        "NA",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "display_context": "<MASK> · MA · [?]-NA · <NUM>",
+      "raw_tablet_excerpt": "[DAMAGED] · MA · DI-NA 2 · QE-RA₂-JA · 2 · DI 2",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3023
+        },
+        {
+          "sign": "TA",
+          "probability": 0.1088
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0617
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0416
+        },
+        {
+          "sign": "DI",
+          "probability": 0.0376
+        }
+      ],
+      "top1_confidence": 0.3023
+    },
+    {
+      "inscription_id": "PH18a",
+      "site": "Phaistos",
+      "slot_type": "physical_lacuna",
+      "position": 4,
+      "left_context": [
+        "WI",
+        "JA",
+        "<WB>"
+      ],
+      "right_context": [],
+      "display_context": "WI-JA · [?]",
+      "raw_tablet_excerpt": "WI-JA · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "I",
+          "probability": 0.3018
+        },
+        {
+          "sign": "JA",
+          "probability": 0.1205
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.04
+        },
+        {
+          "sign": "𐝃𐝃",
+          "probability": 0.0318
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0306
+        }
+      ],
+      "top1_confidence": 0.3018
+    },
+    {
+      "inscription_id": "KH97b",
+      "site": "Khania",
+      "slot_type": "sigla_uncertain",
+      "position": 2,
+      "left_context": [
+        "SE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<MASK>",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "SE-[?] · <MASK> · <MASK>",
+      "raw_tablet_excerpt": "SE-I · [DAMAGED] · [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "JA",
+          "probability": 0.3014
+        },
+        {
+          "sign": "NE",
+          "probability": 0.131
+        },
+        {
+          "sign": "SI",
+          "probability": 0.085
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0213
+        },
+        {
+          "sign": "*305",
+          "probability": 0.0201
+        }
+      ],
+      "top1_confidence": 0.3014
+    },
+    {
+      "inscription_id": "HT32",
+      "site": "Haghia Triada",
+      "slot_type": "physical_lacuna",
+      "position": 20,
+      "left_context": [
+        "<NUM>",
+        "<WB>",
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>",
+        "<WB>",
+        "MI+JA+RU"
+      ],
+      "display_context": "<NUM> · <NUM> · [?] · <NUM> · MI+JA+RU",
+      "raw_tablet_excerpt": "*307 · SA-RA₂ *308 ¹⁄₂ · OLE+NE 𐝆𐝇 · QA2+[?]+PU 1 ¹⁄₁₆ · QA2+[?]+RE 1 · MI+JA+RU 1",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3012
+        },
+        {
+          "sign": "CYP",
+          "probability": 0.0451
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0374
+        },
+        {
+          "sign": "VIN",
+          "probability": 0.0264
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0231
+        }
+      ],
+      "top1_confidence": 0.3012
+    },
+    {
+      "inscription_id": "KNZg57a",
+      "site": "Knossos",
+      "slot_type": "physical_lacuna",
+      "position": 17,
+      "left_context": [
+        "<MASK>",
+        "<WB>",
+        "<MASK>",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "NI",
+        "<WB>",
+        "<MASK>"
+      ],
+      "display_context": "<MASK> · <MASK> · [?] · NI · <MASK>",
+      "raw_tablet_excerpt": "*401+RU *652 *653 *401+RU *418+L2 [DAMAGED] [DAMAGED] [DAMAGED] [DAMAGED] NI [DAMAGED] [DAMAGED] [DAMAGED] [DAMAGED] VAS [DAMAGED] [DAMAGED]",
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.2991
+        },
+        {
+          "sign": "≈ ¹⁄₆",
+          "probability": 0.0523
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0338
+        },
+        {
+          "sign": "*304",
+          "probability": 0.0265
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0243
+        }
+      ],
+      "top1_confidence": 0.2991
+    }
+  ],
+  "ht13_contextual_predictions": [
+    {
+      "position": 1,
+      "actual_sign": "KA",
+      "left_context": [
+        "<BOS>"
+      ],
+      "right_context": [
+        "U",
+        "DE"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "KA",
+          "probability": 0.4181
+        },
+        {
+          "sign": "*301",
+          "probability": 0.0644
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0578
+        },
+        {
+          "sign": "A",
+          "probability": 0.0289
+        },
+        {
+          "sign": "DA",
+          "probability": 0.021
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "actual_sign": "U",
+      "left_context": [
+        "<BOS>",
+        "KA"
+      ],
+      "right_context": [
+        "DE",
+        "TA"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "U",
+          "probability": 0.3165
+        },
+        {
+          "sign": "PA",
+          "probability": 0.1128
+        },
+        {
+          "sign": "I",
+          "probability": 0.0434
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0361
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0342
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "actual_sign": "DE",
+      "left_context": [
+        "KA",
+        "U"
+      ],
+      "right_context": [
+        "TA",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "DE",
+          "probability": 0.2978
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0565
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0536
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0458
+        },
+        {
+          "sign": "MI",
+          "probability": 0.0412
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "actual_sign": "TA",
+      "left_context": [
+        "U",
+        "DE"
+      ],
+      "right_context": [
+        "<WB>",
+        "VIN"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "TA",
+          "probability": 0.265
+        },
+        {
+          "sign": "TE",
+          "probability": 0.2129
+        },
+        {
+          "sign": "DI",
+          "probability": 0.0484
+        },
+        {
+          "sign": "NE",
+          "probability": 0.0324
+        },
+        {
+          "sign": "ZA",
+          "probability": 0.0273
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "actual_sign": "VIN",
+      "left_context": [
+        "TA",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "TE"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "VIN",
+          "probability": 0.2334
+        },
+        {
+          "sign": "NI",
+          "probability": 0.157
+        },
+        {
+          "sign": "GRA",
+          "probability": 0.0584
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0584
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0281
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "actual_sign": "TE",
+      "left_context": [
+        "VIN",
+        "<WB>"
+      ],
+      "right_context": [
+        "<WB>",
+        "RE"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "TE",
+          "probability": 0.319
+        },
+        {
+          "sign": "NI",
+          "probability": 0.1057
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0526
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0296
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0224
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "actual_sign": "RE",
+      "left_context": [
+        "TE",
+        "<WB>"
+      ],
+      "right_context": [
+        "ZA",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "RE",
+          "probability": 0.4637
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0267
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0267
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0253
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0211
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "actual_sign": "ZA",
+      "left_context": [
+        "<WB>",
+        "RE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "ZA",
+          "probability": 0.3813
+        },
+        {
+          "sign": "TA",
+          "probability": 0.0586
+        },
+        {
+          "sign": "TU",
+          "probability": 0.0557
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0346
+        },
+        {
+          "sign": "TA₂",
+          "probability": 0.0295
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "actual_sign": "TE",
+      "left_context": [
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "TU",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "TE",
+          "probability": 0.1833
+        },
+        {
+          "sign": "KU",
+          "probability": 0.1367
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0837
+        },
+        {
+          "sign": "*306",
+          "probability": 0.076
+        },
+        {
+          "sign": "A",
+          "probability": 0.0677
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "actual_sign": "TU",
+      "left_context": [
+        "<WB>",
+        "TE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "TU",
+          "probability": 0.2899
+        },
+        {
+          "sign": "TE",
+          "probability": 0.1118
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0677
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0596
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0543
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "actual_sign": "TE",
+      "left_context": [
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "KI",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "DI",
+          "probability": 0.2526
+        },
+        {
+          "sign": "KA",
+          "probability": 0.1491
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0682
+        },
+        {
+          "sign": "I",
+          "probability": 0.0508
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0321
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "actual_sign": "KI",
+      "left_context": [
+        "<WB>",
+        "TE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "TU",
+          "probability": 0.2825
+        },
+        {
+          "sign": "TE",
+          "probability": 0.1063
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0725
+        },
+        {
+          "sign": "NI",
+          "probability": 0.0622
+        },
+        {
+          "sign": "RI",
+          "probability": 0.0273
+        }
+      ]
+    },
+    {
+      "position": 29,
+      "actual_sign": "KU",
+      "left_context": [
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "ZU",
+        "NI"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4505
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0476
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0467
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0248
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0188
+        }
+      ]
+    },
+    {
+      "position": 30,
+      "actual_sign": "ZU",
+      "left_context": [
+        "<WB>",
+        "KU"
+      ],
+      "right_context": [
+        "NI",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "ZU",
+          "probability": 0.2554
+        },
+        {
+          "sign": "RO",
+          "probability": 0.1967
+        },
+        {
+          "sign": "PA₃",
+          "probability": 0.08
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0349
+        },
+        {
+          "sign": "PA",
+          "probability": 0.0313
+        }
+      ]
+    },
+    {
+      "position": 31,
+      "actual_sign": "NI",
+      "left_context": [
+        "KU",
+        "ZU"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "NI",
+          "probability": 0.3987
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0792
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0333
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0288
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0252
+        }
+      ]
+    },
+    {
+      "position": 35,
+      "actual_sign": "DA",
+      "left_context": [
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "SI",
+        "*118"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.3127
+        },
+        {
+          "sign": "DA",
+          "probability": 0.1737
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0432
+        },
+        {
+          "sign": "QA",
+          "probability": 0.0356
+        },
+        {
+          "sign": "*301",
+          "probability": 0.0324
+        }
+      ]
+    },
+    {
+      "position": 36,
+      "actual_sign": "SI",
+      "left_context": [
+        "<WB>",
+        "DA"
+      ],
+      "right_context": [
+        "*118",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "SI",
+          "probability": 0.4517
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0255
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0232
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0215
+        },
+        {
+          "sign": "MI",
+          "probability": 0.0194
+        }
+      ]
+    },
+    {
+      "position": 37,
+      "actual_sign": "*118",
+      "left_context": [
+        "DA",
+        "SI"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "*118",
+          "probability": 0.2996
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0669
+        },
+        {
+          "sign": "TE",
+          "probability": 0.0551
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0408
+        },
+        {
+          "sign": "NI",
+          "probability": 0.035
+        }
+      ]
+    },
+    {
+      "position": 41,
+      "actual_sign": "I",
+      "left_context": [
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "DU",
+        "NE"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "A",
+          "probability": 0.3597
+        },
+        {
+          "sign": "I",
+          "probability": 0.094
+        },
+        {
+          "sign": "SI",
+          "probability": 0.0369
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0223
+        },
+        {
+          "sign": "KA",
+          "probability": 0.018
+        }
+      ]
+    },
+    {
+      "position": 42,
+      "actual_sign": "DU",
+      "left_context": [
+        "<WB>",
+        "I"
+      ],
+      "right_context": [
+        "NE",
+        "SI"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "DU",
+          "probability": 0.2917
+        },
+        {
+          "sign": "KU",
+          "probability": 0.0942
+        },
+        {
+          "sign": "DA",
+          "probability": 0.0697
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0534
+        },
+        {
+          "sign": "KA",
+          "probability": 0.0307
+        }
+      ]
+    },
+    {
+      "position": 43,
+      "actual_sign": "NE",
+      "left_context": [
+        "I",
+        "DU"
+      ],
+      "right_context": [
+        "SI",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "NE",
+          "probability": 0.3359
+        },
+        {
+          "sign": "JA",
+          "probability": 0.0563
+        },
+        {
+          "sign": "NA",
+          "probability": 0.0455
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0452
+        },
+        {
+          "sign": "I",
+          "probability": 0.0229
+        }
+      ]
+    },
+    {
+      "position": 44,
+      "actual_sign": "SI",
+      "left_context": [
+        "DU",
+        "NE"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "MI",
+          "probability": 0.2308
+        },
+        {
+          "sign": "SI",
+          "probability": 0.1482
+        },
+        {
+          "sign": "TE",
+          "probability": 0.1194
+        },
+        {
+          "sign": "TI",
+          "probability": 0.0384
+        },
+        {
+          "sign": "RO",
+          "probability": 0.03
+        }
+      ]
+    },
+    {
+      "position": 48,
+      "actual_sign": "KU",
+      "left_context": [
+        "<NUM>",
+        "<WB>"
+      ],
+      "right_context": [
+        "RO",
+        "<WB>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "KU",
+          "probability": 0.4385
+        },
+        {
+          "sign": "RE",
+          "probability": 0.0266
+        },
+        {
+          "sign": "RO",
+          "probability": 0.0235
+        },
+        {
+          "sign": "*327",
+          "probability": 0.022
+        },
+        {
+          "sign": "KI",
+          "probability": 0.0192
+        }
+      ]
+    },
+    {
+      "position": 49,
+      "actual_sign": "RO",
+      "left_context": [
+        "<WB>",
+        "KU"
+      ],
+      "right_context": [
+        "<WB>",
+        "<NUM>"
+      ],
+      "top5_predictions": [
+        {
+          "sign": "RO",
+          "probability": 0.4596
+        },
+        {
+          "sign": "MA",
+          "probability": 0.0365
+        },
+        {
+          "sign": "A",
+          "probability": 0.0303
+        },
+        {
+          "sign": "RA",
+          "probability": 0.0276
+        },
+        {
+          "sign": "MI",
+          "probability": 0.024
+        }
+      ]
+    }
+  ]
+}

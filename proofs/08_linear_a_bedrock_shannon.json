@@ -1,0 +1,2344 @@
+{
+  "loanword_vs_isolate_split": {
+    "n_permutations": 2000,
+    "trade_vessel_count": 16,
+    "vessel_only_count": 8,
+    "core_ritual_count": 16,
+    "trade_vessel_results": [
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 16,
+        "observed_mean": 0.5151,
+        "null_mean": 0.4605,
+        "z_score": 2.09,
+        "p_value": 0.005497,
+        "passed_p_005": false,
+        "passed_p_01": true,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.8075
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.619
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.6162
+          }
+        ]
+      },
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 16,
+        "observed_mean": 0.4673,
+        "null_mean": 0.428,
+        "z_score": 1.6,
+        "p_value": 0.055472,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "patane",
+            "ref_gloss": "flat dish/bowl (Beekes)",
+            "similarity": 0.7583
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.7225
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "depas",
+            "ref_gloss": "goblet/cup (Beekes)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "SA-RO",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Pooled Med. Wanderwort",
+        "anchors_tested": 16,
+        "observed_mean": 0.6505,
+        "null_mean": 0.625,
+        "z_score": 1.18,
+        "p_value": 0.114943,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.) [Northwest]",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.) [Hurrian]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp) [Northwest]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.) [Hurrian]",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.) [Hurrian]",
+            "similarity": 0.8075
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 16,
+        "observed_mean": 0.4679,
+        "null_mean": 0.4468,
+        "z_score": 0.93,
+        "p_value": 0.190905,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapi",
+            "ref_gloss": "bowl (Anat.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "huppar",
+            "ref_gloss": "bowl/terrine (Hitt.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "tapas",
+            "ref_gloss": "bowl/vessel (Luw.)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 16,
+        "observed_mean": 0.5216,
+        "null_mean": 0.5176,
+        "z_score": 0.11,
+        "p_value": 0.45977,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "qubu",
+            "ref_gloss": "cup/chalice (Ug. qb)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "qalla",
+            "ref_gloss": "jug/pot (Sem.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "PU-KO",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 16,
+        "observed_mean": 0.4073,
+        "null_mean": 0.4048,
+        "z_score": 0.07,
+        "p_value": 0.469265,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.6025
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "deseret",
+            "ref_gloss": "red jar (Eg. dsrt)",
+            "similarity": 0.4529
+          }
+        ]
+      }
+    ],
+    "vessel_only_results": [
+      {
+        "stratum": "Pooled Med. Wanderwort",
+        "anchors_tested": 8,
+        "observed_mean": 0.7891,
+        "null_mean": 0.6843,
+        "z_score": 2.14,
+        "p_value": 0.002499,
+        "passed_p_005": true,
+        "passed_p_01": true,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.) [Northwest]",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.) [Hurrian]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp) [Northwest]",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.) [Hurrian]",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.) [Hurrian]",
+            "similarity": 0.8075
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 8,
+        "observed_mean": 0.6835,
+        "null_mean": 0.5262,
+        "z_score": 2.25,
+        "p_value": 0.013493,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.9496
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "qubu",
+            "ref_gloss": "cup/chalice (Ug. qb)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "qalla",
+            "ref_gloss": "jug/pot (Sem.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "PU-KO",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 8,
+        "observed_mean": 0.5927,
+        "null_mean": 0.5177,
+        "z_score": 1.83,
+        "p_value": 0.025987,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapi",
+            "ref_gloss": "bowl (Anat.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "huppar",
+            "ref_gloss": "bowl/terrine (Hitt.)",
+            "similarity": 0.6667
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "tapas",
+            "ref_gloss": "bowl/vessel (Luw.)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.5658
+          }
+        ]
+      },
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 8,
+        "observed_mean": 0.5929,
+        "null_mean": 0.4965,
+        "z_score": 1.9,
+        "p_value": 0.029985,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.)",
+            "similarity": 0.8488
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.8075
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.619
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.6162
+          }
+        ]
+      },
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 8,
+        "observed_mean": 0.5264,
+        "null_mean": 0.463,
+        "z_score": 1.53,
+        "p_value": 0.068466,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "patane",
+            "ref_gloss": "flat dish/bowl (Beekes)",
+            "similarity": 0.7583
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.7225
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "depas",
+            "ref_gloss": "goblet/cup (Beekes)",
+            "similarity": 0.5695
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.5314
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.4961
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 8,
+        "observed_mean": 0.512,
+        "null_mean": 0.4382,
+        "z_score": 0.96,
+        "p_value": 0.170415,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.6025
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "deseret",
+            "ref_gloss": "red jar (Eg. dsrt)",
+            "similarity": 0.4529
+          }
+        ]
+      }
+    ],
+    "core_ritual_results": [
+      {
+        "stratum": "Pre-Greek Substrate",
+        "anchors_tested": 16,
+        "observed_mean": 0.4136,
+        "null_mean": 0.3829,
+        "z_score": 1.11,
+        "p_value": 0.129935,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "ida",
+            "ref_gloss": "Mt. Ida sanctuary (Pre-Greek)",
+            "similarity": 1.0
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "krithe",
+            "ref_gloss": "barley (Pre-Greek)",
+            "similarity": 0.6538
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte sanctuary (Pre-Greek)",
+            "similarity": 0.6434
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte sanctuary (Pre-Greek)",
+            "similarity": 0.425
+          },
+          {
+            "la_word": "A-PA-RA-NE",
+            "category": "grain",
+            "ref_root": "kyparissos",
+            "ref_gloss": "cypress (Beekes)",
+            "similarity": 0.3731
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "anchors_tested": 16,
+        "observed_mean": 0.4255,
+        "null_mean": 0.4063,
+        "z_score": 1.07,
+        "p_value": 0.152924,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "kanta",
+            "ref_gloss": "wheat (Hitt.)",
+            "similarity": 0.6162
+          },
+          {
+            "la_word": "A-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal)",
+            "similarity": 0.5917
+          },
+          {
+            "la_word": "MI-NU-TE",
+            "category": "grain",
+            "ref_root": "kanta",
+            "ref_gloss": "wheat (Hitt.)",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal)",
+            "similarity": 0.51
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal)",
+            "similarity": 0.51
+          }
+        ]
+      },
+      {
+        "stratum": "Hurrian",
+        "anchors_tested": 16,
+        "observed_mean": 0.3622,
+        "null_mean": 0.3628,
+        "z_score": -0.03,
+        "p_value": 0.543728,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "kade",
+            "ref_gloss": "barley/grain (Hurr.)",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king/lord (Hurrian)",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "turi",
+            "ref_gloss": "barley/flour (Hurr.)",
+            "similarity": 0.4862
+          },
+          {
+            "la_word": "A-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king/lord (Hurrian)",
+            "similarity": 0.4358
+          },
+          {
+            "la_word": "MI-NU-TE",
+            "category": "grain",
+            "ref_root": "kade",
+            "ref_gloss": "barley/grain (Hurr.)",
+            "similarity": 0.3746
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "anchors_tested": 16,
+        "observed_mean": 0.3696,
+        "null_mean": 0.3864,
+        "z_score": -0.72,
+        "p_value": 0.753623,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "saaru",
+            "ref_gloss": "barley (Sem.)",
+            "similarity": 0.9244
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "atrt",
+            "ref_gloss": "Asherah goddess (Ugaritic)",
+            "similarity": 0.4375
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "atrt",
+            "ref_gloss": "Asherah goddess (Ugaritic)",
+            "similarity": 0.4313
+          },
+          {
+            "la_word": "A-PA-RA-NE",
+            "category": "grain",
+            "ref_root": "daganu",
+            "ref_gloss": "grain (Ug. dgn)",
+            "similarity": 0.4211
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "hittatu",
+            "ref_gloss": "wheat (Ug. htt)",
+            "similarity": 0.4158
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "anchors_tested": 16,
+        "observed_mean": 0.3035,
+        "null_mean": 0.3174,
+        "z_score": -0.72,
+        "p_value": 0.792104,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "rdi",
+            "ref_gloss": "give/dedicate (Egyptian)",
+            "similarity": 0.5246
+          },
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "rdi",
+            "ref_gloss": "give/dedicate (Egyptian)",
+            "similarity": 0.445
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "shema",
+            "ref_gloss": "Upper Eg. grain (Eg. sm)",
+            "similarity": 0.4195
+          },
+          {
+            "la_word": "U-NA-KA-NA-SI",
+            "category": "ritual",
+            "ref_root": "ankh",
+            "ref_gloss": "life (Egyptian)",
+            "similarity": 0.3747
+          },
+          {
+            "la_word": "A-SI-JA-KA",
+            "category": "grain",
+            "ref_root": "shema",
+            "ref_gloss": "Upper Eg. grain (Eg. sm)",
+            "similarity": 0.3425
+          }
+        ]
+      },
+      {
+        "stratum": "Pooled Med. Wanderwort",
+        "anchors_tested": 11,
+        "observed_mean": 0.5119,
+        "null_mean": 0.5119,
+        "z_score": -0.0,
+        "p_value": 1.0,
+        "passed_p_005": false,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "ida",
+            "ref_gloss": "Mt. Ida sanctuary (Pre-Greek) [Pre-Greek]",
+            "similarity": 1.0
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte sanctuary (Pre-Greek) [Pre-Greek]",
+            "similarity": 0.6434
+          },
+          {
+            "la_word": "A-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal) [Anatolian]",
+            "similarity": 0.5917
+          },
+          {
+            "la_word": "SI-RU-TE",
+            "category": "ritual",
+            "ref_root": "sarri",
+            "ref_gloss": "king/lord (Hurrian) [Hurrian]",
+            "similarity": 0.5658
+          },
+          {
+            "la_word": "JA-SA-SA-RA-ME",
+            "category": "ritual",
+            "ref_root": "ashassara",
+            "ref_gloss": "lady/queen *h2esh2-sara (Luwian proposal) [Anatolian]",
+            "similarity": 0.51
+          }
+        ]
+      }
+    ],
+    "verdict": "WANDERWORT TRADE STRATUM DETECTED ON ISOLATE CORE: Trade/vessel terms pass p<0.01 (Hurrian z=+2.09σ, p=0.0055) while indigenous core/ritual words fail (best p=0.1299)."
+  },
+  "cretan_hieroglyphic_bridge": {
+    "corpus_summary": {
+      "chic_records_parsed": 331,
+      "archive_records": 147,
+      "seal_records": 184,
+      "archive_with_numerals": 56,
+      "total_sign_groups": 542,
+      "unique_sign_groups": 318,
+      "high_conf_homomorphs": 28,
+      "fully_mappable_unique_groups": 56,
+      "fully_mappable_ge3_groups": 25
+    },
+    "graphic_homomorph_continuity_test": {
+      "n_permutations": 2000,
+      "observed_exact_collisions": 4,
+      "null_exact_mean": 3.07,
+      "null_exact_std": 1.72,
+      "exact_z_score": 0.54,
+      "exact_p_value": 0.365317,
+      "observed_ge3_collisions": 0,
+      "null_ge3_mean": 0.04,
+      "ge3_z_score": -0.21,
+      "ge3_p_value": 1.0,
+      "stem_substring_hits": 8,
+      "top_collisions": [
+        {
+          "chic_sequence": "025-010",
+          "mapped_linear_a": "TE-RI",
+          "match_type": "exact_word",
+          "chic_attestations": 1,
+          "linear_a_attestations": 3,
+          "length": 2
+        },
+        {
+          "chic_sequence": "042-038",
+          "mapped_linear_a": "A-JA",
+          "match_type": "exact_word",
+          "chic_attestations": 4,
+          "linear_a_attestations": 3,
+          "length": 2
+        },
+        {
+          "chic_sequence": "019-095",
+          "mapped_linear_a": "SA-RA",
+          "match_type": "exact_word",
+          "chic_attestations": 1,
+          "linear_a_attestations": 2,
+          "length": 2
+        },
+        {
+          "chic_sequence": "019-034",
+          "mapped_linear_a": "SA-TA",
+          "match_type": "exact_word",
+          "chic_attestations": 1,
+          "linear_a_attestations": 1,
+          "length": 2
+        },
+        {
+          "chic_sequence": "008-070",
+          "mapped_linear_a": "I-RO",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "025-049",
+          "mapped_linear_a": "TE-TI",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "034-010",
+          "mapped_linear_a": "TA-RI",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "038-008",
+          "mapped_linear_a": "JA-I",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "042-019",
+          "mapped_linear_a": "A-SA",
+          "match_type": "stem_substring",
+          "chic_attestations": 13,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "042-070",
+          "mapped_linear_a": "A-RO",
+          "match_type": "stem_substring",
+          "chic_attestations": 1,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "043-070",
+          "mapped_linear_a": "DA-RO",
+          "match_type": "stem_substring",
+          "chic_attestations": 2,
+          "linear_a_attestations": 0,
+          "length": 2
+        },
+        {
+          "chic_sequence": "049-049",
+          "mapped_linear_a": "TI-TI",
+          "match_type": "stem_substring",
+          "chic_attestations": 2,
+          "linear_a_attestations": 0,
+          "length": 2
+        }
+      ]
+    },
+    "top_chic_formulas": [
+      {
+        "chic_sequence": "044-049",
+        "attestations": 71,
+        "mapped_homomorphs": "CH044-TI",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "044-005",
+        "attestations": 37,
+        "mapped_homomorphs": "CH044-ZU",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "038-010-031",
+        "attestations": 24,
+        "mapped_homomorphs": "JA-RI-RE",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "038-010",
+        "attestations": 14,
+        "mapped_homomorphs": "JA-RI",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "042-019",
+        "attestations": 13,
+        "mapped_homomorphs": "A-SA",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "057-034-056",
+        "attestations": 9,
+        "mapped_homomorphs": "CH057-TA-CH056",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "036-092-031",
+        "attestations": 9,
+        "mapped_homomorphs": "CH036-RU-RE",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "036-092",
+        "attestations": 8,
+        "mapped_homomorphs": "CH036-RU",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "019-095-052",
+        "attestations": 8,
+        "mapped_homomorphs": "SA-RA-NE",
+        "fully_mapped": true,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "042-054-061",
+        "attestations": 7,
+        "mapped_homomorphs": "A-CH054-CH061",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "046-044",
+        "attestations": 6,
+        "mapped_homomorphs": "CH046-CH044",
+        "fully_mapped": false,
+        "in_linear_a": false
+      },
+      {
+        "chic_sequence": "042-038",
+        "attestations": 4,
+        "mapped_homomorphs": "A-JA",
+        "fully_mapped": true,
+        "in_linear_a": true
+      }
+    ],
+    "register_profiles": {
+      "CHIC_Seals": {
+        "token_groups": 312,
+        "unique_groups": 140,
+        "top5_formula_share": 0.4359,
+        "initial_entropy_bits": 4.017,
+        "medial_entropy_bits": 4.923,
+        "final_entropy_bits": 4.479,
+        "mean_word_len": 2.609
+      },
+      "CHIC_Archives_Bars": {
+        "token_groups": 230,
+        "unique_groups": 193,
+        "top5_formula_share": 0.1348,
+        "initial_entropy_bits": 5.297,
+        "medial_entropy_bits": 5.19,
+        "final_entropy_bits": 5.085,
+        "mean_word_len": 2.735
+      },
+      "LinearA_Admin": {
+        "token_groups": 610,
+        "unique_groups": 396,
+        "top5_formula_share": 0.1262,
+        "initial_entropy_bits": 4.854,
+        "medial_entropy_bits": 5.235,
+        "final_entropy_bits": 5.257,
+        "mean_word_len": 2.823
+      },
+      "LinearA_Za_Ritual": {
+        "token_groups": 129,
+        "unique_groups": 119,
+        "top5_formula_share": 0.1163,
+        "initial_entropy_bits": 4.375,
+        "medial_entropy_bits": 5.027,
+        "final_entropy_bits": 4.993,
+        "mean_word_len": 3.674
+      }
+    }
+  },
+  "hagia_triada_palace_economy": {
+    "summary": {
+      "ht_admin_tablets": 199,
+      "multi_commodity_tablets": 31,
+      "kiro_deficit_tablets": 12,
+      "kiro_entities_traced_cross_tablet": 13,
+      "recurring_entities_classified": 74,
+      "regime_counts": {
+        "Deficit_Audit": 9,
+        "General_Admin": 130,
+        "Bulk_Assessment": 17,
+        "Total_Ledger": 21,
+        "Ration_Disbursement": 22
+      },
+      "role_counts": {
+        "Multi-Department Official / Collector": 20,
+        "Local Account Holder": 23,
+        "Net Payer / Toponymic Town": 11,
+        "Deficit Debtor (KI-RO Linked)": 10,
+        "Internal Ration Workshop / Recipient": 10
+      }
+    },
+    "kiro_deficit_resolutions": [
+      {
+        "entity": "SA-RU",
+        "kiro_tablets": [
+          "HT123+124a",
+          "HT94b"
+        ],
+        "kiro_total_qty": 17.0,
+        "cross_tablets": [
+          "HT86a",
+          "HT86b",
+          "HT95a",
+          "HT95b"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "cross_total_qty": 70.0,
+        "commodities": [
+          "GRA",
+          "OLIV"
+        ]
+      },
+      {
+        "entity": "KU-PA3-NU",
+        "kiro_tablets": [
+          "HT1",
+          "HT117a",
+          "HT88"
+        ],
+        "kiro_total_qty": 111.0,
+        "cross_tablets": [
+          "HT122a",
+          "HT3",
+          "HT49a"
+        ],
+        "cross_regimes": [
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "cross_total_qty": 6.0,
+        "commodities": [
+          "NI"
+        ]
+      },
+      {
+        "entity": "PA-JA-RE",
+        "kiro_tablets": [
+          "HT88"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT29",
+          "HT8b"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 3.12,
+        "commodities": [
+          "NI"
+        ]
+      },
+      {
+        "entity": "QE-RA2-U",
+        "kiro_tablets": [
+          "HT1"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT95a",
+          "HT95b"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 17.0,
+        "commodities": [
+          "GRA"
+        ]
+      },
+      {
+        "entity": "KA-NA",
+        "kiro_tablets": [
+          "HT123+124b"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT23a"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 0.33,
+        "commodities": [
+          "CYP"
+        ]
+      },
+      {
+        "entity": "KI-DA-RO",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT47a"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 5.0,
+        "commodities": []
+      },
+      {
+        "entity": "MA-KA-RI-TE",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT87"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": []
+      },
+      {
+        "entity": "MI-TU",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT135a"
+        ],
+        "cross_regimes": [
+          "General_Admin"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": []
+      },
+      {
+        "entity": "PA-TA-NE",
+        "kiro_tablets": [
+          "HT94b"
+        ],
+        "kiro_total_qty": 1.0,
+        "cross_tablets": [
+          "HT122a"
+        ],
+        "cross_regimes": [
+          "Total_Ledger"
+        ],
+        "cross_total_qty": 1.0,
+        "commodities": []
+      },
+      {
+        "entity": "PU-VIN",
+        "kiro_tablets": [
+          "HT123+124a"
+        ],
+        "kiro_total_qty": 31.5,
+        "cross_tablets": [
+          "HT14"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": [
+          "GRA",
+          "OLIV"
+        ]
+      },
+      {
+        "entity": "RE-ZA",
+        "kiro_tablets": [
+          "HT88"
+        ],
+        "kiro_total_qty": 6.0,
+        "cross_tablets": [
+          "HT13"
+        ],
+        "cross_regimes": [
+          "Ration_Disbursement"
+        ],
+        "cross_total_qty": 5.5,
+        "commodities": [
+          "NI",
+          "VIN"
+        ]
+      },
+      {
+        "entity": "U-*34-SI",
+        "kiro_tablets": [
+          "HT15"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT140"
+        ],
+        "cross_regimes": [
+          "Bulk_Assessment"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": [
+          "GRA"
+        ]
+      },
+      {
+        "entity": "U-MI-NA-SI",
+        "kiro_tablets": [
+          "HT117a"
+        ],
+        "kiro_total_qty": 0.0,
+        "cross_tablets": [
+          "HT28b"
+        ],
+        "cross_regimes": [
+          "Ration_Disbursement"
+        ],
+        "cross_total_qty": 0.0,
+        "commodities": [
+          "GRA",
+          "NI",
+          "VIN"
+        ]
+      }
+    ],
+    "commodity_ration_ratios": [
+      {
+        "commodity_pair": "GRA : OLE",
+        "tablets_paired": 9,
+        "median_ratio": 2.0,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.333,
+        "core_integer_parity_rate": 0.556,
+        "log_correlation_r": 0.866,
+        "z_score": 2.46,
+        "p_value": 0.002999,
+        "sample_tablets": [
+          {
+            "tablet": "HT101",
+            "GRA": 41.0,
+            "OLE": 10.0,
+            "ratio": 4.1
+          },
+          {
+            "tablet": "HT114a",
+            "GRA": 10.0,
+            "OLE": 7.0,
+            "ratio": 1.43
+          },
+          {
+            "tablet": "HT116a",
+            "GRA": 109.0,
+            "OLE": 5.0,
+            "ratio": 21.8
+          },
+          {
+            "tablet": "HT116b",
+            "GRA": 100.0,
+            "OLE": 17.0,
+            "ratio": 5.88
+          },
+          {
+            "tablet": "HT121",
+            "GRA": 5.0,
+            "OLE": 4.0,
+            "ratio": 1.25
+          },
+          {
+            "tablet": "HT125a",
+            "GRA": 2.0,
+            "OLE": 1.0,
+            "ratio": 2.0
+          }
+        ]
+      },
+      {
+        "commodity_pair": "GRA : NI",
+        "tablets_paired": 10,
+        "median_ratio": 2.5,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.5,
+        "core_integer_parity_rate": 0.3,
+        "log_correlation_r": 0.72,
+        "z_score": 2.2,
+        "p_value": 0.010995,
+        "sample_tablets": [
+          {
+            "tablet": "HT114a",
+            "GRA": 10.0,
+            "NI": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "HT121",
+            "GRA": 5.0,
+            "NI": 2.0,
+            "ratio": 2.5
+          },
+          {
+            "tablet": "HT129",
+            "GRA": 73.5,
+            "NI": 22.0,
+            "ratio": 3.34
+          },
+          {
+            "tablet": "HT131a",
+            "GRA": 58.0,
+            "NI": 62.0,
+            "ratio": 0.94
+          },
+          {
+            "tablet": "HT18",
+            "GRA": 10.0,
+            "NI": 10.0,
+            "ratio": 1.0
+          },
+          {
+            "tablet": "HT28a",
+            "GRA": 5.0,
+            "NI": 2.0,
+            "ratio": 2.5
+          }
+        ]
+      },
+      {
+        "commodity_pair": "NI : VIN",
+        "tablets_paired": 10,
+        "median_ratio": 0.8,
+        "dominant_integer_ratio": "2:3",
+        "dominant_ratio_fit_rate": 0.5,
+        "core_integer_parity_rate": 0.8,
+        "log_correlation_r": 0.676,
+        "z_score": 1.97,
+        "p_value": 0.02099,
+        "sample_tablets": [
+          {
+            "tablet": "HT100",
+            "NI": 2.0,
+            "VIN": 2.5,
+            "ratio": 0.8
+          },
+          {
+            "tablet": "HT114a",
+            "NI": 1.0,
+            "VIN": 1.0,
+            "ratio": 1.0
+          },
+          {
+            "tablet": "HT121",
+            "NI": 2.0,
+            "VIN": 3.0,
+            "ratio": 0.67
+          },
+          {
+            "tablet": "HT130",
+            "NI": 6.0,
+            "VIN": 3.0,
+            "ratio": 2.0
+          },
+          {
+            "tablet": "HT27a",
+            "NI": 10.33,
+            "VIN": 7.0,
+            "ratio": 1.48
+          },
+          {
+            "tablet": "HT28a",
+            "NI": 2.0,
+            "VIN": 3.0,
+            "ratio": 0.67
+          }
+        ]
+      },
+      {
+        "commodity_pair": "GRA : VIN",
+        "tablets_paired": 4,
+        "median_ratio": 1.667,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.75,
+        "core_integer_parity_rate": 0.75,
+        "log_correlation_r": 0.615,
+        "z_score": 1.09,
+        "p_value": 0.242879,
+        "sample_tablets": [
+          {
+            "tablet": "HT114a",
+            "GRA": 10.0,
+            "VIN": 1.0,
+            "ratio": 10.0
+          },
+          {
+            "tablet": "HT121",
+            "GRA": 5.0,
+            "VIN": 3.0,
+            "ratio": 1.67
+          },
+          {
+            "tablet": "HT28a",
+            "GRA": 5.0,
+            "VIN": 3.0,
+            "ratio": 1.67
+          },
+          {
+            "tablet": "HT28b",
+            "GRA": 20.0,
+            "VIN": 13.25,
+            "ratio": 1.51
+          }
+        ]
+      },
+      {
+        "commodity_pair": "CYP : VIN",
+        "tablets_paired": 7,
+        "median_ratio": 2.1,
+        "dominant_integer_ratio": "2:1",
+        "dominant_ratio_fit_rate": 0.286,
+        "core_integer_parity_rate": 0.429,
+        "log_correlation_r": 0.299,
+        "z_score": 0.72,
+        "p_value": 0.247876,
+        "sample_tablets": [
+          {
+            "tablet": "HT100",
+            "CYP": 5.25,
+            "VIN": 2.5,
+            "ratio": 2.1
+          },
+          {
+            "tablet": "HT23a",
+            "CYP": 0.33,
+            "VIN": 10.0,
+            "ratio": 0.03
+          },
+          {
+            "tablet": "HT27a",
+            "CYP": 9.0,
+            "VIN": 7.0,
+            "ratio": 1.29
+          },
+          {
+            "tablet": "HT30",
+            "CYP": 22.5,
+            "VIN": 9.0,
+            "ratio": 2.5
+          },
+          {
+            "tablet": "HT35",
+            "CYP": 1.0,
+            "VIN": 0.2,
+            "ratio": 5.0
+          },
+          {
+            "tablet": "HT89",
+            "CYP": 2.75,
+            "VIN": 6.0,
+            "ratio": 0.46
+          }
+        ]
+      },
+      {
+        "commodity_pair": "GRA : OLIV",
+        "tablets_paired": 5,
+        "median_ratio": 32.8,
+        "dominant_integer_ratio": "3:1",
+        "dominant_ratio_fit_rate": 0.2,
+        "core_integer_parity_rate": 0.0,
+        "log_correlation_r": 0.058,
+        "z_score": 0.11,
+        "p_value": 0.673663,
+        "sample_tablets": [
+          {
+            "tablet": "HT101",
+            "GRA": 41.0,
+            "OLIV": 1.25,
+            "ratio": 32.8
+          },
+          {
+            "tablet": "HT116a",
+            "GRA": 109.0,
+            "OLIV": 3.0,
+            "ratio": 36.33
+          },
+          {
+            "tablet": "HT14",
+            "GRA": 75.0,
+            "OLIV": 27.0,
+            "ratio": 2.78
+          },
+          {
+            "tablet": "HT21",
+            "GRA": 161.0,
+            "OLIV": 1.25,
+            "ratio": 128.8
+          },
+          {
+            "tablet": "HT50a",
+            "GRA": 0.25,
+            "OLIV": 3.0,
+            "ratio": 0.08
+          }
+        ]
+      }
+    ],
+    "ht13_entity_roles": [
+      {
+        "entity": "DA-SI-*118",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 47.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT122a",
+          "HT13",
+          "HT85a",
+          "HT99b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "TE-TU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 58.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT7a",
+          "HT85b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "TE-KI",
+        "network_role": "Internal Ration Workshop / Recipient",
+        "tablet_count": 2,
+        "regimes": [
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 29.5,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT122a",
+          "HT13"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "KU-ZU-NI",
+        "network_role": "Net Payer / Toponymic Town",
+        "tablet_count": 2,
+        "regimes": [
+          "Bulk_Assessment",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 23.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT85a"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "RE-ZA",
+        "network_role": "Deficit Debtor (KI-RO Linked)",
+        "tablet_count": 2,
+        "regimes": [
+          "Bulk_Assessment",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 11.5,
+        "commodities": [
+          "NI",
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT88"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "I-DU-NE-SI",
+        "network_role": "Internal Ration Workshop / Recipient",
+        "tablet_count": 1,
+        "regimes": [
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 5.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "KA-U-DE-TA",
+        "network_role": "Internal Ration Workshop / Recipient",
+        "tablet_count": 1,
+        "regimes": [
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 0.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13"
+        ],
+        "in_ht13": true
+      }
+    ],
+    "top_palace_entities": [
+      {
+        "entity": "KU-PA3-NU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 6,
+        "regimes": [
+          "Bulk_Assessment",
+          "Deficit_Audit",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 117.0,
+        "commodities": [
+          "NI"
+        ],
+        "tablets": [
+          "HT1",
+          "HT117a",
+          "HT122a",
+          "HT3",
+          "HT49a",
+          "HT88"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "SA-RU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 6,
+        "regimes": [
+          "Bulk_Assessment",
+          "Deficit_Audit",
+          "General_Admin"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 87.0,
+        "commodities": [
+          "GRA",
+          "OLIV"
+        ],
+        "tablets": [
+          "HT123+124a",
+          "HT86a",
+          "HT86b",
+          "HT94b",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "MA-DI",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 5,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 27.0,
+        "commodities": [],
+        "tablets": [
+          "HT118",
+          "HT3",
+          "HT69",
+          "HT85b",
+          "HT97a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-RE",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 5,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 25.5,
+        "commodities": [],
+        "tablets": [
+          "HT10a",
+          "HT10b",
+          "HT122b",
+          "HT7a",
+          "HT85a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "KU-NI-SU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 5,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 20.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT10a",
+          "HT86a",
+          "HT86b",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-SI-*118",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 47.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT122a",
+          "HT13",
+          "HT85a",
+          "HT99b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "MI-NU-TE",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 46.0,
+        "commodities": [
+          "CYP",
+          "GRA"
+        ],
+        "tablets": [
+          "HT106",
+          "HT86a",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "*306-TU",
+        "network_role": "Local Account Holder",
+        "tablet_count": 4,
+        "regimes": [
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 21.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT119",
+          "HT122a",
+          "HT9a",
+          "HT9b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-RI-DA",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 21.0,
+        "commodities": [],
+        "tablets": [
+          "HT10a",
+          "HT122a",
+          "HT85a",
+          "HT93a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DA-ME",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 20.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT120",
+          "HT86a",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "SA-RO",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 15.5,
+        "commodities": [
+          "OLE",
+          "VIN"
+        ],
+        "tablets": [
+          "HT17",
+          "HT19",
+          "HT42+59",
+          "HT9a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "TA-NA-TI",
+        "network_role": "Local Account Holder",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 12.0,
+        "commodities": [],
+        "tablets": [
+          "HT10b",
+          "HT49a",
+          "HT7a",
+          "HT98a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "DI-NA-U",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 9.12,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT16",
+          "HT25a",
+          "HT9a",
+          "HT9b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "QA-*310-I",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 6.13,
+        "commodities": [],
+        "tablets": [
+          "HT122a",
+          "HT85b",
+          "HT8a",
+          "HT8b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "KI-RE-TA-NA",
+        "network_role": "Local Account Holder",
+        "tablet_count": 4,
+        "regimes": [
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 0.5,
+        "commodities": [],
+        "tablets": [
+          "HT108",
+          "HT120",
+          "HT2",
+          "HT8a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "JE-DI",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 4,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Total_Ledger"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 0.0,
+        "commodities": [],
+        "tablets": [
+          "HT122b",
+          "HT140",
+          "HT36",
+          "HT8a"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "TE-TU",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin",
+          "Ration_Disbursement"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 58.0,
+        "commodities": [
+          "VIN"
+        ],
+        "tablets": [
+          "HT13",
+          "HT7a",
+          "HT85b"
+        ],
+        "in_ht13": true
+      },
+      {
+        "entity": "DI-DE-RU",
+        "network_role": "Net Payer / Toponymic Town",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 40.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT86a",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "SA-MA",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "General_Admin"
+        ],
+        "kiro_linked": false,
+        "total_recorded_qty": 39.0,
+        "commodities": [],
+        "tablets": [
+          "HT10a",
+          "HT52a",
+          "HT6b"
+        ],
+        "in_ht13": false
+      },
+      {
+        "entity": "QE-RA2-U",
+        "network_role": "Multi-Department Official / Collector",
+        "tablet_count": 3,
+        "regimes": [
+          "Bulk_Assessment",
+          "Deficit_Audit"
+        ],
+        "kiro_linked": true,
+        "total_recorded_qty": 17.0,
+        "commodities": [
+          "GRA"
+        ],
+        "tablets": [
+          "HT1",
+          "HT95a",
+          "HT95b"
+        ],
+        "in_ht13": false
+      }
+    ]
+  },
+  "shannon_decipherability_ceiling": {
+    "linear_a_empirical_budget": {
+      "inscriptions": 1721,
+      "total_tokens": 5948,
+      "tokens_per_inscription": 3.46,
+      "clean_word_attestations": 1295,
+      "entropy_profile": {
+        "unique_signs": 139,
+        "sign_occurrences": 3802,
+        "unigram_entropy_bits": 5.821,
+        "conditional_bigram_entropy_bits": 3.879,
+        "adjacent_mutual_info_bits": 1.843
+      }
+    },
+    "linear_b_full_reference": {
+      "inscriptions": 5832,
+      "total_tokens": 60929,
+      "tokens_per_inscription": 10.45,
+      "entropy_profile": {
+        "unique_signs": 73,
+        "sign_occurrences": 40973,
+        "unigram_entropy_bits": 5.625,
+        "conditional_bigram_entropy_bits": 4.244,
+        "adjacent_mutual_info_bits": 1.268
+      }
+    },
+    "downsampling_curve": [
+      {
+        "label": "250 tablets (~2.6k tok)",
+        "n_tablets": 250,
+        "mean_tokens": 2505,
+        "mean_unique_words": 342,
+        "mean_active_signs": 55,
+        "blind_vowel_accuracy_mean": 0.4223,
+        "blind_vowel_accuracy_std": 0.0716,
+        "kober_triplets_mean": 0.0,
+        "cons_p15_mean": 0.3467,
+        "replicates": 5
+      },
+      {
+        "label": "LA Token-Matched (569 tab ≈ 5,948 tok)",
+        "n_tablets": 569,
+        "mean_tokens": 5815,
+        "mean_unique_words": 791,
+        "mean_active_signs": 63,
+        "blind_vowel_accuracy_mean": 0.4897,
+        "blind_vowel_accuracy_std": 0.0382,
+        "kober_triplets_mean": 0.0,
+        "cons_p15_mean": 0.3467,
+        "replicates": 5
+      },
+      {
+        "label": "1,000 tablets (~10.4k tok)",
+        "n_tablets": 1000,
+        "mean_tokens": 10310,
+        "mean_unique_words": 1250,
+        "mean_active_signs": 65,
+        "blind_vowel_accuracy_mean": 0.5192,
+        "blind_vowel_accuracy_std": 0.0614,
+        "kober_triplets_mean": 2.8,
+        "cons_p15_mean": 0.56,
+        "replicates": 5
+      },
+      {
+        "label": "LA Tablet-Matched (1,721 tab ≈ 18.0k tok)",
+        "n_tablets": 1721,
+        "mean_tokens": 18295,
+        "mean_unique_words": 1976,
+        "mean_active_signs": 65,
+        "blind_vowel_accuracy_mean": 0.577,
+        "blind_vowel_accuracy_std": 0.0589,
+        "kober_triplets_mean": 9.6,
+        "cons_p15_mean": 0.5733,
+        "replicates": 5
+      },
+      {
+        "label": "3,000 tablets (~31.3k tok)",
+        "n_tablets": 3000,
+        "mean_tokens": 31213,
+        "mean_unique_words": 3030,
+        "mean_active_signs": 68,
+        "blind_vowel_accuracy_mean": 0.6591,
+        "blind_vowel_accuracy_std": 0.0457,
+        "kober_triplets_mean": 77.8,
+        "cons_p15_mean": 0.56,
+        "replicates": 5
+      },
+      {
+        "label": "4,500 tablets (~47.0k tok)",
+        "n_tablets": 4500,
+        "mean_tokens": 47170,
+        "mean_unique_words": 4037,
+        "mean_active_signs": 69,
+        "blind_vowel_accuracy_mean": 0.7136,
+        "blind_vowel_accuracy_std": 0.0653,
+        "kober_triplets_mean": 135.7,
+        "cons_p15_mean": 0.5555,
+        "replicates": 3
+      },
+      {
+        "label": "Full Linear B (5,832 tab ≈ 60,929 tok)",
+        "n_tablets": 5832,
+        "mean_tokens": 60929,
+        "mean_unique_words": 4847,
+        "mean_active_signs": 70,
+        "blind_vowel_accuracy_mean": 0.7143,
+        "blind_vowel_accuracy_std": 0.0,
+        "kober_triplets_mean": 190.0,
+        "cons_p15_mean": 0.6,
+        "replicates": 1
+      }
+    ],
+    "fitted_learning_law": {
+      "model": "Acc(T) = intercept + slope * log10(T)",
+      "intercept": -0.3576,
+      "slope_per_decade": 0.2245,
+      "r_squared": 0.9756,
+      "predicted_blind_acc_at_la_tokens": 0.4897,
+      "empirical_acc_at_la_tokens": 0.4897,
+      "empirical_triplets_at_la_tokens": 0.0,
+      "threshold_85_tokens": 239376,
+      "threshold_85_equivalent_la_tablets": 69261,
+      "additional_la_tablets_needed_for_85pct": 67540,
+      "corpus_deficit_multiplier": 40.2
+    }
+  }
+}

@@ -1,0 +1,185 @@
+======================================================================================
+GLYPHEION PHASE 10: IDEOGRAM SLOTS, STRUCTURAL MOTIFS & BROKEN-CLAY RESTORATIONS
+======================================================================================
+Corpus: 1721 Linear A inscriptions | SigLA docs: 759
+Null Gate: N = 2,000 permutations | Correction: Holm-Bonferroni | Zero LLMs
+
+EXECUTIVE VERDICT LEDGER
+--------------------------------------------------------------------------------------
+  [CONFIRMED ] 1. Ideogram & Commodity Slots :: tablet_word_x_logogram_MI
+               MI=0.8397b vs null 0.5652b (z=+3.18σ, p_holm=0.0075)
+  [SUGGESTIVE] 1. Ideogram & Commodity Slots :: tablet_prefix_x_logogram_MI
+               MI=0.2014b vs null 0.1619b (z=+2.07σ, p_holm=0.0295)
+  [SUGGESTIVE] 1. Ideogram & Commodity Slots :: tablet_suffix_x_logogram_MI
+               MI=0.2763b vs null 0.2137b (z=+2.74σ, p_holm=0.0130)
+  [CONFIRMED ] 1. Ideogram & Commodity Slots (±2 Window) :: local_window_word_x_logogram_MI
+               MI=1.7153b vs null 1.5126b (z=+3.08σ, p=0.0015)
+  [CONFIRMED ] 2. Structural Grouping :: structural_clusters_vs_archaeological_support
+               AMI=0.1610 vs null 0.0002 (z=+20.32σ, p_holm=0.0010)
+  [CONFIRMED ] 2. Structural Grouping :: structural_clusters_vs_find_site
+               AMI=0.1364 vs null -0.0002 (z=+18.48σ, p_holm=0.0010)
+  [CONFIRMED ] 2. Scribe-Hand Distinctiveness :: within_vs_between_scribe_sign_jaccard
+               ΔJaccard=+0.0445 (z=+8.25σ, p=0.0005, n=143 docs / 34 hands)
+  [SUGGESTIVE] 2. Cross-Tablet Sequence Motifs :: support_and_site_motif_concentration
+               0 CONFIRMED / 8 SUGGESTIVE by support; 0 CONFIRMED / 1 SUGGESTIVE by site (out of 62 motifs)
+  [CONFIRMED ] 3. Damaged Ledger Reconciliation (Non-Showcase) :: exact_algebraic_vs_bounded_ku_ro_tablets
+               10 CONFIRMED exact algebraic, 5 SUGGESTIVE bounded, 14 NULL unreconciled (excluding showcase set)
+  [SUGGESTIVE] 3. Edge-Broken Sign Restorations (Non-Showcase) :: sigla_masked_markov_candidates
+               29 SUGGESTIVE candidates (p1>=0.35, margin>=0.15), 13 NULL/high-uncertainty (never marked CONFIRMED without independent proof)
+
+1. IDEOGRAM & COMMODITY SLOT ANALYSIS (N = 2,000 SHUFFLES, HOLM-BONFERRONI)
+--------------------------------------------------------------------------------------
+Accounting inscriptions with >=1 target logogram & clean word: 143
+Slot document counts: VIN=32, OLE=37, GRA=53, NI=43, VIR=27, VESSEL=12, KU-RO=30, KI-RO=11, TOTAL_DEFICIT=36
+
+1A. Global Vocabulary-to-Logogram Mutual Information:
+  [CONFIRMED ] tablet_word_x_logogram_MI: 0.8397 bits (null 0.5652 ± 0.0863, z=+3.18σ, p_raw=0.0025, p_holm=0.0075)
+  [SUGGESTIVE] tablet_prefix_x_logogram_MI: 0.2014 bits (null 0.1619 ± 0.0191, z=+2.07σ, p_raw=0.0295, p_holm=0.0295)
+  [SUGGESTIVE] tablet_suffix_x_logogram_MI: 0.2763 bits (null 0.2137 ± 0.0229, z=+2.74σ, p_raw=0.0065, p_holm=0.0130)
+  [CONFIRMED ] local_window_word_x_logogram_MI: 1.7153 bits (null 1.5126 ± 0.0658, z=+3.08σ, p=0.0015) across 247 ±2-token windows
+
+1B. Top Word × Logogram Enrichments (58 pairs tested; 0 CONFIRMED, 9 SUGGESTIVE):
+  [SUGGESTIVE] *306-TU          <-> KU-RO         obs= 4 (null=0.80, lift=5.03x, z=+4.03σ, p_raw=0.0015, p_holm=0.0869)
+  [SUGGESTIVE] KU-PA₃-NU        <-> TOTAL_DEFICIT obs= 5 (null=1.23, lift=4.07x, z=+3.98σ, p_raw=0.0015, p_holm=0.0869)
+  [SUGGESTIVE] SA-RA₂           <-> OLE           obs=11 (null=4.91, lift=2.24x, z=+3.42σ, p_raw=0.0020, p_holm=0.1119)
+  [SUGGESTIVE] SA-RA₂           <-> NI            obs=11 (null=5.69, lift=1.93x, z=+2.89σ, p_raw=0.0030, p_holm=0.1649)
+  [SUGGESTIVE] *306-TU          <-> TOTAL_DEFICIT obs= 4 (null=0.97, lift=4.11x, z=+3.57σ, p_raw=0.0035, p_holm=0.1889)
+  [SUGGESTIVE] KU-PA₃-NU        <-> KI-RO         obs= 3 (null=0.39, lift=7.68x, z=+4.35σ, p_raw=0.0050, p_holm=0.2649)
+  [SUGGESTIVE] KU-PA₃-NU        <-> KU-RO         obs= 4 (null=1.00, lift=3.99x, z=+3.46σ, p_raw=0.0055, p_holm=0.2858)
+  [SUGGESTIVE] *324-DI-RA       <-> KU-RO         obs= 3 (null=0.60, lift=4.96x, z=+3.46σ, p_raw=0.0095, p_holm=0.4842)
+  [SUGGESTIVE] PA-DE            <-> KU-RO         obs= 3 (null=0.60, lift=4.96x, z=+3.46σ, p_raw=0.0095, p_holm=0.4842)
+  [NULL      ] DA-SI-*118       <-> KU-RO         obs= 3 (null=0.61, lift=4.94x, z=+3.45σ, p_raw=0.0110, p_holm=0.5388)
+  [NULL      ] TA-I-AROM        <-> KU-RO         obs= 3 (null=0.62, lift=4.82x, z=+3.40σ, p_raw=0.0115, p_holm=0.5517)
+  [NULL      ] DA-SI-*118       <-> TOTAL_DEFICIT obs= 3 (null=0.73, lift=4.10x, z=+3.08σ, p_raw=0.0165, p_holm=0.7751)
+
+1C. Top Word-Initial Sign (Prefix) × Logogram Enrichments (110 pairs; 0 CONFIRMED, 3 SUGGESTIVE):
+  [SUGGESTIVE] TU-        <-> KI-RO         obs= 3 (null=0.43, lift=6.98x, z=+4.25σ, p_raw=0.0040, p_holm=0.4398)
+  [SUGGESTIVE] *306-      <-> KU-RO         obs= 5 (null=1.44, lift=3.46x, z=+3.41σ, p_raw=0.0050, p_holm=0.5448)
+  [SUGGESTIVE] KU-        <-> KU-RO         obs=10 (null=4.97, lift=2.01x, z=+2.72σ, p_raw=0.0095, p_holm=1.0000)
+  [NULL      ] KU-        <-> TOTAL_DEFICIT obs=11 (null=6.01, lift=1.83x, z=+2.56σ, p_raw=0.0120, p_holm=1.0000)
+  [NULL      ] SA-        <-> VIN           obs=14 (null=8.71, lift=1.61x, z=+2.50σ, p_raw=0.0120, p_holm=1.0000)
+  [NULL      ] *306-      <-> TOTAL_DEFICIT obs= 5 (null=1.76, lift=2.84x, z=+2.91σ, p_raw=0.0135, p_holm=1.0000)
+  [NULL      ] KA-        <-> VIR           obs= 8 (null=3.78, lift=2.12x, z=+2.59σ, p_raw=0.0170, p_holm=1.0000)
+  [NULL      ] I-         <-> VIR           obs= 8 (null=4.08, lift=1.96x, z=+2.37σ, p_raw=0.0235, p_holm=1.0000)
+
+1D. Top Word-Final Sign (Suffix) × Logogram Enrichments (137 pairs; 0 CONFIRMED, 9 SUGGESTIVE):
+  [SUGGESTIVE] -TU        <-> KU-RO         obs= 8 (null=2.28, lift=3.51x, z=+4.47σ, p_raw=0.0010, p_holm=0.1370)
+  [SUGGESTIVE] -TU        <-> TOTAL_DEFICIT obs= 8 (null=2.73, lift=2.93x, z=+3.85σ, p_raw=0.0010, p_holm=0.1370)
+  [SUGGESTIVE] -NU        <-> TOTAL_DEFICIT obs= 6 (null=1.73, lift=3.47x, z=+3.82σ, p_raw=0.0010, p_holm=0.1370)
+  [SUGGESTIVE] -RA₂       <-> OLE           obs=13 (null=6.21, lift=2.09x, z=+3.41σ, p_raw=0.0025, p_holm=0.3349)
+  [SUGGESTIVE] -RE        <-> TOTAL_DEFICIT obs=10 (null=4.51, lift=2.22x, z=+3.20σ, p_raw=0.0030, p_holm=0.3989)
+  [SUGGESTIVE] -NU        <-> KU-RO         obs= 5 (null=1.43, lift=3.51x, z=+3.47σ, p_raw=0.0040, p_holm=0.5277)
+  [SUGGESTIVE] -TI        <-> VIR           obs= 7 (null=2.81, lift=2.49x, z=+2.98σ, p_raw=0.0055, p_holm=0.7201)
+  [SUGGESTIVE] -SU        <-> KI-RO         obs= 3 (null=0.52, lift=5.83x, z=+3.77σ, p_raw=0.0065, p_holm=0.8446)
+
+2. SCRIBAL / STRUCTURAL GROUPING & CROSS-TABLET SEQUENCE MOTIFS
+--------------------------------------------------------------------------------------
+Clustered 465 inscriptions (>=3 tokens) into k=6 structural clusters (silhouette=0.2904):
+  [CONFIRMED ] structural_clusters_vs_archaeological_support: AMI=0.1610 (null 0.0002 ± 0.0079, z=+20.32σ, p_holm=0.0010)
+  [CONFIRMED ] structural_clusters_vs_find_site: AMI=0.1364 (null -0.0002 ± 0.0074, z=+18.48σ, p_holm=0.0010)
+    Cluster 0: n=188 | mean_tok= 5.6 | num=0.21 | logo=0.06 | KU-RO= 0.0% | supports: Tablet(167), Clay vessel(5), Lames (short thin tablet)(4)
+    Cluster 1: n=105 | mean_tok=17.9 | num=0.38 | logo=0.15 | KU-RO= 0.0% | supports: Tablet(102), 4-sided bar(2), Clay vessel(1)
+    Cluster 2: n= 30 | mean_tok=17.0 | num=0.41 | logo=0.18 | KU-RO=100.0% | supports: Tablet(30)
+    Cluster 3: n= 54 | mean_tok= 4.4 | num=0.03 | logo=0.00 | KU-RO= 0.0% | supports: Stone vessel(25), Tablet(11), Roundel(4)
+    Cluster 4: n= 76 | mean_tok= 9.0 | num=0.39 | logo=0.09 | KU-RO= 0.0% | supports: Tablet(69), Nodule(3), Graffito(1)
+    Cluster 5: n= 12 | mean_tok=21.7 | num=0.40 | logo=0.14 | KU-RO=41.7% | supports: Tablet(12)
+
+2B. Attributed Scribe-Hand Sign-Inventory Distinctiveness:
+  [CONFIRMED ] 143 inscriptions across 34 hands | within-hand Jaccard=0.1327 vs between=0.0882 (Δ=+0.0445, z=+8.25σ, p=0.0005)
+
+2C. Cross-Tablet Sequence Motifs (62 recurring >=3-doc motifs tested):
+  By archaeological support: 0 CONFIRMED, 8 SUGGESTIVE
+    [SUGGESTIVE] *301-WA-JA               (3-sign_sequence) n=12 | top=Stone vessel(12) | HHI=1.000 (null=0.368, z=+5.18σ, p_holm=0.0310)
+    [SUGGESTIVE] I-*301-WA                (3-sign_sequence) n=12 | top=Stone vessel(12) | HHI=1.000 (null=0.367, z=+5.12σ, p_holm=0.0310)
+    [SUGGESTIVE] TA-I-*301                (3-sign_sequence) n=14 | top=Stone vessel(13) | HHI=0.867 (null=0.361, z=+4.39σ, p_holm=0.0600)
+    [SUGGESTIVE] A-TA-I                   (3-sign_sequence) n=13 | top=Stone vessel(12) | HHI=0.858 (null=0.363, z=+4.12σ, p_holm=0.1179)
+    [SUGGESTIVE] KA-NA-SI                 (3-sign_sequence) n= 8 | top=Stone vessel(8) | HHI=1.000 (null=0.396, z=+4.14σ, p_holm=0.2319)
+    [SUGGESTIVE] U-NA-KA                  (3-sign_sequence) n= 8 | top=Stone vessel(8) | HHI=1.000 (null=0.399, z=+4.00σ, p_holm=0.2849)
+    [SUGGESTIVE] KU-PA₃-NU                (3-sign_sequence) n= 7 | top=Tablet(7) | HHI=1.000 (null=0.408, z=+3.78σ, p_holm=0.5038)
+    [SUGGESTIVE] NA-KA-NA                 (3-sign_sequence) n= 7 | top=Stone vessel(7) | HHI=1.000 (null=0.407, z=+3.76σ, p_holm=0.5038)
+  By find-site: 0 CONFIRMED, 1 SUGGESTIVE
+    [SUGGESTIVE] KU-NI-SU                 (3-sign_sequence) n= 5 | top=Haghia Triada(5) | HHI=1.000 (null=0.355, z=+4.48σ, p_holm=0.5268)
+    [NULL      ] KU-PA₃-NU                (3-sign_sequence) n= 7 | top=Haghia Triada(6) | HHI=0.755 (null=0.304, z=+3.63σ, p_holm=1.0000)
+    [NULL      ] TA-NA-TI                 (3-sign_sequence) n= 4 | top=Haghia Triada(4) | HHI=1.000 (null=0.391, z=+3.93σ, p_holm=1.0000)
+    [NULL      ] PA-RA-NE                 (3-sign_sequence) n= 4 | top=Haghia Triada(4) | HHI=1.000 (null=0.392, z=+3.82σ, p_holm=1.0000)
+    [NULL      ] DI-KI-TE                 (3-sign_sequence) n= 4 | top=Palaikastro(4) | HHI=1.000 (null=0.388, z=+3.85σ, p_holm=1.0000)
+    [NULL      ] DA-RI-DA                 (3-sign_sequence) n= 4 | top=Haghia Triada(4) | HHI=1.000 (null=0.392, z=+3.75σ, p_holm=1.0000)
+    [NULL      ] KI-RE-TA                 (3-sign_sequence) n= 4 | top=Haghia Triada(4) | HHI=1.000 (null=0.399, z=+3.69σ, p_holm=1.0000)
+    [NULL      ] RE-TA-NA                 (3-sign_sequence) n= 4 | top=Haghia Triada(4) | HHI=1.000 (null=0.399, z=+3.69σ, p_holm=1.0000)
+
+3. BROKEN-CLAY / EDGE RESTORATION CANDIDATES (BEYOND SHOWCASE SET)
+--------------------------------------------------------------------------------------
+Excluded showcase IDs: ARKH6, HT123, HT123+124a, HT13, KH26, ZA26a
+Damaged KU-RO / KI-RO ledgers beyond showcase: 29 (10 CONFIRMED exact algebraic, 5 SUGGESTIVE bounded, 14 NULL unreconciled):
+  [CONFIRMED ] HT100      (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 97 - 93 = 4; assigning 4 to damaged entry '*304+PA' (epigraphic reading: [DAMAGED]) balances KU-RO = 97 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT102      (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 1060 - 1037 = 23; assigning 23 to damaged entry 'PA₃-NI GRA+PA' (epigraphic reading: 33) balances KU-RO = 1060 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT110a     (Haghia Triada) | solved_missing_total
+               Impact: Exact total reconstruction: summing intact entries gives KU-RO = 21 (assuming no lost lines across the break).
+               Uncertainty: Exact if no additional rows were lost at the chipped edge; strict lower bound otherwise.
+  [CONFIRMED ] HT11a      (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 10 - 3 = 7; assigning 7 to damaged entry 'A-RU-RA' (epigraphic reading: 3) balances KU-RO = 10 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT122b     (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 65 - 8 = 57; assigning 57 to damaged entry '*306-KI-TA₂' (epigraphic reading: 7) balances KU-RO = 65 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT127b     (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 292 - 122 = 170; assigning 170 to damaged entry '[[KI+MU]]' (epigraphic reading: 14) balances KU-RO = 292 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT27a      (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 335 - 272 = 63; assigning 63 to damaged entry 'line_2' (epigraphic reading: 50) balances KU-RO = 335 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT39       (Haghia Triada) | uniquely_solved
+               Impact: Exact algebraic reconciliation: 100 - 18 = 82; assigning 82 to damaged entry 'TA-I-AROM' (epigraphic reading: 10) balances KU-RO = 100 cleanly.
+               Uncertainty: Unique exact rational solution assuming intact KU-RO and intact sibling rows.
+  [CONFIRMED ] HT40       (Haghia Triada) | solved_missing_total
+               Impact: Exact total reconstruction: summing intact entries gives KU-RO = 341 (assuming no lost lines across the break).
+               Uncertainty: Exact if no additional rows were lost at the chipped edge; strict lower bound otherwise.
+  [CONFIRMED ] HT85a      (Haghia Triada) | solved_missing_total
+               Impact: Exact total reconstruction: summing intact entries gives KU-RO = 66 (assuming no lost lines across the break).
+               Uncertainty: Exact if no additional rows were lost at the chipped edge; strict lower bound otherwise.
+  [SUGGESTIVE] HT109      (Haghia Triada) | underdetermined_bounded
+               Impact: Bounded reconciliation (3 damaged slots): x_0 + RE + x_2 = 125 (intact sum 4 vs. KU-RO = 129).
+               Uncertainty: Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.
+  [SUGGESTIVE] HT122a     (Haghia Triada) | underdetermined_bounded
+               Impact: Bounded reconciliation (2 damaged slots): RA-RI U-DE-ZA + x_1 = 13 (intact sum 18 vs. KU-RO = 31).
+               Uncertainty: Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.
+  [SUGGESTIVE] HT127b     (Haghia Triada) | underdetermined_bounded
+               Impact: Bounded reconciliation (3 damaged slots): x_0 + x_1 + NE = 156 (intact sum 0 vs. KU-RO = 156).
+               Uncertainty: Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.
+  [SUGGESTIVE] HT25b      (Haghia Triada) | underdetermined_bounded
+               Impact: Bounded reconciliation (2 damaged slots): x_0 + x_1 = 16 (intact sum 0 vs. KU-RO = 16).
+               Uncertainty: Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.
+  [SUGGESTIVE] HT46a      (Haghia Triada) | underdetermined_bounded
+               Impact: Bounded reconciliation (2 damaged slots): x_0 + MU-RU = 43 1/2 (intact sum 0 vs. KU-RO = 43 1/2).
+               Uncertainty: Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.
+
+Top Edge-Broken Sign Restoration Candidates Beyond Showcase (42 contextual slots; 29 SUGGESTIVE, 13 NULL/high-uncertainty):
+  [SUGGESTIVE] HT39       [sigla_uncertain] <NUM> · KU [?] KU-RO
+               Top-3: RO(100%), PA(0%), RU(0%) | margin=1.00 | H=0.00b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=True
+  [SUGGESTIVE] HT11a      [physical_lacuna] <NUM> · VIR+ [?] <NUM> · TA₂
+               Top-3: I(99%), RO(0%), NI(0%) | margin=0.99 | H=0.14b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=True
+  [SUGGESTIVE] HT93a      [physical_lacuna] <NUM> · VIR+ [?] <NUM> · DE
+               Top-3: I(99%), RO(0%), NI(0%) | margin=0.99 | H=0.14b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] HT85b      [sigla_uncertain] <MASK> · <NUM> [?] DU-NI-MI
+               Top-3: A(99%), I(1%), DA(0%) | margin=0.98 | H=0.11b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] HT6b       [sigla_uncertain] WA [?] NI-MI · <NUM>
+               Top-3: DI(99%), KU(0%), SI(0%) | margin=0.98 | H=0.14b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] TY2        [sigla_uncertain] <MASK>-<MASK>-WA [?] <NUM> · *309B
+               Top-3: JA(98%), NA(1%), TE(1%) | margin=0.97 | H=0.20b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] HT128b     [physical_lacuna] <NUM> · VIR+ [?] GRA+KU · <NUM>
+               Top-3: I(94%), *329(5%), RE(0%) | margin=0.89 | H=0.41b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] KHWc2065   [sigla_uncertain] *805 [?]
+               Top-3: MI(88%), *301(4%), KU(3%) | margin=0.84 | H=0.86b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] HT115a     [sigla_uncertain] I · GRA+BOSm [?] TA-<MASK>-NU-WI
+               Top-3: A(87%), DA(6%), PI(2%) | margin=0.82 | H=0.85b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] KH92       [sigla_uncertain] [?] DA-*21F-RI
+               Top-3: I(86%), SI(8%), A(4%) | margin=0.78 | H=0.80b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] HT4        [sigla_uncertain] *306-TI-KA-A [?] DU-RI-TE
+               Top-3: DU(84%), SI(6%), JA(2%) | margin=0.78 | H=1.12b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+  [SUGGESTIVE] HT6b       [sigla_uncertain] I · <NUM> [?] DA-MA · <NUM>
+               Top-3: I(81%), A(8%), SI(3%) | margin=0.74 | H=1.14b | SHARP_CANDIDATE | KU-RO/KI-RO tablet=False
+======================================================================================

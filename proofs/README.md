@@ -1,0 +1,36 @@
+# GLYPHEION — Saved Empirical Proof Archive
+
+Every claim on [glypheion.com](https://www.glypheion.com) is backed by a deterministic, zero-LLM proof artifact in this directory. All checksums are recorded in [`MANIFEST.json`](./MANIFEST.json) and verified automatically by `pytest tests/test_proofs.py`.
+
+> **Caveat on Null Language-Family Results:** A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.
+
+## Proof Index
+
+| Phase | Proof File | Status | SHA-256 (prefix) | Size | Reproduce |
+| --- | --- | --- | --- | ---: | --- |
+| Phase 1 | [`01_corpus_stats.json`](./01_corpus_stats.json) — Normalized Aegean Corpus Provenance (Linear A & Linear B) | `PROVENANCE` | `3636b6d39d1d` | 1.2 KB | `glypheion ingest` |
+| Phase 2 | [`02_linear_b_blind_benchmark.json`](./02_linear_b_blind_benchmark.json) — Blind Linear B 5-Vowel Ventris Grid & MIT NeuroDecipher Benchmark | `CONFIRMED` | `7467be58757d` | 29.1 KB | `glypheion benchmark linear-b` |
+| Phase 3A | [`03a_linear_a_accounting_ht13.json`](./03a_linear_a_accounting_ht13.json) — HT 13 Chipped-Clay Algebra Solve (RE-ZA = 5) & Minoan Fractions (J=1/2, B=1/5) | `CONFIRMED` | `815960e3fb3e` | 244.9 KB | `glypheion analyze` |
+| Phase 3B | [`03b_linear_a_lacuna_inpainting.json`](./03b_linear_a_lacuna_inpainting.json) — Broken-Clay Lacuna Sign Restoration (SigLA Certainty-Masked) | `CONFIRMED` | `7a70d05e0143` | 141.7 KB | `glypheion analyze` |
+| Phase 3C | [`03c_linear_a_allographs.json`](./03c_linear_a_allographs.json) — Visual + Contextual Allograph Discovery & 3D Glyph Galaxy Coordinates | `SUGGESTIVE` | `1a9f6465a540` | 151.9 KB | `glypheion analyze` |
+| Phase 5 | [`05_linear_a_b_bridge.json`](./05_linear_a_b_bridge.json) — Linear A <-> Knossos Linear B City Bridge, Affixes & HT 13 Cliques | `CONFIRMED` | `6dfc184a5b3b` | 84.5 KB | `glypheion bridge` |
+| Phase 6 | [`06_deep_decipher_za_prayers.json`](./06_deep_decipher_za_prayers.json) — 7-Slot Za Stone Altar Libation Alignment & Typological Fingerprint | `CONFIRMED` | `2a823911f2d7` | 42.2 KB | `glypheion decipher` |
+| Phase 7 | [`07_minoan_lexicon_and_grammar.json`](./07_minoan_lexicon_and_grammar.json) — MDL Paradigm Grammar, Functional Headers, -o Deficit & Pre-Greek Non-Toponym Audit | `CONFIRMED` | `d36df2a45341` | 217.5 KB | `glypheion lexicon` |
+| Phase 8 | [`08_linear_a_bedrock_shannon.json`](./08_linear_a_bedrock_shannon.json) — Bedrock Synthesis: Shannon ~239k Decipherability Limit, CHIC, Rations & Trade Split | `CONFIRMED` | `6b28a66ecee7` | 59.5 KB | `glypheion bedrock` |
+| Phase 9 | [`09_cognate_decipher_audit.json`](./09_cognate_decipher_audit.json) — Pre-Registered MCF-EM Cognate Study, 5x Greek Padding Audit & 50-Repeat Power Analysis | `NOT REJECTED` | `d1a01b5eb0ae` | 59.3 KB | `glypheion cognate` |
+| Phase 9 (TXT) | [`09_cognate_decipher_audit.txt`](./09_cognate_decipher_audit.txt) — Plain-Text Cognate Decipherment & Pre-Publication Audit Report | `NOT REJECTED` | `4cacb2fac4f2` | 7.4 KB | `glypheion cognate` |
+| Phase 9 (Lock) | [`09_preregistered.json`](./09_preregistered.json) — SHA-256 Pre-Registration Lockfile (Corpus, 8 IPA Lexicons, 20% Site Holdout) | `PROVENANCE` | `f934a3bf571d` | 31.8 KB | `glypheion cognate` |
+| Phase 10 | [`10_structural_slots_and_motifs.json`](./10_structural_slots_and_motifs.json) — Ideogram & Commodity Slot Enrichment, Scribal Motifs & Damaged-Tablet Restorations | `CONFIRMED` | `e52938041da3` | 127.9 KB | `glypheion structural` |
+| Phase 10 (TXT) | [`10_structural_slots_and_motifs.txt`](./10_structural_slots_and_motifs.txt) — Plain-Text Ideogram Slots, Motifs & Broken-Clay Restoration Report | `CONFIRMED` | `19e5748dacb5` | 17.7 KB | `glypheion structural` |
+
+## How to Verify Integrity
+
+```bash
+pytest tests/test_proofs.py
+```
+
+To rebuild this archive from freshly run local pipeline outputs:
+
+```bash
+glypheion export-proofs
+```

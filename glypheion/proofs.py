@@ -1,0 +1,483 @@
+"""Unified, self-verifying proof archive exporter and integrity checker for GLYPHEION.
+
+Collects every deterministic JSON & plain-text proof artifact across all phases
+into a single Git-tracked ``proofs/`` directory alongside a SHA-256
+``MANIFEST.json`` and human-readable ``README.md``.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+from datetime import UTC, datetime
+from pathlib import Path
+from typing import Any
+
+from glypheion.engine.cognate_decipher import NULL_RESULT_CAVEAT
+
+FORBIDDEN_LOCAL_PATH_TOKENS = ("/Users/", "/home/", "C:\\Users\\")
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
+    """Pull canonical headline numbers directly from each proof JSON (never hardcoded)."""
+    if dest_name == "01_corpus_stats.json":
+        la = data["linear_a"]
+        lb = data["linear_b"]
+        return {
+            "linear_a_inscriptions": la["inscriptions"],
+            "linear_a_tokens": la["total_tokens"],
+            "linear_a_unique_signs": la["unique_signs"],
+            "linear_b_inscriptions": lb["inscriptions"],
+            "linear_b_tokens": lb["total_tokens"],
+            "linear_b_unique_syllabograms": lb["unique_syllabograms"],
+        }
+
+    if dest_name == "02_linear_b_blind_benchmark.json":
+        s = data["summary"]
+        return {
+            "gate_passed": s["gate_passed"],
+            "vowel_column_accuracy": s["vowel_column_accuracy"],
+            "vowel_column_z_score": s["vowel_column_z_score"],
+            "vowel_column_p_value": s["vowel_column_p_value"],
+            "kober_productive_triplets": s["kober_productive_triplets"],
+            "mit_neurodecipher_vowel_acc": s["mit_neurodecipher_vowel_acc"],
+            "mit_neurodecipher_z_score": s["mit_neurodecipher_z_score"],
+            "n_permutations": s["n_permutations"],
+        }
+
+    if dest_name == "03a_linear_a_accounting_ht13.json":
+        s = data["summary"]
+        ht13 = data["ht13_forensic_analysis"]
+        return {
+            "kuro_tablets": s["kuro_tablets"],
+            "kiro_tablets": s["kiro_tablets"],
+            "exact_sum_matches": s["exact_sum_matches"],
+            "uniquely_solved_damaged_entries": s["uniquely_solved_damaged_entries"],
+            "fraction_signs_solved": s["fraction_signs_solved"],
+            "ht13_solved_re_za": ht13["damaged_entry"]["solved_exact_value"],
+            "ht13_kuro_total": ht13["kuro_target_total"],
+            "ht13_symbolic_proof": ht13["symbolic_proof"],
+        }
+
+    if dest_name == "03b_linear_a_lacuna_inpainting.json":
+        s = data["summary"]
+        return {
+            "held_out_masked_signs": s["held_out_masked_signs"],
+            "markov_top5_accuracy": s["markov_top5_accuracy"],
+            "ensemble_top5_accuracy": s["held_out_top5_accuracy"],
+            "ensemble_top1_accuracy": s["held_out_top1_accuracy"],
+            "transformer_top5_accuracy": s["transformer_top5_accuracy"],
+            "frequency_baseline_top5": s["frequency_baseline_top5"],
+            "broken_lacuna_slots_restored": s["broken_lacuna_slots_restored"],
+        }
+
+    if dest_name == "03c_linear_a_allographs.json":
+        s = data["summary"]
+        return {
+            "signs_analyzed": s["signs_analyzed"],
+            "signs_with_visual_crops": s["signs_with_visual_crops"],
+            "total_glyph_crops_extracted": s["total_glyph_crops_extracted"],
+            "significant_candidates_p01": s["significant_candidates"],
+            "significant_candidates_p05": s["significant_candidates_p05"],
+            "mantel_vis_ctx_r": s["mantel_vis_ctx_r"],
+            "mantel_p_value": s["mantel_p_value"],
+        }
+
+    if dest_name == "05_linear_a_b_bridge.json":
+        bs = data["linear_a_b_bridge"]["summary"]
+        afs = data["minoan_affixes"]["summary"]
+        ins = data["internal_network"]["summary"]
+        return {
+            "tier1_exact_ge3_matches": bs["tier1_exact_ge3_matches"],
+            "tier1_z_score": bs["tier1_z_score"],
+            "tier1_p_value": bs["tier1_p_value"],
+            "tier1_cretan_z_score": bs["tier1_cretan_z_score"],
+            "global_suffix_z_score": afs["global_suffix_z_score"],
+            "global_prefix_z_score": afs["global_prefix_z_score"],
+            "recurring_ht_word_pairs_ge2": ins["recurring_ht_word_pairs_ge2"],
+        }
+
+    if dest_name == "06_deep_decipher_za_prayers.json":
+        ls = data["libation_formula_msa"]["summary"]
+        ss = data["semantic_anchor_test"]["summary"]
+        return {
+            "za_stone_libation_tables": ls["za_stone_libation_tables"],
+            "aligned_formula_inscriptions": ls["aligned_formula_inscriptions"],
+            "order_concordance_observed": ls["order_concordance_observed"],
+            "order_concordance_z_score": ls["order_concordance_z_score"],
+            "order_concordance_p_value": ls["order_concordance_p_value"],
+            "semantic_anchors_tested": ss["total_semantic_anchors"],
+            "note": "Pre-audit semantic anchor test included toponyms; see Phase 7 & Phase 9 for toponym-stripped and pre-registered audits.",
+        }
+
+    if dest_name == "07_minoan_lexicon_and_grammar.json":
+        pg = data["pregreek_non_toponym_audit"]["pregreek_audit_summary"]
+        fh = data["functional_headers"]["summary"]
+        mdl = data["mdl_grammar_paradigms"]["summary"]
+        bv = data["phonetic_shift_recalibration"]["back_vowel_merger_test"]
+        return {
+            "mdl_compression_gain_bits": mdl["mdl_compression_gain_bits"],
+            "mdl_z_score": mdl["mdl_z_score"],
+            "mdl_p_value": mdl["mdl_p_value"],
+            "induced_multi_form_paradigms": mdl["induced_multi_form_paradigms"],
+            "header_cluster_z_score": fh["cluster_z_score"],
+            "header_cluster_p_value": fh["cluster_p_value"],
+            "la_final_o_rate": bv["la_final_o_rate"],
+            "lb_final_o_rate": bv["lb_final_o_rate"],
+            "final_o_deficit_gap": bv["final_o_deficit_gap"],
+            "pregreek_pure_vocab_p": pg["pure_vocab_p"],
+            "pregreek_toponym_z": pg["toponym_z"],
+        }
+
+    if dest_name == "08_linear_a_bedrock_shannon.json":
+        sh = data["shannon_decipherability_ceiling"]["fitted_learning_law"]
+        ht = data["hagia_triada_palace_economy"]["summary"]
+        return {
+            "shannon_r_squared": sh["r_squared"],
+            "threshold_85_tokens": sh["threshold_85_tokens"],
+            "corpus_deficit_multiplier": sh["corpus_deficit_multiplier"],
+            "empirical_triplets_at_la_tokens": sh["empirical_triplets_at_la_tokens"],
+            "ht_admin_tablets": ht["ht_admin_tablets"],
+            "kiro_deficit_tablets": ht["kiro_deficit_tablets"],
+        }
+
+    if dest_name == "09_cognate_decipher_audit.json":
+        fv = data["findings_verdicts"]
+        s1 = data["step1_linear_b_control"]
+        pad = data["step1_padded_lexicon_audit"]
+        comp = pad["comparison_to_original_and_luo_2019"]
+        pw = data["linear_a_scale_power_analysis"]
+        return {
+            "step1_closed_world_mcf_acc": s1["mcf_cognate_accuracy"],
+            "step1_closed_world_z": s1["null_1000_shuffled_lexicon"]["z_score_cost"],
+            "step1_padded_5x_mcf_acc": comp["padded_5x_open_world_mcf_accuracy"],
+            "step1_padded_5x_z": pad["padded_null_1000_shuffled_lexicon"]["z_score_cost"],
+            "step3_verdict": fv["step3_winning_language_family"],
+            "step4_semantic_verdict": fv["step4_semantic_slot_crosscheck"],
+            "H0_aegean_isolate": fv["H0_aegean_isolate_consistent"],
+            "power_at_40pct_cognates": pw["power_table"][-1]["all_gates_power"],
+            "min_detectable_share_80pct": (
+                ">40%"
+                if pw["min_detectable_share_80pct_power"] is None
+                else pw["min_detectable_share_80pct_power"]
+            ),
+        }
+
+    if dest_name == "09_preregistered.json":
+        return {
+            "protocol_version": data["protocol_version"],
+            "registered_utc": data["registered_utc"],
+            "random_seed": data["random_seed"],
+            "hashes_sha256": data["hashes_sha256"],
+        }
+
+    if dest_name == "10_structural_slots_and_motifs.json":
+        vl = data["verdict_ledger"]
+        return {
+            "total_verdicts": len(vl),
+            "confirmed_count": sum(1 for r in vl if r["verdict"] == "CONFIRMED"),
+            "suggestive_count": sum(1 for r in vl if r["verdict"] == "SUGGESTIVE"),
+            "null_count": sum(1 for r in vl if r["verdict"] == "NULL"),
+        }
+
+    return {}
+
+
+PROOF_SPECS: list[dict[str, str | None]] = [
+    {
+        "phase": "Phase 1",
+        "source": "data/processed/corpus_stats.json",
+        "dest": "01_corpus_stats.json",
+        "title": "Normalized Aegean Corpus Provenance (Linear A & Linear B)",
+        "status": "PROVENANCE",
+        "reproduce_command": "glypheion ingest",
+        "figure": None,
+        "test_suite": "tests/test_ingest.py",
+    },
+    {
+        "phase": "Phase 2",
+        "source": "metrics/linear_b_blind_report.json",
+        "dest": "02_linear_b_blind_benchmark.json",
+        "title": "Blind Linear B 5-Vowel Ventris Grid & MIT NeuroDecipher Benchmark",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion benchmark linear-b",
+        "figure": "outputs/linear_b_validation_grid.png",
+        "test_suite": "tests/test_blind_benchmark.py & tests/test_zero_phonetic_leakage.py",
+    },
+    {
+        "phase": "Phase 3A",
+        "source": "metrics/linear_a_accounting.json",
+        "dest": "03a_linear_a_accounting_ht13.json",
+        "title": "HT 13 Chipped-Clay Algebra Solve (RE-ZA = 5) & Minoan Fractions (J=1/2, B=1/5)",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion analyze",
+        "figure": "outputs/ht13_tablet_decoded_overlay.png",
+        "test_suite": "tests/test_engine.py",
+    },
+    {
+        "phase": "Phase 3B",
+        "source": "metrics/linear_a_inpaint.json",
+        "dest": "03b_linear_a_lacuna_inpainting.json",
+        "title": "Broken-Clay Lacuna Sign Restoration (SigLA Certainty-Masked)",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion analyze",
+        "figure": "outputs/ht13_tablet_decoded_overlay.png",
+        "test_suite": "tests/test_engine.py",
+    },
+    {
+        "phase": "Phase 3C",
+        "source": "metrics/linear_a_allographs.json",
+        "dest": "03c_linear_a_allographs.json",
+        "title": "Visual + Contextual Allograph Discovery & 3D Glyph Galaxy Coordinates",
+        "status": "SUGGESTIVE",
+        "reproduce_command": "glypheion analyze",
+        "figure": "outputs/glyph_galaxy.html",
+        "test_suite": "tests/test_engine.py",
+    },
+    {
+        "phase": "Phase 5",
+        "source": "data/processed/linear_a_bridge.json",
+        "dest": "05_linear_a_b_bridge.json",
+        "title": "Linear A <-> Knossos Linear B City Bridge, Affixes & HT 13 Cliques",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion bridge",
+        "figure": "outputs/cretan_bridge_network.png",
+        "test_suite": "tests/test_cross_reference.py",
+    },
+    {
+        "phase": "Phase 6",
+        "source": "data/processed/linear_a_deep_decipher.json",
+        "dest": "06_deep_decipher_za_prayers.json",
+        "title": "7-Slot Za Stone Altar Libation Alignment & Typological Fingerprint",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion decipher",
+        "figure": "outputs/minoan_structural_decipherment.png",
+        "test_suite": "tests/test_deep_decipher.py",
+    },
+    {
+        "phase": "Phase 7",
+        "source": "data/processed/minoan_lexicon_and_grammar.json",
+        "dest": "07_minoan_lexicon_and_grammar.json",
+        "title": "MDL Paradigm Grammar, Functional Headers, -o Deficit & Pre-Greek Non-Toponym Audit",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion lexicon",
+        "figure": "outputs/minoan_grammar_and_lexicon.png",
+        "test_suite": "tests/test_minoan_lexicon.py",
+    },
+    {
+        "phase": "Phase 8",
+        "source": "data/processed/linear_a_bedrock.json",
+        "dest": "08_linear_a_bedrock_shannon.json",
+        "title": "Bedrock Synthesis: Shannon ~239k Decipherability Limit, CHIC, Rations & Trade Split",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion bedrock",
+        "figure": "outputs/minoan_bedrock_synthesis.png",
+        "test_suite": "tests/test_bedrock.py",
+    },
+    {
+        "phase": "Phase 9",
+        "source": "data/processed/cognate_decipher_report.json",
+        "dest": "09_cognate_decipher_audit.json",
+        "title": "Pre-Registered MCF-EM Cognate Study, 5x Greek Padding Audit & 50-Repeat Power Analysis",
+        "status": "NOT REJECTED",
+        "reproduce_command": "glypheion cognate",
+        "figure": "outputs/cognate_decipher_dashboard.png",
+        "test_suite": "tests/test_cognate_decipher.py",
+    },
+    {
+        "phase": "Phase 9 (TXT)",
+        "source": "outputs/cognate_decipher_report.txt",
+        "dest": "09_cognate_decipher_audit.txt",
+        "title": "Plain-Text Cognate Decipherment & Pre-Publication Audit Report",
+        "status": "NOT REJECTED",
+        "reproduce_command": "glypheion cognate",
+        "figure": "outputs/cognate_decipher_dashboard.png",
+        "test_suite": "tests/test_cognate_decipher.py",
+    },
+    {
+        "phase": "Phase 9 (Lock)",
+        "source": "preregistered.json",
+        "dest": "09_preregistered.json",
+        "title": "SHA-256 Pre-Registration Lockfile (Corpus, 8 IPA Lexicons, 20% Site Holdout)",
+        "status": "PROVENANCE",
+        "reproduce_command": "glypheion cognate",
+        "figure": "outputs/cognate_decipher_dashboard.png",
+        "test_suite": "tests/test_cognate_decipher.py",
+    },
+    {
+        "phase": "Phase 10",
+        "source": "data/processed/structural_slots_report.json",
+        "dest": "10_structural_slots_and_motifs.json",
+        "title": "Ideogram & Commodity Slot Enrichment, Scribal Motifs & Damaged-Tablet Restorations",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion structural",
+        "figure": None,
+        "test_suite": "tests/test_structural_slots.py",
+    },
+    {
+        "phase": "Phase 10 (TXT)",
+        "source": "outputs/structural_slots_report.txt",
+        "dest": "10_structural_slots_and_motifs.txt",
+        "title": "Plain-Text Ideogram Slots, Motifs & Broken-Clay Restoration Report",
+        "status": "CONFIRMED",
+        "reproduce_command": "glypheion structural",
+        "figure": None,
+        "test_suite": "tests/test_structural_slots.py",
+    },
+]
+
+
+def _render_readme(manifest: dict[str, Any]) -> str:
+    lines = [
+        "# GLYPHEION — Saved Empirical Proof Archive",
+        "",
+        "Every claim on [glypheion.com](https://www.glypheion.com) is backed by a deterministic, zero-LLM proof artifact in this directory. "
+        "All checksums are recorded in [`MANIFEST.json`](./MANIFEST.json) and verified automatically by `pytest tests/test_proofs.py`.",
+        "",
+        f"> **Caveat on Null Language-Family Results:** {manifest['null_result_caveat']}",
+        "",
+        "## Proof Index",
+        "",
+        "| Phase | Proof File | Status | SHA-256 (prefix) | Size | Reproduce |",
+        "| --- | --- | --- | --- | ---: | --- |",
+    ]
+    for item in manifest["proofs"]:
+        kb = item["bytes"] / 1024.0
+        lines.append(
+            f"| {item['phase']} | [`{item['file']}`](./{item['file']}) — {item['title']} | "
+            f"`{item['status']}` | `{item['sha256'][:12]}` | {kb:.1f} KB | `{item['reproduce_command']}` |"
+        )
+
+    lines.extend(
+        [
+            "",
+            "## How to Verify Integrity",
+            "",
+            "```bash",
+            "pytest tests/test_proofs.py",
+            "```",
+            "",
+            "To rebuild this archive from freshly run local pipeline outputs:",
+            "",
+            "```bash",
+            "glypheion export-proofs",
+            "```",
+            "",
+        ]
+    )
+    return "\n".join(lines)
+
+
+def build_proofs_archive(repo_root: Path = Path(".")) -> dict[str, Any]:
+    """Copy all canonical proof artifacts into ``proofs/`` and emit ``MANIFEST.json`` + ``README.md``."""
+    root = repo_root.resolve()
+    proofs_dir = root / "proofs"
+    proofs_dir.mkdir(parents=True, exist_ok=True)
+
+    entries: list[dict[str, Any]] = []
+    total_bytes = 0
+
+    for spec in PROOF_SPECS:
+        src = root / str(spec["source"])
+        if not src.exists():
+            raise FileNotFoundError(f"Missing required proof source: {src}")
+        dest_name = str(spec["dest"])
+        dest = proofs_dir / dest_name
+        shutil.copy2(src, dest)
+
+        raw_text = dest.read_text(encoding="utf-8")
+        for forbidden in FORBIDDEN_LOCAL_PATH_TOKENS:
+            if forbidden in raw_text:
+                raise ValueError(f"Refusing to archive proof containing local path token {forbidden!r}: {dest_name}")
+
+        metrics: dict[str, Any] = {}
+        if dest.suffix == ".json":
+            parsed = json.loads(raw_text)
+            if isinstance(parsed, dict):
+                metrics = _extract_metrics(dest_name, parsed)
+
+        size_bytes = dest.stat().st_size
+        total_bytes += size_bytes
+        entries.append(
+            {
+                "phase": spec["phase"],
+                "file": dest_name,
+                "source_path": spec["source"],
+                "title": spec["title"],
+                "status": spec["status"],
+                "bytes": size_bytes,
+                "sha256": _sha256_file(dest),
+                "reproduce_command": spec["reproduce_command"],
+                "figure": spec["figure"],
+                "test_suite": spec["test_suite"],
+                "headline_metrics": metrics,
+            }
+        )
+
+    manifest: dict[str, Any] = {
+        "schema_version": "1.0",
+        "generated_utc": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "zero_llm_policy": True,
+        "null_result_caveat": NULL_RESULT_CAVEAT,
+        "total_proof_files": len(entries),
+        "total_bytes": total_bytes,
+        "proofs": entries,
+    }
+
+    manifest_path = proofs_dir / "MANIFEST.json"
+    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    readme_path = proofs_dir / "README.md"
+    readme_path.write_text(_render_readme(manifest), encoding="utf-8")
+
+    return manifest
+
+
+def verify_proofs_manifest(proofs_dir: Path = Path("proofs")) -> dict[str, Any]:
+    """Verify every file in ``proofs/MANIFEST.json`` exists, matches SHA-256, and passes hygiene checks."""
+    manifest_path = proofs_dir / "MANIFEST.json"
+    if not manifest_path.exists():
+        raise FileNotFoundError(f"Missing proofs manifest: {manifest_path}")
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if manifest.get("null_result_caveat") != NULL_RESULT_CAVEAT:
+        raise AssertionError("MANIFEST.json is missing the exact verbatim null_result_caveat.")
+
+    checked = 0
+    for item in manifest["proofs"]:
+        fpath = proofs_dir / item["file"]
+        if not fpath.exists():
+            raise FileNotFoundError(f"Proof file listed in MANIFEST.json is missing: {fpath}")
+        actual_sha = _sha256_file(fpath)
+        if actual_sha != item["sha256"]:
+            raise AssertionError(
+                f"SHA-256 mismatch for {item['file']}: expected {item['sha256']}, got {actual_sha}"
+            )
+        raw_text = fpath.read_text(encoding="utf-8")
+        for forbidden in FORBIDDEN_LOCAL_PATH_TOKENS:
+            if forbidden in raw_text:
+                raise AssertionError(f"Local path token {forbidden!r} leaked into {item['file']}")
+        if fpath.suffix == ".json":
+            parsed = json.loads(raw_text)
+            if item["file"] == "09_cognate_decipher_audit.json":
+                fv = parsed["findings_verdicts"]
+                if fv.get("H0_aegean_isolate_consistent") != "NOT REJECTED":
+                    raise AssertionError("Cognate audit proof must mark H0 as NOT REJECTED.")
+                if parsed.get("null_result_caveat") != NULL_RESULT_CAVEAT:
+                    raise AssertionError("Cognate audit proof missing verbatim null_result_caveat.")
+        checked += 1
+
+    return {
+        "verified": True,
+        "files_checked": checked,
+        "total_bytes": manifest["total_bytes"],
+    }

@@ -1,0 +1,1535 @@
+{
+  "libation_formula_msa": {
+    "summary": {
+      "total_ritual_votive_inscriptions": 196,
+      "za_stone_libation_tables": 59,
+      "aligned_formula_inscriptions": 68,
+      "multi_slot_formula_inscriptions": 18,
+      "order_concordance_observed": 1.0,
+      "order_concordance_null_mean": 0.5023,
+      "order_concordance_z_score": 6.76,
+      "order_concordance_p_value": 0.0005,
+      "n_permutations": 2000
+    },
+    "slot_profiles": [
+      {
+        "slot_id": "S1_OPENING_DEDICATION",
+        "label": "S1: Opening Formula",
+        "classification": "site_locked_geographic_or_sanctuary_slot",
+        "attestations": 21,
+        "distinct_forms": 11,
+        "distinct_sanctuaries": 11,
+        "sanctuaries": [
+          "Apodoulou",
+          "Crete",
+          "Iouktas",
+          "Kophinas",
+          "Palaikastro",
+          "Petras",
+          "Psykhro",
+          "Syme",
+          "Thera",
+          "Troullos",
+          "Zakros"
+        ],
+        "normalized_entropy": 0.7459,
+        "site_mi_bits": 1.9729,
+        "site_association_p_value": 0.03998,
+        "top_forms": [
+          {
+            "form": "A-TA-I-*301-WA-JA",
+            "count": 11
+          },
+          {
+            "form": "*301-WA",
+            "count": 1
+          },
+          {
+            "form": "TA-NA-I-*301-U-TI-NU",
+            "count": 1
+          },
+          {
+            "form": "A-NA-TI-*301-WA-JA",
+            "count": 1
+          },
+          {
+            "form": "A-JA",
+            "count": 1
+          },
+          {
+            "form": "A-TA-I-*301-WA-E",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "slot_id": "S2_SANCTUARY_GEO",
+        "label": "S2: Mountain / Sanctuary",
+        "classification": "site_locked_geographic_or_sanctuary_slot",
+        "attestations": 18,
+        "distinct_forms": 15,
+        "distinct_sanctuaries": 8,
+        "sanctuaries": [
+          "Arkhalkhori",
+          "Crete",
+          "Iouktas",
+          "Knossos",
+          "Kophinas",
+          "Nerokurou",
+          "Palaikastro",
+          "Syme"
+        ],
+        "normalized_entropy": 0.9713,
+        "site_mi_bits": 1.1816,
+        "site_association_p_value": 0.164918,
+        "top_forms": [
+          {
+            "form": "I-DA",
+            "count": 3
+          },
+          {
+            "form": "I-DA-MA-TE",
+            "count": 2
+          },
+          {
+            "form": "JA-DI-KI-TU",
+            "count": 1
+          },
+          {
+            "form": "I-NA-I-DA",
+            "count": 1
+          },
+          {
+            "form": "JA-DI-WI",
+            "count": 1
+          },
+          {
+            "form": "TU-RU-SA",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "slot_id": "S3_VARIABLE_DONOR",
+        "label": "S3: Variable / Donor",
+        "classification": "variable_personal_or_donor_slot",
+        "attestations": 33,
+        "distinct_forms": 32,
+        "distinct_sanctuaries": 14,
+        "sanctuaries": [
+          "Arkhalkhori",
+          "Crete",
+          "Iouktas",
+          "Knossos",
+          "Kophinas",
+          "Palaikastro",
+          "Petras",
+          "Phaistos",
+          "Platanos",
+          "Prassa",
+          "Psykhro",
+          "Syme",
+          "Troullos",
+          "Zakros"
+        ],
+        "normalized_entropy": 0.9968,
+        "site_mi_bits": 3.4694,
+        "site_association_p_value": 1.0,
+        "top_forms": [
+          {
+            "form": "JA-JA",
+            "count": 2
+          },
+          {
+            "form": "I-NA-TA-I-ZU-DI-SI-KA",
+            "count": 1
+          },
+          {
+            "form": "JA-TI-*321",
+            "count": 1
+          },
+          {
+            "form": "TA-NU-MU-TI",
+            "count": 1
+          },
+          {
+            "form": "A-PA-KI",
+            "count": 1
+          },
+          {
+            "form": "A-KA-NU-ZA-TI",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "slot_id": "S4_THEONYM_CORE",
+        "label": "S4: Core Formula (SA-SA-RA)",
+        "classification": "liturgical_formula_slot",
+        "attestations": 22,
+        "distinct_forms": 14,
+        "distinct_sanctuaries": 10,
+        "sanctuaries": [
+          "Iouktas",
+          "Knossos",
+          "Malia",
+          "Palaikastro",
+          "Platanos",
+          "Poros Herakleiou",
+          "Prassa",
+          "Psykhro",
+          "Syme",
+          "Troullos"
+        ],
+        "normalized_entropy": 0.8609,
+        "site_mi_bits": 2.0449,
+        "site_association_p_value": 0.307346,
+        "top_forms": [
+          {
+            "form": "JA-SA-SA-RA-ME",
+            "count": 8
+          },
+          {
+            "form": "A-SA-SA-RA-ME",
+            "count": 2
+          },
+          {
+            "form": "SA-RA-ME",
+            "count": 1
+          },
+          {
+            "form": "JA-SA-SA-RA-MA",
+            "count": 1
+          },
+          {
+            "form": "SA-SA-RA-ME",
+            "count": 1
+          },
+          {
+            "form": "JA-SA-RA-A-NA-NE",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "slot_id": "S5_LITURGICAL_VERB",
+        "label": "S5: Liturgical Verb (KA-NA)",
+        "classification": "liturgical_formula_slot",
+        "attestations": 14,
+        "distinct_forms": 11,
+        "distinct_sanctuaries": 7,
+        "sanctuaries": [
+          "Apodoulou",
+          "Iouktas",
+          "Knossos",
+          "Kophinas",
+          "Palaikastro",
+          "Syme",
+          "Troullos"
+        ],
+        "normalized_entropy": 0.9354,
+        "site_mi_bits": 2.067,
+        "site_association_p_value": 0.626687,
+        "top_forms": [
+          {
+            "form": "U-NA-KA-NA-SI",
+            "count": 4
+          },
+          {
+            "form": "U-NA-RU-KA-NA-SI",
+            "count": 1
+          },
+          {
+            "form": "U-NA-A",
+            "count": 1
+          },
+          {
+            "form": "JA-SA-U-NA-KA-NA-SI",
+            "count": 1
+          },
+          {
+            "form": "U-NA-RU-KA-NA-TI",
+            "count": 1
+          },
+          {
+            "form": "U-NA-RU-KA-JA-SI",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "slot_id": "S6_RITUAL_CLAUSE",
+        "label": "S6: Clause (I-PI-NA)",
+        "classification": "invariant_liturgical_frame",
+        "attestations": 11,
+        "distinct_forms": 5,
+        "distinct_sanctuaries": 8,
+        "sanctuaries": [
+          "Apodoulou",
+          "Iouktas",
+          "Kophinas",
+          "Palaikastro",
+          "Petras",
+          "Phaistos",
+          "Troullos",
+          "Vrysinas"
+        ],
+        "normalized_entropy": 0.8043,
+        "site_mi_bits": 1.6172,
+        "site_association_p_value": 0.265867,
+        "top_forms": [
+          {
+            "form": "I-PI-NA-MA",
+            "count": 6
+          },
+          {
+            "form": "I-PI-NA-MI-NA",
+            "count": 2
+          },
+          {
+            "form": "TA-NA-MA-JE",
+            "count": 1
+          },
+          {
+            "form": "WA-PI-TI-NA-RA2",
+            "count": 1
+          },
+          {
+            "form": "I-PI",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "slot_id": "S7_CLOSING",
+        "label": "S7: Closing (SI-RU-TE)",
+        "classification": "site_locked_geographic_or_sanctuary_slot",
+        "attestations": 19,
+        "distinct_forms": 13,
+        "distinct_sanctuaries": 16,
+        "sanctuaries": [
+          "Crete",
+          "Haghia Triada",
+          "Iouktas",
+          "Kophinas",
+          "Kythera",
+          "Miletos",
+          "Milos",
+          "Palaikastro",
+          "Phaistos",
+          "Syme",
+          "Tel Haror",
+          "Thera",
+          "Troullos",
+          "Tylissos",
+          "Vrysinas",
+          "Zakros"
+        ],
+        "normalized_entropy": 0.8684,
+        "site_mi_bits": 3.1084,
+        "site_association_p_value": 0.034483,
+        "top_forms": [
+          {
+            "form": "SI-RU-TE",
+            "count": 7
+          },
+          {
+            "form": "SI-PU",
+            "count": 1
+          },
+          {
+            "form": "DA-MA-TE",
+            "count": 1
+          },
+          {
+            "form": "KI-RU",
+            "count": 1
+          },
+          {
+            "form": "I-JA-TE",
+            "count": 1
+          },
+          {
+            "form": "SI-RU",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "aligned_matrix": [
+      {
+        "inscription_id": "PKZa11",
+        "site": "Palaikastro",
+        "is_za": true,
+        "fixed_slots_matched": 6,
+        "nw_score": 18.925,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-E",
+          "S2_SANCTUARY_GEO": "A-DI-KI-TE-TE",
+          "S3_VARIABLE_DONOR": "PI-TE-RI / A-KO-A-NE",
+          "S4_THEONYM_CORE": "A-SA-SA-RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-RU-KA-NA-TI",
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MI-NA",
+          "S7_CLOSING": "SI-RU"
+        }
+      },
+      {
+        "inscription_id": "IOZa2",
+        "site": "Iouktas",
+        "is_za": true,
+        "fixed_slots_matched": 6,
+        "nw_score": 18.1,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S2_SANCTUARY_GEO": "JA-DI-KI-TU",
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-KA-NA-SI",
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MA",
+          "S7_CLOSING": "SI-RU-TE"
+        }
+      },
+      {
+        "inscription_id": "TLZa1",
+        "site": "Troullos",
+        "is_za": true,
+        "fixed_slots_matched": 5,
+        "nw_score": 15.9,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S3_VARIABLE_DONOR": "O-SU-QA-RE",
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-KA-NA",
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MA",
+          "S7_CLOSING": "SI-RU-TE"
+        }
+      },
+      {
+        "inscription_id": "KOZa1",
+        "site": "Kophinas",
+        "is_za": true,
+        "fixed_slots_matched": 5,
+        "nw_score": 15.55,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S2_SANCTUARY_GEO": "TU-RU-SA",
+          "S3_VARIABLE_DONOR": "DU-*314-RE",
+          "S5_LITURGICAL_VERB": "U-NA-KA-NA-SI",
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MA",
+          "S7_CLOSING": "SI-RU-TE"
+        }
+      },
+      {
+        "inscription_id": "PKZa12",
+        "site": "Palaikastro",
+        "is_za": true,
+        "fixed_slots_matched": 4,
+        "nw_score": 9.1,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S2_SANCTUARY_GEO": "A-DI-KI-TE",
+          "S4_THEONYM_CORE": "RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-RU-KA-JA-SI"
+        }
+      },
+      {
+        "inscription_id": "SYZa3",
+        "site": "Syme",
+        "is_za": true,
+        "fixed_slots_matched": 3,
+        "nw_score": 8.7,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S5_LITURGICAL_VERB": "SE-KA-NA-SI",
+          "S7_CLOSING": "SI-RU-TE"
+        }
+      },
+      {
+        "inscription_id": "PKZa8",
+        "site": "Palaikastro",
+        "is_za": true,
+        "fixed_slots_matched": 3,
+        "nw_score": 8.65,
+        "slots": {
+          "S2_SANCTUARY_GEO": "JA-DI-KI-TE-TE-*307-PU2-RE",
+          "S3_VARIABLE_DONOR": "TU-ME-I",
+          "S5_LITURGICAL_VERB": "JA-SA-U-NA-KA-NA-SI",
+          "S6_RITUAL_CLAUSE": "I-PI"
+        }
+      },
+      {
+        "inscription_id": "SYZa2",
+        "site": "Syme",
+        "is_za": true,
+        "fixed_slots_matched": 3,
+        "nw_score": 8.65,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S2_SANCTUARY_GEO": "JA-SU-MA-TU-OLIV",
+          "S5_LITURGICAL_VERB": "U-NA-KA-NA-SI-OLE"
+        }
+      },
+      {
+        "inscription_id": "IOZa6",
+        "site": "Iouktas",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 6.45,
+        "slots": {
+          "S1_OPENING_DEDICATION": "TA-NA-I-*301-U-TI-NU",
+          "S3_VARIABLE_DONOR": "I-NA-TA-I-ZU-DI-SI-KA",
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME"
+        }
+      },
+      {
+        "inscription_id": "PSZa2",
+        "site": "Psykhro",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 6.1,
+        "slots": {
+          "S1_OPENING_DEDICATION": "TA-NA-I-*301-TI",
+          "S3_VARIABLE_DONOR": "𐄌-JA-TI",
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME"
+        }
+      },
+      {
+        "inscription_id": "IOZa16",
+        "site": "Iouktas",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 5.55,
+        "slots": {
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-RU-KA-NA-SI"
+        }
+      },
+      {
+        "inscription_id": "IOZa9",
+        "site": "Iouktas",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 5.55,
+        "slots": {
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-KA-NA-SI"
+        }
+      },
+      {
+        "inscription_id": "PKZa27",
+        "site": "Palaikastro",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 5.55,
+        "slots": {
+          "S4_THEONYM_CORE": "JA-SA-SA-RA-ME",
+          "S5_LITURGICAL_VERB": "U-NA-KA-NA-SI"
+        }
+      },
+      {
+        "inscription_id": "SYZa1",
+        "site": "Syme",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 5.55,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S2_SANCTUARY_GEO": "I-DA-MI"
+        }
+      },
+      {
+        "inscription_id": "IOZa15",
+        "site": "Iouktas",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 5.25,
+        "slots": {
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MA",
+          "S7_CLOSING": "SI-RU-TE"
+        }
+      },
+      {
+        "inscription_id": "VRYZa1",
+        "site": "Vrysinas",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 5.25,
+        "slots": {
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MA",
+          "S7_CLOSING": "SI-RU-TE"
+        }
+      },
+      {
+        "inscription_id": "CRZg4",
+        "site": "Crete",
+        "is_za": false,
+        "fixed_slots_matched": 2,
+        "nw_score": 3.083,
+        "slots": {
+          "S2_SANCTUARY_GEO": "I-DA-DA",
+          "S7_CLOSING": "A-RO-TE"
+        }
+      },
+      {
+        "inscription_id": "APZa2",
+        "site": "Apodoulou",
+        "is_za": true,
+        "fixed_slots_matched": 2,
+        "nw_score": 2.2,
+        "slots": {
+          "S5_LITURGICAL_VERB": "NA-SI",
+          "S6_RITUAL_CLAUSE": "I-PI-NA-MA"
+        }
+      },
+      {
+        "inscription_id": "SYZa4",
+        "site": "Syme",
+        "is_za": true,
+        "fixed_slots_matched": 1,
+        "nw_score": 3.225,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S3_VARIABLE_DONOR": "JA-I-NWA-ZA / PA3-NI-WI"
+        }
+      },
+      {
+        "inscription_id": "IOZa7",
+        "site": "Iouktas",
+        "is_za": true,
+        "fixed_slots_matched": 1,
+        "nw_score": 3.0,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S3_VARIABLE_DONOR": "JA-TI-*321"
+        }
+      },
+      {
+        "inscription_id": "SYZa8",
+        "site": "Syme",
+        "is_za": true,
+        "fixed_slots_matched": 1,
+        "nw_score": 3.0,
+        "slots": {
+          "S1_OPENING_DEDICATION": "A-TA-I-*301-WA-JA",
+          "S3_VARIABLE_DONOR": "JA-JA"
+        }
+      },
+      {
+        "inscription_id": "PRZa1",
+        "site": "Prassa",
+        "is_za": true,
+        "fixed_slots_matched": 1,
+        "nw_score": 2.925,
+        "slots": {
+          "S3_VARIABLE_DONOR": "TA-NA-SU-TE-KE / SE-TO-I-JA",
+          "S4_THEONYM_CORE": "A-SA-SA-*802-ME"
+        }
+      },
+      {
+        "inscription_id": "KNZb40",
+        "site": "Knossos",
+        "is_za": false,
+        "fixed_slots_matched": 1,
+        "nw_score": 2.7,
+        "slots": {
+          "S3_VARIABLE_DONOR": "A-PA-KI",
+          "S5_LITURGICAL_VERB": "U-NA-A"
+        }
+      },
+      {
+        "inscription_id": "PKZa14",
+        "site": "Palaikastro",
+        "is_za": true,
+        "fixed_slots_matched": 1,
+        "nw_score": 2.7,
+        "slots": {
+          "S3_VARIABLE_DONOR": "TU-ME",
+          "S4_THEONYM_CORE": "JA-SA-SA"
+        }
+      },
+      {
+        "inscription_id": "PKZa18",
+        "site": "Palaikastro",
+        "is_za": true,
+        "fixed_slots_matched": 1,
+        "nw_score": 2.7,
+        "slots": {
+          "S2_SANCTUARY_GEO": "I-DA",
+          "S3_VARIABLE_DONOR": "JA-JA"
+        }
+      }
+    ],
+    "grammatical_agreement": [
+      {
+        "pattern": "Concordant JA- / A- prefix flip across S2 (Mountain) & S4 (Deity)",
+        "tablets_observed": [
+          {
+            "inscription_id": "PKZa11",
+            "site": "Palaikastro",
+            "slot1": "A-TA-I-*301-WA-E",
+            "slot2": "A-DI-KI-TE-TE",
+            "slot4": "A-SA-SA-RA-ME",
+            "slot5": "U-NA-RU-KA-NA-TI",
+            "slot6": "I-PI-NA-MI-NA",
+            "prefix_s2": "A-",
+            "prefix_s4": "A-",
+            "concordant": true
+          },
+          {
+            "inscription_id": "IOZa2",
+            "site": "Iouktas",
+            "slot1": "A-TA-I-*301-WA-JA",
+            "slot2": "JA-DI-KI-TU",
+            "slot4": "JA-SA-SA-RA-ME",
+            "slot5": "U-NA-KA-NA-SI",
+            "slot6": "I-PI-NA-MA",
+            "prefix_s2": "JA-",
+            "prefix_s4": "JA-",
+            "concordant": true
+          },
+          {
+            "inscription_id": "PKZa12",
+            "site": "Palaikastro",
+            "slot1": "A-TA-I-*301-WA-JA",
+            "slot2": "A-DI-KI-TE",
+            "slot4": "RA-ME",
+            "slot5": "U-NA-RU-KA-JA-SI",
+            "slot6": "",
+            "prefix_s2": "A-",
+            "prefix_s4": "OTHER",
+            "concordant": false
+          }
+        ],
+        "concordant_count": 2,
+        "total_paired_tablets": 3
+      },
+      {
+        "pattern": "Slot 5 Verb/Template Infix (-RU-) & Suffix (-SI / -TI / -Ø) Paradigm",
+        "attested_forms": [
+          "JA-SA-U-NA-KA-NA-SI",
+          "NA-SI",
+          "SE-KA-NA-SI",
+          "U-NA-A",
+          "U-NA-KA",
+          "U-NA-KA-NA",
+          "U-NA-KA-NA-SI",
+          "U-NA-KA-NA-SI-OLE",
+          "U-NA-RU-KA-JA-SI",
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ],
+        "infix_ru_forms": [
+          "U-NA-RU-KA-JA-SI",
+          "U-NA-RU-KA-NA-SI",
+          "U-NA-RU-KA-NA-TI"
+        ],
+        "suffix_alternations": {
+          "-SI": [
+            "JA-SA-U-NA-KA-NA-SI",
+            "NA-SI",
+            "SE-KA-NA-SI",
+            "U-NA-KA-NA-SI",
+            "U-NA-RU-KA-JA-SI",
+            "U-NA-RU-KA-NA-SI"
+          ],
+          "-TI": [
+            "U-NA-RU-KA-NA-TI"
+          ],
+          "-Ø": [
+            "U-NA-A",
+            "U-NA-KA",
+            "U-NA-KA-NA",
+            "U-NA-KA-NA-SI-OLE"
+          ]
+        }
+      },
+      {
+        "pattern": "Multi-Slot Morphological Shift (PKZa11 vs Canonical IOZa2/KOZa1/TLZa1)",
+        "canonical_template": "A-TA-I-*301-WA-JA · JA-DI-KI-TU · JA-SA-SA-RA-ME · U-NA-KA-NA-SI · I-PI-NA-MA · SI-RU-TE",
+        "shifted_template_pkza11": "A-TA-I-*301-WA-E · A-DI-KI-TE-TE · A-SA-SA-RA-ME · U-NA-RU-KA-NA-TI · I-PI-NA-MI-NA · SI-RU-[TE]",
+        "syntactic_inference": "Rigid clause-initial dedication verb (V-initial / VSO-compatible) followed by locative/sanctuary -> donor -> deity -> secondary liturgical clauses"
+      }
+    ]
+  },
+  "semantic_anchor_test": {
+    "summary": {
+      "total_semantic_anchors": 32,
+      "vessel_anchors": [
+        "TI-SA",
+        "PU-KO",
+        "QA-PA3",
+        "SU-PU",
+        "KA-RO-PA3",
+        "SU-PA3-RA",
+        "PA-TA-QE",
+        "DA-RO-PA"
+      ],
+      "n_permutations": 2000,
+      "any_stratum_passed_p01": true,
+      "best_stratum": "Pre-Greek Substrate",
+      "best_p_value": 0.005997
+    },
+    "anchors": [
+      {
+        "word": "TI-SA",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (TI-SA)",
+        "pmi": null
+      },
+      {
+        "word": "PU-KO",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (PU-KO)",
+        "pmi": null
+      },
+      {
+        "word": "QA-PA3",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (*815-QA-PA₃)",
+        "pmi": null
+      },
+      {
+        "word": "SU-PU",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (*415-VS-SU-PU)",
+        "pmi": null
+      },
+      {
+        "word": "KA-RO-PA3",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (*416-VS-KA-RO-PA₃)",
+        "pmi": null
+      },
+      {
+        "word": "SU-PA3-RA",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (*815-SU-PA₃-RA)",
+        "pmi": null
+      },
+      {
+        "word": "PA-TA-QE",
+        "category": "vessel",
+        "evidence": "HT31 vessel picture label (*815-PA-TA-QE)",
+        "pmi": null
+      },
+      {
+        "word": "DA-RO-PA",
+        "category": "vessel",
+        "evidence": "HT38 vessel picture label (DA-RO-PA)",
+        "pmi": null
+      },
+      {
+        "word": "A-SI-JA-KA",
+        "category": "wine",
+        "evidence": "High-PMI wine header (2 tablets)",
+        "pmi": 5.225
+      },
+      {
+        "word": "KI-RI-TA2",
+        "category": "wine",
+        "evidence": "High-PMI wine header (2 tablets)",
+        "pmi": 5.225
+      },
+      {
+        "word": "TI-TI-KU",
+        "category": "wine",
+        "evidence": "High-PMI wine header (2 tablets)",
+        "pmi": 5.225
+      },
+      {
+        "word": "SA-RO",
+        "category": "wine",
+        "evidence": "High-PMI wine header (3 tablets)",
+        "pmi": 4.81
+      },
+      {
+        "word": "SA-RA2",
+        "category": "wine",
+        "evidence": "High-PMI wine header (6 tablets)",
+        "pmi": 4.003
+      },
+      {
+        "word": "KI-RI-TA2",
+        "category": "oil",
+        "evidence": "High-PMI oil header (2 tablets)",
+        "pmi": 5.62
+      },
+      {
+        "word": "SA-RA2",
+        "category": "oil",
+        "evidence": "High-PMI oil header (2 tablets)",
+        "pmi": 2.812
+      },
+      {
+        "word": "A-PA-RA-NE",
+        "category": "grain",
+        "evidence": "High-PMI grain header (2 tablets)",
+        "pmi": 4.306
+      },
+      {
+        "word": "A-SI-JA-KA",
+        "category": "grain",
+        "evidence": "High-PMI grain header (2 tablets)",
+        "pmi": 4.306
+      },
+      {
+        "word": "KI-RI-TA2",
+        "category": "grain",
+        "evidence": "High-PMI grain header (2 tablets)",
+        "pmi": 4.306
+      },
+      {
+        "word": "SA-RA2",
+        "category": "grain",
+        "evidence": "High-PMI grain header (10 tablets)",
+        "pmi": 3.821
+      },
+      {
+        "word": "MI-NU-TE",
+        "category": "grain",
+        "evidence": "High-PMI grain header (2 tablets)",
+        "pmi": 3.721
+      },
+      {
+        "word": "A-PA-RA-NE",
+        "category": "figs",
+        "evidence": "High-PMI figs header (2 tablets)",
+        "pmi": 4.683
+      },
+      {
+        "word": "A-SI-JA-KA",
+        "category": "figs",
+        "evidence": "High-PMI figs header (2 tablets)",
+        "pmi": 4.683
+      },
+      {
+        "word": "KI-RI-TA2",
+        "category": "figs",
+        "evidence": "High-PMI figs header (2 tablets)",
+        "pmi": 4.683
+      },
+      {
+        "word": "SA-RA2",
+        "category": "figs",
+        "evidence": "High-PMI figs header (8 tablets)",
+        "pmi": 3.876
+      },
+      {
+        "word": "KA-PA",
+        "category": "figs",
+        "evidence": "High-PMI figs header (2 tablets)",
+        "pmi": 3.683
+      },
+      {
+        "word": "KA-U-DE-TA",
+        "category": "wine",
+        "evidence": "HT 13 line 1 VIN (wine) header",
+        "pmi": null
+      },
+      {
+        "word": "KU-RO",
+        "category": "totals",
+        "evidence": "Verified summation total (35 tablets)",
+        "pmi": null
+      },
+      {
+        "word": "PO-TO-KU-RO",
+        "category": "totals",
+        "evidence": "Verified grand total (HT 122b, HT 131b)",
+        "pmi": null
+      },
+      {
+        "word": "KI-RO",
+        "category": "totals",
+        "evidence": "Verified deficit/owed marker (13 tablets)",
+        "pmi": null
+      },
+      {
+        "word": "JA-DI-KI-TU",
+        "category": "ritual",
+        "evidence": "IOZa2 mountain sanctuary formula",
+        "pmi": null
+      },
+      {
+        "word": "I-DA-A",
+        "category": "ritual",
+        "evidence": "KOZa1 mountain sanctuary formula",
+        "pmi": null
+      },
+      {
+        "word": "JA-SA-SA-RA-ME",
+        "category": "ritual",
+        "evidence": "Pan-Cretan Za stone libation theonym/formula",
+        "pmi": null
+      }
+    ],
+    "strata_comparison": [
+      {
+        "stratum": "Pre-Greek Substrate",
+        "reference_lexicon_size": 35,
+        "anchors_evaluated": 32,
+        "observed_mean_similarity": 0.4293,
+        "null_mean_similarity": 0.3795,
+        "null_std": 0.0186,
+        "z_score": 2.68,
+        "p_value": 0.005997,
+        "passed_p_01": true,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "I-DA-A",
+            "category": "ritual",
+            "ref_root": "ida",
+            "ref_gloss": "Mt. Ida (Pre-Greek)",
+            "similarity": 1.0,
+            "evidence": "KOZa1 mountain sanctuary formula"
+          },
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "patane",
+            "ref_gloss": "flat dish/bowl (Beekes)",
+            "similarity": 0.7583,
+            "evidence": "HT31 vessel picture label (*815-PA-TA-QE)"
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "karabos",
+            "ref_gloss": "vessel/shell (Furnee)",
+            "similarity": 0.7225,
+            "evidence": "HT31 vessel picture label (*416-VS-KA-RO-PA₃)"
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "krithe",
+            "ref_gloss": "barley (Pre-Greek)",
+            "similarity": 0.6538,
+            "evidence": "High-PMI grain header (2 tablets)"
+          },
+          {
+            "la_word": "JA-DI-KI-TU",
+            "category": "ritual",
+            "ref_root": "dikte",
+            "ref_gloss": "Mt. Dikte (Pre-Greek)",
+            "similarity": 0.6434,
+            "evidence": "IOZa2 mountain sanctuary formula"
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.6162,
+            "evidence": "High-PMI wine header (6 tablets)"
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "depas",
+            "ref_gloss": "goblet/cup (Beekes)",
+            "similarity": 0.5695,
+            "evidence": "HT31 vessel picture label (TI-SA)"
+          },
+          {
+            "la_word": "SA-RO",
+            "category": "wine",
+            "ref_root": "sikera",
+            "ref_gloss": "fermented drink",
+            "similarity": 0.5658,
+            "evidence": "High-PMI wine header (3 tablets)"
+          }
+        ]
+      },
+      {
+        "stratum": "Hurrian",
+        "reference_lexicon_size": 24,
+        "anchors_evaluated": 32,
+        "observed_mean_similarity": 0.464,
+        "null_mean_similarity": 0.4111,
+        "null_std": 0.025,
+        "z_score": 2.12,
+        "p_value": 0.02099,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.9244,
+            "evidence": "HT31 vessel picture label (*815-QA-PA₃)"
+          },
+          {
+            "la_word": "KU-RO",
+            "category": "totals",
+            "ref_root": "kuri",
+            "ref_gloss": "portion/deficit (Hurr.)",
+            "similarity": 0.9244,
+            "evidence": "Verified summation total (35 tablets)"
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "turubi",
+            "ref_gloss": "jar (Hurr.)",
+            "similarity": 0.8488,
+            "evidence": "HT38 vessel picture label (DA-RO-PA)"
+          },
+          {
+            "la_word": "KI-RO",
+            "category": "totals",
+            "ref_root": "kuri",
+            "ref_gloss": "portion/deficit (Hurr.)",
+            "similarity": 0.8488,
+            "evidence": "Verified deficit/owed marker (13 tablets)"
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.8075,
+            "evidence": "HT31 vessel picture label (*815-SU-PA₃-RA)"
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapli",
+            "ref_gloss": "bowl/cup (Hurr.)",
+            "similarity": 0.619,
+            "evidence": "HT31 vessel picture label (*415-VS-SU-PU)"
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kappu",
+            "ref_gloss": "bowl (Hurr./Akk.)",
+            "similarity": 0.6162,
+            "evidence": "HT31 vessel picture label (*416-VS-KA-RO-PA₃)"
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "oil",
+            "ref_root": "hasari",
+            "ref_gloss": "fine oil (Hurr.)",
+            "similarity": 0.6162,
+            "evidence": "High-PMI oil header (2 tablets)"
+          }
+        ]
+      },
+      {
+        "stratum": "Anatolian (Luwian/Hittite)",
+        "reference_lexicon_size": 28,
+        "anchors_evaluated": 32,
+        "observed_mean_similarity": 0.4473,
+        "null_mean_similarity": 0.4049,
+        "null_std": 0.0226,
+        "z_score": 1.88,
+        "p_value": 0.035982,
+        "passed_p_01": false,
+        "passed_p_05": true,
+        "top_matches": [
+          {
+            "la_word": "KU-RO",
+            "category": "totals",
+            "ref_root": "kuru",
+            "ref_gloss": "hostile/shortfall (Hitt.)",
+            "similarity": 0.9244,
+            "evidence": "Verified summation total (35 tablets)"
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.8488,
+            "evidence": "HT31 vessel picture label (*815-QA-PA₃)"
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapi",
+            "ref_gloss": "bowl (Anat.)",
+            "similarity": 0.8488,
+            "evidence": "HT31 vessel picture label (*415-VS-SU-PU)"
+          },
+          {
+            "la_word": "KI-RO",
+            "category": "totals",
+            "ref_root": "kuru",
+            "ref_gloss": "hostile/shortfall (Hitt.)",
+            "similarity": 0.8488,
+            "evidence": "Verified deficit/owed marker (13 tablets)"
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "huppar",
+            "ref_gloss": "bowl/terrine (Hitt.)",
+            "similarity": 0.6667,
+            "evidence": "HT31 vessel picture label (*815-SU-PA₃-RA)"
+          },
+          {
+            "la_word": "KI-RI-TA2",
+            "category": "grain",
+            "ref_root": "kanta",
+            "ref_gloss": "wheat (Hitt.)",
+            "similarity": 0.6162,
+            "evidence": "High-PMI grain header (2 tablets)"
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "tapas",
+            "ref_gloss": "bowl/vessel (Luw.)",
+            "similarity": 0.5695,
+            "evidence": "HT31 vessel picture label (TI-SA)"
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kupi",
+            "ref_gloss": "cup/vessel (Hitt.)",
+            "similarity": 0.5658,
+            "evidence": "HT31 vessel picture label (*416-VS-KA-RO-PA₃)"
+          }
+        ]
+      },
+      {
+        "stratum": "Northwest Semitic (Ugaritic)",
+        "reference_lexicon_size": 27,
+        "anchors_evaluated": 32,
+        "observed_mean_similarity": 0.5057,
+        "null_mean_similarity": 0.4739,
+        "null_std": 0.0276,
+        "z_score": 1.15,
+        "p_value": 0.123438,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "PA-TA-QE",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.9496,
+            "evidence": "HT31 vessel picture label (*815-PA-TA-QE)"
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sappu",
+            "ref_gloss": "bowl/basin (Ug. sp)",
+            "similarity": 0.9244,
+            "evidence": "HT31 vessel picture label (*415-VS-SU-PU)"
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "saaru",
+            "ref_gloss": "barley (Sem.)",
+            "similarity": 0.9244,
+            "evidence": "High-PMI grain header (10 tablets)"
+          },
+          {
+            "la_word": "KU-RO",
+            "category": "totals",
+            "ref_root": "kullu",
+            "ref_gloss": "all/total (Ug. kl)",
+            "similarity": 0.9244,
+            "evidence": "Verified summation total (35 tablets)"
+          },
+          {
+            "la_word": "KI-RO",
+            "category": "totals",
+            "ref_root": "gira",
+            "ref_gloss": "deficit/reduction (Sem. gr)",
+            "similarity": 0.9244,
+            "evidence": "Verified deficit/owed marker (13 tablets)"
+          },
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "qubu",
+            "ref_gloss": "cup/chalice (Ug. qb)",
+            "similarity": 0.8488,
+            "evidence": "HT31 vessel picture label (*815-QA-PA₃)"
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "qalla",
+            "ref_gloss": "jug/pot (Sem.)",
+            "similarity": 0.6667,
+            "evidence": "HT31 vessel picture label (*416-VS-KA-RO-PA₃)"
+          },
+          {
+            "la_word": "PU-KO",
+            "category": "vessel",
+            "ref_root": "pataka",
+            "ref_gloss": "dish/vessel (Sem.)",
+            "similarity": 0.5658,
+            "evidence": "HT31 vessel picture label (PU-KO)"
+          }
+        ]
+      },
+      {
+        "stratum": "Egyptian (Middle/New Kingdom)",
+        "reference_lexicon_size": 25,
+        "anchors_evaluated": 32,
+        "observed_mean_similarity": 0.3327,
+        "null_mean_similarity": 0.3401,
+        "null_std": 0.0247,
+        "z_score": -0.3,
+        "p_value": 0.623688,
+        "passed_p_01": false,
+        "passed_p_05": false,
+        "top_matches": [
+          {
+            "la_word": "QA-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.9244,
+            "evidence": "HT31 vessel picture label (*815-QA-PA₃)"
+          },
+          {
+            "la_word": "KA-RO-PA3",
+            "category": "vessel",
+            "ref_root": "kapu",
+            "ref_gloss": "incense bowl (Eg. k3p)",
+            "similarity": 0.6162,
+            "evidence": "HT31 vessel picture label (*416-VS-KA-RO-PA₃)"
+          },
+          {
+            "la_word": "SU-PU",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.6025,
+            "evidence": "HT31 vessel picture label (*415-VS-SU-PU)"
+          },
+          {
+            "la_word": "SU-PA3-RA",
+            "category": "vessel",
+            "ref_root": "sapt",
+            "ref_gloss": "vessel (Eg.)",
+            "similarity": 0.5246,
+            "evidence": "HT31 vessel picture label (*815-SU-PA₃-RA)"
+          },
+          {
+            "la_word": "KA-PA",
+            "category": "figs",
+            "ref_root": "dab",
+            "ref_gloss": "fig (Eg. d3b)",
+            "similarity": 0.5,
+            "evidence": "High-PMI figs header (2 tablets)"
+          },
+          {
+            "la_word": "TI-SA",
+            "category": "vessel",
+            "ref_root": "deseret",
+            "ref_gloss": "red jar (Eg. dsrt)",
+            "similarity": 0.4529,
+            "evidence": "HT31 vessel picture label (TI-SA)"
+          },
+          {
+            "la_word": "SA-RA2",
+            "category": "grain",
+            "ref_root": "shema",
+            "ref_gloss": "Upper Eg. grain (Eg. sm)",
+            "similarity": 0.4195,
+            "evidence": "High-PMI grain header (10 tablets)"
+          },
+          {
+            "la_word": "DA-RO-PA",
+            "category": "vessel",
+            "ref_root": "deseret",
+            "ref_gloss": "red jar (Eg. dsrt)",
+            "similarity": 0.4096,
+            "evidence": "HT38 vessel picture label (DA-RO-PA)"
+          }
+        ]
+      }
+    ]
+  },
+  "typological_fingerprint": {
+    "linear_a_invariants": {
+      "prefix_to_suffix_ratio": 0.765,
+      "prefix_productivity": 267,
+      "suffix_productivity": 349,
+      "vowel_harmony_mi_bits": 0.0182,
+      "vowel_harmony_null_mean_bits": 0.015,
+      "vowel_harmony_z_score": 0.6,
+      "vowel_harmony_p_value": 0.249875,
+      "same_vowel_transition_rate": 0.2304,
+      "same_vowel_null_mean": 0.2659,
+      "vowel_transition_matrix_5x5": [
+        [
+          110,
+          91,
+          72,
+          11,
+          53
+        ],
+        [
+          31,
+          16,
+          27,
+          4,
+          16
+        ],
+        [
+          95,
+          37,
+          38,
+          6,
+          27
+        ],
+        [
+          10,
+          8,
+          8,
+          0,
+          4
+        ],
+        [
+          53,
+          28,
+          33,
+          4,
+          21
+        ]
+      ],
+      "vowel_labels": [
+        "A",
+        "E",
+        "I",
+        "O",
+        "U"
+      ],
+      "cv_reduplication_rate": 0.0413,
+      "cv_reduplication_null_mean": 0.0456,
+      "cv_reduplication_z_score": -0.64,
+      "cv_reduplication_p_value": 0.767616,
+      "reduplication_examples": [
+        "*301-*301",
+        "*312-TE-TE",
+        "A-DI-KI-TE-TE",
+        "A-SA-SA-*802-ME",
+        "A-SA-SA-RA",
+        "A-SA-SA-RA-ME",
+        "DA-DA",
+        "DI-DI",
+        "DI-DI-KA-SE",
+        "DI-DI-KO-RA-ME-TA2",
+        "DI-DI-ZA-KE",
+        "I-DA-DA",
+        "I-TI-TI-KU-NI",
+        "JA-DI-KI-TE-TE-*307-PU2-RE",
+        "JA-DI-KI-TE-TE-DU-PU2-RE"
+      ],
+      "mean_word_len_all": 3.068,
+      "var_word_len_all": 1.754,
+      "mean_word_len_admin": 2.98,
+      "mean_word_len_za_ritual": 3.776,
+      "pure_vowel_onset_rate": 0.2246,
+      "final_vowel_entropy_norm": 0.8897,
+      "final_vowel_distribution": {
+        "A": 0.3649,
+        "E": 0.2234,
+        "I": 0.2316,
+        "O": 0.0304,
+        "U": 0.1497
+      },
+      "zipf_exponent": 0.4316,
+      "type_token_ratio": 0.729
+    },
+    "linear_b_matched_bootstrap": {
+      "prefix_to_suffix_ratio": 0.8229,
+      "vowel_harmony_mi_bits": 0.0939,
+      "cv_reduplication_rate": 0.0236,
+      "mean_word_len": 3.4421,
+      "pure_vowel_onset_rate": 0.3021,
+      "final_vowel_entropy_norm": 0.8512,
+      "type_token_ratio": 0.5293,
+      "zipf_exponent": 0.6237
+    },
+    "typological_rankings": [
+      {
+        "language": "Hattic",
+        "family": "Isolate (Anatolia)",
+        "euclidean_distance": 1.9911,
+        "cosine_similarity": 0.5256,
+        "prefix_suffix_ratio_ref": 0.85,
+        "compatibility": "high_typological_fit",
+        "notes": "Heavy prefixing + suffixing template morphology; non-harmonic"
+      },
+      {
+        "language": "Northwest Semitic (Ugaritic)",
+        "family": "Afroasiatic (Semitic)",
+        "euclidean_distance": 2.157,
+        "cosine_similarity": 0.3602,
+        "prefix_suffix_ratio_ref": 0.6,
+        "compatibility": "moderate_fit",
+        "notes": "Prefix + suffix verbal templates; triconsonantal roots; non-harmonic"
+      },
+      {
+        "language": "Egyptian",
+        "family": "Afroasiatic (Egyptian)",
+        "euclidean_distance": 2.3778,
+        "cosine_similarity": 0.3343,
+        "prefix_suffix_ratio_ref": 0.45,
+        "compatibility": "moderate_fit",
+        "notes": "Mixed prefix/suffix morphology with notable root reduplication"
+      },
+      {
+        "language": "Sumerian",
+        "family": "Isolate (Mesopotamia)",
+        "euclidean_distance": 3.5398,
+        "cosine_similarity": 0.2075,
+        "prefix_suffix_ratio_ref": 0.75,
+        "compatibility": "structurally_incompatible",
+        "notes": "Heavy verbal prefix chains + nominal suffixes; high reduplication; mild harmony"
+      },
+      {
+        "language": "Anatolian (Luwian)",
+        "family": "Indo-European (Anatolian)",
+        "euclidean_distance": 3.8058,
+        "cosine_similarity": -0.4469,
+        "prefix_suffix_ratio_ref": 0.12,
+        "compatibility": "structurally_incompatible",
+        "notes": "Overwhelmingly suffixing with Wackernagel clitic chains; near-zero prefixes"
+      },
+      {
+        "language": "Anatolian (Hittite)",
+        "family": "Indo-European (Anatolian)",
+        "euclidean_distance": 4.4058,
+        "cosine_similarity": -0.5016,
+        "prefix_suffix_ratio_ref": 0.1,
+        "compatibility": "structurally_incompatible",
+        "notes": "Strongly suffixing fusional IE; almost no nominal/verbal prefixes"
+      },
+      {
+        "language": "Mycenaean Greek (Linear B matched)",
+        "family": "Indo-European (Greek — Empirical Bootstrap)",
+        "euclidean_distance": 4.6622,
+        "cosine_similarity": -0.2636,
+        "prefix_suffix_ratio_ref": 0.823,
+        "compatibility": "structurally_incompatible",
+        "notes": "Directly measured from 30 matched N=1721 Linear B bootstraps"
+      },
+      {
+        "language": "Hurrian",
+        "family": "Hurro-Urartian",
+        "euclidean_distance": 5.0428,
+        "cosine_similarity": -0.4345,
+        "prefix_suffix_ratio_ref": 0.04,
+        "compatibility": "structurally_incompatible",
+        "notes": "Strictly suffixing ergative agglutinative (virtually zero prefixes); long words"
+      }
+    ]
+  }
+}

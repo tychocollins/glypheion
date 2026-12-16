@@ -1,0 +1,4375 @@
+{
+  "metadata": {
+    "module": "glypheion.engine.structural_slots",
+    "zero_llm_verified": true,
+    "corpus_path": "data/processed/linear_a.jsonl",
+    "inscriptions_loaded": 1721,
+    "sigla_documents_loaded": 759,
+    "n_permutations": 2000,
+    "seed": 20261215,
+    "fwer_correction": "Holm-Bonferroni",
+    "verdict_gate": {
+      "CONFIRMED": "p_holm < 0.01 and z >= 3.0 (or exact zero-free-parameter rational algebra)",
+      "SUGGESTIVE": "p_holm < 0.05 or (p_raw < 0.01 and z >= 2.0), or sharp probabilistic restoration",
+      "NULL": "does not clear statistical gate or remains high-uncertainty/unreconciled"
+    }
+  },
+  "verdict_ledger": [
+    {
+      "pillar": "1. Ideogram & Commodity Slots",
+      "finding": "tablet_word_x_logogram_MI",
+      "verdict": "CONFIRMED",
+      "stats": "MI=0.8397b vs null 0.5652b (z=+3.18σ, p_holm=0.0075)"
+    },
+    {
+      "pillar": "1. Ideogram & Commodity Slots",
+      "finding": "tablet_prefix_x_logogram_MI",
+      "verdict": "SUGGESTIVE",
+      "stats": "MI=0.2014b vs null 0.1619b (z=+2.07σ, p_holm=0.0295)"
+    },
+    {
+      "pillar": "1. Ideogram & Commodity Slots",
+      "finding": "tablet_suffix_x_logogram_MI",
+      "verdict": "SUGGESTIVE",
+      "stats": "MI=0.2763b vs null 0.2137b (z=+2.74σ, p_holm=0.0130)"
+    },
+    {
+      "pillar": "1. Ideogram & Commodity Slots (±2 Window)",
+      "finding": "local_window_word_x_logogram_MI",
+      "verdict": "CONFIRMED",
+      "stats": "MI=1.7153b vs null 1.5126b (z=+3.08σ, p=0.0015)"
+    },
+    {
+      "pillar": "2. Structural Grouping",
+      "finding": "structural_clusters_vs_archaeological_support",
+      "verdict": "CONFIRMED",
+      "stats": "AMI=0.1610 vs null 0.0002 (z=+20.32σ, p_holm=0.0010)"
+    },
+    {
+      "pillar": "2. Structural Grouping",
+      "finding": "structural_clusters_vs_find_site",
+      "verdict": "CONFIRMED",
+      "stats": "AMI=0.1364 vs null -0.0002 (z=+18.48σ, p_holm=0.0010)"
+    },
+    {
+      "pillar": "2. Scribe-Hand Distinctiveness",
+      "finding": "within_vs_between_scribe_sign_jaccard",
+      "verdict": "CONFIRMED",
+      "stats": "ΔJaccard=+0.0445 (z=+8.25σ, p=0.0005, n=143 docs / 34 hands)"
+    },
+    {
+      "pillar": "2. Cross-Tablet Sequence Motifs",
+      "finding": "support_and_site_motif_concentration",
+      "verdict": "SUGGESTIVE",
+      "stats": "0 CONFIRMED / 8 SUGGESTIVE by support; 0 CONFIRMED / 1 SUGGESTIVE by site (out of 62 motifs)"
+    },
+    {
+      "pillar": "3. Damaged Ledger Reconciliation (Non-Showcase)",
+      "finding": "exact_algebraic_vs_bounded_ku_ro_tablets",
+      "verdict": "CONFIRMED",
+      "stats": "10 CONFIRMED exact algebraic, 5 SUGGESTIVE bounded, 14 NULL unreconciled (excluding showcase set)"
+    },
+    {
+      "pillar": "3. Edge-Broken Sign Restorations (Non-Showcase)",
+      "finding": "sigla_masked_markov_candidates",
+      "verdict": "SUGGESTIVE",
+      "stats": "29 SUGGESTIVE candidates (p1>=0.35, margin>=0.15), 13 NULL/high-uncertainty (never marked CONFIRMED without independent proof)"
+    }
+  ],
+  "pillar_1_ideogram_slots": {
+    "n_permutations": 2000,
+    "accounting_inscriptions_analyzed": 143,
+    "slot_document_counts": {
+      "VIN": 32,
+      "OLE": 37,
+      "GRA": 53,
+      "NI": 43,
+      "VIR": 27,
+      "VESSEL": 12,
+      "KU-RO": 30,
+      "KI-RO": 11,
+      "TOTAL_DEFICIT": 36
+    },
+    "global_concentration_tests": [
+      {
+        "metric": "tablet_word_x_logogram_MI",
+        "observed_bits": 0.83968,
+        "null_mean_bits": 0.56523,
+        "null_std_bits": 0.08633,
+        "z_score": 3.18,
+        "p_raw": 0.002499,
+        "p_holm": 0.007497,
+        "verdict": "CONFIRMED"
+      },
+      {
+        "metric": "tablet_prefix_x_logogram_MI",
+        "observed_bits": 0.20144,
+        "null_mean_bits": 0.16194,
+        "null_std_bits": 0.01906,
+        "z_score": 2.07,
+        "p_raw": 0.029485,
+        "p_holm": 0.029485,
+        "verdict": "SUGGESTIVE"
+      },
+      {
+        "metric": "tablet_suffix_x_logogram_MI",
+        "observed_bits": 0.27635,
+        "null_mean_bits": 0.21367,
+        "null_std_bits": 0.02288,
+        "z_score": 2.74,
+        "p_raw": 0.006497,
+        "p_holm": 0.012994,
+        "verdict": "SUGGESTIVE"
+      }
+    ],
+    "word_slot_enrichment": {
+      "n_pairs_tested": 58,
+      "n_confirmed": 0,
+      "n_suggestive": 9,
+      "top_pairs": [
+        {
+          "feature": "*306-TU",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 4,
+          "feature_doc_freq": 4,
+          "slot_doc_freq": 30,
+          "expected_null": 0.795,
+          "lift": 5.03,
+          "z_score": 4.03,
+          "p_raw": 0.001499,
+          "p_holm": 0.086942,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "KU-PA₃-NU",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 36,
+          "expected_null": 1.228,
+          "lift": 4.07,
+          "z_score": 3.98,
+          "p_raw": 0.001499,
+          "p_holm": 0.086942,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "SA-RA₂",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 11,
+          "feature_doc_freq": 19,
+          "slot_doc_freq": 37,
+          "expected_null": 4.914,
+          "lift": 2.24,
+          "z_score": 3.42,
+          "p_raw": 0.001999,
+          "p_holm": 0.111944,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "SA-RA₂",
+          "slot": "NI",
+          "slot_name": "Figs (NI)",
+          "co_occurrences": 11,
+          "feature_doc_freq": 19,
+          "slot_doc_freq": 43,
+          "expected_null": 5.689,
+          "lift": 1.93,
+          "z_score": 2.89,
+          "p_raw": 0.002999,
+          "p_holm": 0.164945,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "*306-TU",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 4,
+          "feature_doc_freq": 4,
+          "slot_doc_freq": 36,
+          "expected_null": 0.974,
+          "lift": 4.11,
+          "z_score": 3.57,
+          "p_raw": 0.003498,
+          "p_holm": 0.188892,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "KU-PA₃-NU",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 11,
+          "expected_null": 0.391,
+          "lift": 7.68,
+          "z_score": 4.35,
+          "p_raw": 0.004998,
+          "p_holm": 0.264894,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "KU-PA₃-NU",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 4,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 30,
+          "expected_null": 1.002,
+          "lift": 3.99,
+          "z_score": 3.46,
+          "p_raw": 0.005497,
+          "p_holm": 0.285844,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "*324-DI-RA",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 30,
+          "expected_null": 0.605,
+          "lift": 4.96,
+          "z_score": 3.46,
+          "p_raw": 0.009495,
+          "p_holm": 0.484245,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "PA-DE",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 30,
+          "expected_null": 0.605,
+          "lift": 4.96,
+          "z_score": 3.46,
+          "p_raw": 0.009495,
+          "p_holm": 0.484245,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "DA-SI-*118",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 30,
+          "expected_null": 0.607,
+          "lift": 4.94,
+          "z_score": 3.45,
+          "p_raw": 0.010995,
+          "p_holm": 0.538755,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "TA-I-AROM",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 30,
+          "expected_null": 0.623,
+          "lift": 4.82,
+          "z_score": 3.4,
+          "p_raw": 0.011494,
+          "p_holm": 0.551712,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA-SI-*118",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 36,
+          "expected_null": 0.731,
+          "lift": 4.1,
+          "z_score": 3.08,
+          "p_raw": 0.016492,
+          "p_holm": 0.775124,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "*324-DI-RA",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 36,
+          "expected_null": 0.74,
+          "lift": 4.06,
+          "z_score": 3.04,
+          "p_raw": 0.016992,
+          "p_holm": 0.781632,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "PA-DE",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 36,
+          "expected_null": 0.74,
+          "lift": 4.06,
+          "z_score": 3.04,
+          "p_raw": 0.016992,
+          "p_holm": 0.781632,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "TA-I-AROM",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 36,
+          "expected_null": 0.752,
+          "lift": 3.99,
+          "z_score": 2.98,
+          "p_raw": 0.018491,
+          "p_holm": 0.813604,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA-RE",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 4,
+          "slot_doc_freq": 27,
+          "expected_null": 0.735,
+          "lift": 4.08,
+          "z_score": 2.95,
+          "p_raw": 0.02099,
+          "p_holm": 0.90257,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA-RO",
+          "slot": "VIN",
+          "slot_name": "Wine (VIN)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 4,
+          "slot_doc_freq": 32,
+          "expected_null": 0.896,
+          "lift": 3.35,
+          "z_score": 2.54,
+          "p_raw": 0.033483,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA-RA₂",
+          "slot": "VIN",
+          "slot_name": "Wine (VIN)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 19,
+          "slot_doc_freq": 32,
+          "expected_null": 4.256,
+          "lift": 1.88,
+          "z_score": 2.21,
+          "p_raw": 0.034483,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA-RA₂",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 11,
+          "feature_doc_freq": 19,
+          "slot_doc_freq": 53,
+          "expected_null": 7.04,
+          "lift": 1.56,
+          "z_score": 2.03,
+          "p_raw": 0.035482,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA-RU",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 11,
+          "expected_null": 0.36,
+          "lift": 5.55,
+          "z_score": 2.89,
+          "p_raw": 0.03998,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA-ME",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 53,
+          "expected_null": 1.121,
+          "lift": 2.68,
+          "z_score": 2.29,
+          "p_raw": 0.045477,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KU-NI-SU",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 53,
+          "expected_null": 1.111,
+          "lift": 2.7,
+          "z_score": 2.28,
+          "p_raw": 0.048476,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KA-PA",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 27,
+          "expected_null": 0.946,
+          "lift": 3.17,
+          "z_score": 2.36,
+          "p_raw": 0.048976,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA-RI-DA",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 27,
+          "expected_null": 0.533,
+          "lift": 3.75,
+          "z_score": 2.23,
+          "p_raw": 0.081959,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "QA-QA-RU",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 27,
+          "expected_null": 0.562,
+          "lift": 3.56,
+          "z_score": 2.17,
+          "p_raw": 0.083458,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ]
+    },
+    "prefix_slot_enrichment": {
+      "n_pairs_tested": 110,
+      "n_confirmed": 0,
+      "n_suggestive": 3,
+      "top_pairs": [
+        {
+          "feature": "TU",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 6,
+          "slot_doc_freq": 11,
+          "expected_null": 0.43,
+          "lift": 6.98,
+          "z_score": 4.25,
+          "p_raw": 0.003998,
+          "p_holm": 0.43978,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "*306",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 7,
+          "slot_doc_freq": 30,
+          "expected_null": 1.444,
+          "lift": 3.46,
+          "z_score": 3.41,
+          "p_raw": 0.004998,
+          "p_holm": 0.544782,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "KU",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 10,
+          "feature_doc_freq": 24,
+          "slot_doc_freq": 30,
+          "expected_null": 4.973,
+          "lift": 2.01,
+          "z_score": 2.72,
+          "p_raw": 0.009495,
+          "p_holm": 1.0,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "KU",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 11,
+          "feature_doc_freq": 24,
+          "slot_doc_freq": 36,
+          "expected_null": 6.008,
+          "lift": 1.83,
+          "z_score": 2.56,
+          "p_raw": 0.011994,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA",
+          "slot": "VIN",
+          "slot_name": "Wine (VIN)",
+          "co_occurrences": 14,
+          "feature_doc_freq": 39,
+          "slot_doc_freq": 32,
+          "expected_null": 8.713,
+          "lift": 1.61,
+          "z_score": 2.5,
+          "p_raw": 0.011994,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "*306",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 7,
+          "slot_doc_freq": 36,
+          "expected_null": 1.761,
+          "lift": 2.84,
+          "z_score": 2.91,
+          "p_raw": 0.013493,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KA",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 20,
+          "slot_doc_freq": 27,
+          "expected_null": 3.779,
+          "lift": 2.12,
+          "z_score": 2.59,
+          "p_raw": 0.016992,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "I",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 22,
+          "slot_doc_freq": 27,
+          "expected_null": 4.082,
+          "lift": 1.96,
+          "z_score": 2.37,
+          "p_raw": 0.023488,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KA",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 20,
+          "slot_doc_freq": 30,
+          "expected_null": 4.217,
+          "lift": 1.9,
+          "z_score": 2.24,
+          "p_raw": 0.027486,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KA",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 9,
+          "feature_doc_freq": 20,
+          "slot_doc_freq": 36,
+          "expected_null": 5.029,
+          "lift": 1.79,
+          "z_score": 2.22,
+          "p_raw": 0.030485,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "TA",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 11,
+          "slot_doc_freq": 27,
+          "expected_null": 2.045,
+          "lift": 2.45,
+          "z_score": 2.34,
+          "p_raw": 0.032484,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "MA",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 11,
+          "slot_doc_freq": 36,
+          "expected_null": 2.759,
+          "lift": 2.18,
+          "z_score": 2.29,
+          "p_raw": 0.034483,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SI",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 12,
+          "slot_doc_freq": 36,
+          "expected_null": 2.932,
+          "lift": 2.05,
+          "z_score": 2.11,
+          "p_raw": 0.043978,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KI",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 4,
+          "feature_doc_freq": 20,
+          "slot_doc_freq": 11,
+          "expected_null": 1.521,
+          "lift": 2.63,
+          "z_score": 2.27,
+          "p_raw": 0.045477,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 22,
+          "slot_doc_freq": 30,
+          "expected_null": 4.617,
+          "lift": 1.73,
+          "z_score": 1.94,
+          "p_raw": 0.047976,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 14,
+          "feature_doc_freq": 39,
+          "slot_doc_freq": 36,
+          "expected_null": 9.705,
+          "lift": 1.44,
+          "z_score": 1.83,
+          "p_raw": 0.048976,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SA",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 39,
+          "slot_doc_freq": 11,
+          "expected_null": 3.025,
+          "lift": 1.98,
+          "z_score": 2.04,
+          "p_raw": 0.049475,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "TE",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 4,
+          "feature_doc_freq": 8,
+          "slot_doc_freq": 30,
+          "expected_null": 1.63,
+          "lift": 2.45,
+          "z_score": 2.19,
+          "p_raw": 0.051474,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SI",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 12,
+          "slot_doc_freq": 11,
+          "expected_null": 0.909,
+          "lift": 3.3,
+          "z_score": 2.32,
+          "p_raw": 0.052974,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "MA",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 11,
+          "slot_doc_freq": 30,
+          "expected_null": 2.287,
+          "lift": 2.19,
+          "z_score": 2.05,
+          "p_raw": 0.054473,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ]
+    },
+    "suffix_slot_enrichment": {
+      "n_pairs_tested": 137,
+      "n_confirmed": 0,
+      "n_suggestive": 9,
+      "top_pairs": [
+        {
+          "feature": "TU",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 11,
+          "slot_doc_freq": 30,
+          "expected_null": 2.277,
+          "lift": 3.51,
+          "z_score": 4.47,
+          "p_raw": 0.001,
+          "p_holm": 0.137,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "TU",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 8,
+          "feature_doc_freq": 11,
+          "slot_doc_freq": 36,
+          "expected_null": 2.732,
+          "lift": 2.93,
+          "z_score": 3.85,
+          "p_raw": 0.001,
+          "p_holm": 0.137,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "NU",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 7,
+          "slot_doc_freq": 36,
+          "expected_null": 1.728,
+          "lift": 3.47,
+          "z_score": 3.82,
+          "p_raw": 0.001,
+          "p_holm": 0.137,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "RA₂",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 13,
+          "feature_doc_freq": 24,
+          "slot_doc_freq": 37,
+          "expected_null": 6.208,
+          "lift": 2.09,
+          "z_score": 3.41,
+          "p_raw": 0.002499,
+          "p_holm": 0.334866,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "RE",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 10,
+          "feature_doc_freq": 18,
+          "slot_doc_freq": 36,
+          "expected_null": 4.513,
+          "lift": 2.22,
+          "z_score": 3.2,
+          "p_raw": 0.002999,
+          "p_holm": 0.398867,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "NU",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 7,
+          "slot_doc_freq": 30,
+          "expected_null": 1.425,
+          "lift": 3.51,
+          "z_score": 3.47,
+          "p_raw": 0.003998,
+          "p_holm": 0.527736,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "TI",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 7,
+          "feature_doc_freq": 15,
+          "slot_doc_freq": 27,
+          "expected_null": 2.808,
+          "lift": 2.49,
+          "z_score": 2.98,
+          "p_raw": 0.005497,
+          "p_holm": 0.720107,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "SU",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 7,
+          "slot_doc_freq": 11,
+          "expected_null": 0.515,
+          "lift": 5.83,
+          "z_score": 3.77,
+          "p_raw": 0.006497,
+          "p_holm": 0.84461,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "RE",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 18,
+          "slot_doc_freq": 11,
+          "expected_null": 1.421,
+          "lift": 3.52,
+          "z_score": 3.33,
+          "p_raw": 0.007496,
+          "p_holm": 0.966984,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "NU",
+          "slot": "KI-RO",
+          "slot_name": "Deficit / owed marker (KI-RO)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 7,
+          "slot_doc_freq": 11,
+          "expected_null": 0.541,
+          "lift": 5.55,
+          "z_score": 3.51,
+          "p_raw": 0.010495,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "ZA",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 8,
+          "slot_doc_freq": 30,
+          "expected_null": 1.641,
+          "lift": 3.05,
+          "z_score": 3.03,
+          "p_raw": 0.010995,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "NI",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 9,
+          "slot_doc_freq": 27,
+          "expected_null": 1.705,
+          "lift": 2.93,
+          "z_score": 2.89,
+          "p_raw": 0.012494,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "TA₂",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 7,
+          "feature_doc_freq": 9,
+          "slot_doc_freq": 53,
+          "expected_null": 3.34,
+          "lift": 2.1,
+          "z_score": 2.64,
+          "p_raw": 0.012494,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "RA₂",
+          "slot": "NI",
+          "slot_name": "Figs (NI)",
+          "co_occurrences": 12,
+          "feature_doc_freq": 24,
+          "slot_doc_freq": 43,
+          "expected_null": 7.192,
+          "lift": 1.67,
+          "z_score": 2.41,
+          "p_raw": 0.014993,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "JA",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 13,
+          "slot_doc_freq": 27,
+          "expected_null": 2.455,
+          "lift": 2.44,
+          "z_score": 2.68,
+          "p_raw": 0.015492,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DI",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 12,
+          "slot_doc_freq": 30,
+          "expected_null": 2.519,
+          "lift": 2.38,
+          "z_score": 2.52,
+          "p_raw": 0.021489,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "RA₂",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 14,
+          "feature_doc_freq": 24,
+          "slot_doc_freq": 53,
+          "expected_null": 8.938,
+          "lift": 1.57,
+          "z_score": 2.32,
+          "p_raw": 0.024488,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "TA₂",
+          "slot": "NI",
+          "slot_name": "Figs (NI)",
+          "co_occurrences": 6,
+          "feature_doc_freq": 9,
+          "slot_doc_freq": 43,
+          "expected_null": 2.674,
+          "lift": 2.24,
+          "z_score": 2.41,
+          "p_raw": 0.024988,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "ZA",
+          "slot": "TOTAL_DEFICIT",
+          "slot_name": "Accounting totals & deficits (KU-RO / KI-RO)",
+          "co_occurrences": 5,
+          "feature_doc_freq": 8,
+          "slot_doc_freq": 36,
+          "expected_null": 1.978,
+          "lift": 2.53,
+          "z_score": 2.55,
+          "p_raw": 0.030485,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KI",
+          "slot": "VIR",
+          "slot_name": "People / personnel (VIR)",
+          "co_occurrences": 4,
+          "feature_doc_freq": 8,
+          "slot_doc_freq": 27,
+          "expected_null": 1.514,
+          "lift": 2.64,
+          "z_score": 2.36,
+          "p_raw": 0.035982,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ]
+    },
+    "local_window_analysis": {
+      "n_window_events": 247,
+      "confirmed_local_pairs": [],
+      "suggestive_local_pairs": [
+        {
+          "feature": "SA-RO",
+          "slot": "VIN",
+          "slot_name": "Wine (VIN)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 32,
+          "expected_null": 0.361,
+          "lift": 8.3,
+          "z_score": 4.47,
+          "p_raw": 0.004498,
+          "p_holm": 0.148434,
+          "verdict": "SUGGESTIVE"
+        }
+      ],
+      "global_local_mi": {
+        "metric": "local_window_word_x_logogram_MI",
+        "observed_bits": 1.71529,
+        "null_mean_bits": 1.51262,
+        "null_std_bits": 0.0658,
+        "z_score": 3.08,
+        "p_raw": 0.001499,
+        "p_holm": 0.001499,
+        "verdict": "CONFIRMED"
+      },
+      "n_pairs_tested": 33,
+      "top_local_pairs": [
+        {
+          "feature": "SA-RO",
+          "slot": "VIN",
+          "slot_name": "Wine (VIN)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 32,
+          "expected_null": 0.361,
+          "lift": 8.3,
+          "z_score": 4.47,
+          "p_raw": 0.004498,
+          "p_holm": 0.148434,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "feature": "I-TA-JA",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 37,
+          "expected_null": 0.309,
+          "lift": 6.46,
+          "z_score": 3.34,
+          "p_raw": 0.021989,
+          "p_holm": 0.703648,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KO-A-DU-WA",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 37,
+          "expected_null": 0.299,
+          "lift": 6.69,
+          "z_score": 3.36,
+          "p_raw": 0.023988,
+          "p_holm": 0.743628,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "SU-DU",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 37,
+          "expected_null": 0.31,
+          "lift": 6.44,
+          "z_score": 3.31,
+          "p_raw": 0.023988,
+          "p_holm": 0.743628,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "NE-KI",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 37,
+          "expected_null": 0.304,
+          "lift": 6.57,
+          "z_score": 3.3,
+          "p_raw": 0.026487,
+          "p_holm": 0.768123,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA-ME",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 3,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 53,
+          "expected_null": 0.914,
+          "lift": 3.28,
+          "z_score": 2.65,
+          "p_raw": 0.026987,
+          "p_holm": 0.768123,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "JE-DI",
+          "slot": "OLE",
+          "slot_name": "Olive oil (OLE)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 3,
+          "slot_doc_freq": 37,
+          "expected_null": 0.457,
+          "lift": 4.38,
+          "z_score": 2.46,
+          "p_raw": 0.065467,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "PI-*314",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.571,
+          "lift": 3.51,
+          "z_score": 2.3,
+          "p_raw": 0.070965,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "WA-TU-MA-RE",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.57,
+          "lift": 3.51,
+          "z_score": 2.26,
+          "p_raw": 0.077961,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KU-NI-SU",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.575,
+          "lift": 3.48,
+          "z_score": 2.23,
+          "p_raw": 0.082459,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "PA₃-NI",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.568,
+          "lift": 3.52,
+          "z_score": 2.23,
+          "p_raw": 0.083458,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "KI-DA-TA",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.593,
+          "lift": 3.37,
+          "z_score": 2.2,
+          "p_raw": 0.083458,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DA-RE",
+          "slot": "KU-RO",
+          "slot_name": "Total marker (KU-RO / PO-TO-KU-RO)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 5,
+          "slot_doc_freq": 30,
+          "expected_null": 0.501,
+          "lift": 3.99,
+          "z_score": 2.25,
+          "p_raw": 0.084458,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "DU-AROM-A",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.584,
+          "lift": 3.43,
+          "z_score": 2.19,
+          "p_raw": 0.087456,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        {
+          "feature": "MI-TA",
+          "slot": "GRA",
+          "slot_name": "Grain (GRA)",
+          "co_occurrences": 2,
+          "feature_doc_freq": 2,
+          "slot_doc_freq": 53,
+          "expected_null": 0.573,
+          "lift": 3.49,
+          "z_score": 2.2,
+          "p_raw": 0.087956,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      ]
+    }
+  },
+  "pillar_2_structural_motifs": {
+    "n_permutations": 2000,
+    "structural_clustering": {
+      "inscriptions_clustered": 465,
+      "selected_k": 6,
+      "silhouette_score": 0.2904,
+      "k_sweep": [
+        {
+          "k": 3,
+          "silhouette": 0.241
+        },
+        {
+          "k": 4,
+          "silhouette": 0.2481
+        },
+        {
+          "k": 5,
+          "silhouette": 0.2626
+        },
+        {
+          "k": 6,
+          "silhouette": 0.2904
+        }
+      ],
+      "alignment_tests": [
+        {
+          "alignment_target": "structural_clusters_vs_archaeological_support",
+          "observed_ami": 0.161,
+          "null_mean_ami": 0.0002,
+          "null_std_ami": 0.0079,
+          "z_score": 20.32,
+          "p_raw": 0.0005,
+          "p_holm": 0.001,
+          "verdict": "CONFIRMED"
+        },
+        {
+          "alignment_target": "structural_clusters_vs_find_site",
+          "observed_ami": 0.1364,
+          "null_mean_ami": -0.0002,
+          "null_std_ami": 0.0074,
+          "z_score": 18.48,
+          "p_raw": 0.0005,
+          "p_holm": 0.001,
+          "verdict": "CONFIRMED"
+        }
+      ],
+      "cluster_profiles": [
+        {
+          "cluster_id": 0,
+          "n_inscriptions": 188,
+          "mean_tokens": 5.6,
+          "mean_numeral_density": 0.206,
+          "mean_logogram_density": 0.063,
+          "pct_with_kuro": 0.0,
+          "pct_with_kiro": 0.0,
+          "top_supports": [
+            [
+              "Tablet",
+              167
+            ],
+            [
+              "Clay vessel",
+              5
+            ],
+            [
+              "Lames (short thin tablet)",
+              4
+            ]
+          ],
+          "top_sites": [
+            [
+              "Haghia Triada",
+              59
+            ],
+            [
+              "Khania",
+              55
+            ],
+            [
+              "Zakros",
+              25
+            ]
+          ],
+          "example_ids": [
+            "HT5",
+            "HT7b",
+            "HT22",
+            "HT26a",
+            "HT41a"
+          ]
+        },
+        {
+          "cluster_id": 1,
+          "n_inscriptions": 105,
+          "mean_tokens": 17.9,
+          "mean_numeral_density": 0.383,
+          "mean_logogram_density": 0.146,
+          "pct_with_kuro": 0.0,
+          "pct_with_kiro": 0.0,
+          "top_supports": [
+            [
+              "Tablet",
+              102
+            ],
+            [
+              "4-sided bar",
+              2
+            ],
+            [
+              "Clay vessel",
+              1
+            ]
+          ],
+          "top_sites": [
+            [
+              "Haghia Triada",
+              66
+            ],
+            [
+              "Zakros",
+              15
+            ],
+            [
+              "Khania",
+              9
+            ]
+          ],
+          "example_ids": [
+            "HT2",
+            "HT3",
+            "HT6a",
+            "HT6b",
+            "HT7a"
+          ]
+        },
+        {
+          "cluster_id": 2,
+          "n_inscriptions": 30,
+          "mean_tokens": 17.0,
+          "mean_numeral_density": 0.408,
+          "mean_logogram_density": 0.178,
+          "pct_with_kuro": 100.0,
+          "pct_with_kiro": 0.0,
+          "top_supports": [
+            [
+              "Tablet",
+              30
+            ]
+          ],
+          "top_sites": [
+            [
+              "Haghia Triada",
+              28
+            ],
+            [
+              "Phaistos",
+              1
+            ],
+            [
+              "Zakros",
+              1
+            ]
+          ],
+          "example_ids": [
+            "HT9a",
+            "HT9b",
+            "HT11a",
+            "HT11b",
+            "HT13"
+          ]
+        },
+        {
+          "cluster_id": 3,
+          "n_inscriptions": 54,
+          "mean_tokens": 4.4,
+          "mean_numeral_density": 0.031,
+          "mean_logogram_density": 0.002,
+          "pct_with_kuro": 0.0,
+          "pct_with_kiro": 0.0,
+          "top_supports": [
+            [
+              "Stone vessel",
+              25
+            ],
+            [
+              "Tablet",
+              11
+            ],
+            [
+              "Roundel",
+              4
+            ]
+          ],
+          "top_sites": [
+            [
+              "Palaikastro",
+              8
+            ],
+            [
+              "Knossos",
+              6
+            ],
+            [
+              "Phaistos",
+              6
+            ]
+          ],
+          "example_ids": [
+            "HT4",
+            "HT117b",
+            "HTWc3016",
+            "HTWc3017",
+            "HTWeWc3020"
+          ]
+        },
+        {
+          "cluster_id": 4,
+          "n_inscriptions": 76,
+          "mean_tokens": 9.0,
+          "mean_numeral_density": 0.388,
+          "mean_logogram_density": 0.087,
+          "pct_with_kuro": 0.0,
+          "pct_with_kiro": 0.0,
+          "top_supports": [
+            [
+              "Tablet",
+              69
+            ],
+            [
+              "Nodule",
+              3
+            ],
+            [
+              "Graffito",
+              1
+            ]
+          ],
+          "top_sites": [
+            [
+              "Khania",
+              32
+            ],
+            [
+              "Haghia Triada",
+              30
+            ],
+            [
+              "Petras",
+              3
+            ]
+          ],
+          "example_ids": [
+            "HT8b",
+            "HT10b",
+            "HT16",
+            "HT20",
+            "HT24b"
+          ]
+        },
+        {
+          "cluster_id": 5,
+          "n_inscriptions": 12,
+          "mean_tokens": 21.7,
+          "mean_numeral_density": 0.397,
+          "mean_logogram_density": 0.144,
+          "pct_with_kuro": 41.7,
+          "pct_with_kiro": 100.0,
+          "top_supports": [
+            [
+              "Tablet",
+              12
+            ]
+          ],
+          "top_sites": [
+            [
+              "Haghia Triada",
+              12
+            ]
+          ],
+          "example_ids": [
+            "HT1",
+            "HT15",
+            "HT30",
+            "HT34",
+            "HT37"
+          ]
+        }
+      ]
+    },
+    "scribe_hand_distinctiveness": {
+      "n_inscriptions_with_scribe": 143,
+      "n_distinct_scribes": 34,
+      "verdict": "CONFIRMED",
+      "within_scribe_mean_jaccard": 0.1327,
+      "between_scribe_mean_jaccard": 0.0882,
+      "observed_delta": 0.0445,
+      "null_mean_delta": -0.0001,
+      "z_score": 8.25,
+      "p_raw": 0.0005,
+      "p_holm": 0.0005
+    },
+    "cross_tablet_motifs": {
+      "n_motifs_tested": 62,
+      "support_concentration": {
+        "n_confirmed": 0,
+        "n_suggestive": 8,
+        "top_motifs": [
+          {
+            "motif": "*301-WA-JA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 12,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 12,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.368,
+            "z_score": 5.18,
+            "p_raw": 0.0005,
+            "p_holm": 0.031,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "I-*301-WA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 12,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 12,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3666,
+            "z_score": 5.12,
+            "p_raw": 0.0005,
+            "p_holm": 0.031,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "TA-I-*301",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 14,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 13,
+            "observed_hhi": 0.8673,
+            "null_mean_hhi": 0.3607,
+            "z_score": 4.39,
+            "p_raw": 0.001,
+            "p_holm": 0.06,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "A-TA-I",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 13,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 12,
+            "observed_hhi": 0.858,
+            "null_mean_hhi": 0.3635,
+            "z_score": 4.12,
+            "p_raw": 0.001999,
+            "p_holm": 0.117941,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "KA-NA-SI",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 8,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 8,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3959,
+            "z_score": 4.14,
+            "p_raw": 0.003998,
+            "p_holm": 0.231884,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "U-NA-KA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 8,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 8,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3987,
+            "z_score": 4.0,
+            "p_raw": 0.004998,
+            "p_holm": 0.284886,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "KU-PA₃-NU",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 7,
+            "dominant_group": "Tablet",
+            "dominant_count": 7,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4076,
+            "z_score": 3.78,
+            "p_raw": 0.008996,
+            "p_holm": 0.503776,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "NA-KA-NA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 7,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 7,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4072,
+            "z_score": 3.76,
+            "p_raw": 0.008996,
+            "p_holm": 0.503776,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "SI-RU-TE",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 7,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 7,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4102,
+            "z_score": 3.72,
+            "p_raw": 0.011494,
+            "p_holm": 0.620676,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "I-PI-NA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 8,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 8,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3935,
+            "z_score": 3.89,
+            "p_raw": 0.011994,
+            "p_holm": 0.635682,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "JA-SA-SA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 10,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 9,
+            "observed_hhi": 0.82,
+            "null_mean_hhi": 0.3818,
+            "z_score": 3.14,
+            "p_raw": 0.021989,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "PI-NA-MA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 6,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 6,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4218,
+            "z_score": 3.33,
+            "p_raw": 0.025487,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "KU-NI-SU",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 5,
+            "dominant_group": "Tablet",
+            "dominant_count": 5,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4525,
+            "z_score": 2.98,
+            "p_raw": 0.042479,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "I-PI-NA-MA · SI-RU-TE",
+            "kind": "2-word_motif",
+            "axis": "support",
+            "n_inscriptions": 5,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 5,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4452,
+            "z_score": 3.02,
+            "p_raw": 0.042979,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "DI-KI-TE",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 4,
+            "dominant_group": "Stone vessel",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4773,
+            "z_score": 2.75,
+            "p_raw": 0.064968,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "TA-NA-TI",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 4,
+            "dominant_group": "Tablet",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4826,
+            "z_score": 2.6,
+            "p_raw": 0.075962,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "DA-RI-DA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 4,
+            "dominant_group": "Tablet",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4864,
+            "z_score": 2.56,
+            "p_raw": 0.07996,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "PA-JA-RE",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 4,
+            "dominant_group": "Tablet",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4893,
+            "z_score": 2.55,
+            "p_raw": 0.08046,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "DU-RE-ZA",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 4,
+            "dominant_group": "Tablet",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4926,
+            "z_score": 2.52,
+            "p_raw": 0.082959,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "PA-RA-NE",
+            "kind": "3-sign_sequence",
+            "axis": "support",
+            "n_inscriptions": 4,
+            "dominant_group": "Tablet",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4909,
+            "z_score": 2.52,
+            "p_raw": 0.083458,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        ]
+      },
+      "site_concentration": {
+        "n_confirmed": 0,
+        "n_suggestive": 1,
+        "top_motifs": [
+          {
+            "motif": "KU-NI-SU",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 5,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 5,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.355,
+            "z_score": 4.48,
+            "p_raw": 0.008496,
+            "p_holm": 0.526752,
+            "verdict": "SUGGESTIVE"
+          },
+          {
+            "motif": "KU-PA₃-NU",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 7,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 6,
+            "observed_hhi": 0.7551,
+            "null_mean_hhi": 0.3038,
+            "z_score": 3.63,
+            "p_raw": 0.017491,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "TA-NA-TI",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3912,
+            "z_score": 3.93,
+            "p_raw": 0.021489,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "PA-RA-NE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3924,
+            "z_score": 3.82,
+            "p_raw": 0.024988,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "DI-KI-TE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Palaikastro",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3878,
+            "z_score": 3.85,
+            "p_raw": 0.025487,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "DA-RI-DA",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3921,
+            "z_score": 3.75,
+            "p_raw": 0.027486,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "KI-RE-TA",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3989,
+            "z_score": 3.69,
+            "p_raw": 0.027986,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "RE-TA-NA",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3989,
+            "z_score": 3.69,
+            "p_raw": 0.027986,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "DA-SI-*118",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3945,
+            "z_score": 3.71,
+            "p_raw": 0.028986,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "QA-*310-I",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3982,
+            "z_score": 3.66,
+            "p_raw": 0.029985,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "MI-NU-TE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 4,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 4,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.3996,
+            "z_score": 3.65,
+            "p_raw": 0.030485,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "A-KA-RU",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4549,
+            "z_score": 3.13,
+            "p_raw": 0.061469,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "KA-PA · SA-RA₂",
+            "kind": "2-word_motif",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.458,
+            "z_score": 3.12,
+            "p_raw": 0.061469,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "RE-ZA-SE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Zakros",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4626,
+            "z_score": 3.09,
+            "p_raw": 0.061969,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "KI-TE-TE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Palaikastro",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4558,
+            "z_score": 3.09,
+            "p_raw": 0.063968,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "*21F-TU-NE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4588,
+            "z_score": 3.08,
+            "p_raw": 0.063968,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "TA-I-AROM",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Haghia Triada",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.4591,
+            "z_score": 3.07,
+            "p_raw": 0.064468,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "*28B-NU-MA",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Zakros",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.46,
+            "z_score": 3.06,
+            "p_raw": 0.064468,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "*28B-NU-MA-RE · SI-PI-KI",
+            "kind": "2-word_motif",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Zakros",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.46,
+            "z_score": 3.06,
+            "p_raw": 0.064468,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          {
+            "motif": "NU-MA-RE",
+            "kind": "3-sign_sequence",
+            "axis": "site",
+            "n_inscriptions": 3,
+            "dominant_group": "Zakros",
+            "dominant_count": 3,
+            "observed_hhi": 1.0,
+            "null_mean_hhi": 0.46,
+            "z_score": 3.06,
+            "p_raw": 0.064468,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        ]
+      }
+    }
+  },
+  "pillar_3_edge_restorations": {
+    "showcase_excluded_ids": [
+      "ARKH6",
+      "HT123",
+      "HT123+124a",
+      "HT13",
+      "KH26",
+      "ZA26a"
+    ],
+    "showcase_ledgers_excluded_count": 2,
+    "ledger_reconciliation_candidates": {
+      "total_beyond_showcase": 29,
+      "n_confirmed_algebraic": 10,
+      "n_suggestive_bounded": 5,
+      "n_null_unreconciled": 14,
+      "tablets": [
+        {
+          "inscription_id": "HT100",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "93",
+          "observed_sum": "93",
+          "target_total": "97",
+          "solved_or_residual": "4",
+          "equation": "97 - 93 = 4",
+          "damaged_entry_labels": [
+            "*304+PA"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 97 - 93 = 4; assigning 4 to damaged entry '*304+PA' (epigraphic reading: [DAMAGED]) balances KU-RO = 97 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<NUM> · *304+PA [?] TI+A · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.3453
+                },
+                {
+                  "sign": "KU",
+                  "prob": 0.1897
+                },
+                {
+                  "sign": "GRA",
+                  "prob": 0.0819
+                }
+              ],
+              "margin_p1_minus_p2": 0.1556,
+              "entropy_bits": 3.38,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": true
+        },
+        {
+          "inscription_id": "HT102",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "1037",
+          "observed_sum": "1070",
+          "target_total": "1060",
+          "solved_or_residual": "23",
+          "equation": "1060 - 1037 = 23",
+          "damaged_entry_labels": [
+            "PA₃-NI GRA+PA"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 1060 - 1037 = 23; assigning 23 to damaged entry 'PA₃-NI GRA+PA' (epigraphic reading: 33) balances KU-RO = 1060 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "GRA+PA · <NUM> [?] GRA+PA · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.9426
+                },
+                {
+                  "sign": "PA",
+                  "prob": 0.0191
+                },
+                {
+                  "sign": "TA",
+                  "prob": 0.0069
+                }
+              ],
+              "margin_p1_minus_p2": 0.9235,
+              "entropy_bits": 0.51,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT110a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "solved_missing_total",
+          "verdict": "CONFIRMED",
+          "intact_sum": "21",
+          "observed_sum": "21",
+          "target_total": "100",
+          "solved_or_residual": "21",
+          "equation": "KU-RO = sum(intact) = 21",
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact total reconstruction: summing intact entries gives KU-RO = 21 (assuming no lost lines across the break).",
+          "uncertainty_note": "Exact if no additional rows were lost at the chipped edge; strict lower bound otherwise.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT11a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "3",
+          "observed_sum": "6",
+          "target_total": "10",
+          "solved_or_residual": "7",
+          "equation": "10 - 3 = 7",
+          "damaged_entry_labels": [
+            "A-RU-RA"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 10 - 3 = 7; assigning 7 to damaged entry 'A-RU-RA' (epigraphic reading: 3) balances KU-RO = 10 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<NUM> · VIR+ [?] <NUM> · TA₂",
+              "top3_alternatives": [
+                {
+                  "sign": "I",
+                  "prob": 0.9886
+                },
+                {
+                  "sign": "RO",
+                  "prob": 0.002
+                },
+                {
+                  "sign": "NI",
+                  "prob": 0.0013
+                }
+              ],
+              "margin_p1_minus_p2": 0.9866,
+              "entropy_bits": 0.14,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": true
+        },
+        {
+          "inscription_id": "HT122b",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "8",
+          "observed_sum": "15",
+          "target_total": "65",
+          "solved_or_residual": "57",
+          "equation": "65 - 8 = 57",
+          "damaged_entry_labels": [
+            "*306-KI-TA₂"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 65 - 8 = 57; assigning 57 to damaged entry '*306-KI-TA₂' (epigraphic reading: 7) balances KU-RO = 65 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "DI · *346 [?] *306-KI-TA₂",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.4553
+                },
+                {
+                  "sign": "VIR+",
+                  "prob": 0.139
+                },
+                {
+                  "sign": "—",
+                  "prob": 0.1021
+                }
+              ],
+              "margin_p1_minus_p2": 0.3163,
+              "entropy_bits": 2.73,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT127b",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "122",
+          "observed_sum": "136",
+          "target_total": "292",
+          "solved_or_residual": "170",
+          "equation": "292 - 122 = 170",
+          "damaged_entry_labels": [
+            "[[KI+MU]]"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 292 - 122 = 170; assigning 170 to damaged entry '[[KI+MU]]' (epigraphic reading: 14) balances KU-RO = 292 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] <MASK> · NE",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.3236
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.2397
+                },
+                {
+                  "sign": "A",
+                  "prob": 0.1565
+                }
+              ],
+              "margin_p1_minus_p2": 0.0839,
+              "entropy_bits": 2.94,
+              "uncertainty_flag": "MODERATE"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<MASK> [?] NE · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.3458
+                },
+                {
+                  "sign": "SI",
+                  "prob": 0.2129
+                },
+                {
+                  "sign": "GRA",
+                  "prob": 0.082
+                }
+              ],
+              "margin_p1_minus_p2": 0.133,
+              "entropy_bits": 3.32,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT27a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "272",
+          "observed_sum": "322",
+          "target_total": "335",
+          "solved_or_residual": "63",
+          "equation": "335 - 272 = 63",
+          "damaged_entry_labels": [
+            "line_2"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 335 - 272 = 63; assigning 63 to damaged entry 'line_2' (epigraphic reading: 50) balances KU-RO = 335 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "TA · *307 [?] <NUM> · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.5838
+                },
+                {
+                  "sign": "GRA",
+                  "prob": 0.1248
+                },
+                {
+                  "sign": "VIR+",
+                  "prob": 0.0501
+                }
+              ],
+              "margin_p1_minus_p2": 0.459,
+              "entropy_bits": 2.48,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "DI · <NUM> [?] <NUM> · KU",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.786
+                },
+                {
+                  "sign": "CYP",
+                  "prob": 0.0543
+                },
+                {
+                  "sign": "VIN",
+                  "prob": 0.0355
+                }
+              ],
+              "margin_p1_minus_p2": 0.7317,
+              "entropy_bits": 1.52,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT39",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "uniquely_solved",
+          "verdict": "CONFIRMED",
+          "intact_sum": "18",
+          "observed_sum": "28",
+          "target_total": "100",
+          "solved_or_residual": "82",
+          "equation": "100 - 18 = 82",
+          "damaged_entry_labels": [
+            "TA-I-AROM"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact algebraic reconciliation: 100 - 18 = 82; assigning 82 to damaged entry 'TA-I-AROM' (epigraphic reading: 10) balances KU-RO = 100 cleanly.",
+          "uncertainty_note": "Unique exact rational solution assuming intact KU-RO and intact sibling rows.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "sigla_uncertain",
+              "context": "<NUM> · KU [?] JU · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "RE",
+                  "prob": 0.6213
+                },
+                {
+                  "sign": "MA",
+                  "prob": 0.3275
+                },
+                {
+                  "sign": "RO",
+                  "prob": 0.0248
+                }
+              ],
+              "margin_p1_minus_p2": 0.2938,
+              "entropy_bits": 1.26,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "sigla_uncertain",
+              "context": "<NUM> · KU [?] KU-RO",
+              "top3_alternatives": [
+                {
+                  "sign": "RO",
+                  "prob": 0.9998
+                },
+                {
+                  "sign": "PA",
+                  "prob": 0.0001
+                },
+                {
+                  "sign": "RU",
+                  "prob": 0.0
+                }
+              ],
+              "margin_p1_minus_p2": 0.9997,
+              "entropy_bits": 0.0,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<NUM> · DU+[  [?]",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.4936
+                },
+                {
+                  "sign": "—",
+                  "prob": 0.2408
+                },
+                {
+                  "sign": "DA",
+                  "prob": 0.1345
+                }
+              ],
+              "margin_p1_minus_p2": 0.2528,
+              "entropy_bits": 2.1,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": true
+        },
+        {
+          "inscription_id": "HT40",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "solved_missing_total",
+          "verdict": "CONFIRMED",
+          "intact_sum": "341",
+          "observed_sum": "341",
+          "target_total": null,
+          "solved_or_residual": "341",
+          "equation": "KU-RO = sum(intact) = 341",
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact total reconstruction: summing intact entries gives KU-RO = 341 (assuming no lost lines across the break).",
+          "uncertainty_note": "Exact if no additional rows were lost at the chipped edge; strict lower bound otherwise.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "RO · KU [?]",
+              "top3_alternatives": [
+                {
+                  "sign": "I",
+                  "prob": 0.5406
+                },
+                {
+                  "sign": "SI",
+                  "prob": 0.1844
+                },
+                {
+                  "sign": "NI",
+                  "prob": 0.1511
+                }
+              ],
+              "margin_p1_minus_p2": 0.3563,
+              "entropy_bits": 2.12,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT85a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "solved_missing_total",
+          "verdict": "CONFIRMED",
+          "intact_sum": "66",
+          "observed_sum": "66",
+          "target_total": "66",
+          "solved_or_residual": "66",
+          "equation": "KU-RO = sum(intact) = 66",
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Exact total reconstruction: summing intact entries gives KU-RO = 66 (assuming no lost lines across the break).",
+          "uncertainty_note": "Exact if no additional rows were lost at the chipped edge; strict lower bound otherwise.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "DU · *307+*387 [?] DA-RI-DA",
+              "top3_alternatives": [
+                {
+                  "sign": "GRA",
+                  "prob": 0.3158
+                },
+                {
+                  "sign": "—",
+                  "prob": 0.1768
+                },
+                {
+                  "sign": "VIR+",
+                  "prob": 0.1676
+                }
+              ],
+              "margin_p1_minus_p2": 0.139,
+              "entropy_bits": 3.02,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT109",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "underdetermined_bounded",
+          "verdict": "SUGGESTIVE",
+          "intact_sum": "4",
+          "observed_sum": "8",
+          "target_total": "129",
+          "solved_or_residual": "125",
+          "equation": "x_0 + RE + x_2 = 125",
+          "damaged_entry_labels": [
+            "line_0",
+            "RE",
+            "line_2"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Bounded reconciliation (3 damaged slots): x_0 + RE + x_2 = 125 (intact sum 4 vs. KU-RO = 129).",
+          "uncertainty_note": "Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] RE · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "TE",
+                  "prob": 0.4916
+                },
+                {
+                  "sign": "TA",
+                  "prob": 0.1493
+                },
+                {
+                  "sign": "SI",
+                  "prob": 0.1224
+                }
+              ],
+              "margin_p1_minus_p2": 0.3423,
+              "entropy_bits": 2.37,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "RE · <NUM> [?] TA · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "—",
+                  "prob": 0.4236
+                },
+                {
+                  "sign": "NI",
+                  "prob": 0.1961
+                },
+                {
+                  "sign": "TE",
+                  "prob": 0.1744
+                }
+              ],
+              "margin_p1_minus_p2": 0.2274,
+              "entropy_bits": 2.59,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT122a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "underdetermined_bounded",
+          "verdict": "SUGGESTIVE",
+          "intact_sum": "18",
+          "observed_sum": "22",
+          "target_total": "31",
+          "solved_or_residual": "13",
+          "equation": "RA-RI U-DE-ZA + x_1 = 13",
+          "damaged_entry_labels": [
+            "RA-RI U-DE-ZA",
+            "line_1"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Bounded reconciliation (2 damaged slots): RA-RI U-DE-ZA + x_1 = 13 (intact sum 18 vs. KU-RO = 31).",
+          "uncertainty_note": "Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT127b",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "underdetermined_bounded",
+          "verdict": "SUGGESTIVE",
+          "intact_sum": "0",
+          "observed_sum": "13",
+          "target_total": "156",
+          "solved_or_residual": "156",
+          "equation": "x_0 + x_1 + NE = 156",
+          "damaged_entry_labels": [
+            "line_0",
+            "line_1",
+            "NE"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Bounded reconciliation (3 damaged slots): x_0 + x_1 + NE = 156 (intact sum 0 vs. KU-RO = 156).",
+          "uncertainty_note": "Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] <MASK> · NE",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.3236
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.2397
+                },
+                {
+                  "sign": "A",
+                  "prob": 0.1565
+                }
+              ],
+              "margin_p1_minus_p2": 0.0839,
+              "entropy_bits": 2.94,
+              "uncertainty_flag": "MODERATE"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<MASK> [?] NE · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.3458
+                },
+                {
+                  "sign": "SI",
+                  "prob": 0.2129
+                },
+                {
+                  "sign": "GRA",
+                  "prob": 0.082
+                }
+              ],
+              "margin_p1_minus_p2": 0.133,
+              "entropy_bits": 3.32,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT25b",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "underdetermined_bounded",
+          "verdict": "SUGGESTIVE",
+          "intact_sum": "0",
+          "observed_sum": "0",
+          "target_total": "16",
+          "solved_or_residual": "16",
+          "equation": "x_0 + x_1 = 16",
+          "damaged_entry_labels": [
+            "line_0",
+            "line_1"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Bounded reconciliation (2 damaged slots): x_0 + x_1 = 16 (intact sum 0 vs. KU-RO = 16).",
+          "uncertainty_note": "Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] <MASK> · KU",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.3236
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.2397
+                },
+                {
+                  "sign": "A",
+                  "prob": 0.1565
+                }
+              ],
+              "margin_p1_minus_p2": 0.0839,
+              "entropy_bits": 2.94,
+              "uncertainty_flag": "MODERATE"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<MASK> [?] KU-RO",
+              "top3_alternatives": [
+                {
+                  "sign": "—",
+                  "prob": 0.4789
+                },
+                {
+                  "sign": "TE",
+                  "prob": 0.2381
+                },
+                {
+                  "sign": "KU",
+                  "prob": 0.0726
+                }
+              ],
+              "margin_p1_minus_p2": 0.2408,
+              "entropy_bits": 2.49,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "I-TI [?] <NUM> · VIR+",
+              "top3_alternatives": [
+                {
+                  "sign": "TE",
+                  "prob": 0.3528
+                },
+                {
+                  "sign": "NI",
+                  "prob": 0.2609
+                },
+                {
+                  "sign": "VIR+",
+                  "prob": 0.1175
+                }
+              ],
+              "margin_p1_minus_p2": 0.0919,
+              "entropy_bits": 2.86,
+              "uncertainty_flag": "MODERATE"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "VIR+ · <NUM> [?] <NUM> · KU",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.786
+                },
+                {
+                  "sign": "CYP",
+                  "prob": 0.0543
+                },
+                {
+                  "sign": "VIN",
+                  "prob": 0.0355
+                }
+              ],
+              "margin_p1_minus_p2": 0.7317,
+              "entropy_bits": 1.52,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": true
+        },
+        {
+          "inscription_id": "HT46a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "underdetermined_bounded",
+          "verdict": "SUGGESTIVE",
+          "intact_sum": "0",
+          "observed_sum": "1",
+          "target_total": "43 1/2",
+          "solved_or_residual": "43 1/2",
+          "equation": "x_0 + MU-RU = 43 1/2",
+          "damaged_entry_labels": [
+            "line_0",
+            "MU-RU"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Bounded reconciliation (2 damaged slots): x_0 + MU-RU = 43 1/2 (intact sum 0 vs. KU-RO = 43 1/2).",
+          "uncertainty_note": "Underdetermined system: multiple partitions sum to the residual; individual rows cannot be uniquely pinned.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] MU-RU",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.3502
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.2809
+                },
+                {
+                  "sign": "A",
+                  "prob": 0.1554
+                }
+              ],
+              "margin_p1_minus_p2": 0.0693,
+              "entropy_bits": 2.63,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT116b",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "unverified",
+          "verdict": "NULL",
+          "intact_sum": "0",
+          "observed_sum": "0",
+          "target_total": "100",
+          "solved_or_residual": null,
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unverified / incomplete ledger (unverified): intact sum 0 vs. KU-RO = 100.",
+          "uncertainty_note": "Too much edge damage (both total and entries compromised) for algebraic reconciliation.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT118",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "50",
+          "observed_sum": "50",
+          "target_total": "30",
+          "solved_or_residual": "-20",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (-20): observed entries sum to 50 vs. recorded KU-RO = 30 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT119",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "159",
+          "observed_sum": "159",
+          "target_total": "160",
+          "solved_or_residual": "1",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (1): observed entries sum to 159 vs. recorded KU-RO = 160 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "*327 · <NUM> [?] <NUM> · RI",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.786
+                },
+                {
+                  "sign": "CYP",
+                  "prob": 0.0543
+                },
+                {
+                  "sign": "VIN",
+                  "prob": 0.0355
+                }
+              ],
+              "margin_p1_minus_p2": 0.7317,
+              "entropy_bits": 1.52,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT122b",
+          "site": "Haghia Triada",
+          "marker": "PO-TO-KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "0",
+          "observed_sum": "0",
+          "target_total": "97",
+          "solved_or_residual": "97",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (97): observed entries sum to 0 vs. recorded PO-TO-KU-RO = 97 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "DI · *346 [?] *306-KI-TA₂",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.4553
+                },
+                {
+                  "sign": "VIR+",
+                  "prob": 0.139
+                },
+                {
+                  "sign": "—",
+                  "prob": 0.1021
+                }
+              ],
+              "margin_p1_minus_p2": 0.3163,
+              "entropy_bits": 2.73,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT123+124b",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "28 31/40",
+          "observed_sum": "28 31/40",
+          "target_total": "20",
+          "solved_or_residual": "-8 31/40",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (-8 31/40): observed entries sum to 28 31/40 vs. recorded KU-RO = 20 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT130",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "unverified",
+          "verdict": "NULL",
+          "intact_sum": "3",
+          "observed_sum": "3",
+          "target_total": null,
+          "solved_or_residual": null,
+          "equation": null,
+          "damaged_entry_labels": [
+            "line_0",
+            "line_3"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unverified / incomplete ledger (unverified): intact sum 3 vs. KU-RO = None.",
+          "uncertainty_note": "Too much edge damage (both total and entries compromised) for algebraic reconciliation.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] SI · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.6142
+                },
+                {
+                  "sign": "TE",
+                  "prob": 0.2262
+                },
+                {
+                  "sign": "VIN",
+                  "prob": 0.0472
+                }
+              ],
+              "margin_p1_minus_p2": 0.388,
+              "entropy_bits": 1.78,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "RA₂ · CYP [?] RA₂ · KU",
+              "top3_alternatives": [
+                {
+                  "sign": "CYP",
+                  "prob": 0.5165
+                },
+                {
+                  "sign": "NI",
+                  "prob": 0.193
+                },
+                {
+                  "sign": "≈ ¹⁄₆",
+                  "prob": 0.0692
+                }
+              ],
+              "margin_p1_minus_p2": 0.3234,
+              "entropy_bits": 2.58,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT131b",
+          "site": "Haghia Triada",
+          "marker": "PO-TO-KU-RO",
+          "arithmetic_status": "unverified",
+          "verdict": "NULL",
+          "intact_sum": "2",
+          "observed_sum": "32",
+          "target_total": "452 1/2",
+          "solved_or_residual": null,
+          "equation": null,
+          "damaged_entry_labels": [
+            "line_0",
+            "NI"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unverified / incomplete ledger (unverified): intact sum 2 vs. PO-TO-KU-RO = 452 1/2.",
+          "uncertainty_note": "Too much edge damage (both total and entries compromised) for algebraic reconciliation.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] NI · <NUM>",
+              "top3_alternatives": [
+                {
+                  "sign": "TE",
+                  "prob": 0.4077
+                },
+                {
+                  "sign": "SI",
+                  "prob": 0.1568
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.1343
+                }
+              ],
+              "margin_p1_minus_p2": 0.2509,
+              "entropy_bits": 2.61,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT67",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "unverified",
+          "verdict": "NULL",
+          "intact_sum": "0",
+          "observed_sum": "0",
+          "target_total": "420",
+          "solved_or_residual": null,
+          "equation": null,
+          "damaged_entry_labels": [
+            "line_0",
+            "line_1"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unverified / incomplete ledger (unverified): intact sum 0 vs. KU-RO = 420.",
+          "uncertainty_note": "Too much edge damage (both total and entries compromised) for algebraic reconciliation.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] <MASK> · KU",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.3236
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.2397
+                },
+                {
+                  "sign": "A",
+                  "prob": 0.1565
+                }
+              ],
+              "margin_p1_minus_p2": 0.0839,
+              "entropy_bits": 2.94,
+              "uncertainty_flag": "MODERATE"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<MASK> [?] KU-RO",
+              "top3_alternatives": [
+                {
+                  "sign": "—",
+                  "prob": 0.4789
+                },
+                {
+                  "sign": "TE",
+                  "prob": 0.2381
+                },
+                {
+                  "sign": "KU",
+                  "prob": 0.0726
+                }
+              ],
+              "margin_p1_minus_p2": 0.2408,
+              "entropy_bits": 2.49,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": true
+        },
+        {
+          "inscription_id": "HT74",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "unverified",
+          "verdict": "NULL",
+          "intact_sum": "0",
+          "observed_sum": "0",
+          "target_total": "20",
+          "solved_or_residual": null,
+          "equation": null,
+          "damaged_entry_labels": [
+            "line_0",
+            "line_1"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unverified / incomplete ledger (unverified): intact sum 0 vs. KU-RO = 20.",
+          "uncertainty_note": "Too much edge damage (both total and entries compromised) for algebraic reconciliation.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] <MASK> · KU",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.3236
+                },
+                {
+                  "sign": "KA",
+                  "prob": 0.2397
+                },
+                {
+                  "sign": "A",
+                  "prob": 0.1565
+                }
+              ],
+              "margin_p1_minus_p2": 0.0839,
+              "entropy_bits": 2.94,
+              "uncertainty_flag": "MODERATE"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "<MASK> [?] KU-RO",
+              "top3_alternatives": [
+                {
+                  "sign": "—",
+                  "prob": 0.4789
+                },
+                {
+                  "sign": "TE",
+                  "prob": 0.2381
+                },
+                {
+                  "sign": "KU",
+                  "prob": 0.0726
+                }
+              ],
+              "margin_p1_minus_p2": 0.2408,
+              "entropy_bits": 2.49,
+              "uncertainty_flag": "SHARP"
+            },
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "RO · <NUM> [?]",
+              "top3_alternatives": [
+                {
+                  "sign": "SI",
+                  "prob": 0.4125
+                },
+                {
+                  "sign": "—",
+                  "prob": 0.1602
+                },
+                {
+                  "sign": "I",
+                  "prob": 0.1546
+                }
+              ],
+              "margin_p1_minus_p2": 0.2523,
+              "entropy_bits": 2.71,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": true
+        },
+        {
+          "inscription_id": "HT88",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "39",
+          "observed_sum": "39",
+          "target_total": "6",
+          "solved_or_residual": "-33",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (-33): observed entries sum to 39 vs. recorded KU-RO = 6 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT94a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "111",
+          "observed_sum": "111",
+          "target_total": "110",
+          "solved_or_residual": "-1",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (-1): observed entries sum to 111 vs. recorded KU-RO = 110 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "KA-PA [?] <NUM> · *86",
+              "top3_alternatives": [
+                {
+                  "sign": "NI",
+                  "prob": 0.8122
+                },
+                {
+                  "sign": "CYP",
+                  "prob": 0.113
+                },
+                {
+                  "sign": "RE",
+                  "prob": 0.0172
+                }
+              ],
+              "margin_p1_minus_p2": 0.6992,
+              "entropy_bits": 1.15,
+              "uncertainty_flag": "SHARP"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "HT9a",
+          "site": "Haghia Triada",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "31",
+          "observed_sum": "31",
+          "target_total": "31 3/4",
+          "solved_or_residual": "3/4",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (3/4): observed entries sum to 31 vs. recorded KU-RO = 31 3/4 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "PH(?)31a",
+          "site": "Phaistos",
+          "marker": "KU-RO",
+          "arithmetic_status": "unverified",
+          "verdict": "NULL",
+          "intact_sum": "4",
+          "observed_sum": "5",
+          "target_total": "1",
+          "solved_or_residual": "-4",
+          "equation": null,
+          "damaged_entry_labels": [
+            "line_0",
+            "PA-TA-DA"
+          ],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unverified / incomplete ledger (unverified): intact sum 4 vs. KU-RO = 1.",
+          "uncertainty_note": "Too much edge damage (both total and entries compromised) for algebraic reconciliation.",
+          "damaged_sign_restorations": [
+            {
+              "slot_kind": "physical_lacuna",
+              "context": "[?] A · RU",
+              "top3_alternatives": [
+                {
+                  "sign": "KA",
+                  "prob": 0.3994
+                },
+                {
+                  "sign": "SI",
+                  "prob": 0.2949
+                },
+                {
+                  "sign": "TE",
+                  "prob": 0.14
+                }
+              ],
+              "margin_p1_minus_p2": 0.1045,
+              "entropy_bits": 2.32,
+              "uncertainty_flag": "MODERATE"
+            }
+          ],
+          "marker_restoration_relevant": false
+        },
+        {
+          "inscription_id": "ZA15b",
+          "site": "Zakros",
+          "marker": "KU-RO",
+          "arithmetic_status": "scribal_discrepancy",
+          "verdict": "NULL",
+          "intact_sum": "3",
+          "observed_sum": "3",
+          "target_total": "78",
+          "solved_or_residual": "75",
+          "equation": null,
+          "damaged_entry_labels": [],
+          "has_kiro_deficit": false,
+          "kiro_count": 0,
+          "reconciliation_impact": "Unreconciled residual (75): observed entries sum to 3 vs. recorded KU-RO = 78 with no flagged missing slot.",
+          "uncertainty_note": "Likely hidden edge damage, multi-column sub-block, or original scribal slip.",
+          "damaged_sign_restorations": [],
+          "marker_restoration_relevant": false
+        }
+      ]
+    },
+    "edge_sign_restoration_candidates": {
+      "total_contextual_damaged_slots": 42,
+      "n_suggestive": 29,
+      "n_high_uncertainty_null": 13,
+      "top_candidates": [
+        {
+          "inscription_id": "HT39",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · KU [?] KU-RO",
+          "top_sign": "RO",
+          "top_prob": 0.9998,
+          "margin_p1_minus_p2": 0.9997,
+          "entropy_bits": 0.0,
+          "top3_alternatives": [
+            {
+              "sign": "RO",
+              "prob": 0.9998
+            },
+            {
+              "sign": "PA",
+              "prob": 0.0001
+            },
+            {
+              "sign": "RU",
+              "prob": 0.0
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": true,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT11a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "physical_lacuna",
+          "context": "<NUM> · VIR+ [?] <NUM> · TA₂",
+          "top_sign": "I",
+          "top_prob": 0.9886,
+          "margin_p1_minus_p2": 0.9866,
+          "entropy_bits": 0.14,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.9886
+            },
+            {
+              "sign": "RO",
+              "prob": 0.002
+            },
+            {
+              "sign": "NI",
+              "prob": 0.0013
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": true,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT93a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "physical_lacuna",
+          "context": "<NUM> · VIR+ [?] <NUM> · DE",
+          "top_sign": "I",
+          "top_prob": 0.9886,
+          "margin_p1_minus_p2": 0.9866,
+          "entropy_bits": 0.14,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.9886
+            },
+            {
+              "sign": "RO",
+              "prob": 0.002
+            },
+            {
+              "sign": "NI",
+              "prob": 0.0013
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT85b",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<MASK> · <NUM> [?] DU-NI-MI",
+          "top_sign": "A",
+          "top_prob": 0.9885,
+          "margin_p1_minus_p2": 0.9832,
+          "entropy_bits": 0.11,
+          "top3_alternatives": [
+            {
+              "sign": "A",
+              "prob": 0.9885
+            },
+            {
+              "sign": "I",
+              "prob": 0.0053
+            },
+            {
+              "sign": "DA",
+              "prob": 0.0022
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT6b",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "WA [?] NI-MI · <NUM>",
+          "top_sign": "DI",
+          "top_prob": 0.9864,
+          "margin_p1_minus_p2": 0.9822,
+          "entropy_bits": 0.14,
+          "top3_alternatives": [
+            {
+              "sign": "DI",
+              "prob": 0.9864
+            },
+            {
+              "sign": "KU",
+              "prob": 0.0042
+            },
+            {
+              "sign": "SI",
+              "prob": 0.0039
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "TY2",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<MASK>-<MASK>-WA [?] <NUM> · *309B",
+          "top_sign": "JA",
+          "top_prob": 0.9785,
+          "margin_p1_minus_p2": 0.9715,
+          "entropy_bits": 0.2,
+          "top3_alternatives": [
+            {
+              "sign": "JA",
+              "prob": 0.9785
+            },
+            {
+              "sign": "NA",
+              "prob": 0.007
+            },
+            {
+              "sign": "TE",
+              "prob": 0.0069
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT128b",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "physical_lacuna",
+          "context": "<NUM> · VIR+ [?] GRA+KU · <NUM>",
+          "top_sign": "I",
+          "top_prob": 0.9399,
+          "margin_p1_minus_p2": 0.8903,
+          "entropy_bits": 0.41,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.9399
+            },
+            {
+              "sign": "*329",
+              "prob": 0.0496
+            },
+            {
+              "sign": "RE",
+              "prob": 0.0014
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "KHWc2065",
+          "site": "Khania",
+          "support": "Roundel",
+          "slot_kind": "sigla_uncertain",
+          "context": "*805 [?]",
+          "top_sign": "MI",
+          "top_prob": 0.8781,
+          "margin_p1_minus_p2": 0.8431,
+          "entropy_bits": 0.86,
+          "top3_alternatives": [
+            {
+              "sign": "MI",
+              "prob": 0.8781
+            },
+            {
+              "sign": "*301",
+              "prob": 0.035
+            },
+            {
+              "sign": "KU",
+              "prob": 0.0305
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT115a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "I · GRA+BOSm [?] TA-<MASK>-NU-WI",
+          "top_sign": "A",
+          "top_prob": 0.8738,
+          "margin_p1_minus_p2": 0.818,
+          "entropy_bits": 0.85,
+          "top3_alternatives": [
+            {
+              "sign": "A",
+              "prob": 0.8738
+            },
+            {
+              "sign": "DA",
+              "prob": 0.0558
+            },
+            {
+              "sign": "PI",
+              "prob": 0.0238
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "KH92",
+          "site": "Khania",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "[?] DA-*21F-RI",
+          "top_sign": "I",
+          "top_prob": 0.8608,
+          "margin_p1_minus_p2": 0.7822,
+          "entropy_bits": 0.8,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.8608
+            },
+            {
+              "sign": "SI",
+              "prob": 0.0786
+            },
+            {
+              "sign": "A",
+              "prob": 0.038
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT4",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "*306-TI-KA-A [?] DU-RI-TE",
+          "top_sign": "DU",
+          "top_prob": 0.8362,
+          "margin_p1_minus_p2": 0.775,
+          "entropy_bits": 1.12,
+          "top3_alternatives": [
+            {
+              "sign": "DU",
+              "prob": 0.8362
+            },
+            {
+              "sign": "SI",
+              "prob": 0.0612
+            },
+            {
+              "sign": "JA",
+              "prob": 0.0241
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT6b",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "I · <NUM> [?] DA-MA · <NUM>",
+          "top_sign": "I",
+          "top_prob": 0.8143,
+          "margin_p1_minus_p2": 0.7384,
+          "entropy_bits": 1.14,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.8143
+            },
+            {
+              "sign": "A",
+              "prob": 0.0759
+            },
+            {
+              "sign": "SI",
+              "prob": 0.0346
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "TY2",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "*309B [?] PU-PI · <NUM>",
+          "top_sign": "KI",
+          "top_prob": 0.7819,
+          "margin_p1_minus_p2": 0.7334,
+          "entropy_bits": 1.67,
+          "top3_alternatives": [
+            {
+              "sign": "KI",
+              "prob": 0.7819
+            },
+            {
+              "sign": "SI",
+              "prob": 0.0485
+            },
+            {
+              "sign": "DA",
+              "prob": 0.0223
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT115a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "*47-NU [?] JA · I",
+          "top_sign": "RI",
+          "top_prob": 0.7798,
+          "margin_p1_minus_p2": 0.7077,
+          "entropy_bits": 1.46,
+          "top3_alternatives": [
+            {
+              "sign": "RI",
+              "prob": 0.7798
+            },
+            {
+              "sign": "TE",
+              "prob": 0.0721
+            },
+            {
+              "sign": "SE",
+              "prob": 0.0363
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "TY2",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · *309C-DA [?] <NUM> · *309C",
+          "top_sign": "RE",
+          "top_prob": 0.7712,
+          "margin_p1_minus_p2": 0.6576,
+          "entropy_bits": 1.36,
+          "top3_alternatives": [
+            {
+              "sign": "RE",
+              "prob": 0.7712
+            },
+            {
+              "sign": "RO",
+              "prob": 0.1136
+            },
+            {
+              "sign": "RA",
+              "prob": 0.0335
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT3",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<MASK> · MA [?] NA · <NUM>",
+          "top_sign": "I",
+          "top_prob": 0.7524,
+          "margin_p1_minus_p2": 0.6143,
+          "entropy_bits": 1.23,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.7524
+            },
+            {
+              "sign": "TA",
+              "prob": 0.1381
+            },
+            {
+              "sign": "KA",
+              "prob": 0.0533
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "ARKH4b",
+          "site": "Arkhalkhori",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "RO · <NUM> [?] SI-ZU · <NUM>",
+          "top_sign": "A",
+          "top_prob": 0.744,
+          "margin_p1_minus_p2": 0.6408,
+          "entropy_bits": 1.38,
+          "top3_alternatives": [
+            {
+              "sign": "A",
+              "prob": 0.744
+            },
+            {
+              "sign": "DA",
+              "prob": 0.1031
+            },
+            {
+              "sign": "I",
+              "prob": 0.0517
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": true,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT115a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "GRA+BOSm · <MASK>-TA [?] NU-WI · <NUM>",
+          "top_sign": "I",
+          "top_prob": 0.7154,
+          "margin_p1_minus_p2": 0.6201,
+          "entropy_bits": 1.8,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.7154
+            },
+            {
+              "sign": "NA",
+              "prob": 0.0953
+            },
+            {
+              "sign": "TI",
+              "prob": 0.0533
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT115a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · PA [?] NE · <NUM>",
+          "top_sign": "TA",
+          "top_prob": 0.6707,
+          "margin_p1_minus_p2": 0.342,
+          "entropy_bits": 0.92,
+          "top3_alternatives": [
+            {
+              "sign": "TA",
+              "prob": 0.6707
+            },
+            {
+              "sign": "RA",
+              "prob": 0.3288
+            },
+            {
+              "sign": "SA",
+              "prob": 0.0003
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT39",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · KU [?] JU · <NUM>",
+          "top_sign": "RE",
+          "top_prob": 0.6213,
+          "margin_p1_minus_p2": 0.2938,
+          "entropy_bits": 1.26,
+          "top3_alternatives": [
+            {
+              "sign": "RE",
+              "prob": 0.6213
+            },
+            {
+              "sign": "MA",
+              "prob": 0.3275
+            },
+            {
+              "sign": "RO",
+              "prob": 0.0248
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": true,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT4",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · PA [?] TA-PI-SI",
+          "top_sign": "TA",
+          "top_prob": 0.6147,
+          "margin_p1_minus_p2": 0.2836,
+          "entropy_bits": 1.27,
+          "top3_alternatives": [
+            {
+              "sign": "TA",
+              "prob": 0.6147
+            },
+            {
+              "sign": "JA",
+              "prob": 0.3312
+            },
+            {
+              "sign": "RA",
+              "prob": 0.036
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT3",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · MA [?] <NUM> · DA",
+          "top_sign": "RE",
+          "top_prob": 0.5986,
+          "margin_p1_minus_p2": 0.448,
+          "entropy_bits": 1.82,
+          "top3_alternatives": [
+            {
+              "sign": "RE",
+              "prob": 0.5986
+            },
+            {
+              "sign": "RU",
+              "prob": 0.1506
+            },
+            {
+              "sign": "DI",
+              "prob": 0.1452
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT85b",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · MA [?] <NUM> · QA",
+          "top_sign": "RE",
+          "top_prob": 0.5986,
+          "margin_p1_minus_p2": 0.448,
+          "entropy_bits": 1.82,
+          "top3_alternatives": [
+            {
+              "sign": "RE",
+              "prob": 0.5986
+            },
+            {
+              "sign": "RU",
+              "prob": 0.1506
+            },
+            {
+              "sign": "DI",
+              "prob": 0.1452
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "TY3a",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · NE [?] <NUM> · OLE+QIf",
+          "top_sign": "TI",
+          "top_prob": 0.5551,
+          "margin_p1_minus_p2": 0.2602,
+          "entropy_bits": 1.57,
+          "top3_alternatives": [
+            {
+              "sign": "TI",
+              "prob": 0.5551
+            },
+            {
+              "sign": "MI",
+              "prob": 0.2949
+            },
+            {
+              "sign": "TE",
+              "prob": 0.1067
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "KH97b",
+          "site": "Khania",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "SE [?] <MASK> · <MASK>",
+          "top_sign": "JA",
+          "top_prob": 0.5316,
+          "margin_p1_minus_p2": 0.2409,
+          "entropy_bits": 1.72,
+          "top3_alternatives": [
+            {
+              "sign": "JA",
+              "prob": 0.5316
+            },
+            {
+              "sign": "SI",
+              "prob": 0.2907
+            },
+            {
+              "sign": "NE",
+              "prob": 0.1109
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT72",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "physical_lacuna",
+          "context": "SI [?] <MASK> · <MASK>",
+          "top_sign": "KA",
+          "top_prob": 0.5265,
+          "margin_p1_minus_p2": 0.2693,
+          "entropy_bits": 1.87,
+          "top3_alternatives": [
+            {
+              "sign": "KA",
+              "prob": 0.5265
+            },
+            {
+              "sign": "TE",
+              "prob": 0.2572
+            },
+            {
+              "sign": "RU",
+              "prob": 0.1376
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "TY2",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "<NUM> · <MASK> [?] WA-<MASK> · <NUM>",
+          "top_sign": "*301",
+          "top_prob": 0.5044,
+          "margin_p1_minus_p2": 0.4123,
+          "entropy_bits": 3.17,
+          "top3_alternatives": [
+            {
+              "sign": "*301",
+              "prob": 0.5044
+            },
+            {
+              "sign": "JA",
+              "prob": 0.0921
+            },
+            {
+              "sign": "A",
+              "prob": 0.0415
+            }
+          ],
+          "uncertainty_flag": "MODERATE_UNCERTAINTY",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "KHWc2100",
+          "site": "Khania",
+          "support": "Roundel",
+          "slot_kind": "physical_lacuna",
+          "context": "VIR+-*352 [?]",
+          "top_sign": "JA",
+          "top_prob": 0.4923,
+          "margin_p1_minus_p2": 0.3491,
+          "entropy_bits": 2.43,
+          "top3_alternatives": [
+            {
+              "sign": "JA",
+              "prob": 0.4923
+            },
+            {
+              "sign": "*301",
+              "prob": 0.1432
+            },
+            {
+              "sign": "KU",
+              "prob": 0.1185
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "HT44a",
+          "site": "Haghia Triada",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "[?] QA-*118 · GRA",
+          "top_sign": "RO",
+          "top_prob": 0.4831,
+          "margin_p1_minus_p2": 0.2627,
+          "entropy_bits": 2.34,
+          "top3_alternatives": [
+            {
+              "sign": "RO",
+              "prob": 0.4831
+            },
+            {
+              "sign": "KA",
+              "prob": 0.2203
+            },
+            {
+              "sign": "I",
+              "prob": 0.1127
+            }
+          ],
+          "uncertainty_flag": "SHARP_CANDIDATE",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "SUGGESTIVE"
+        },
+        {
+          "inscription_id": "TY2",
+          "site": "Tylissos",
+          "support": "Tablet",
+          "slot_kind": "sigla_uncertain",
+          "context": "PU · <NUM> [?] DA-PU · <NUM>",
+          "top_sign": "I",
+          "top_prob": 0.3913,
+          "margin_p1_minus_p2": 0.1243,
+          "entropy_bits": 2.38,
+          "top3_alternatives": [
+            {
+              "sign": "I",
+              "prob": 0.3913
+            },
+            {
+              "sign": "A",
+              "prob": 0.267
+            },
+            {
+              "sign": "SI",
+              "prob": 0.1097
+            }
+          ],
+          "uncertainty_flag": "MODERATE_UNCERTAINTY",
+          "on_kuro_kiro_tablet": false,
+          "verdict": "NULL"
+        }
+      ]
+    }
+  }
+}
