@@ -45,25 +45,6 @@
         </p>
       </div>
 
-      <!-- WHAT WE PROVED STRIP -->
-      <section class="proved-strip" aria-label="What we proved on Tablet HT 13">
-        <p class="proved-strip-label">What We Proved</p>
-        <ol class="proved-items">
-          <li class="proved-item">
-            <span class="proved-item-title">1. RE-ZA = 5 (HT 13 balances to 130.5)</span>
-            <p>The faint half-mark next to RE-ZA sits on chipped clay. Because the fraction cancels off both sides of the receipt, RE-ZA must be the exact whole number <strong>5</strong>, clearing the ancient clerk of any math error.</p>
-          </li>
-          <li class="proved-item">
-            <span class="proved-item-title">2. Minoan fractions solved (J = 1/2, B = 1/5)</span>
-            <p>Using intact receipts (HT 104 and HT 27a), exact ledger math independently proves <strong>J = 1/2</strong> and <strong>B = 1/5</strong>, confirming Corazza et al. (2020) and ruling out the older 1950s <em>B = 1/3</em> theory.</p>
-          </li>
-          <li class="proved-item">
-            <span class="proved-item-title">3. Broken-edge letter recovery (44.1% top-5)</span>
-            <p>Training only on undamaged clay lets a simple pattern model predict missing letters on broken edges more than twice as well as a neural network, recovering words like <strong>KU-RO</strong> ("total").</p>
-          </li>
-        </ol>
-      </section>
-
       <!-- VISUAL MYSTERY OPENING: 131 vs 130.5 -->
       <div class="receipt-compare">
         <div class="receipt-slip is-mystery">
@@ -93,27 +74,14 @@
       </figure>
 
       <section class="story-prose">
-        <h2>Why the missing half cancels out completely</h2>
+        <h2>Why the missing half cancels out</h2>
         <p>
-          Think of Tablet HT 13 like a paper grocery receipt with one torn corner. If you can read the total at the bottom and every other line item, you do not have to guess what tore off. On Line 2, the entry <strong>RE-ZA</strong> ends right against a broken edge where both major archaeological catalogs mark a faint half-fraction scratch as uncertain clay damage.
-        </p>
-        <p>
-          Even better, you do not even need to know what fraction the Minoan symbol <em>J</em> stood for to prove RE-ZA is 5. Because <em>J</em> appears once on the receipt (next to <em>TE-KI</em>, 27 + J) and once in the bottom total (130 + J), it cancels cleanly off both sides:
-        </p>
-        <div class="cancel-strip" aria-label="Half-fraction cancellation on HT 13">
-          <span>RE-ZA = (130 + <span class="cancel-strike">J</span>) - (56 + 27 + <span class="cancel-strike">J</span> + 18 + 19 + 5) =</span>
-          <span class="cancel-result">5</span>
-        </div>
-        <p>
-          That clears the ancient clerk completely: <strong>5 + 56 + 27.5 + 18 + 19 + 5 = 130.5</strong>. On a separate intact tablet (HT 104), the same receipt math independently proves that <em>J</em> really is 1/2.
+          Think of Tablet HT 13 like a paper grocery receipt with one torn corner. Because the disputed half-fraction sign (<em>J</em>) appears once in the list (27 + J) and once in the bottom total (130 + J), it cancels cleanly off both sides. Basic subtraction forces <strong>RE-ZA</strong> to be the exact whole number <strong>5</strong>, balancing the receipt to <strong>130.5</strong> and clearing the ancient clerk. Using intact tablets (HT 104 and HT 27a), the same receipt math also proves <strong>J = 1/2</strong> and <strong>B = 1/5</strong> directly from the clay.
         </p>
 
-        <h2>What happens when a letter breaks off instead of a number?</h2>
+        <h2>Why simple pattern math beat a neural network on broken clay</h2>
         <p>
-          Most Minoan clay tablets were shattered when Bronze Age palaces burned, leaving words sliced in half along broken edges. To see if software can restore those missing syllables without guessing wildly, we hid every damaged spot during training so our models only learned from clean, undamaged carvings, then tested them on real held-out tablets.
-        </p>
-        <p>
-          With only about 7,500 Linear A symbols surviving on Earth, a modern neural network starved for data and struggled. A much simpler statistical pattern model that looks at neighboring letters more than doubled the neural network's top-5 accuracy and spotted familiar accounting words like <strong>KU-RO</strong> ("total") on real broken edges:
+          When entire syllables break off the edge of a tablet instead of numbers, only about 7,500 Linear A symbols survive worldwide. On that little data, a modern neural network starves. Training a focused pattern model strictly on undamaged carvings more than doubled its accuracy, recovering real broken words like <strong>KU-RO</strong> ("total"):
         </p>
       </section>
 
@@ -132,29 +100,22 @@
           </div>
           <div class="compare-bar-track"><div class="compare-bar-fill is-amber" style="width:20%"></div></div>
         </div>
-        <div class="compare-bar-item">
-          <div class="compare-bar-head">
-            <span><strong>Simple frequency guessing</strong> (picking the most common signs)</span>
-            <span class="compare-bar-val" style="color:var(--muted)">19.7% top-5</span>
-          </div>
-          <div class="compare-bar-track"><div class="compare-bar-fill is-muted" style="width:19.7%"></div></div>
-        </div>
       </div>
 
-      <section style="margin-top:2rem">
+      <section style="margin-top:1.75rem">
         <p class="eyebrow">Real Chipped Tablets</p>
-        <h2 style="margin-top:0.2rem">Best guesses for missing letters on broken clay edges</h2>
+        <h2 style="margin-top:0.2rem">Three real broken edges restored by the pattern model</h2>
         <p class="plain-help-note">
-          <strong>How to read these cards:</strong> Each card shows a real broken spot marked <code>[?]</code> on an excavated tablet. <strong>#1</strong> is the model's top guess, followed by its next two alternatives; the percentage shows how strongly the surrounding letters point to that sign (higher means fewer plausible alternatives).
+          Each card shows a real chipped spot marked <code>[?]</code>. <strong>#1</strong> is the model's top pick, followed by its next two alternatives.
         </p>
-        <div id="broken-grid" class="broken-grid"></div>
+        <div id="broken-grid" class="broken-grid" data-ids="HT 123+124a,HT 6b,HT 12"></div>
       </section>
 
-      <!-- COLLAPSIBLE TECHNICAL PROOF & DATA DRAWER -->
+      <!-- COLLAPSIBLE FULL EXPLANATION & TECHNICAL PROOF DRAWER -->
       <details class="tech-proof-drawer">
         <summary>
-          <span class="tech-proof-title">Show Technical Proof &amp; Benchmarks</span>
-          <span class="tech-proof-toggle">Equations &amp; model details</span>
+          <span class="tech-proof-title">Full Explanation &amp; Technical Proof</span>
+          <span class="tech-proof-toggle">Equations, J = 1/2 &amp; B = 1/5 derivation, benchmarks</span>
         </summary>
         <div class="tech-proof-body">
           <p>

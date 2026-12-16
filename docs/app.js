@@ -420,7 +420,13 @@
 
     const bGrid = document.getElementById("broken-grid");
     if (bGrid && DATA.broken_fragments) {
-      bGrid.innerHTML = DATA.broken_fragments
+      const onlyIds = bGrid.dataset.ids
+        ? bGrid.dataset.ids.split(",").map((s) => s.trim()).filter(Boolean)
+        : null;
+      const fragments = onlyIds
+        ? onlyIds.map((id) => DATA.broken_fragments.find((f) => f.id === id)).filter(Boolean)
+        : DATA.broken_fragments;
+      bGrid.innerHTML = fragments
         .map((f) => {
           const ctxHtml = escapeHtml(f.context)
             .replaceAll("[?]", "<mark>[?]</mark>")
