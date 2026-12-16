@@ -26,6 +26,10 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Phase 11 (TXT) | [`11_internal_structural_decipherment.txt`](./11_internal_structural_decipherment.txt) — Plain-Text Internal Structural Decipherment Sprint Report (Zakros ZA Fix Applied) | `AUDITED (SEE 11B)` | `f098ffa010cf` | 3.2 KB | `glypheion internal-structure` |
 | Phase 11B (Audit) | [`11b_internal_structure_audit.json`](./11b_internal_structure_audit.json) — Pre-Registered Audit of Phase 11 (Overlap Null, Non-Formula Length/Affixes, Role Holdout/ARI & Coverage) | `AUDITED` | `7c6b60cfcb55` | 97.9 KB | `glypheion audit-internal-structure` |
 | Phase 11B (Audit TXT) | [`11b_internal_structure_audit.txt`](./11b_internal_structure_audit.txt) — Plain-Text Pre-Registered Methodological Audit of Phase 11 | `AUDITED` | `fbc6147b3945` | 7.0 KB | `glypheion audit-internal-structure` |
+| Phase 12 (Core Audit) | [`12_core_discoveries_audit.json`](./12_core_discoveries_audit.json) — Pre-Registered Core-Discoveries Audit (HT 13 & 10 Ledgers, Fractions, 5-Fold Inpainting & Shannon Ceiling) | `AUDITED` | `e71afc21db7e` | 41.4 KB | `glypheion audit-core` |
+| Phase 12 (Core Audit TXT) | [`12_core_discoveries_audit.txt`](./12_core_discoveries_audit.txt) — Plain-Text Pre-Registered Core-Discoveries Audit Report | `AUDITED` | `47eb42f1f429` | 5.4 KB | `glypheion audit-core` |
+| Step 1A (Ratios) | [`13_accounting_ratios.json`](./13_accounting_ratios.json) — Step 1A Cross-Tablet Commodity Ratios, Proportions, Balance & Scribal-Hand Audit | `AUDITED` | `6ac50a22d065` | 33.9 KB | `glypheion audit-accounting-ratios` |
+| Step 1A (Ratios TXT) | [`13_accounting_ratios.txt`](./13_accounting_ratios.txt) — Plain-Text Step 1A Cross-Tablet Commodity Ratios & Accounting Syntax Report | `AUDITED` | `6a6d531e0d00` | 6.8 KB | `glypheion audit-accounting-ratios` |
 
 ## How to Verify Integrity
 

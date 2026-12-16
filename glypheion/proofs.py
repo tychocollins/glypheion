@@ -225,6 +225,42 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "confident_role_coverage_no_support": a45["ablated_16feat_no_support_flags"]["coverage"]["confident_role_words_strict"],
         }
 
+    if dest_name == "12_core_discoveries_audit.json":
+        a = data["audit_a_ledgers_and_ht13"]
+        b = data["audit_b_minoan_fractions"]
+        c = data["audit_c_lacuna_inpainting"]
+        d = data["audit_d_scale_ceiling_and_power"]
+        return {
+            "thresholds_sha256": data["preregistered_thresholds_sha256"][:16],
+            "ht13_verdict": a["ht13_exhaustive_audit"]["verdict"],
+            "ten_ledgers_verified_exact": a["ten_reconciled_ledgers_audit"]["n_verified_exact_clean"],
+            "fractions_b_rules_out_1_3": b["audited_verdicts"]["B_rules_out_1_3_via_HT27a_ligature"],
+            "fractions_b_exact_1_5_from_clay": b["audited_verdicts"]["B_equals_1_5_exact_from_clay_alone"],
+            "inpaint_5fold_markov_top5_all": c["five_fold_site_stratified_cv"]["all_held_out_tablets"]["phase3b_markov_skip"]["top5_mean"],
+            "inpaint_5fold_markov_top5_dedup": c["five_fold_site_stratified_cv"]["strictly_deduplicated_tablets"]["phase3b_markov_skip"]["top5_mean"],
+            "inpaint_5fold_logreg_top5_all": c["five_fold_site_stratified_cv"]["all_held_out_tablets"]["l2_logistic_regression"]["top5_mean"],
+            "inpaint_5fold_mlp_top5_all": c["five_fold_site_stratified_cv"]["all_held_out_tablets"]["regularized_mlp_128"]["top5_mean"],
+            "shannon_empirical_la_scale_verdict": d["shannon_scale_ceiling_audit"]["empirical_interpolation_at_la_tokens"]["verdict"],
+            "shannon_extrapolation_239k_verdict": d["shannon_scale_ceiling_audit"]["point_estimate_239k_40x_verdict"],
+        }
+
+    if dest_name == "13_accounting_ratios.json":
+        h1 = data["hypothesis_1_ratios_and_proportions"]
+        h2 = data["hypothesis_2_balance_residuals"]
+        h3 = data["hypothesis_3_site_and_hand_consistency"]
+        return {
+            "thresholds_sha256": data["preregistered_thresholds_sha256"][:16],
+            "parsed_lines": data["parsed_table_summary"]["total_lines"],
+            "typed_commodity_entries": data["parsed_table_summary"]["commodity_entries_total"],
+            "word_qty_cv_suggestive": h1["word_commodity_quantity_cv_tests"]["n_suggestive"],
+            "inter_commodity_pairs_suggestive": h1["inter_commodity_ratio_tests"]["n_suggestive"],
+            "kuro_exact_balance_z": h2["explicit_kuro_balance_test"]["results_by_tolerance"]["tol_0.0"]["z_score"],
+            "kuro_exact_balance_verdict": h2["explicit_kuro_balance_test"]["results_by_tolerance"]["tol_0.0"]["verdict"],
+            "unmarked_final_row_verdict": h2["unmarked_multiline_balance_test"]["results_by_tolerance"]["tol_0.0"]["verdict"],
+            "within_scribe_hand_z": h3["within_scribe_hand_quantity_consistency"]["z_score"],
+            "within_scribe_hand_verdict": h3["within_scribe_hand_quantity_consistency"]["verdict"],
+        }
+
     return {}
 
 
@@ -408,6 +444,46 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-internal-structure",
         "figure": None,
         "test_suite": "tests/test_internal_structure_audit.py",
+    },
+    {
+        "phase": "Phase 12 (Core Audit)",
+        "source": "data/processed/core_discoveries_audit_report.json",
+        "dest": "12_core_discoveries_audit.json",
+        "title": "Pre-Registered Core-Discoveries Audit (HT 13 & 10 Ledgers, Fractions, 5-Fold Inpainting & Shannon Ceiling)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-core",
+        "figure": None,
+        "test_suite": "tests/test_core_discoveries_audit.py",
+    },
+    {
+        "phase": "Phase 12 (Core Audit TXT)",
+        "source": "outputs/core_discoveries_audit_report.txt",
+        "dest": "12_core_discoveries_audit.txt",
+        "title": "Plain-Text Pre-Registered Core-Discoveries Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-core",
+        "figure": None,
+        "test_suite": "tests/test_core_discoveries_audit.py",
+    },
+    {
+        "phase": "Step 1A (Ratios)",
+        "source": "data/processed/accounting_ratios_report.json",
+        "dest": "13_accounting_ratios.json",
+        "title": "Step 1A Cross-Tablet Commodity Ratios, Proportions, Balance & Scribal-Hand Audit",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-accounting-ratios",
+        "figure": None,
+        "test_suite": "tests/test_accounting_ratios.py",
+    },
+    {
+        "phase": "Step 1A (Ratios TXT)",
+        "source": "outputs/accounting_ratios_report.txt",
+        "dest": "13_accounting_ratios.txt",
+        "title": "Plain-Text Step 1A Cross-Tablet Commodity Ratios & Accounting Syntax Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-accounting-ratios",
+        "figure": None,
+        "test_suite": "tests/test_accounting_ratios.py",
     },
 ]
 

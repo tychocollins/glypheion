@@ -151,11 +151,11 @@ window.GLYPHEION_DISCOVERIES = [
     lead: true,
     image: "/assets/ht13_photo_dark.jpg",
     image_alt: "Excavated photograph of Minoan Linear A wine tablet HT 13 (HM 7, Hagia Triada)",
-    summary: "For decades, six wine entries on a Cretan clay receipt seemed to add up to 131 while the total at the bottom said 130.5. Simple subtraction proves a chipped corner created the extra half mark, and a lightweight pattern model restores missing broken-edge signs 44% of the time in its top 5 picks.",
-    why_it_matters: "Anyone can verify the receipt math by hand in 30 seconds, proving the clerk was right and showing why simpler math beats heavy AI on scarce clay.",
+    summary: "For decades, six wine entries on a Cretan clay receipt seemed to add up to 131 while the total at the bottom said 130.5. Simple subtraction proves a chipped corner created the extra half mark, and local-context models restore missing broken-edge signs 41%–51% of the time across unseen tablets.",
+    why_it_matters: "Anyone can verify the receipt math by hand in 30 seconds, proving the clerk was right and showing why lightweight local-context models thrive on scarce clay where a scratch-trained Transformer starves.",
     evidence_link: "/discoveries/ht13-wine-ledger",
     cta: "Read the HT 13 Story ->",
-    stats: "130.5 = 130.5 exact · 44.1% top-5 missing-sign accuracy"
+    stats: "130.5 = 130.5 exact · 41%–51% top-5 missing-sign recovery (5-fold CV)"
   },
   {
     id: "two-vocabularies",
@@ -198,11 +198,11 @@ window.GLYPHEION_DISCOVERIES = [
     featured: true,
     image: "/img/discoveries/rosetta_stone_bm.jpg",
     image_alt: "Close-up of the carved hieroglyphic script on the Rosetta Stone at the British Museum (Photo: Djehouty, CC BY-SA 4.0)",
-    summary: "All readable Linear A ever found fits on roughly ten typed pages, about 40 times less text than a computer needs to crack a script blind. New Cretan excavations or a single bilingual stone could close that gap.",
-    why_it_matters: "It turns 'unsolvable' into a clear, measurable target and shows exactly what new discovery would unlock the language.",
+    summary: "All readable Linear A ever found fits on roughly ten typed pages—so small that even solved Greek loses every repeating grammar clue when shrunk to that size. Reaching a fully blind read takes at least ~40× (and under saturating curves, ~40×–250×) more text, unless a bilingual stone turns up.",
+    why_it_matters: "It turns 'unsolvable' into an audited scale bound and shows exactly what new discovery would unlock the language.",
     evidence_link: "/discoveries/rosetta-limit",
     cta: "See the Roadmap ->",
-    stats: "~239,000 symbols for a blind read (or 1 bilingual stone)"
+    stats: "At least ~40×–250× more text for a blind read (or 1 bilingual stone)"
   },
   {
     id: "mountain-prayers",

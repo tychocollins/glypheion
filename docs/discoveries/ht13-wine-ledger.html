@@ -76,26 +76,33 @@
           Think of this clay tablet like a paper grocery receipt with one torn corner. Every other line item is intact, and the total carved at the bottom clearly reads 130.5. On the second line, right where the clay breaks off, a faint scratch looked like an extra half-unit mark, pushing the sum up to 131.
         </p>
         <p>
-          When you subtract the intact lines from the total at the bottom, the half-fraction appears on both sides and cancels out completely. That forces the chipped line to be an exact whole <strong>5</strong>, balancing the receipt cleanly to <strong>130.5</strong>. Applying the same receipt math to other intact tablets from the same palace also confirms the exact values of two ancient fraction symbols (one-half and one-fifth) directly from the clay.
+          When you subtract the intact lines from the total at the bottom, the half-fraction appears on both sides and cancels out completely. That forces the chipped line to be an exact whole <strong>5</strong>, balancing the receipt cleanly to <strong>130.5</strong>. Checking the rest of the palace archive also solves the Minoan one-half symbol directly from an intact receipt, and a compound fraction on a nearby tablet proves a second fraction symbol must be smaller than one-quarter—ruling out an older 1950s theory of one-third and aligning with modern readings of one-fifth.
         </p>
 
         <h2>Guessing missing letters on broken clay edges</h2>
         <p>
-          Most Cretan tablets shattered when Bronze Age palaces burned, slicing words in half along broken edges. Because only about 7,500 symbols survive worldwide, a modern neural network starves for examples. Training a simpler pattern model strictly on undamaged carvings more than doubled its accuracy, guessing missing edge signs right <strong>44% of the time</strong> in its top five picks and restoring familiar accounting words like the Minoan word for "total":
+          Most Cretan tablets shattered when Bronze Age palaces burned, slicing words in half along broken edges. Because fewer than 8,000 readable symbols survive worldwide, an un-pretrained Transformer trained from scratch starves on the scarce clay (around <strong>20%</strong> in its top five picks). Simple local-context models trained strictly on undamaged tablets—including neighbor-sign Markov models, L2 logistic regression, and small regularized MLPs—recover missing signs <strong>41% to 51% of the time</strong> in their top five picks across unseen tablets (and still <strong>41% to 44%</strong> even after removing every duplicate seal and roundel):
         </p>
       </section>
 
-      <div class="compare-bars" aria-label="Broken-clay letter prediction comparison">
+      <div class="compare-bars" aria-label="Broken-clay letter prediction comparison across 5-fold unseen tablets">
         <div class="compare-bar-item">
           <div class="compare-bar-head">
-            <span><strong>Simple pattern model</strong> (learning from neighboring signs)</span>
-            <span class="compare-bar-val" style="color:var(--emerald)">44% top-5</span>
+            <span><strong>Local-context models</strong> (L2 logistic regression / MLP / neighbor n-grams, 5-fold CV)</span>
+            <span class="compare-bar-val" style="color:var(--emerald)">48%–51% top-5</span>
           </div>
-          <div class="compare-bar-track"><div class="compare-bar-fill is-emerald" style="width:44.1%"></div></div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-emerald" style="width:50.8%"></div></div>
         </div>
         <div class="compare-bar-item">
           <div class="compare-bar-head">
-            <span><strong>Modern neural network</strong> (starved on scarce surviving clay)</span>
+            <span><strong>Strictly deduplicated unseen tablets</strong> (zero repeated roundels or seals)</span>
+            <span class="compare-bar-val" style="color:var(--cyan)">41%–44% top-5</span>
+          </div>
+          <div class="compare-bar-track"><div class="compare-bar-fill is-cyan" style="width:43.6%"></div></div>
+        </div>
+        <div class="compare-bar-item">
+          <div class="compare-bar-head">
+            <span><strong>Un-pretrained Transformer from scratch</strong> (starved on scarce surviving clay)</span>
             <span class="compare-bar-val" style="color:var(--amber)">20% top-5</span>
           </div>
           <div class="compare-bar-track"><div class="compare-bar-fill is-amber" style="width:20%"></div></div>
@@ -116,9 +123,9 @@
         <p class="solved-closer-kicker">What We Solved</p>
         <h2>The short takeaway</h2>
         <ul>
-          <li><strong>The wine receipt adds up cleanly:</strong> The faint half-mark on Line 2 is a chip in the clay, not a clerk's mistake, locking that entry to 5 and balancing the tablet to 130.5.</li>
-          <li><strong>Two ancient fraction values proven from clay:</strong> The same receipt math on intact tablets proves the Minoan fraction signs for one-half and one-fifth directly, ruling out an older 1950s theory of one-third.</li>
-          <li><strong>Chipped edge signs restored 44% of the time:</strong> Training only on undamaged clay lets simple pattern math beat a neural network by more than two-to-one on broken edges.</li>
+          <li><strong>The wine receipt adds up cleanly:</strong> The faint half-mark on Line 2 is the only damaged entry on the tablet, locking that line to an exact 5 and balancing the receipt to 130.5 with zero rival intact explanations.</li>
+          <li><strong>Fraction bounds checked directly on clay:</strong> Intact receipt math on Tablet HT 104 solves one-half directly, while Tablet HT 27a proves a second fraction sign must be smaller than one-quarter—ruling out the 1950s one-third theory and fitting Corazza et al. (2020)'s one-fifth reading.</li>
+          <li><strong>Chipped edge signs restored 41%–51% of the time:</strong> Across 5-fold unseen-tablet tests with zero leakage, lightweight local-context models (n-grams, L2 logistic regression, and small regularized MLPs) more than double both the frequency baseline and a scratch-trained Transformer.</li>
         </ul>
       </section>
 
@@ -126,24 +133,72 @@
       <details class="tech-proof-drawer">
         <summary>
           <span class="tech-proof-title">Show technical proof &amp; data</span>
-          <span class="tech-proof-toggle">Sign codes (RE-ZA, KU-RO, J = 1/2, B = 1/5), optical scan &amp; benchmarks</span>
+          <span class="tech-proof-toggle">Sign codes (RE-ZA, KU-RO, J = 1/2, B &lt; 1/4), 35-tablet census &amp; 5-fold audit</span>
         </summary>
         <div class="tech-proof-body">
           <p>
-            <strong>1. Exact Conservation Proof on HT 13:</strong> On Line 2, <code>RE-ZA</code> sits against a broken margin flagged as uncertain by both the GORILA edition and the Cambridge/INRIA SigLA database. Keeping the half-fraction sign symbolic as <code>J</code>, <code>TE-KI</code> carries <code>27 + J</code> on the left and the total <code>KU-RO</code> carries <code>130 + J</code> on the right, so <code>J</code> cancels identically:
+            <strong>1. Exact Conservation Proof on HT 13 &amp; Full 35-Tablet Census:</strong> Across all <code>1,721</code> inscriptions, <code>35</code> tablets carry <code>KU-RO</code> (<code>39</code> equations: <code>7</code> exact matches, <code>8</code> uniquely solved damaged entries, <code>3</code> solved missing totals, <code>5</code> bounded underdetermined, <code>9</code> scribal discrepancies, <code>7</code> unverified). On <code>HT 13</code>, Line 2 (<code>RE-ZA</code>) is the sole epigraphically damaged entry (1/6 lines, chipped right margin in GORILA &amp; SigLA). Keeping the half-fraction symbolic as <code>J</code>, <code>J</code> cancels identically for any rational value:
           </p>
           <p><code>x(RE-ZA) = (130 + J) - (56 + 27 + J + 18 + 19 + 5) = 5</code></p>
           <p>
-            Thus <code>5 + 56 + 27.5 + 18 + 19 + 5 = 130.5 = KU-RO</code> holds exactly in rational arithmetic. Independently, our solver proves <code>J = 1/2</code> from intact Tablet <code>HT 104</code> (<code>45+J + 20+J + 29 = 95</code>, so <code>2J = 1</code>) and rules out the old 1950s theory <code>B = 1/3</code> in favor of <code>B = 1/5</code> from Tablet <code>HT 27a</code> (<code>L2 + B &lt; 1</code>, matching Corazza et al., 2020).
+            <strong>2. Audited Minoan Fraction Bounds (Zero Hardcoded Priors):</strong> Tablet <code>HT 104</code> directly proves <code>J = 1/2</code> (<code>45+J + 20+J + 29 = 95 &rarr; 2J = 1</code>). On Tablet <code>HT 27a</code>, the compound fraction <code>L2 + B &lt; 1</code> (with <code>L2 = J + E = 3/4</code>) proves <code>B &lt; 1/4</code>, ruling out Bennett's 1950 <code>B = 1/3</code> (<code>3/4 + 1/3 = 1 1/12 &ge; 1</code>; <code>CONFIRMED</code> exclusion). Because <code>B</code> appears in <code>0</code> intact <code>KU-RO</code> linear equations, clay receipts alone do not uniquely distinguish <code>B = 1/5</code> (Corazza et al., 2020) from smaller unit fractions (<code>1/6</code>, <code>1/8</code>, <code>1/10</code>).
           </p>
           <p>
-            <strong>2. Broken-Clay Sign Restoration Benchmarks (SigLA certainty-masked, 15% held-out tablets):</strong>
+            <strong>3. Pre-Registered 5-Fold Site-Stratified Tablet-Disjoint CV (Zero Tablet Leakage, Vocab Strictly Per Train Fold):</strong>
           </p>
+          <div class="audit-table-wrap">
+            <table class="audit-table">
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>All Unseen (Top-1)</th>
+                  <th>All Unseen (Top-5)</th>
+                  <th>Dedup Unseen (Top-1)</th>
+                  <th>Dedup Unseen (Top-5)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Unigram Frequency Baseline</strong></td>
+                  <td><code>5.1% ± 0.6%</code></td>
+                  <td><code>21.5% ± 1.4%</code></td>
+                  <td><code>3.1%</code></td>
+                  <td><code>12.5%</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Phase 3B Markov + Skip-Frame</strong></td>
+                  <td><code>23.7% ± 4.3%</code></td>
+                  <td><code>47.8% ± 3.9%</code></td>
+                  <td><code>21.8%</code></td>
+                  <td><code>40.6%</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Tuned Interpolated 4-gram</strong></td>
+                  <td><code>26.2% ± 5.1%</code></td>
+                  <td><code>48.4% ± 4.0%</code></td>
+                  <td><code>24.6%</code></td>
+                  <td><code>41.2%</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Regularized MLP (128 hidden)</strong></td>
+                  <td><code>26.2% ± 5.0%</code></td>
+                  <td><code>49.3% ± 4.3%</code></td>
+                  <td><code>24.6%</code></td>
+                  <td><code>41.9%</code></td>
+                </tr>
+                <tr>
+                  <td><strong>L2 Logistic Regression</strong></td>
+                  <td><code>26.8% ± 4.3%</code></td>
+                  <td><code>50.8% ± 4.0%</code></td>
+                  <td><code>25.2%</code></td>
+                  <td><code>43.6%</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
           <ul>
-            <li><strong>Bidirectional Markov + Skip-Frame model:</strong> <strong>44.1% Top-5</strong> accuracy / <strong>18.8% Top-1</strong> accuracy (Calibrated Ensemble: 43.3% Top-5).</li>
-            <li><strong>2-Layer PyTorch Masked Transformer:</strong> <strong>20.0% Top-5</strong> / <strong>6.5% Top-1</strong> (underfits on &lt;8,000 total tokens).</li>
-            <li><strong>Simple Frequency Baseline:</strong> <strong>19.7% Top-5</strong> / <strong>3.7% Top-1</strong>.</li>
-            <li><strong>Notable real-edge recoveries:</strong> <code>HT 123+124a</code> (<code>[?]-RO -> KU-RO</code>, "total", 53.4%) and <code>ZA 26a</code> (<code>KI-[?] -> KI-RO</code>, "deficit").</li>
+            <li><strong>Original single-split (seed 42, 15% held-out tablets):</strong> Phase 3B Markov + Skip-Frame scored <strong>44.1% Top-5</strong> vs. <strong>20.0% Top-5</strong> for a scratch-trained 2-layer PyTorch Transformer and <strong>19.7%</strong> for Unigram. Auditing against strong tuned local-context baselines confirms that a regularized MLP (<code>49.3%</code>) and L2 Logistic Regression (<code>50.8%</code>) actually outperform Markov—showing the bottleneck on scarce clay is <em>un-pretrained deep attention</em>, not neural or linear classifiers in general.</li>
+            <li><strong>Notable real-edge recoveries:</strong> <code>HT 123+124a</code> (<code>[?]-RO &rarr; KU-RO</code>, "total", 53.4%) and <code>ZA 26a</code> (<code>KI-[?] &rarr; KI-RO</code>, "deficit"). Full SHA-256 audit: <code>proofs/12_core_discoveries_audit.json</code>.</li>
           </ul>
           <figure class="tech-proof-figure">
             <div class="figure-frame">

@@ -689,6 +689,35 @@ def audit_internal_structure_cmd(
     console.print(format_internal_structure_audit_report(report), markup=False)
 
 
+@app.command("audit-core")
+def audit_core_cmd(
+    seed: int = typer.Option(20261220, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run pre-registered 4-part audit of core headline claims (HT 13/ledgers, fractions, inpainting, scale ceiling)."""
+    from glypheion.engine.core_discoveries_audit import (
+        format_core_discoveries_audit_report,
+        run_core_discoveries_audit,
+    )
+
+    report = run_core_discoveries_audit(seed=seed)
+    console.print(format_core_discoveries_audit_report(report), markup=False)
+
+
+@app.command("audit-accounting-ratios")
+def audit_accounting_ratios_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261225, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 1A cross-tablet commodity ratio, proportion, balance & scribal-hand consistency audit."""
+    from glypheion.accounting_ratios import (
+        format_accounting_ratios_report,
+        run_accounting_ratios_audit,
+    )
+
+    report = run_accounting_ratios_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_accounting_ratios_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

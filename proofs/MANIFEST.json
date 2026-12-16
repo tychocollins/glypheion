@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T06:02:53Z",
+  "generated_utc": "2026-12-16T06:21:22Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 18,
-  "total_bytes": 1495866,
+  "total_proof_files": 22,
+  "total_bytes": 1585452,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -364,6 +364,81 @@
       "reproduce_command": "glypheion audit-internal-structure",
       "figure": null,
       "test_suite": "tests/test_internal_structure_audit.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Phase 12 (Core Audit)",
+      "file": "12_core_discoveries_audit.json",
+      "source_path": "data/processed/core_discoveries_audit_report.json",
+      "title": "Pre-Registered Core-Discoveries Audit (HT 13 & 10 Ledgers, Fractions, 5-Fold Inpainting & Shannon Ceiling)",
+      "status": "AUDITED",
+      "bytes": 42387,
+      "sha256": "e71afc21db7ef23103993e20b8cdfd3dc0e00373b1bcd652cf2c26c09f5b6959",
+      "reproduce_command": "glypheion audit-core",
+      "figure": null,
+      "test_suite": "tests/test_core_discoveries_audit.py",
+      "headline_metrics": {
+        "thresholds_sha256": "75d891e4b7a1b742",
+        "ht13_verdict": "CONFIRMED",
+        "ten_ledgers_verified_exact": 8,
+        "fractions_b_rules_out_1_3": "CONFIRMED",
+        "fractions_b_exact_1_5_from_clay": "INEQUALITY_BOUNDED_EXCLUDES_1_3_ONLY",
+        "inpaint_5fold_markov_top5_all": 0.4776,
+        "inpaint_5fold_markov_top5_dedup": 0.4063,
+        "inpaint_5fold_logreg_top5_all": 0.5085,
+        "inpaint_5fold_mlp_top5_all": 0.4932,
+        "shannon_empirical_la_scale_verdict": "CONFIRMED",
+        "shannon_extrapolation_239k_verdict": "MODEL_DEPENDENT_EXTRAPOLATION_ORDER_OF_MAGNITUDE_ONLY"
+      }
+    },
+    {
+      "phase": "Phase 12 (Core Audit TXT)",
+      "file": "12_core_discoveries_audit.txt",
+      "source_path": "outputs/core_discoveries_audit_report.txt",
+      "title": "Plain-Text Pre-Registered Core-Discoveries Audit Report",
+      "status": "AUDITED",
+      "bytes": 5534,
+      "sha256": "47eb42f1f429f7225b4aa28f5f9503effa9825d70767c07fbd3389e9e5c7edef",
+      "reproduce_command": "glypheion audit-core",
+      "figure": null,
+      "test_suite": "tests/test_core_discoveries_audit.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 1A (Ratios)",
+      "file": "13_accounting_ratios.json",
+      "source_path": "data/processed/accounting_ratios_report.json",
+      "title": "Step 1A Cross-Tablet Commodity Ratios, Proportions, Balance & Scribal-Hand Audit",
+      "status": "AUDITED",
+      "bytes": 34692,
+      "sha256": "6ac50a22d0657e5ef9b0c166627f9dac92a189c07947df00aff12c0e358c7bd2",
+      "reproduce_command": "glypheion audit-accounting-ratios",
+      "figure": null,
+      "test_suite": "tests/test_accounting_ratios.py",
+      "headline_metrics": {
+        "thresholds_sha256": "909499fe003f1e7e",
+        "parsed_lines": 3880,
+        "typed_commodity_entries": 1489,
+        "word_qty_cv_suggestive": 1,
+        "inter_commodity_pairs_suggestive": 3,
+        "kuro_exact_balance_z": 33.18,
+        "kuro_exact_balance_verdict": "CONFIRMED",
+        "unmarked_final_row_verdict": "NULL",
+        "within_scribe_hand_z": -4.03,
+        "within_scribe_hand_verdict": "CONFIRMED"
+      }
+    },
+    {
+      "phase": "Step 1A (Ratios TXT)",
+      "file": "13_accounting_ratios.txt",
+      "source_path": "outputs/accounting_ratios_report.txt",
+      "title": "Plain-Text Step 1A Cross-Tablet Commodity Ratios & Accounting Syntax Report",
+      "status": "AUDITED",
+      "bytes": 6973,
+      "sha256": "6a6d531e0d0073d4ba81664923c20c7fe385c11fea4b181b1f8791b933bf7d37",
+      "reproduce_command": "glypheion audit-accounting-ratios",
+      "figure": null,
+      "test_suite": "tests/test_accounting_ratios.py",
       "headline_metrics": {}
     }
   ]

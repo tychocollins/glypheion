@@ -8,7 +8,7 @@
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.glypheion.com/discoveries/rosetta-limit">
   <meta property="og:title" content="What It Will Take to Read Linear A | GLYPHEION">
-  <meta property="og:description" content="Today's 5,948 readable Linear A symbols are about 40x short of a fully blind read, showing exactly how new digs or one bilingual stone would unlock it.">
+  <meta property="og:description" content="At Linear A's 5,948 surviving symbols, even solved Greek collapses to 49% blind accuracy and zero grammar triplets; extrapolating to a full blind read points to at least ~40x–250x more text (or a single bilingual stone).">
   <meta property="og:image" content="https://www.glypheion.com/img/discoveries/rosetta_stone_bm.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.glypheion.com/img/discoveries/rosetta_stone_bm.jpg">
@@ -70,7 +70,7 @@
           The moment solved Greek shrinks down to Linear A's tiny size, the repeating word-ending patterns that cracked Linear B drop from <strong>190 all the way down to zero</strong>. Even a language we know is Greek stops giving a blind algorithm enough repeating pairs to lock every sound in place.
         </p>
         <p>
-          Measuring that scaling curve turns an old mystery into a clear target. Reading Linear A completely blind with no outside dictionary takes roughly <strong>40 times more text</strong> than has been excavated so far. That gap can close in two real ways: archaeologists still uncover new tablets and stone inscriptions on Crete regularly, and finding even a single bilingual stone pairing Minoan with a known language would shortcut that requirement overnight.
+          Measuring that scaling curve turns an old mystery into a clear order-of-magnitude target. Depending on how sharply accuracy flattens out as a corpus grows, reading Linear A completely blind with no outside dictionary takes <strong>at least ~40 times more text</strong>—and under realistic saturating curves, anywhere from <strong>~40× to ~250×</strong> what has been excavated so far. That gap can close in two real ways: archaeologists still uncover new tablets and stone inscriptions on Crete regularly, and finding even a single bilingual stone pairing Minoan with a known language would shortcut that requirement overnight.
         </p>
       </section>
 
@@ -78,14 +78,14 @@
         <div class="compare-bar-item">
           <div class="compare-bar-head">
             <span><strong>Surviving Linear A today</strong> (~10 typed pages)</span>
-            <span class="compare-bar-val" style="color:var(--cyan)">~2.5% of blind target</span>
+            <span class="compare-bar-val" style="color:var(--cyan)">≤ 2.5% of blind target</span>
           </div>
           <div class="compare-bar-track"><div class="compare-bar-fill is-cyan" style="width:2.5%;min-width:10px"></div></div>
         </div>
         <div class="compare-bar-item">
           <div class="compare-bar-head">
-            <span><strong>Fully blind target</strong> (no bilingual stone)</span>
-            <span class="compare-bar-val" style="color:var(--muted)">~40x current archive</span>
+            <span><strong>Estimated blind target</strong> (order-of-magnitude range, no bilingual stone)</span>
+            <span class="compare-bar-val" style="color:var(--muted)">~40×–250× current archive</span>
           </div>
           <div class="compare-bar-track"><div class="compare-bar-fill is-muted" style="width:100%"></div></div>
         </div>
@@ -96,9 +96,9 @@
         <p class="solved-closer-kicker">What This Proves</p>
         <h2>The short takeaway</h2>
         <ul>
-          <li><strong>Why today's archive stalls blind methods:</strong> Shrinking solved Greek down to Linear A's tiny size wipes out all 190 repeating grammar clues.</li>
-          <li><strong>A clear, measurable target:</strong> Purely blind decipherment without a dictionary requires roughly 40 times more clay than survives today.</li>
-          <li><strong>Two realistic paths forward:</strong> Ongoing Cretan digs keep adding new text, and a single bilingual inscription would bypass the 40x data gap immediately.</li>
+          <li><strong>Confirmed empirically — today's archive stalls blind methods:</strong> Directly shrinking solved Greek down to Linear A's exact size wipes out all 190 repeating grammar clues with zero extrapolation.</li>
+          <li><strong>Order-of-magnitude blind target (~40×–250×):</strong> Log-linear scaling puts the 85% blind threshold near ~40× current Linear A as an optimistic lower end, while saturating curves place it between ~80× and ~250×.</li>
+          <li><strong>Two realistic paths forward:</strong> Ongoing Cretan digs keep adding new text, and a single bilingual inscription would bypass that massive data gap immediately.</li>
         </ul>
       </section>
 
@@ -106,14 +106,59 @@
       <details class="tech-proof-drawer">
         <summary>
           <span class="tech-proof-title">Show technical proof &amp; data</span>
-          <span class="tech-proof-toggle">Scaling curve (R² = 0.976), 5,948 vs. ~239,000 tokens</span>
+          <span class="tech-proof-toggle">Empirical downsampling (5,948 tok) &amp; 4-model extrapolation sensitivity</span>
         </summary>
         <div class="tech-proof-body">
           <ul>
-            <li><strong>Log-Linear Scaling Law:</strong> Across seven controlled subsampling tiers of Linear B (from 2,000 tokens up to the full 57,000-token archive), blind 5-vowel accuracy follows <code>R² = 0.976</code>, gaining <strong>+22.5 percentage points</strong> per 10× increase in text.</li>
-            <li><strong>At Linear A's Current Clean Budget (5,948 syllabic signs):</strong> Even solved Linear B drops to <strong>49.0%</strong> blind vowel accuracy and <strong>0.0 Kober inflectional triplets</strong> (vs. 190 triplets on full Linear B); triplets only ignite past 10,000 tokens.</li>
-            <li><strong>85% Blind Phonetic Threshold:</strong> Extrapolating the empirical curve gives <code>~239,000</code> symbols (<strong>40.2×</strong> current Linear A) for a fully blind read without a bilingual anchor.</li>
+            <li><strong>Confirmed Empirical Interpolation (Zero Extrapolation):</strong> Directly downsampling solved Linear B (<code>60,929</code> tokens) to Linear A's clean budget (<code>5,948</code> tokens) collapses blind 5-vowel accuracy from <strong>71.4%</strong> to <strong>49.0%</strong> and wipes Kober inflectional triplets from <strong>190</strong> to <strong>0.0</strong> (triplets only ignite past ~10,000 tokens).</li>
+            <li><strong>Audited Extrapolation Sensitivity (2,000 Bootstraps, 4 Functional Forms):</strong> Reaching 85% blind accuracy requires extrapolating 4×+ beyond the largest observed Linear B corpus, so the exact multiplier is model-dependent (order-of-magnitude lower bound of ~20×–40×, saturating models higher):</li>
           </ul>
+          <div class="audit-table-wrap">
+            <table class="audit-table">
+              <thead>
+                <tr>
+                  <th>Scaling Curve Model</th>
+                  <th>R² (7 pts)</th>
+                  <th>T_85 Tokens</th>
+                  <th>Multiplier vs. LA</th>
+                  <th>95% Bootstrap CI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Unbounded Log-Linear (Phase 8)</strong></td>
+                  <td><code>0.9756</code></td>
+                  <td><code>239,376</code></td>
+                  <td><code>40.2×</code></td>
+                  <td><code>[19.1×, 202.2×]</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Saturating Logistic in log(T)</strong></td>
+                  <td><code>0.9707</code></td>
+                  <td><code>472,709</code></td>
+                  <td><code>79.5×</code></td>
+                  <td><code>[28.3×, 677.0×]</code></td>
+                </tr>
+                <tr>
+                  <td><strong>Saturating Hill / Michaelis-Menten</strong></td>
+                  <td><code>0.9707</code></td>
+                  <td><code>472,709</code></td>
+                  <td><code>79.5×</code></td>
+                  <td>—</td>
+                </tr>
+                <tr>
+                  <td><strong>Saturating Power-Law Error Decay</strong></td>
+                  <td><code>0.9435</code></td>
+                  <td><code>1,497,965</code></td>
+                  <td><code>251.8×</code></td>
+                  <td><code>[57.1×, 4,505×]</code></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Full SHA-256 audit archive: <code>proofs/12_core_discoveries_audit.json</code> &amp; <code>proofs/08_linear_a_bedrock_shannon.json</code>.
+          </p>
           <figure class="tech-proof-figure">
             <div class="figure-frame">
               <button type="button" class="figure-btn" data-lightbox-src="/assets/thumb_shannon_ceiling.png" data-lightbox-title="Empirical Decipherability Scaling Curve (Downsampled Linear B Control)">

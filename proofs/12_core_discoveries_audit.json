@@ -1,0 +1,1479 @@
+{
+  "schema_version": "core_discoveries_audit_v1",
+  "zero_llm_verified": true,
+  "thresholds_locked_before_run": true,
+  "preregistered_thresholds_sha256": "75d891e4b7a1b74241ff088536087f7bf5d0307f6d57f33b098eea5fea3722b3",
+  "preregistered_thresholds": {
+    "version": "core_discoveries_audit_v1",
+    "audit_a_ledgers": {
+      "ht13_require_unique_damaged_numeric_line": true,
+      "ht13_require_symbolic_j_cancellation": true,
+      "target_10_ledgers": [
+        "HT100",
+        "HT102",
+        "HT11a",
+        "HT122b",
+        "HT127b",
+        "HT27a",
+        "HT39",
+        "HT110a",
+        "HT40",
+        "HT85a"
+      ]
+    },
+    "audit_b_fractions": {
+      "n_null_grids": 1000,
+      "candidate_unit_rationals": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/5",
+        "1/6",
+        "1/8",
+        "1/10",
+        "1/12",
+        "1/16",
+        "2/3",
+        "3/4"
+      ],
+      "require_loto_ge2_tablets_for_confirmed_multi_tablet": true,
+      "require_direct_intact_kuro_eq_for_exact_value_claim": true
+    },
+    "audit_c_inpainting": {
+      "n_folds": 5,
+      "min_vocab_freq_train_only": 3,
+      "confirmed_min_5fold_top5": 0.38,
+      "confirmed_min_lift_over_unigram_pp": 15.0,
+      "confirmed_max_gap_below_best_baseline_pp": 3.0
+    },
+    "audit_d_scale_ceiling_and_power": {
+      "n_bootstrap": 2000,
+      "target_accuracy": 0.85,
+      "confirmed_extrapolation_max_model_ratio": 2.0,
+      "confirmed_extrapolation_max_ci_order_of_magnitude": 1.0
+    }
+  },
+  "seed": 20261220,
+  "audit_a_ledgers_and_ht13": {
+    "full_corpus_ledger_census": {
+      "total_inscriptions_scanned": 1721,
+      "ledger_tablets_with_kuro_or_kiro": 43,
+      "kuro_tablets": 35,
+      "total_kuro_equations": 39,
+      "status_breakdown": {
+        "scribal_discrepancy": 9,
+        "uniquely_solved": 8,
+        "exact_match": 7,
+        "unverified": 7,
+        "underdetermined_bounded": 5,
+        "solved_missing_total": 3
+      },
+      "all_kuro_equations_summary": [
+        {
+          "tablet": "HT9a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "31 3/4",
+          "observed_sum": "31",
+          "intact_sum": "31",
+          "discrepancy": "3/4",
+          "num_entries": 7,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT9b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "24",
+          "observed_sum": "24",
+          "intact_sum": "24",
+          "discrepancy": "0",
+          "num_entries": 7,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT11a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "10",
+          "observed_sum": "6",
+          "intact_sum": "3",
+          "discrepancy": "4",
+          "num_entries": 3,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT11b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "180",
+          "observed_sum": "180",
+          "intact_sum": "180",
+          "discrepancy": "0",
+          "num_entries": 5,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT13",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "130 1/2",
+          "observed_sum": "131",
+          "intact_sum": "125 1/2",
+          "discrepancy": "-1/2",
+          "num_entries": 6,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT25b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "underdetermined_bounded",
+          "target_total": "16",
+          "observed_sum": "0",
+          "intact_sum": "0",
+          "discrepancy": "16",
+          "num_entries": 0,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "HT25b",
+          "site": "Haghia Triada",
+          "eq_index": 1,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "52",
+          "observed_sum": "52",
+          "intact_sum": "52",
+          "discrepancy": "0",
+          "num_entries": 2,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT27a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "335",
+          "observed_sum": "322",
+          "intact_sum": "272",
+          "discrepancy": "13",
+          "num_entries": 8,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT39",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "100",
+          "observed_sum": "28",
+          "intact_sum": "18",
+          "discrepancy": "72",
+          "num_entries": 3,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT40",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "solved_missing_total",
+          "target_total": null,
+          "observed_sum": "341",
+          "intact_sum": "341",
+          "discrepancy": null,
+          "num_entries": 2,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT46a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "underdetermined_bounded",
+          "target_total": "43 1/2",
+          "observed_sum": "1",
+          "intact_sum": "0",
+          "discrepancy": "42 1/2",
+          "num_entries": 1,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "HT67",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "unverified",
+          "target_total": "420",
+          "observed_sum": "0",
+          "intact_sum": "0",
+          "discrepancy": null,
+          "num_entries": 0,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "HT74",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "unverified",
+          "target_total": "20",
+          "observed_sum": "0",
+          "intact_sum": "0",
+          "discrepancy": null,
+          "num_entries": 0,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "HT85a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "solved_missing_total",
+          "target_total": "66",
+          "observed_sum": "66",
+          "intact_sum": "66",
+          "discrepancy": null,
+          "num_entries": 7,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT88",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "6",
+          "observed_sum": "39",
+          "intact_sum": "39",
+          "discrepancy": "-33",
+          "num_entries": 9,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT89",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "87",
+          "observed_sum": "87",
+          "intact_sum": "87",
+          "discrepancy": "0",
+          "num_entries": 5,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT94a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "110",
+          "observed_sum": "111",
+          "intact_sum": "111",
+          "discrepancy": "-1",
+          "num_entries": 5,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT94b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "5",
+          "observed_sum": "5",
+          "intact_sum": "5",
+          "discrepancy": "0",
+          "num_entries": 5,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT100",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "97",
+          "observed_sum": "93",
+          "intact_sum": "93",
+          "discrepancy": "4",
+          "num_entries": 5,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT102",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "1060",
+          "observed_sum": "1070",
+          "intact_sum": "1037",
+          "discrepancy": "-10",
+          "num_entries": 7,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT104",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "95",
+          "observed_sum": "95",
+          "intact_sum": "95",
+          "discrepancy": "0",
+          "num_entries": 3,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT109",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "underdetermined_bounded",
+          "target_total": "129",
+          "observed_sum": "8",
+          "intact_sum": "4",
+          "discrepancy": "121",
+          "num_entries": 2,
+          "num_damaged_entries": 3
+        },
+        {
+          "tablet": "HT110a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "solved_missing_total",
+          "target_total": "100",
+          "observed_sum": "21",
+          "intact_sum": "21",
+          "discrepancy": null,
+          "num_entries": 2,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT116b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "unverified",
+          "target_total": "100",
+          "observed_sum": "0",
+          "intact_sum": "0",
+          "discrepancy": null,
+          "num_entries": 0,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT117a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "exact_match",
+          "target_total": "10",
+          "observed_sum": "10",
+          "intact_sum": "10",
+          "discrepancy": "0",
+          "num_entries": 10,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT118",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "30",
+          "observed_sum": "50",
+          "intact_sum": "50",
+          "discrepancy": "-20",
+          "num_entries": 7,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT119",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "160",
+          "observed_sum": "159",
+          "intact_sum": "159",
+          "discrepancy": "1",
+          "num_entries": 9,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT122a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "underdetermined_bounded",
+          "target_total": "31",
+          "observed_sum": "22",
+          "intact_sum": "18",
+          "discrepancy": "9",
+          "num_entries": 16,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "HT122b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "65",
+          "observed_sum": "15",
+          "intact_sum": "8",
+          "discrepancy": "50",
+          "num_entries": 5,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT122b",
+          "site": "Haghia Triada",
+          "eq_index": 1,
+          "marker": "PO-TO-KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "97",
+          "observed_sum": "0",
+          "intact_sum": "0",
+          "discrepancy": "97",
+          "num_entries": 0,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT123+124a",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "93 1/2",
+          "observed_sum": "121 1/4",
+          "intact_sum": "121 1/4",
+          "discrepancy": "-27 3/4",
+          "num_entries": 11,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT123+124a",
+          "site": "Haghia Triada",
+          "eq_index": 1,
+          "marker": "KU-RO",
+          "status": "unverified",
+          "target_total": "25",
+          "observed_sum": "0",
+          "intact_sum": "0",
+          "discrepancy": null,
+          "num_entries": 0,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT123+124b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "20",
+          "observed_sum": "28 31/40",
+          "intact_sum": "28 31/40",
+          "discrepancy": "-8 31/40",
+          "num_entries": 7,
+          "num_damaged_entries": 0
+        },
+        {
+          "tablet": "HT127b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "underdetermined_bounded",
+          "target_total": "156",
+          "observed_sum": "13",
+          "intact_sum": "0",
+          "discrepancy": "143",
+          "num_entries": 1,
+          "num_damaged_entries": 3
+        },
+        {
+          "tablet": "HT127b",
+          "site": "Haghia Triada",
+          "eq_index": 1,
+          "marker": "KU-RO",
+          "status": "uniquely_solved",
+          "target_total": "292",
+          "observed_sum": "136",
+          "intact_sum": "122",
+          "discrepancy": "156",
+          "num_entries": 5,
+          "num_damaged_entries": 1
+        },
+        {
+          "tablet": "HT130",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "unverified",
+          "target_total": null,
+          "observed_sum": "3",
+          "intact_sum": "3",
+          "discrepancy": null,
+          "num_entries": 1,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "HT131b",
+          "site": "Haghia Triada",
+          "eq_index": 0,
+          "marker": "PO-TO-KU-RO",
+          "status": "unverified",
+          "target_total": "452 1/2",
+          "observed_sum": "32",
+          "intact_sum": "2",
+          "discrepancy": null,
+          "num_entries": 2,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "PH(?)31a",
+          "site": "Phaistos",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "unverified",
+          "target_total": "1",
+          "observed_sum": "5",
+          "intact_sum": "4",
+          "discrepancy": "-4",
+          "num_entries": 5,
+          "num_damaged_entries": 2
+        },
+        {
+          "tablet": "ZA15b",
+          "site": "Zakros",
+          "eq_index": 0,
+          "marker": "KU-RO",
+          "status": "scribal_discrepancy",
+          "target_total": "78",
+          "observed_sum": "3",
+          "intact_sum": "3",
+          "discrepancy": "75",
+          "num_entries": 1,
+          "num_damaged_entries": 0
+        }
+      ]
+    },
+    "ht13_exhaustive_audit": {
+      "tablet": "HT13",
+      "kuro_target_total": "130 1/2",
+      "raw_entries_sum": "131",
+      "raw_discrepancy": "-1/2",
+      "n_entries_in_block": 6,
+      "n_epigraphically_damaged_lines": 1,
+      "unique_damaged_candidate": {
+        "line_index": 1,
+        "label": "RE-ZA",
+        "epigraphic_reading": "5 1/2",
+        "required_value_to_balance": "5",
+        "delta_required": "-1/2",
+        "is_epigraphically_damaged": true,
+        "violates_intact_clay_reading": false
+      },
+      "symbolic_j_cancellation_verified": true,
+      "rival_single_line_explanations_all": [
+        {
+          "line_index": 1,
+          "label": "RE-ZA",
+          "epigraphic_reading": "5 1/2",
+          "required_value_to_balance": "5",
+          "delta_required": "-1/2",
+          "is_epigraphically_damaged": true,
+          "violates_intact_clay_reading": false
+        },
+        {
+          "line_index": 2,
+          "label": "TE-TU",
+          "epigraphic_reading": "56",
+          "required_value_to_balance": "55 1/2",
+          "delta_required": "-1/2",
+          "is_epigraphically_damaged": false,
+          "violates_intact_clay_reading": true
+        },
+        {
+          "line_index": 3,
+          "label": "TE-KI",
+          "epigraphic_reading": "27 1/2",
+          "required_value_to_balance": "27",
+          "delta_required": "-1/2",
+          "is_epigraphically_damaged": false,
+          "violates_intact_clay_reading": true
+        },
+        {
+          "line_index": 4,
+          "label": "KU-ZU-NI",
+          "epigraphic_reading": "18",
+          "required_value_to_balance": "17 1/2",
+          "delta_required": "-1/2",
+          "is_epigraphically_damaged": false,
+          "violates_intact_clay_reading": true
+        },
+        {
+          "line_index": 5,
+          "label": "DA-SI-*118",
+          "epigraphic_reading": "19",
+          "required_value_to_balance": "18 1/2",
+          "delta_required": "-1/2",
+          "is_epigraphically_damaged": false,
+          "violates_intact_clay_reading": true
+        },
+        {
+          "line_index": 6,
+          "label": "I-DU-NE-SI",
+          "epigraphic_reading": "5",
+          "required_value_to_balance": "4 1/2",
+          "delta_required": "-1/2",
+          "is_epigraphically_damaged": false,
+          "violates_intact_clay_reading": true
+        },
+        {
+          "line_index": 7,
+          "label": "KU-RO (total)",
+          "epigraphic_reading": "130 1/2",
+          "required_value_to_balance": "131",
+          "delta_required": "1/2",
+          "is_epigraphically_damaged": false,
+          "violates_intact_clay_reading": true
+        }
+      ],
+      "sigla_uncertain_labels_on_ht13": [],
+      "raw_transliterated_excerpt": "KA-U-DE-TA VIN 𐄁 TE 𐄁 \n RE-ZA 5 ¹⁄₂ \n TE-TU 56 \n TE-KI 27 ¹⁄₂ \n KU-ZU-NI 18 \n DA-SI-*118 19 \n I-DU-NE-SI 5 \n KU-RO 130 ¹⁄₂",
+      "verdict": "CONFIRMED"
+    },
+    "ten_reconciled_ledgers_audit": {
+      "n_audited": 10,
+      "n_verified_exact_clean": 8,
+      "n_flagged_word_lacuna_parser_quirk": 0,
+      "ledgers": [
+        {
+          "tablet": "HT100",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "97 - 93 = 4",
+              "solved_label": "*304+PA",
+              "epigraphic_reading": "[DAMAGED]",
+              "solved_exact_value": "4",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "*304+PA",
+                "[DAMAGED]"
+              ],
+              "num_entries_in_block": 5,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 43
+        },
+        {
+          "tablet": "HT102",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [
+            "*705"
+          ],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "1060 - 1037 = 23",
+              "solved_label": "PA₃-NI GRA+PA",
+              "epigraphic_reading": "33",
+              "solved_exact_value": "23",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "PA₃-NI",
+                "GRA+PA",
+                "33"
+              ],
+              "num_entries_in_block": 7,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 28
+        },
+        {
+          "tablet": "HT11a",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "10 - 3 = 7",
+              "solved_label": "A-RU-RA",
+              "epigraphic_reading": "3",
+              "solved_exact_value": "7",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "A-RU-RA",
+                "3"
+              ],
+              "num_entries_in_block": 3,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 21
+        },
+        {
+          "tablet": "HT122b",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "65 - 8 = 57",
+              "solved_label": "*306-KI-TA₂",
+              "epigraphic_reading": "7",
+              "solved_exact_value": "57",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "*306-KI-TA₂",
+                "7"
+              ],
+              "num_entries_in_block": 5,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [
+                "multi_kuro_tablet(2_blocks)"
+              ],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 26
+        },
+        {
+          "tablet": "HT127b",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "292 - 122 = 170",
+              "solved_label": "[[KI+MU]]",
+              "epigraphic_reading": "14",
+              "solved_exact_value": "170",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "[[KI+MU]]",
+                "[[14]]"
+              ],
+              "num_entries_in_block": 5,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [
+                "multi_kuro_tablet(2_blocks)"
+              ],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 28
+        },
+        {
+          "tablet": "HT27a",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "335 - 272 = 63",
+              "solved_label": "",
+              "epigraphic_reading": "50",
+              "solved_exact_value": "63",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "50"
+              ],
+              "num_entries_in_block": 8,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 47
+        },
+        {
+          "tablet": "HT39",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [
+            "RE"
+          ],
+          "equations": [
+            {
+              "status": "uniquely_solved",
+              "equation": "100 - 18 = 82",
+              "solved_label": "TA-I-AROM",
+              "epigraphic_reading": "10",
+              "solved_exact_value": "82",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "TA-I-AROM",
+                "10"
+              ],
+              "num_entries_in_block": 3,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 23
+        },
+        {
+          "tablet": "HT110a",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "solved_missing_total",
+              "equation": "KU-RO = sum(intact) = 21",
+              "solved_label": "KU-RO",
+              "epigraphic_reading": "100",
+              "solved_exact_value": "21",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "KU-RO",
+                "100"
+              ],
+              "num_entries_in_block": 2,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [
+                "small_block_le2_entries"
+              ],
+              "audit_grade": "VERIFIED_WITH_CAVEAT"
+            }
+          ],
+          "raw_glyph_count": 14
+        },
+        {
+          "tablet": "HT40",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "solved_missing_total",
+              "equation": "KU-RO = sum(intact) = 341",
+              "solved_label": "KU-RO",
+              "epigraphic_reading": "[DAMAGED]",
+              "solved_exact_value": "341",
+              "matches_partial_reading": false,
+              "raw_line_tokens": [
+                "KU-RO"
+              ],
+              "num_entries_in_block": 2,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [
+                "small_block_le2_entries"
+              ],
+              "audit_grade": "VERIFIED_WITH_CAVEAT"
+            }
+          ],
+          "raw_glyph_count": 17
+        },
+        {
+          "tablet": "HT85a",
+          "site": "Haghia Triada",
+          "n_solved_equations": 1,
+          "sigla_uncertain_labels": [],
+          "equations": [
+            {
+              "status": "solved_missing_total",
+              "equation": "KU-RO = sum(intact) = 66",
+              "solved_label": "KU-RO",
+              "epigraphic_reading": "66",
+              "solved_exact_value": "66",
+              "matches_partial_reading": true,
+              "raw_line_tokens": [
+                "KU-RO",
+                "66"
+              ],
+              "num_entries_in_block": 7,
+              "has_fraction_in_block": false,
+              "line_intact_num_with_word_lacuna": false,
+              "caveats": [],
+              "audit_grade": "VERIFIED_EXACT"
+            }
+          ],
+          "raw_glyph_count": 30
+        }
+      ]
+    }
+  },
+  "audit_b_minoan_fractions": {
+    "accounting_py_prior_audit_finding": {
+      "hardcoded_priors_found_in_accounting_py": true,
+      "explanation": "`accounting.py` (`solve_minoan_fractions`) includes hardcoded soft prior equations `add_eq({'B': 5.0}, 1.0)` and `ub['B'] = 0.249` (plus `D=1/5`, `E=J/2`, `F=E/2`, `A=1/6`, `K=1/16`, `W=3/10`). Pure intact KU-RO linear algebra without priors uniquely determines `J = 1/2` (from HT 104: 2J = 1), while `B` has ZERO intact KU-RO algebraic equations — HT 27a's compound ligature `L2 + B < 1` proves `B < 1/4` (ruling out Bennett's 1950 `B = 1/3`), NOT `B = 1/5` uniquely over `1/6` or `1/8`!"
+    },
+    "corpus_fraction_inventory": {
+      "total_kuro_fraction_equations": 8,
+      "intact_kuro_fraction_equations": 1,
+      "damaged_kuro_fraction_equations": 7,
+      "intact_tablets_by_sign": {
+        "E": [
+          "HT9a"
+        ],
+        "J": [
+          "HT9a"
+        ]
+      },
+      "all_kuro_tablets_by_sign": {
+        "J": [
+          "HT104",
+          "HT123+124a",
+          "HT123+124b",
+          "HT13",
+          "HT131b",
+          "HT46a",
+          "HT9a"
+        ],
+        "A": [
+          "HT123+124a",
+          "HT123+124b"
+        ],
+        "E": [
+          "HT123+124a",
+          "HT123+124b",
+          "HT9a"
+        ],
+        "L2 (J+E)": [
+          "HT123+124a",
+          "HT123+124b",
+          "HT9a"
+        ],
+        "W": [
+          "HT123+124a"
+        ],
+        "H": [
+          "HT123+124a"
+        ],
+        "F": [
+          "HT123+124b"
+        ],
+        "K": [
+          "HT123+124b"
+        ]
+      },
+      "single_variable_intact_exact_proofs": [],
+      "all_compound_ligatures_count": 41,
+      "b_compound_ligatures": [
+        {
+          "tablet": "HT129",
+          "components": [
+            "J",
+            "B"
+          ],
+          "constraint": "J + B < 1"
+        },
+        {
+          "tablet": "HT27a",
+          "components": [
+            "L2 (J+E)",
+            "B"
+          ],
+          "constraint": "L2 (J+E) + B < 1"
+        },
+        {
+          "tablet": "KEWc2",
+          "components": [
+            "B",
+            "B"
+          ],
+          "constraint": "B + B < 1"
+        },
+        {
+          "tablet": "KH17",
+          "components": [
+            "J",
+            "B"
+          ],
+          "constraint": "J + B < 1"
+        },
+        {
+          "tablet": "KH5",
+          "components": [
+            "J",
+            "B"
+          ],
+          "constraint": "J + B < 1"
+        },
+        {
+          "tablet": "KH6",
+          "components": [
+            "J",
+            "B"
+          ],
+          "constraint": "J + B < 1"
+        },
+        {
+          "tablet": "KH86",
+          "components": [
+            "A",
+            "B",
+            "B"
+          ],
+          "constraint": "A + B + B < 1"
+        },
+        {
+          "tablet": "KH9",
+          "components": [
+            "E",
+            "B"
+          ],
+          "constraint": "E + B < 1"
+        },
+        {
+          "tablet": "ZA18a",
+          "components": [
+            "B",
+            "B"
+          ],
+          "constraint": "B + B < 1"
+        },
+        {
+          "tablet": "ZA8",
+          "components": [
+            "B",
+            "B"
+          ],
+          "constraint": "B + B < 1"
+        }
+      ],
+      "intact_equations_list": [
+        {
+          "tablet": "HT9a",
+          "coefficients": {
+            "E": 1,
+            "J": 2
+          },
+          "rhs_integer_delta": 2,
+          "entries_int_sum": 29,
+          "kuro_int": 31,
+          "entries_fracs": [
+            "L2 (J+E)",
+            "J",
+            "J",
+            "E"
+          ],
+          "kuro_fracs": [
+            "L2 (J+E)"
+          ],
+          "has_damaged_entry": false
+        }
+      ]
+    },
+    "corazza_2020_grid_eval": {
+      "n_intact_eqs": 1,
+      "exact_zero_eqs": 0,
+      "total_abs_residual": 0.75,
+      "n_compound_ligatures": 41,
+      "ligature_violations": 2,
+      "violated_ligatures_sample": [
+        "PH22a: J+J=1>=1",
+        "PH9b: J+J=1>=1"
+      ],
+      "per_equation": [
+        {
+          "tablet": "HT9a",
+          "coefficients": {
+            "E": 1,
+            "J": 2
+          },
+          "rhs": 2,
+          "lhs_eval": "1 1/4",
+          "residual": "-3/4",
+          "exact_zero": false
+        }
+      ]
+    },
+    "bennett_1950_b_third_eval": {
+      "n_intact_eqs": 1,
+      "exact_zero_eqs": 0,
+      "total_abs_residual": 0.75,
+      "n_compound_ligatures": 41,
+      "ligature_violations": 3,
+      "violated_ligatures_sample": [
+        "HT27a: L2 (J+E)+B=1 1/12>=1",
+        "PH22a: J+J=1>=1",
+        "PH9b: J+J=1>=1"
+      ],
+      "per_equation": [
+        {
+          "tablet": "HT9a",
+          "coefficients": {
+            "E": 1,
+            "J": 2
+          },
+          "rhs": 2,
+          "lhs_eval": "1 1/4",
+          "residual": "-3/4",
+          "exact_zero": false
+        }
+      ]
+    },
+    "b_unit_fraction_sweep": [
+      {
+        "B_value": "1/3",
+        "intact_kuro_exact_zeros": 0,
+        "intact_kuro_total_abs_residual": 0.75,
+        "ligature_violations": 3,
+        "violated_ligatures": [
+          "HT27a: L2 (J+E)+B=1 1/12>=1",
+          "PH22a: J+J=1>=1",
+          "PH9b: J+J=1>=1"
+        ]
+      },
+      {
+        "B_value": "1/4",
+        "intact_kuro_exact_zeros": 0,
+        "intact_kuro_total_abs_residual": 0.75,
+        "ligature_violations": 3,
+        "violated_ligatures": [
+          "HT27a: L2 (J+E)+B=1>=1",
+          "PH22a: J+J=1>=1",
+          "PH9b: J+J=1>=1"
+        ]
+      },
+      {
+        "B_value": "1/5",
+        "intact_kuro_exact_zeros": 0,
+        "intact_kuro_total_abs_residual": 0.75,
+        "ligature_violations": 2,
+        "violated_ligatures": [
+          "PH22a: J+J=1>=1",
+          "PH9b: J+J=1>=1"
+        ]
+      },
+      {
+        "B_value": "1/6",
+        "intact_kuro_exact_zeros": 0,
+        "intact_kuro_total_abs_residual": 0.75,
+        "ligature_violations": 2,
+        "violated_ligatures": [
+          "PH22a: J+J=1>=1",
+          "PH9b: J+J=1>=1"
+        ]
+      },
+      {
+        "B_value": "1/8",
+        "intact_kuro_exact_zeros": 0,
+        "intact_kuro_total_abs_residual": 0.75,
+        "ligature_violations": 2,
+        "violated_ligatures": [
+          "PH22a: J+J=1>=1",
+          "PH9b: J+J=1>=1"
+        ]
+      },
+      {
+        "B_value": "1/10",
+        "intact_kuro_exact_zeros": 0,
+        "intact_kuro_total_abs_residual": 0.75,
+        "ligature_violations": 2,
+        "violated_ligatures": [
+          "PH22a: J+J=1>=1",
+          "PH9b: J+J=1>=1"
+        ]
+      }
+    ],
+    "random_rational_null_1000": {
+      "n_null_grids": 1000,
+      "null_mean_abs_residual": 1.1138,
+      "null_mean_exact_zeros": 0.023,
+      "null_mean_ligature_violations": 8.69,
+      "null_grids_matching_corazza_residual_and_zero_lig_viols": 0,
+      "p_empirical": 0.000999
+    },
+    "audited_verdicts": {
+      "J_equals_1_2": "SUGGESTIVE",
+      "B_rules_out_1_3_via_HT27a_ligature": "CONFIRMED",
+      "B_equals_1_5_exact_from_clay_alone": "INEQUALITY_BOUNDED_EXCLUDES_1_3_ONLY"
+    }
+  },
+  "audit_c_lacuna_inpainting": {
+    "leakage_and_split_audit": {
+      "phase3b_split_is_tablet_disjoint": true,
+      "zero_damaged_or_sigla_uncertain_targets_in_eval": true,
+      "vocab_built_strictly_inside_train_fold_here": true,
+      "phase3b_seed42_test_tablets": 259,
+      "phase3b_seed42_exact_duplicate_tablets_in_test": 162,
+      "phase3b_seed42_exact_duplicate_sign_share_pct": 16.73
+    },
+    "five_fold_site_stratified_cv": {
+      "n_folds": 5,
+      "fold_eval_counts": [
+        {
+          "fold": 0,
+          "n_eval_all": 1160,
+          "n_eval_dedup": 954,
+          "n_eval_exact_dup": 206
+        },
+        {
+          "fold": 1,
+          "n_eval_all": 1364,
+          "n_eval_dedup": 1149,
+          "n_eval_exact_dup": 215
+        },
+        {
+          "fold": 2,
+          "n_eval_all": 1224,
+          "n_eval_dedup": 1020,
+          "n_eval_exact_dup": 204
+        },
+        {
+          "fold": 3,
+          "n_eval_all": 1196,
+          "n_eval_dedup": 976,
+          "n_eval_exact_dup": 220
+        },
+        {
+          "fold": 4,
+          "n_eval_all": 1046,
+          "n_eval_dedup": 829,
+          "n_eval_exact_dup": 217
+        }
+      ],
+      "all_held_out_tablets": {
+        "unigram_baseline": {
+          "top1_mean": 0.0515,
+          "top1_std": 0.0059,
+          "top5_mean": 0.2152,
+          "top5_std": 0.0137
+        },
+        "phase3b_markov_skip": {
+          "top1_mean": 0.237,
+          "top1_std": 0.0432,
+          "top5_mean": 0.4776,
+          "top5_std": 0.0393
+        },
+        "tuned_interp_4gram": {
+          "top1_mean": 0.2616,
+          "top1_std": 0.0515,
+          "top5_mean": 0.4835,
+          "top5_std": 0.0404
+        },
+        "l2_logistic_regression": {
+          "top1_mean": 0.2681,
+          "top1_std": 0.0427,
+          "top5_mean": 0.5085,
+          "top5_std": 0.0396
+        },
+        "sgd_log_linear": {
+          "top1_mean": 0.253,
+          "top1_std": 0.0353,
+          "top5_mean": 0.4815,
+          "top5_std": 0.0469
+        },
+        "regularized_mlp_128": {
+          "top1_mean": 0.2617,
+          "top1_std": 0.0503,
+          "top5_mean": 0.4932,
+          "top5_std": 0.0427
+        }
+      },
+      "strictly_deduplicated_tablets": {
+        "unigram_baseline": {
+          "top1_mean": 0.0311,
+          "top1_std": 0.005,
+          "top5_mean": 0.1247,
+          "top5_std": 0.0093
+        },
+        "phase3b_markov_skip": {
+          "top1_mean": 0.2183,
+          "top1_std": 0.0456,
+          "top5_mean": 0.4063,
+          "top5_std": 0.0478
+        },
+        "tuned_interp_4gram": {
+          "top1_mean": 0.2456,
+          "top1_std": 0.0544,
+          "top5_mean": 0.4122,
+          "top5_std": 0.0496
+        },
+        "l2_logistic_regression": {
+          "top1_mean": 0.252,
+          "top1_std": 0.0453,
+          "top5_mean": 0.4364,
+          "top5_std": 0.0486
+        },
+        "sgd_log_linear": {
+          "top1_mean": 0.2458,
+          "top1_std": 0.0482,
+          "top5_mean": 0.4129,
+          "top5_std": 0.0538
+        },
+        "regularized_mlp_128": {
+          "top1_mean": 0.2464,
+          "top1_std": 0.0526,
+          "top5_mean": 0.419,
+          "top5_std": 0.0517
+        }
+      },
+      "best_competitor_all": {
+        "model": "l2_logistic_regression",
+        "top5": 0.5085
+      },
+      "best_competitor_dedup": {
+        "model": "l2_logistic_regression",
+        "top5": 0.4364
+      },
+      "phase3b_markov_minus_best_competitor_all_pp": -3.09,
+      "phase3b_markov_minus_best_competitor_dedup_pp": -3.01
+    },
+    "audited_verdicts": {
+      "zero_tablet_leakage": "CONFIRMED",
+      "markov_beats_unigram_on_5fold_cv": "SUGGESTIVE",
+      "deduplicated_5fold_top5_passes_38pct_gate": "CONFIRMED",
+      "beats_all_strong_tuned_baselines": "NO_STRONGER_OR_TIED_BASELINE_EXISTS"
+    }
+  },
+  "audit_d_scale_ceiling_and_power": {
+    "shannon_scale_ceiling_audit": {
+      "n_empirical_curve_points": 7,
+      "linear_a_tokens": 5948,
+      "linear_b_max_observed_tokens": 60929,
+      "extrapolation_factor_beyond_max_data": 3.93,
+      "empirical_interpolation_at_la_tokens": {
+        "lb_downsampled_acc_at_la_scale": 0.4897,
+        "lb_downsampled_kober_triplets_at_la_scale": 0.0,
+        "full_lb_acc_at_61k_tokens": 0.7143,
+        "verdict": "CONFIRMED"
+      },
+      "functional_form_sensitivity": {
+        "unbounded_log_linear_phase8": {
+          "r_squared": 0.9756,
+          "point_t85_tokens": 239376,
+          "point_multiplier_vs_la": 40.2,
+          "boot_median_tokens": 238750,
+          "boot_95ci_tokens": [
+            113380,
+            1202525
+          ],
+          "boot_95ci_multiplier_vs_la": [
+            19.1,
+            202.2
+          ],
+          "ci_span_orders_of_magnitude": 1.03
+        },
+        "saturating_logistic_in_logT": {
+          "r_squared": 0.9707,
+          "point_t85_tokens": 472709,
+          "point_multiplier_vs_la": 79.5,
+          "boot_median_tokens": 465094,
+          "boot_95ci_tokens": [
+            168540,
+            4026957
+          ],
+          "boot_95ci_multiplier_vs_la": [
+            28.3,
+            677.0
+          ],
+          "ci_span_orders_of_magnitude": 1.38
+        },
+        "saturating_power_law_error_decay": {
+          "r_squared": 0.9435,
+          "point_t85_tokens": 1497965,
+          "point_multiplier_vs_la": 251.8,
+          "boot_median_tokens": 1502240,
+          "boot_95ci_tokens": [
+            339601,
+            26793130
+          ],
+          "boot_95ci_multiplier_vs_la": [
+            57.1,
+            4504.6
+          ],
+          "ci_span_orders_of_magnitude": 1.9
+        },
+        "saturating_hill_michaelis_menten": {
+          "r_squared": 0.9707,
+          "point_t85_tokens": 472709,
+          "point_multiplier_vs_la": 79.5
+        }
+      },
+      "max_to_min_model_t85_ratio": 6.26,
+      "point_estimate_239k_40x_verdict": "MODEL_DEPENDENT_EXTRAPOLATION_ORDER_OF_MAGNITUDE_ONLY"
+    },
+    "cognate_power_audit_verification": {
+      "source_proof": "proofs/09_cognate_decipher_audit.json",
+      "zero_training_leakage": true,
+      "null_result_caveat_present": true,
+      "step1_closed_world_acc": 0.9184,
+      "step1_5x_padded_open_world_acc": 0.1208,
+      "step1_5x_padded_z_score": 9.74,
+      "power_by_share": {
+        "0.05": {
+          "all_5_gates_power": 0.0,
+          "ci95": [
+            0.0,
+            0.0713
+          ]
+        },
+        "0.1": {
+          "all_5_gates_power": 0.0,
+          "ci95": [
+            0.0,
+            0.0713
+          ]
+        },
+        "0.2": {
+          "all_5_gates_power": 0.04,
+          "ci95": [
+            0.011,
+            0.1346
+          ]
+        },
+        "0.4": {
+          "all_5_gates_power": 0.32,
+          "ci95": [
+            0.2076,
+            0.4581
+          ]
+        }
+      },
+      "verdict": "CONFIRMED_BOUNDED_BY_POWER"
+    }
+  }
+}
