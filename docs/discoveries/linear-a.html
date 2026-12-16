@@ -160,12 +160,12 @@
         `;
       }
 
-      // 2. Clean Museum Artifact Visual per Discovery Card (No generic bars or shrunk dashboards)
+      // 2. Clean Museum Artifact Visual per Discovery Card (Uniform full-bleed dark-slate gallery)
       const renderCardVisual = (it) => {
         if (it.id === "ht13-wine-ledger") {
           return `
-            <div class="editorial-card-media">
-              <img class="clay-hero-img" src="/assets/ht13_clay_cutout.png" alt="Excavated Minoan clay wine tablet">
+            <div class="editorial-card-media is-photo">
+              <img class="card-artifact-img" src="/img/discoveries/ht13_wine_ledger.jpg" alt="Minoan terracotta clay wine tablet with a chipped upper-right edge beside a bronze stylus on dark slate">
               <span class="clay-stage-caption">Wine receipt · 130.5 balanced</span>
             </div>
           `;
