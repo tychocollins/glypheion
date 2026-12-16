@@ -37,70 +37,76 @@
         <a href="/discoveries">← All Scripts</a> <span>·</span> <a href="/discoveries/linear-b">Linear B</a> <span>·</span> <span>Proof of Method</span>
       </nav>
 
-      <div class="article-header">
-        <span class="proof-pill cyan" style="margin-bottom:0.8rem">METHOD VALIDATION · Blind Control Test</span>
-        <h1>How we know the method works before touching Linear A</h1>
-        <p class="lead">
-          Anyone can write a program that claims to see patterns in an unread script. To keep ourselves honest, we tested our math first on a script scholars already solved in 1952 (Mycenaean Greek Linear B), with every answer completely erased.
-        </p>
-      </div>
+      <!-- TWO-COLUMN EDITORIAL SPLIT HERO -->
+      <header class="editorial-hero">
+        <div class="editorial-hero-copy">
+          <span class="proof-pill cyan">METHOD VALIDATION · Blind Control Test</span>
+          <h1>How we know the method works before touching Linear A</h1>
+          <p class="lead">
+            Anyone can write software that claims to spot patterns in an unread script. To keep ourselves honest, we tested our math first on a script scholars already cracked in 1952 (Mycenaean Greek Linear B), with every single answer erased.
+          </p>
+          <div class="hero-key-metric" aria-label="Blind exam scores">
+            <div class="hero-metric-item">
+              <span class="hero-metric-val is-emerald">71.4%</span>
+              <span class="hero-metric-lbl">Vowel chart rebuilt blind</span>
+            </div>
+            <div class="hero-metric-item">
+              <span class="hero-metric-val is-cyan">91.8%</span>
+              <span class="hero-metric-lbl">Greek words matched blind</span>
+            </div>
+            <div class="hero-metric-item">
+              <span class="hero-metric-val">5,832</span>
+              <span class="hero-metric-lbl">Tablets tested</span>
+            </div>
+          </div>
+        </div>
 
-      <!-- 3-STEP BLINDFOLD PROTOCOL -->
-      <div class="protocol-steps" aria-label="Blindfold test steps">
-        <div class="protocol-step">
-          <span class="protocol-num">Step 01 · Wipe the Answers</span>
-          <h3>Turn Greek into mystery shapes</h3>
-          <p>
-            We took 5,832 real Linear B clay tablets, erased every Greek sound, and replaced every symbol with a random ID number so the code could not see a single letter.
-          </p>
+        <div class="editorial-hero-media">
+          <figure class="figure-frame">
+            <button type="button" class="figure-btn" data-lightbox-src="/assets/linear_b_validation_grid.png" data-lightbox-title="Blind Linear B Validation: 71.4% 5-Vowel Grid vs. 1,000 Random Shuffles">
+              <img src="/assets/linear_b_validation_grid.png" alt="Blind Linear B validation showing 71.4% 5-vowel grid reconstruction far above 1,000 random shuffles">
+              <span class="figure-bar">
+                <span>Blind 5-vowel chart (50/70 signs right) vs. 1,000 shuffles</span>
+                <span class="zoom-badge">Zoom ⤢</span>
+              </span>
+            </button>
+          </figure>
         </div>
-        <div class="protocol-step">
-          <span class="protocol-num">Step 02 · Spot the Swaps</span>
-          <h3>Solve word endings like Sudoku</h3>
-          <p>
-            Without knowing what any shape sounds like, the software tracks which shapes swap cleanly at the backs of repeating words (just like English <em>walk / walks / walked</em>).
-          </p>
-        </div>
-        <div class="protocol-step">
-          <span class="protocol-num">Step 03 · Shuffle 1,000 Times</span>
-          <h3>Check against pure luck</h3>
-          <p>
-            We grade the rebuilt chart against real Greek only at the very end, and repeat the whole run on 1,000 scrambled fakes to make sure luck cannot fake the score.
-          </p>
-        </div>
-      </div>
+      </header>
 
-      <!-- TWO HEADLINE EXAM SCORES -->
-      <div class="exam-score-band">
-        <div class="exam-score-card">
-          <div class="exam-val">71.4%</div>
-          <p class="exam-sub">
-            <strong>Vowel chart rebuilt completely blind:</strong> 50 out of 70 symbols landed in their true vowel group purely from word endings (vs. ~20% by guessing).
-          </p>
+      <!-- UNIFIED 3-STEP BLINDFOLD PROTOCOL BAR -->
+      <section class="stat-bar" aria-label="Three-step blindfold test protocol">
+        <div class="stat-bar-grid is-three">
+          <div class="stat-cell is-cyan">
+            <span class="stat-cell-kicker">Step 01 · Wipe the Answers</span>
+            <div class="stat-cell-val">Random IDs</div>
+            <p>
+              We took 5,832 real Linear B clay tablets, erased every Greek sound, and replaced every symbol with a random ID number so the code could not see a single letter.
+            </p>
+          </div>
+          <div class="stat-cell is-emerald">
+            <span class="stat-cell-kicker">Step 02 · Spot the Swaps</span>
+            <div class="stat-cell-val">50 of 70 signs</div>
+            <p>
+              Purely from how shapes swap at the ends of repeating words (like English <em>walk / walks / walked</em>), the solver rebuilt <strong>71.4%</strong> of the vowel chart blind.
+            </p>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-cell-kicker">Step 03 · Beat Pure Luck</span>
+            <div class="stat-cell-val">1,000 shuffles</div>
+            <p>
+              We grade against real Greek only at the end and rerun 1,000 scrambled fakes. Paired with a hidden-label Greek dictionary, the matcher linked <strong>844 of 919</strong> words (<strong>91.8%</strong>).
+            </p>
+          </div>
         </div>
-        <div class="exam-score-card">
-          <div class="exam-val">91.8%</div>
-          <p class="exam-sub">
-            <strong>Greek words matched completely blind:</strong> 844 out of 919 words linked back to their true Greek twins when paired with a hidden-label Greek dictionary.
-          </p>
-        </div>
-      </div>
+      </section>
 
       <section class="story-prose">
+        <h2>Automating Alice Kober's index cards without peeking</h2>
         <p>
           In the 1940s, codebreaker Alice Kober tracked repeating Linear B word endings on index cards to group signs that shared vowels years before anyone knew the language was Greek. Our software automates her step and passes an automated random-ID audit proving it gets the exact same score without peeking at a single English or Greek letter.
         </p>
       </section>
-
-      <figure class="figure-frame">
-        <button type="button" class="figure-btn" data-lightbox-src="/assets/linear_b_validation_grid.png" data-lightbox-title="Blind Linear B Validation: 71.4% 5-Vowel Grid vs. 1,000 Random Shuffles">
-          <img src="/assets/linear_b_validation_grid.png" alt="Blind Linear B validation showing 71.4% 5-vowel grid reconstruction far above 1,000 random shuffles">
-          <span class="figure-bar">
-            <span>Blind 5-vowel chart (50/70 signs right) sitting far outside 1,000 random shuffles</span>
-            <span class="zoom-badge">Click to zoom ⤢</span>
-          </span>
-        </button>
-      </figure>
 
       <!-- COLLAPSIBLE FULL EXPLANATION & TECHNICAL PROOF DRAWER -->
       <details class="tech-proof-drawer">
