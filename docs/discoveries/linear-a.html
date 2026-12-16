@@ -160,7 +160,7 @@
         `;
       }
 
-      // 2. Clean Visual Header per Discovery Card (Real HM 7 archival diptych + clearly labeled conceptual visuals)
+      // 2. Real Museum & Archive Visual Header per Discovery Card (100% verified artifacts)
       const renderCardVisual = (it) => {
         if (it.id === "ht13-wine-ledger") {
           return `
@@ -178,7 +178,7 @@
         if (it.id === "no-language-match") {
           return `
             <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/no_language_match.jpg" alt="Conceptual illustration of a Linear A clay tablet compared beside ancient Mediterranean script fragments">
+              <img class="card-artifact-img" src="/img/discoveries/chania_linear_a.jpg" alt="Excavated Linear A clay tablet and roundel from Kastelli Hill, Chania (c. 1450 BCE)">
               <span class="clay-stage-caption is-rose">6 ancient languages · 0 matched</span>
             </div>
           `;
@@ -186,7 +186,7 @@
         if (it.id === "rosetta-limit") {
           return `
             <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/rosetta_limit.jpg" alt="Conceptual illustration of small clay fragments beside a hypothetical bilingual stone" loading="lazy">
+              <img class="card-artifact-img" src="/img/discoveries/rosetta_stone_bm.jpg" alt="Close-up of carved script on the Rosetta Stone at the British Museum" loading="lazy">
               <span class="clay-stage-caption is-cyan">~10 pages survive · ~40× blind target</span>
             </div>
           `;
@@ -194,7 +194,7 @@
         if (it.id === "mountain-prayers") {
           return `
             <div class="editorial-card-media is-photo">
-              <img class="card-artifact-img" src="/img/discoveries/mountain_prayers.jpg" alt="Conceptual illustration of a carved Minoan mountain sanctuary stone offering table" loading="lazy">
+              <img class="card-artifact-img" src="/img/discoveries/minoan_stone_offering_amh.jpg" alt="Carved Minoan stone ritual offering vessels (kernoi) at the Heraklion Archaeological Museum" loading="lazy">
               <span class="clay-stage-caption is-amber">59 stone altars · 7-word prayer</span>
             </div>
           `;
