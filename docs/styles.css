@@ -1699,6 +1699,90 @@ h3 {
   color: var(--muted);
 }
 
+/* Compact Top "What We Proved / Showed" Strip (Scannable 10-Second Summary) */
+.proved-strip {
+  margin-block: 1.25rem 1.75rem;
+  padding: 1.05rem 1.25rem 1.15rem;
+  background: rgba(12, 20, 36, 0.86);
+  border: 1px solid var(--border-hi);
+  border-top: 3px solid var(--emerald);
+  border-radius: 14px;
+}
+
+.proved-strip.is-cyan { border-top-color: var(--cyan); }
+.proved-strip.is-amber { border-top-color: var(--amber); }
+.proved-strip.is-rose { border-top-color: var(--rose); }
+
+.proved-strip-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--emerald);
+  margin: 0 0 0.75rem;
+}
+
+.proved-strip.is-cyan .proved-strip-label { color: var(--cyan); }
+.proved-strip.is-amber .proved-strip-label { color: var(--amber); }
+.proved-strip.is-rose .proved-strip-label { color: var(--rose); }
+
+.proved-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@media (max-width: 780px) {
+  .proved-items {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
+  }
+}
+
+.proved-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+  padding-inline-start: 0.85rem;
+  border-inline-start: 2px solid rgba(148, 163, 184, 0.22);
+}
+
+.proved-item:first-child {
+  padding-inline-start: 0;
+  border-inline-start: none;
+}
+
+@media (max-width: 780px) {
+  .proved-item {
+    padding-inline-start: 0;
+    border-inline-start: none;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+  }
+  .proved-item:first-child {
+    padding-top: 0;
+    border-top: none;
+  }
+}
+
+.proved-item-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #f8fafc;
+  line-height: 1.32;
+}
+
+.proved-item p {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.52;
+  color: #cbd5e1;
+}
+
 /* Tailored Editorial Story Components (Varied per Discovery Page) */
 .story-prose {
   display: grid;
