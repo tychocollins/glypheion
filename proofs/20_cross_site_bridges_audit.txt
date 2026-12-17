@@ -1,0 +1,82 @@
+==============================================================================================
+GLYPHEION STEP 6A: CROSS-SITE WORD BRIDGE ROLE-CONSISTENCY AUDIT (ACROSS CRETAN PALACES)
+Config SHA-256: b420f06b02ba8da17485d0fba9e06f267295bf3eae0057475845a643e1f41348 | N=1000 within-site shuffles
+Corpus: 1662 clay records | 43 multi-site clay words (18 with >=3 occs, 7 with cross-site commodities)
+==============================================================================================
+
+1. GLOBAL CROSS-SITE ROLE & COMMODITY CONSISTENCY (N=1,000 WITHIN-SITE SHUFFLES)
+----------------------------------------------------------------------------------------------
+  [SUGGESTIVE] Slot Agreement (all 43 bridges)     : obs=0.5353 vs null 0.4000 (z= +2.28, p_h=0.0160)
+  [CONFIRMED ] Slot Agreement (18 recurring)       : obs=0.6122 vs null 0.3590 (z= +4.01, p_h=0.0050)
+  [SUGGESTIVE] Slot Agreement (excl. KU-RO/KI-RO)  : obs=0.5637 vs null 0.3571 (z= +3.01, p_h=0.0120)
+  [CONFIRMED ] Slot Entropy H (18 recurring)       : obs=0.2864 vs null 0.5335 (z= -5.36, p_h=0.0050)
+  [NULL      ] Commodity Preservation (cross-site) : obs=0.1597 (3/35 pairs, n=7 words) vs null 0.1413 (z= +0.20, p_h=0.3956)
+      -> NULL commodity lock confirms cross-site bridge words switch commodities freely between palaces (behaving like administrative terms, places, or people rather than single-commodity names).
+
+2. PER-WORD ROLE & COMMODITY CONSISTENCY (ALL 18 MULTI-SITE WORDS WITH >=3 OCCS)
+----------------------------------------------------------------------------------------------
+  [SUGGESTIVE] KU-RO       occs=37 obj=29 sites=3 | agree=1.00 (z=+3.86, p_h=0.018) | dom=TOTAL_OR_DEFICIT | comms=[CYP,GRA,NI,OLIV,VESSEL,VIN,VIR] (SWITCH) | CROSS_SITE_ACCOUNTING_OPERATOR
+  [NULL      ] A-DU        occs=10 obj=10 sites=3 | agree=0.35 (z=-0.27, p_h=1.000) | dom=BODY_ENTRY       | comms=[CYP,GRA,OLE,VIR] (SWITCH) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] DA-RE       occs= 7 obj= 6 sites=3 | agree=0.45 (z=+0.32, p_h=1.000) | dom=BODY_ENTRY       | comms=[GRA,VIR    ] (SWITCH) | CROSS_SITE_BODY_ENTITY
+  [NULL      ] KU-PA       occs= 5 obj= 4 sites=3 | agree=0.25 (z=-0.65, p_h=1.000) | dom=BODY_ENTRY       | comms=[CYP,GRA    ] (SWITCH) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] A-MA        occs= 3 obj= 3 sites=3 | agree=1.00 (z=+2.46, p_h=1.000) | dom=OTHER            | comms=[-          ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] A-RA        occs= 3 obj= 3 sites=3 | agree=0.33 (z=-0.07, p_h=1.000) | dom=OTHER            | comms=[-          ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] JA-SA       occs= 3 obj= 3 sites=3 | agree=0.33 (z=+0.20, p_h=1.000) | dom=OTHER            | comms=[-          ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] TE-RI       occs= 3 obj= 3 sites=3 | agree=0.33 (z=-0.09, p_h=1.000) | dom=OTHER            | comms=[OLE        ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [SUGGESTIVE] KI-RO       occs=17 obj=12 sites=2 | agree=1.00 (z=+2.55, p_h=0.034) | dom=TOTAL_OR_DEFICIT | comms=[CYP,GRA    ] (same/1) | CROSS_SITE_ACCOUNTING_OPERATOR
+  [NULL      ] KU-PA₃-NU   occs= 8 obj= 7 sites=2 | agree=1.00 (z=+2.96, p_h=0.176) | dom=BODY_ENTRY       | comms=[NI         ] (same/1) | CROSS_SITE_BODY_ENTITY
+  [NULL      ] DI-NA-U     occs= 6 obj= 4 sites=2 | agree=0.80 (z=+2.31, p_h=0.867) | dom=BODY_ENTRY       | comms=[VIN        ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] MA-DI       occs= 6 obj= 6 sites=2 | agree=1.00 (z=+2.67, p_h=0.405) | dom=BODY_ENTRY       | comms=[VIR        ] (same/1) | CROSS_SITE_BODY_ENTITY
+  [NULL      ] A-SE        occs= 4 obj= 4 sites=2 | agree=0.00 (z=-1.26, p_h=1.000) | dom=BODY_ENTRY       | comms=[-          ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] PA-JA-RE    occs= 4 obj= 4 sites=2 | agree=1.00 (z=+1.62, p_h=1.000) | dom=BODY_ENTRY       | comms=[NI         ] (same/1) | CROSS_SITE_BODY_ENTITY
+  [NULL      ] SA-MA       occs= 4 obj= 4 sites=2 | agree=0.67 (z=+0.63, p_h=1.000) | dom=BODY_ENTRY       | comms=[-          ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] *21F-*118   occs= 3 obj= 3 sites=2 | agree=0.50 (z=+0.40, p_h=1.000) | dom=BODY_ENTRY       | comms=[NI         ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] A-RI        occs= 3 obj= 2 sites=2 | agree=1.00 (z=+1.98, p_h=1.000) | dom=OTHER            | comms=[-          ] (same/1) | MIXED_OR_SPARSE_BRIDGE
+  [NULL      ] RE-ZA       occs= 3 obj= 3 sites=2 | agree=0.00 (z=-0.86, p_h=1.000) | dom=BODY_ENTRY       | comms=[CYP,VIN,VIR] (SWITCH) | TOP_OF_TABLET_COMMODITY_SWITCHING_ENTITY
+
+3. SPOTLIGHT LINE-BY-LINE EVIDENCE (RE-ZA, DA-RE, KU-PA, *21F-*118, A-DU)
+----------------------------------------------------------------------------------------------
+  >> RE-ZA (3 occs, 3 physical objects, sites={'Haghia Triada': 2, 'Khania': 1}, class=TOP_OF_TABLET_COMMODITY_SWITCHING_ENTITY):
+       HT13       (Haghia Triada Tablet    ) L1 [BODY_ENTRY      ] comm=VIN    qty=5.5   words=['RE-ZA']
+       HT88       (Haghia Triada Tablet    ) L1 [BODY_ENTRY      ] comm=VIR    qty=6.0   words=['RE-ZA']
+       KH86       (Khania        Tablet    ) L0 [HEADER          ] comm=CYP    qty=-     words=['RE-ZA']
+  >> DA-RE (7 occs, 6 physical objects, sites={'Haghia Triada': 5, 'Palaikastro': 1, 'Khania': 1}, class=CROSS_SITE_BODY_ENTITY):
+       HT7a       (Haghia Triada Tablet    ) L4 [BODY_ENTRY      ] comm=VIR    qty=1.0   words=['DA-RE']
+       HT10a      (Haghia Triada Tablet    ) L3 [BODY_ENTRY      ] comm=-      qty=16.5  words=['DA-RE']
+       HT10b      (Haghia Triada Tablet    ) L1 [BODY_ENTRY      ] comm=-      qty=2.0   words=['DA-RE']
+       HT85a      (Haghia Triada Tablet    ) L7 [BODY_ENTRY      ] comm=VIR    qty=4.0   words=['DA-RE']
+       HT122b     (Haghia Triada Tablet    ) L5 [BODY_ENTRY      ] comm=VIR    qty=2.0   words=['DA-RE']
+       PK3        (Palaikastro   Tablet    ) L3 [BODY_ENTRY      ] comm=-      qty=72.0  words=['DA-RE']
+       KH104      (Khania        Tablet    ) L1 [OTHER           ] comm=GRA    qty=-     words=['DA-RE']
+  >> KU-PA (5 occs, 4 physical objects, sites={'Haghia Triada': 2, 'Zakros': 2, 'Khania': 1}, class=MIXED_OR_SPARSE_BRIDGE):
+       HT110a     (Haghia Triada Tablet    ) L1 [BODY_ENTRY      ] comm=CYP    qty=1.0   words=['KU-PA']
+       HTWa1020   (Haghia Triada Wa_nodule ) L0 [HEADER          ] comm=-      qty=-     words=['KU-PA']
+       KH29       (Khania        Tablet    ) L2 [OTHER           ] comm=-      qty=-     words=['KU-PA']
+       ZA11a      (Zakros        Tablet    ) L7 [BODY_ENTRY      ] comm=GRA    qty=1.0   words=['KU-PA']
+       ZA11b      (Zakros        Tablet    ) L5 [BODY_ENTRY      ] comm=GRA    qty=3.0   words=['KU-PA']
+  >> *21F-*118 (3 occs, 3 physical objects, sites={'Zakros': 2, 'Khania': 1}, class=MIXED_OR_SPARSE_BRIDGE):
+       KH88       (Khania        Tablet    ) L0 [BODY_ENTRY      ] comm=NI     qty=10.0  words=['QA-NU-MA', '*21F-*118']
+       ZA5a       (Zakros        Tablet    ) L0 [HEADER          ] comm=-      qty=-     words=['*21F-*118', 'VIN-SU']
+       ZA14       (Zakros        Tablet    ) L1 [BODY_ENTRY      ] comm=-      qty=1.0   words=['*21F-*118']
+  >> A-DU (10 occs, 10 physical objects, sites={'Haghia Triada': 7, 'Khania': 2, 'Tylissos': 1}, class=MIXED_OR_SPARSE_BRIDGE):
+       HT85a      (Haghia Triada Tablet    ) L0 [HEADER          ] comm=VIR    qty=-     words=['A-DU']
+       HT86a      (Haghia Triada Tablet    ) L6 [OTHER           ] comm=-      qty=-     words=['A-DU']
+       HT88       (Haghia Triada Tablet    ) L0 [BODY_ENTRY      ] comm=VIR    qty=20.0  words=['A-DU']
+       HT92       (Haghia Triada Tablet    ) L1 [BODY_ENTRY      ] comm=GRA    qty=680.0 words=['A-DU']
+       HT95b      (Haghia Triada Tablet    ) L0 [HEADER          ] comm=-      qty=-     words=['A-DU']
+       HT99a      (Haghia Triada Tablet    ) L0 [HEADER          ] comm=-      qty=-     words=['A-DU']
+       HT133      (Haghia Triada Tablet    ) L0 [BODY_ENTRY      ] comm=GRA    qty=55.0  words=['A-DU']
+       KH11       (Khania        Tablet    ) L0 [BODY_ENTRY      ] comm=CYP    qty=0.0625 words=['A-DU']
+       KH23       (Khania        Tablet    ) L0 [OTHER           ] comm=-      qty=-     words=['A-DU']
+       TY3a       (Tylissos      Tablet    ) L7 [BODY_ENTRY      ] comm=OLE    qty=51.0  words=['A-DU']
+
+4. SUPPORT-TYPE CROSSOVER AUDIT (TABLET VS. CLAY SEALING NODULE / ROUNDEL)
+----------------------------------------------------------------------------------------------
+  Tablet-only bridges: 38/43 | Crosses onto Wa nodules / Wc roundels: 5
+    KU-PA        supports={'Tablet': 4, 'Wa_nodule': 1} sites={'Haghia Triada': 2, 'Zakros': 2, 'Khania': 1}
+    JA-SA        supports={'Tablet': 2, 'Wa_nodule': 1} sites={'Malia': 1, 'Phaistos': 1, 'Samothrace': 1}
+    I-SI         supports={'Tablet': 1, 'Wc_roundel': 1} sites={'Khania': 1, 'Pyrgos': 1}
+    SA-RA        supports={'Tablet': 1, 'Wa_nodule': 1} sites={'Haghia Triada': 1, 'Samothrace': 1}
+    SI-TU        supports={'Wa_nodule': 1, 'Tablet': 1} sites={'Haghia Triada': 1, 'Zakros': 1}
+
+==============================================================================================

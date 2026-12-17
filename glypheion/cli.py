@@ -853,6 +853,21 @@ def audit_non_ht_cmd(
     console.print(format_non_ht_subcorpus_report(report), markup=False)
 
 
+@app.command("audit-cross-site-bridges")
+def audit_cross_site_bridges_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Within-site permutation shuffles per null test."),
+    seed: int = typer.Option(20261700, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 6A cross-site word bridge role & commodity consistency audit across Cretan palaces."""
+    from glypheion.cross_site_bridges import (
+        format_cross_site_bridges_report,
+        run_cross_site_bridges_audit,
+    )
+
+    report = run_cross_site_bridges_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_cross_site_bridges_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

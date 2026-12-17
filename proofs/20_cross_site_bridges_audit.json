@@ -1,0 +1,2900 @@
+{
+  "schema_version": "step6a_cross_site_bridges_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "b420f06b02ba8da17485d0fba9e06f267295bf3eae0057475845a643e1f41348",
+  "n_permutations": 1000,
+  "corpus_summary": {
+    "total_clay_inscriptions": 1662,
+    "total_multi_site_clay_words": 43,
+    "recurring_multi_site_words_ge3_occs": 18,
+    "multi_site_words_with_cross_site_commodities": 7
+  },
+  "global_consistency_tests": {
+    "slot_agreement_all_43_bridges": {
+      "n_words": 43,
+      "observed_rate": 0.5353,
+      "null_mean_rate": 0.4,
+      "z_score": 2.28,
+      "p_raw": 0.007992,
+      "p_holm": 0.015984,
+      "verdict": "SUGGESTIVE"
+    },
+    "slot_agreement_18_recurring_bridges": {
+      "n_words": 18,
+      "observed_rate": 0.6122,
+      "null_mean_rate": 0.359,
+      "z_score": 4.01,
+      "p_raw": 0.000999,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    },
+    "slot_agreement_excluding_kuro_kiro": {
+      "n_words": 16,
+      "observed_rate": 0.5637,
+      "null_mean_rate": 0.3571,
+      "z_score": 3.01,
+      "p_raw": 0.003996,
+      "p_holm": 0.011988,
+      "verdict": "SUGGESTIVE"
+    },
+    "slot_entropy_18_recurring_bridges": {
+      "n_words": 18,
+      "observed_mean_H": 0.2864,
+      "null_mean_H": 0.5335,
+      "z_score": -5.36,
+      "p_raw": 0.000999,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    },
+    "commodity_preservation_across_sites": {
+      "n_words_tested": 7,
+      "observed_matches": 3,
+      "total_cross_site_pairs": 35,
+      "observed_macro_rate": 0.1597,
+      "null_mean_rate": 0.1413,
+      "z_score": 0.2,
+      "p_raw": 0.395604,
+      "p_holm": 0.395604,
+      "verdict": "NULL",
+      "interpretation": "NULL commodity lock confirms cross-site bridge words switch commodities freely between palaces (behaving like administrative terms, places, or people rather than single-commodity names)."
+    }
+  },
+  "support_type_audit": {
+    "tablet_only_bridges_count": 38,
+    "mixed_support_bridges_count": 5,
+    "mixed_support_bridges": [
+      {
+        "word": "KU-PA",
+        "support_types": {
+          "Tablet": 4,
+          "Wa_nodule": 1
+        },
+        "sites": {
+          "Haghia Triada": 2,
+          "Zakros": 2,
+          "Khania": 1
+        }
+      },
+      {
+        "word": "JA-SA",
+        "support_types": {
+          "Tablet": 2,
+          "Wa_nodule": 1
+        },
+        "sites": {
+          "Malia": 1,
+          "Phaistos": 1,
+          "Samothrace": 1
+        }
+      },
+      {
+        "word": "I-SI",
+        "support_types": {
+          "Tablet": 1,
+          "Wc_roundel": 1
+        },
+        "sites": {
+          "Khania": 1,
+          "Pyrgos": 1
+        }
+      },
+      {
+        "word": "SA-RA",
+        "support_types": {
+          "Tablet": 1,
+          "Wa_nodule": 1
+        },
+        "sites": {
+          "Haghia Triada": 1,
+          "Samothrace": 1
+        }
+      },
+      {
+        "word": "SI-TU",
+        "support_types": {
+          "Wa_nodule": 1,
+          "Tablet": 1
+        },
+        "sites": {
+          "Haghia Triada": 1,
+          "Zakros": 1
+        }
+      }
+    ]
+  },
+  "per_word_recurring_bridges": [
+    {
+      "word": "KU-RO",
+      "occurrences": 37,
+      "distinct_inscriptions": 34,
+      "distinct_physical_objects": 29,
+      "n_sites": 3,
+      "sites": {
+        "Haghia Triada": 35,
+        "Phaistos": 1,
+        "Zakros": 1
+      },
+      "support_types": {
+        "Tablet": 37
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "TOTAL_OR_DEFICIT": 37
+      },
+      "dominant_slot": "TOTAL_OR_DEFICIT",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 71,
+      "cross_site_slot_pairs": 71,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.3765,
+      "slot_z": 3.86,
+      "slot_p_raw": 0.000999,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "CYP",
+          "GRA",
+          "NI",
+          "OLIV",
+          "VESSEL",
+          "VIN",
+          "VIR"
+        ],
+        "Zakros": [
+          "VIN"
+        ]
+      },
+      "unique_commodities": [
+        "CYP",
+        "GRA",
+        "NI",
+        "OLIV",
+        "VESSEL",
+        "VIN",
+        "VIR"
+      ],
+      "switches_commodity_across_sites": true,
+      "cross_site_commodity_matches": 2,
+      "cross_site_commodity_pairs": 17,
+      "structural_class": "CROSS_SITE_ACCOUNTING_OPERATOR",
+      "slot_p_holm": 0.017982,
+      "slot_consistency_verdict": "SUGGESTIVE"
+    },
+    {
+      "word": "A-DU",
+      "occurrences": 10,
+      "distinct_inscriptions": 10,
+      "distinct_physical_objects": 10,
+      "n_sites": 3,
+      "sites": {
+        "Haghia Triada": 7,
+        "Khania": 2,
+        "Tylissos": 1
+      },
+      "support_types": {
+        "Tablet": 10
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 5,
+        "HEADER": 3,
+        "OTHER": 2
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.7427,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 8,
+      "cross_site_slot_pairs": 23,
+      "cross_site_slot_agreement": 0.3478,
+      "slot_null_mean": 0.3877,
+      "slot_z": -0.27,
+      "slot_p_raw": 0.598402,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "GRA",
+          "VIR"
+        ],
+        "Khania": [
+          "CYP"
+        ],
+        "Tylissos": [
+          "OLE"
+        ]
+      },
+      "unique_commodities": [
+        "CYP",
+        "GRA",
+        "OLE",
+        "VIR"
+      ],
+      "switches_commodity_across_sites": true,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 9,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "DA-RE",
+      "occurrences": 7,
+      "distinct_inscriptions": 7,
+      "distinct_physical_objects": 6,
+      "n_sites": 3,
+      "sites": {
+        "Haghia Triada": 5,
+        "Palaikastro": 1,
+        "Khania": 1
+      },
+      "support_types": {
+        "Tablet": 7
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 6,
+        "OTHER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.2958,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 5,
+      "cross_site_slot_pairs": 11,
+      "cross_site_slot_agreement": 0.4545,
+      "slot_null_mean": 0.393,
+      "slot_z": 0.32,
+      "slot_p_raw": 0.418581,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "VIR"
+        ],
+        "Khania": [
+          "GRA"
+        ]
+      },
+      "unique_commodities": [
+        "GRA",
+        "VIR"
+      ],
+      "switches_commodity_across_sites": true,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 3,
+      "structural_class": "CROSS_SITE_BODY_ENTITY",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "KU-PA",
+      "occurrences": 5,
+      "distinct_inscriptions": 5,
+      "distinct_physical_objects": 4,
+      "n_sites": 3,
+      "sites": {
+        "Haghia Triada": 2,
+        "Zakros": 2,
+        "Khania": 1
+      },
+      "support_types": {
+        "Tablet": 4,
+        "Wa_nodule": 1
+      },
+      "crosses_support_types": true,
+      "slot_counts": {
+        "BODY_ENTRY": 3,
+        "HEADER": 1,
+        "OTHER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.6855,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 2,
+      "cross_site_slot_pairs": 8,
+      "cross_site_slot_agreement": 0.25,
+      "slot_null_mean": 0.3772,
+      "slot_z": -0.65,
+      "slot_p_raw": 0.887113,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "CYP"
+        ],
+        "Zakros": [
+          "GRA"
+        ]
+      },
+      "unique_commodities": [
+        "CYP",
+        "GRA"
+      ],
+      "switches_commodity_across_sites": true,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 2,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "A-MA",
+      "occurrences": 3,
+      "distinct_inscriptions": 3,
+      "distinct_physical_objects": 3,
+      "n_sites": 3,
+      "sites": {
+        "Malia": 1,
+        "Zakros": 1,
+        "Haghios Stehanos": 1
+      },
+      "support_types": {
+        "Tablet": 3
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "OTHER": 3
+      },
+      "dominant_slot": "OTHER",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": true,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 3,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.3873,
+      "slot_z": 2.46,
+      "slot_p_raw": 0.124875,
+      "commodities_by_site": {},
+      "unique_commodities": [],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "A-RA",
+      "occurrences": 3,
+      "distinct_inscriptions": 3,
+      "distinct_physical_objects": 3,
+      "n_sites": 3,
+      "sites": {
+        "Haghia Triada": 1,
+        "Khania": 1,
+        "Arkhalkhori": 1
+      },
+      "support_types": {
+        "Tablet": 3
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "OTHER": 2,
+        "BODY_ENTRY": 1
+      },
+      "dominant_slot": "OTHER",
+      "slot_entropy_H": 0.4591,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 1,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 0.3333,
+      "slot_null_mean": 0.3527,
+      "slot_z": -0.07,
+      "slot_p_raw": 0.834166,
+      "commodities_by_site": {},
+      "unique_commodities": [],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "JA-SA",
+      "occurrences": 3,
+      "distinct_inscriptions": 3,
+      "distinct_physical_objects": 3,
+      "n_sites": 3,
+      "sites": {
+        "Malia": 1,
+        "Phaistos": 1,
+        "Samothrace": 1
+      },
+      "support_types": {
+        "Tablet": 2,
+        "Wa_nodule": 1
+      },
+      "crosses_support_types": true,
+      "slot_counts": {
+        "OTHER": 2,
+        "HEADER": 1
+      },
+      "dominant_slot": "OTHER",
+      "slot_entropy_H": 0.4591,
+      "all_lines_L0_or_L1": true,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 1,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 0.3333,
+      "slot_null_mean": 0.2883,
+      "slot_z": 0.2,
+      "slot_p_raw": 0.745255,
+      "commodities_by_site": {},
+      "unique_commodities": [],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "TE-RI",
+      "occurrences": 3,
+      "distinct_inscriptions": 3,
+      "distinct_physical_objects": 3,
+      "n_sites": 3,
+      "sites": {
+        "Haghia Triada": 1,
+        "Phaistos": 1,
+        "Arkhalkhori": 1
+      },
+      "support_types": {
+        "Tablet": 3
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "OTHER": 2,
+        "BODY_ENTRY": 1
+      },
+      "dominant_slot": "OTHER",
+      "slot_entropy_H": 0.4591,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 1,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 0.3333,
+      "slot_null_mean": 0.357,
+      "slot_z": -0.09,
+      "slot_p_raw": 0.829171,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "OLE"
+        ]
+      },
+      "unique_commodities": [
+        "OLE"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "KI-RO",
+      "occurrences": 17,
+      "distinct_inscriptions": 13,
+      "distinct_physical_objects": 12,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 16,
+        "Arkhalkhori": 1
+      },
+      "support_types": {
+        "Tablet": 17
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "TOTAL_OR_DEFICIT": 17
+      },
+      "dominant_slot": "TOTAL_OR_DEFICIT",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 16,
+      "cross_site_slot_pairs": 16,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.3727,
+      "slot_z": 2.55,
+      "slot_p_raw": 0.001998,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "CYP",
+          "GRA"
+        ]
+      },
+      "unique_commodities": [
+        "CYP",
+        "GRA"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "CROSS_SITE_ACCOUNTING_OPERATOR",
+      "slot_p_holm": 0.033966,
+      "slot_consistency_verdict": "SUGGESTIVE"
+    },
+    {
+      "word": "KU-PA₃-NU",
+      "occurrences": 8,
+      "distinct_inscriptions": 7,
+      "distinct_physical_objects": 7,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 7,
+        "Phaistos": 1
+      },
+      "support_types": {
+        "Tablet": 8
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 8
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 7,
+      "cross_site_slot_pairs": 7,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.2913,
+      "slot_z": 2.96,
+      "slot_p_raw": 0.010989,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "NI"
+        ]
+      },
+      "unique_commodities": [
+        "NI"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "CROSS_SITE_BODY_ENTITY",
+      "slot_p_holm": 0.175824,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "DI-NA-U",
+      "occurrences": 6,
+      "distinct_inscriptions": 5,
+      "distinct_physical_objects": 4,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 5,
+        "Knossos": 1
+      },
+      "support_types": {
+        "Tablet": 6
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 5,
+        "OTHER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.325,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 4,
+      "cross_site_slot_pairs": 5,
+      "cross_site_slot_agreement": 0.8,
+      "slot_null_mean": 0.2534,
+      "slot_z": 2.31,
+      "slot_p_raw": 0.061938,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "VIN"
+        ],
+        "Knossos": [
+          "VIN"
+        ]
+      },
+      "unique_commodities": [
+        "VIN"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 1,
+      "cross_site_commodity_pairs": 1,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 0.867133,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "MA-DI",
+      "occurrences": 6,
+      "distinct_inscriptions": 6,
+      "distinct_physical_objects": 6,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 5,
+        "Phaistos": 1
+      },
+      "support_types": {
+        "Tablet": 6
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 6
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 5,
+      "cross_site_slot_pairs": 5,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.304,
+      "slot_z": 2.67,
+      "slot_p_raw": 0.026973,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "VIR"
+        ]
+      },
+      "unique_commodities": [
+        "VIR"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "CROSS_SITE_BODY_ENTITY",
+      "slot_p_holm": 0.404595,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "A-SE",
+      "occurrences": 4,
+      "distinct_inscriptions": 4,
+      "distinct_physical_objects": 4,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 3,
+        "Zakros": 1
+      },
+      "support_types": {
+        "Tablet": 4
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 3,
+        "OTHER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.4056,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 0,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 0.0,
+      "slot_null_mean": 0.4423,
+      "slot_z": -1.26,
+      "slot_p_raw": 1.0,
+      "commodities_by_site": {},
+      "unique_commodities": [],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "PA-JA-RE",
+      "occurrences": 4,
+      "distinct_inscriptions": 4,
+      "distinct_physical_objects": 4,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 3,
+        "Zakros": 1
+      },
+      "support_types": {
+        "Tablet": 4
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 4
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 3,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.4567,
+      "slot_z": 1.62,
+      "slot_p_raw": 0.153846,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "NI"
+        ]
+      },
+      "unique_commodities": [
+        "NI"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "CROSS_SITE_BODY_ENTITY",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "SA-MA",
+      "occurrences": 4,
+      "distinct_inscriptions": 4,
+      "distinct_physical_objects": 4,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 3,
+        "Zakros": 1
+      },
+      "support_types": {
+        "Tablet": 4
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 3,
+        "HEADER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.4056,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 2,
+      "cross_site_slot_pairs": 3,
+      "cross_site_slot_agreement": 0.6667,
+      "slot_null_mean": 0.4517,
+      "slot_z": 0.63,
+      "slot_p_raw": 0.450549,
+      "commodities_by_site": {},
+      "unique_commodities": [],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "*21F-*118",
+      "occurrences": 3,
+      "distinct_inscriptions": 3,
+      "distinct_physical_objects": 3,
+      "n_sites": 2,
+      "sites": {
+        "Zakros": 2,
+        "Khania": 1
+      },
+      "support_types": {
+        "Tablet": 3
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 2,
+        "HEADER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.4591,
+      "all_lines_L0_or_L1": true,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 1,
+      "cross_site_slot_pairs": 2,
+      "cross_site_slot_agreement": 0.5,
+      "slot_null_mean": 0.3605,
+      "slot_z": 0.4,
+      "slot_p_raw": 0.581419,
+      "commodities_by_site": {
+        "Khania": [
+          "NI"
+        ]
+      },
+      "unique_commodities": [
+        "NI"
+      ],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "A-RI",
+      "occurrences": 3,
+      "distinct_inscriptions": 2,
+      "distinct_physical_objects": 2,
+      "n_sites": 2,
+      "sites": {
+        "Phaistos": 2,
+        "Haghia Triada": 1
+      },
+      "support_types": {
+        "Tablet": 3
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "OTHER": 3
+      },
+      "dominant_slot": "OTHER",
+      "slot_entropy_H": -0.0,
+      "all_lines_L0_or_L1": false,
+      "never_L0_header": true,
+      "cross_site_slot_matches": 2,
+      "cross_site_slot_pairs": 2,
+      "cross_site_slot_agreement": 1.0,
+      "slot_null_mean": 0.304,
+      "slot_z": 1.98,
+      "slot_p_raw": 0.128871,
+      "commodities_by_site": {},
+      "unique_commodities": [],
+      "switches_commodity_across_sites": false,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 0,
+      "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    },
+    {
+      "word": "RE-ZA",
+      "occurrences": 3,
+      "distinct_inscriptions": 3,
+      "distinct_physical_objects": 3,
+      "n_sites": 2,
+      "sites": {
+        "Haghia Triada": 2,
+        "Khania": 1
+      },
+      "support_types": {
+        "Tablet": 3
+      },
+      "crosses_support_types": false,
+      "slot_counts": {
+        "BODY_ENTRY": 2,
+        "HEADER": 1
+      },
+      "dominant_slot": "BODY_ENTRY",
+      "slot_entropy_H": 0.4591,
+      "all_lines_L0_or_L1": true,
+      "never_L0_header": false,
+      "cross_site_slot_matches": 0,
+      "cross_site_slot_pairs": 2,
+      "cross_site_slot_agreement": 0.0,
+      "slot_null_mean": 0.306,
+      "slot_z": -0.86,
+      "slot_p_raw": 1.0,
+      "commodities_by_site": {
+        "Haghia Triada": [
+          "VIN",
+          "VIR"
+        ],
+        "Khania": [
+          "CYP"
+        ]
+      },
+      "unique_commodities": [
+        "CYP",
+        "VIN",
+        "VIR"
+      ],
+      "switches_commodity_across_sites": true,
+      "cross_site_commodity_matches": 0,
+      "cross_site_commodity_pairs": 2,
+      "structural_class": "TOP_OF_TABLET_COMMODITY_SWITCHING_ENTITY",
+      "slot_p_holm": 1.0,
+      "slot_consistency_verdict": "NULL"
+    }
+  ],
+  "spotlight_bridges": {
+    "RE-ZA": {
+      "summary": {
+        "word": "RE-ZA",
+        "occurrences": 3,
+        "distinct_inscriptions": 3,
+        "distinct_physical_objects": 3,
+        "n_sites": 2,
+        "sites": {
+          "Haghia Triada": 2,
+          "Khania": 1
+        },
+        "support_types": {
+          "Tablet": 3
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 2,
+          "HEADER": 1
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": 0.4591,
+        "all_lines_L0_or_L1": true,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 0,
+        "cross_site_slot_pairs": 2,
+        "cross_site_slot_agreement": 0.0,
+        "slot_null_mean": 0.306,
+        "slot_z": -0.86,
+        "slot_p_raw": 1.0,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "VIN",
+            "VIR"
+          ],
+          "Khania": [
+            "CYP"
+          ]
+        },
+        "unique_commodities": [
+          "CYP",
+          "VIN",
+          "VIR"
+        ],
+        "switches_commodity_across_sites": true,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 2,
+        "structural_class": "TOP_OF_TABLET_COMMODITY_SWITCHING_ENTITY",
+        "slot_p_holm": 1.0,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT13",
+          "physical_object_id": "HT13",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIN",
+          "quantity_float": 5.5,
+          "line_words": [
+            "RE-ZA"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT88",
+          "physical_object_id": "HT88",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIR",
+          "quantity_float": 6.0,
+          "line_words": [
+            "RE-ZA"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "KH86",
+          "physical_object_id": "KH86",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "HEADER",
+          "commodity": "CYP",
+          "quantity_float": null,
+          "line_words": [
+            "RE-ZA"
+          ],
+          "line_ideograms": [
+            "CYP"
+          ]
+        }
+      ]
+    },
+    "DA-RE": {
+      "summary": {
+        "word": "DA-RE",
+        "occurrences": 7,
+        "distinct_inscriptions": 7,
+        "distinct_physical_objects": 6,
+        "n_sites": 3,
+        "sites": {
+          "Haghia Triada": 5,
+          "Palaikastro": 1,
+          "Khania": 1
+        },
+        "support_types": {
+          "Tablet": 7
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 6,
+          "OTHER": 1
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": 0.2958,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": true,
+        "cross_site_slot_matches": 5,
+        "cross_site_slot_pairs": 11,
+        "cross_site_slot_agreement": 0.4545,
+        "slot_null_mean": 0.393,
+        "slot_z": 0.32,
+        "slot_p_raw": 0.418581,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "VIR"
+          ],
+          "Khania": [
+            "GRA"
+          ]
+        },
+        "unique_commodities": [
+          "GRA",
+          "VIR"
+        ],
+        "switches_commodity_across_sites": true,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 3,
+        "structural_class": "CROSS_SITE_BODY_ENTITY",
+        "slot_p_holm": 1.0,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT7a",
+          "physical_object_id": "HT7",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 4,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIR",
+          "quantity_float": 1.0,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT10a",
+          "physical_object_id": "HT10",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 16.5,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT10b",
+          "physical_object_id": "HT10",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 2.0,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT85a",
+          "physical_object_id": "HT85",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 7,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIR",
+          "quantity_float": 4.0,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT122b",
+          "physical_object_id": "HT122",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIR",
+          "quantity_float": 2.0,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "PK3",
+          "physical_object_id": "PK3",
+          "site": "Palaikastro",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 72.0,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "KH104",
+          "physical_object_id": "KH104",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "OTHER",
+          "commodity": "GRA",
+          "quantity_float": null,
+          "line_words": [
+            "DA-RE"
+          ],
+          "line_ideograms": [
+            "GRA"
+          ]
+        }
+      ]
+    },
+    "KU-PA": {
+      "summary": {
+        "word": "KU-PA",
+        "occurrences": 5,
+        "distinct_inscriptions": 5,
+        "distinct_physical_objects": 4,
+        "n_sites": 3,
+        "sites": {
+          "Haghia Triada": 2,
+          "Zakros": 2,
+          "Khania": 1
+        },
+        "support_types": {
+          "Tablet": 4,
+          "Wa_nodule": 1
+        },
+        "crosses_support_types": true,
+        "slot_counts": {
+          "BODY_ENTRY": 3,
+          "HEADER": 1,
+          "OTHER": 1
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": 0.6855,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 2,
+        "cross_site_slot_pairs": 8,
+        "cross_site_slot_agreement": 0.25,
+        "slot_null_mean": 0.3772,
+        "slot_z": -0.65,
+        "slot_p_raw": 0.887113,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "CYP"
+          ],
+          "Zakros": [
+            "GRA"
+          ]
+        },
+        "unique_commodities": [
+          "CYP",
+          "GRA"
+        ],
+        "switches_commodity_across_sites": true,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 2,
+        "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+        "slot_p_holm": 1.0,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT110a",
+          "physical_object_id": "HT110",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": "CYP",
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HTWa1020",
+          "physical_object_id": "HTWa1020",
+          "site": "Haghia Triada",
+          "support_type": "Wa_nodule",
+          "line_idx": 0,
+          "slot": "HEADER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KU-PA"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "KH29",
+          "physical_object_id": "KH29",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "OTHER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KU-PA"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "ZA11a",
+          "physical_object_id": "ZA11",
+          "site": "Zakros",
+          "support_type": "Tablet",
+          "line_idx": 7,
+          "slot": "BODY_ENTRY",
+          "commodity": "GRA",
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA"
+          ],
+          "line_ideograms": [
+            "GRA"
+          ]
+        },
+        {
+          "inscription_id": "ZA11b",
+          "physical_object_id": "ZA11",
+          "site": "Zakros",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "BODY_ENTRY",
+          "commodity": "GRA",
+          "quantity_float": 3.0,
+          "line_words": [
+            "KU-PA"
+          ],
+          "line_ideograms": [
+            "GRA"
+          ]
+        }
+      ]
+    },
+    "*21F-*118": {
+      "summary": {
+        "word": "*21F-*118",
+        "occurrences": 3,
+        "distinct_inscriptions": 3,
+        "distinct_physical_objects": 3,
+        "n_sites": 2,
+        "sites": {
+          "Zakros": 2,
+          "Khania": 1
+        },
+        "support_types": {
+          "Tablet": 3
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 2,
+          "HEADER": 1
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": 0.4591,
+        "all_lines_L0_or_L1": true,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 1,
+        "cross_site_slot_pairs": 2,
+        "cross_site_slot_agreement": 0.5,
+        "slot_null_mean": 0.3605,
+        "slot_z": 0.4,
+        "slot_p_raw": 0.581419,
+        "commodities_by_site": {
+          "Khania": [
+            "NI"
+          ]
+        },
+        "unique_commodities": [
+          "NI"
+        ],
+        "switches_commodity_across_sites": false,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 0,
+        "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+        "slot_p_holm": 1.0,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "KH88",
+          "physical_object_id": "KH88",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "BODY_ENTRY",
+          "commodity": "NI",
+          "quantity_float": 10.0,
+          "line_words": [
+            "QA-NU-MA",
+            "*21F-*118"
+          ],
+          "line_ideograms": [
+            "NI"
+          ]
+        },
+        {
+          "inscription_id": "ZA5a",
+          "physical_object_id": "ZA5",
+          "site": "Zakros",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "HEADER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "*21F-*118",
+            "VIN-SU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "ZA14",
+          "physical_object_id": "ZA14",
+          "site": "Zakros",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "*21F-*118"
+          ],
+          "line_ideograms": []
+        }
+      ]
+    },
+    "A-DU": {
+      "summary": {
+        "word": "A-DU",
+        "occurrences": 10,
+        "distinct_inscriptions": 10,
+        "distinct_physical_objects": 10,
+        "n_sites": 3,
+        "sites": {
+          "Haghia Triada": 7,
+          "Khania": 2,
+          "Tylissos": 1
+        },
+        "support_types": {
+          "Tablet": 10
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 5,
+          "HEADER": 3,
+          "OTHER": 2
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": 0.7427,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 8,
+        "cross_site_slot_pairs": 23,
+        "cross_site_slot_agreement": 0.3478,
+        "slot_null_mean": 0.3877,
+        "slot_z": -0.27,
+        "slot_p_raw": 0.598402,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "GRA",
+            "VIR"
+          ],
+          "Khania": [
+            "CYP"
+          ],
+          "Tylissos": [
+            "OLE"
+          ]
+        },
+        "unique_commodities": [
+          "CYP",
+          "GRA",
+          "OLE",
+          "VIR"
+        ],
+        "switches_commodity_across_sites": true,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 9,
+        "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+        "slot_p_holm": 1.0,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT85a",
+          "physical_object_id": "HT85",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "HEADER",
+          "commodity": "VIR",
+          "quantity_float": null,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": [
+            "VIR"
+          ]
+        },
+        {
+          "inscription_id": "HT86a",
+          "physical_object_id": "HT86",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "OTHER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT88",
+          "physical_object_id": "HT88",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIR",
+          "quantity_float": 20.0,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": [
+            "VIR"
+          ]
+        },
+        {
+          "inscription_id": "HT92",
+          "physical_object_id": "HT92",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": "GRA",
+          "quantity_float": 680.0,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": [
+            "GRA"
+          ]
+        },
+        {
+          "inscription_id": "HT95b",
+          "physical_object_id": "HT95",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "HEADER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT99a",
+          "physical_object_id": "HT99",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "HEADER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT133",
+          "physical_object_id": "HT133",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "BODY_ENTRY",
+          "commodity": "GRA",
+          "quantity_float": 55.0,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": [
+            "GRA"
+          ]
+        },
+        {
+          "inscription_id": "KH11",
+          "physical_object_id": "KH11",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "BODY_ENTRY",
+          "commodity": "CYP",
+          "quantity_float": 0.0625,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": [
+            "CYP"
+          ]
+        },
+        {
+          "inscription_id": "KH23",
+          "physical_object_id": "KH23",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "OTHER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "TY3a",
+          "physical_object_id": "TY3",
+          "site": "Tylissos",
+          "support_type": "Tablet",
+          "line_idx": 7,
+          "slot": "BODY_ENTRY",
+          "commodity": "OLE",
+          "quantity_float": 51.0,
+          "line_words": [
+            "A-DU"
+          ],
+          "line_ideograms": [
+            "OLE"
+          ]
+        }
+      ]
+    },
+    "KU-RO": {
+      "summary": {
+        "word": "KU-RO",
+        "occurrences": 37,
+        "distinct_inscriptions": 34,
+        "distinct_physical_objects": 29,
+        "n_sites": 3,
+        "sites": {
+          "Haghia Triada": 35,
+          "Phaistos": 1,
+          "Zakros": 1
+        },
+        "support_types": {
+          "Tablet": 37
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "TOTAL_OR_DEFICIT": 37
+        },
+        "dominant_slot": "TOTAL_OR_DEFICIT",
+        "slot_entropy_H": -0.0,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 71,
+        "cross_site_slot_pairs": 71,
+        "cross_site_slot_agreement": 1.0,
+        "slot_null_mean": 0.3765,
+        "slot_z": 3.86,
+        "slot_p_raw": 0.000999,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "CYP",
+            "GRA",
+            "NI",
+            "OLIV",
+            "VESSEL",
+            "VIN",
+            "VIR"
+          ],
+          "Zakros": [
+            "VIN"
+          ]
+        },
+        "unique_commodities": [
+          "CYP",
+          "GRA",
+          "NI",
+          "OLIV",
+          "VESSEL",
+          "VIN",
+          "VIR"
+        ],
+        "switches_commodity_across_sites": true,
+        "cross_site_commodity_matches": 2,
+        "cross_site_commodity_pairs": 17,
+        "structural_class": "CROSS_SITE_ACCOUNTING_OPERATOR",
+        "slot_p_holm": 0.017982,
+        "slot_consistency_verdict": "SUGGESTIVE"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT9a",
+          "physical_object_id": "HT9",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 8,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIN",
+          "quantity_float": 31.75,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT9b",
+          "physical_object_id": "HT9",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 24.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT11a",
+          "physical_object_id": "HT11",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 10.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT11b",
+          "physical_object_id": "HT11",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 7,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 180.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT13",
+          "physical_object_id": "HT13",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 7,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIN",
+          "quantity_float": 130.5,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT25b",
+          "physical_object_id": "HT25",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 16.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT25b",
+          "physical_object_id": "HT25",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 52.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT27a",
+          "physical_object_id": "HT27",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 335.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT39",
+          "physical_object_id": "HT39",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VESSEL",
+          "quantity_float": 100.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": [
+            "VESSEL"
+          ]
+        },
+        {
+          "inscription_id": "HT40",
+          "physical_object_id": "HT40",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT46a",
+          "physical_object_id": "HT46",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 43.5,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT67",
+          "physical_object_id": "HT67",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 420.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT74",
+          "physical_object_id": "HT74",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 20.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT85a",
+          "physical_object_id": "HT85",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 8,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 66.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT88",
+          "physical_object_id": "HT88",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 10,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "NI",
+          "quantity_float": 6.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT89",
+          "physical_object_id": "HT89",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 87.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT94a",
+          "physical_object_id": "HT94",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 110.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT94b",
+          "physical_object_id": "HT94",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 5.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT100",
+          "physical_object_id": "HT100",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 97.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT102",
+          "physical_object_id": "HT102",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 8,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "GRA",
+          "quantity_float": 1060.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT104",
+          "physical_object_id": "HT104",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 4,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 95.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT109",
+          "physical_object_id": "HT109",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 4,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 129.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT110a",
+          "physical_object_id": "HT110",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "CYP",
+          "quantity_float": 100.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT116b",
+          "physical_object_id": "HT116",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "GRA",
+          "quantity_float": 100.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": [
+            "GRA"
+          ]
+        },
+        {
+          "inscription_id": "HT117a",
+          "physical_object_id": "HT117",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 10.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT118",
+          "physical_object_id": "HT118",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 8,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 30.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT119",
+          "physical_object_id": "HT119",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 9,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 160.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT122a",
+          "physical_object_id": "HT122",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 17,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 31.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT122b",
+          "physical_object_id": "HT122",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 65.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 12,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "OLIV",
+          "quantity_float": 93.5,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": [
+            "OLIV"
+          ]
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 14,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 25.166666666666668,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124b",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 10,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 20.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT127b",
+          "physical_object_id": "HT127",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 156.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT127b",
+          "physical_object_id": "HT127",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 9,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIR",
+          "quantity_float": 292.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT130",
+          "physical_object_id": "HT130",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "PH(?)31a",
+          "physical_object_id": "PH(?)31",
+          "site": "Phaistos",
+          "support_type": "Tablet",
+          "line_idx": 8,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "ZA15b",
+          "physical_object_id": "ZA15",
+          "site": "Zakros",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "VIN",
+          "quantity_float": 78.0,
+          "line_words": [
+            "KU-RO"
+          ],
+          "line_ideograms": [
+            "VIN"
+          ]
+        }
+      ]
+    },
+    "KI-RO": {
+      "summary": {
+        "word": "KI-RO",
+        "occurrences": 17,
+        "distinct_inscriptions": 13,
+        "distinct_physical_objects": 12,
+        "n_sites": 2,
+        "sites": {
+          "Haghia Triada": 16,
+          "Arkhalkhori": 1
+        },
+        "support_types": {
+          "Tablet": 17
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "TOTAL_OR_DEFICIT": 17
+        },
+        "dominant_slot": "TOTAL_OR_DEFICIT",
+        "slot_entropy_H": -0.0,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 16,
+        "cross_site_slot_pairs": 16,
+        "cross_site_slot_agreement": 1.0,
+        "slot_null_mean": 0.3727,
+        "slot_z": 2.55,
+        "slot_p_raw": 0.001998,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "CYP",
+            "GRA"
+          ]
+        },
+        "unique_commodities": [
+          "CYP",
+          "GRA"
+        ],
+        "switches_commodity_across_sites": false,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 0,
+        "structural_class": "CROSS_SITE_ACCOUNTING_OPERATOR",
+        "slot_p_holm": 0.033966,
+        "slot_consistency_verdict": "SUGGESTIVE"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT1",
+          "physical_object_id": "HT1",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 197.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT15",
+          "physical_object_id": "HT15",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "GRA",
+          "quantity_float": 400.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT30",
+          "physical_object_id": "HT30",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 9,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "CYP",
+          "quantity_float": 8.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": [
+            "CYP"
+          ]
+        },
+        {
+          "inscription_id": "HT34",
+          "physical_object_id": "HT34",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": "GRA",
+          "quantity_float": 37.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT37",
+          "physical_object_id": "HT37",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 7,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT55a",
+          "physical_object_id": "HT55",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT88",
+          "physical_object_id": "HT88",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT93b",
+          "physical_object_id": "HT93",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT94b",
+          "physical_object_id": "HT94",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT117a",
+          "physical_object_id": "HT117",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "MA-KA-RI-TE",
+            "KI-RO",
+            "U-MI-NA-SI"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 1.3,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 0.3,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 8,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 0.75,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 0.75,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 15,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 6.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT123+124b",
+          "physical_object_id": "HT123+124",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 5.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "ARKH4b",
+          "physical_object_id": "ARKH4",
+          "site": "Arkhalkhori",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "TOTAL_OR_DEFICIT",
+          "commodity": null,
+          "quantity_float": 3.0,
+          "line_words": [
+            "KI-RO"
+          ],
+          "line_ideograms": []
+        }
+      ]
+    },
+    "KU-PA₃-NU": {
+      "summary": {
+        "word": "KU-PA₃-NU",
+        "occurrences": 8,
+        "distinct_inscriptions": 7,
+        "distinct_physical_objects": 7,
+        "n_sites": 2,
+        "sites": {
+          "Haghia Triada": 7,
+          "Phaistos": 1
+        },
+        "support_types": {
+          "Tablet": 8
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 8
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": -0.0,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": true,
+        "cross_site_slot_matches": 7,
+        "cross_site_slot_pairs": 7,
+        "cross_site_slot_agreement": 1.0,
+        "slot_null_mean": 0.2913,
+        "slot_z": 2.96,
+        "slot_p_raw": 0.010989,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "NI"
+          ]
+        },
+        "unique_commodities": [
+          "NI"
+        ],
+        "switches_commodity_across_sites": false,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 0,
+        "structural_class": "CROSS_SITE_BODY_ENTITY",
+        "slot_p_holm": 0.175824,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT1",
+          "physical_object_id": "HT1",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 4,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 109.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT3",
+          "physical_object_id": "HT3",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 3.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT49a",
+          "physical_object_id": "HT49",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 13,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT88",
+          "physical_object_id": "HT88",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "BODY_ENTRY",
+          "commodity": "NI",
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT117a",
+          "physical_object_id": "HT117",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT122a",
+          "physical_object_id": "HT122",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 11,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT122a",
+          "physical_object_id": "HT122",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 15,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA₃-NU"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "PH(?)31a",
+          "physical_object_id": "PH(?)31",
+          "site": "Phaistos",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "KU-PA₃-NU",
+            "AU-SI-RE"
+          ],
+          "line_ideograms": []
+        }
+      ]
+    },
+    "DI-NA-U": {
+      "summary": {
+        "word": "DI-NA-U",
+        "occurrences": 6,
+        "distinct_inscriptions": 5,
+        "distinct_physical_objects": 4,
+        "n_sites": 2,
+        "sites": {
+          "Haghia Triada": 5,
+          "Knossos": 1
+        },
+        "support_types": {
+          "Tablet": 6
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 5,
+          "OTHER": 1
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": 0.325,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": false,
+        "cross_site_slot_matches": 4,
+        "cross_site_slot_pairs": 5,
+        "cross_site_slot_agreement": 0.8,
+        "slot_null_mean": 0.2534,
+        "slot_z": 2.31,
+        "slot_p_raw": 0.061938,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "VIN"
+          ],
+          "Knossos": [
+            "VIN"
+          ]
+        },
+        "unique_commodities": [
+          "VIN"
+        ],
+        "switches_commodity_across_sites": false,
+        "cross_site_commodity_matches": 1,
+        "cross_site_commodity_pairs": 1,
+        "structural_class": "MIXED_OR_SPARSE_BRIDGE",
+        "slot_p_holm": 0.867133,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT9a",
+          "physical_object_id": "HT9",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIN",
+          "quantity_float": 4.0,
+          "line_words": [
+            "DI-NA-U"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT9b",
+          "physical_object_id": "HT9",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 10,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 4.0,
+          "line_words": [
+            "DI-NA-U"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT16",
+          "physical_object_id": "HT16",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 0.125,
+          "line_words": [
+            "DI-NA-U"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT25a",
+          "physical_object_id": "HT25",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 2,
+          "slot": "OTHER",
+          "commodity": null,
+          "quantity_float": null,
+          "line_words": [
+            "DI-NA-U"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT25a",
+          "physical_object_id": "HT25",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 5,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "DI-NA-U"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "KNZb<27>",
+          "physical_object_id": "KNZb<27>",
+          "site": "Knossos",
+          "support_type": "Tablet",
+          "line_idx": 0,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIN",
+          "quantity_float": 17.0,
+          "line_words": [
+            "DI-NA-U"
+          ],
+          "line_ideograms": [
+            "VIN"
+          ]
+        }
+      ]
+    },
+    "MA-DI": {
+      "summary": {
+        "word": "MA-DI",
+        "occurrences": 6,
+        "distinct_inscriptions": 6,
+        "distinct_physical_objects": 6,
+        "n_sites": 2,
+        "sites": {
+          "Haghia Triada": 5,
+          "Phaistos": 1
+        },
+        "support_types": {
+          "Tablet": 6
+        },
+        "crosses_support_types": false,
+        "slot_counts": {
+          "BODY_ENTRY": 6
+        },
+        "dominant_slot": "BODY_ENTRY",
+        "slot_entropy_H": -0.0,
+        "all_lines_L0_or_L1": false,
+        "never_L0_header": true,
+        "cross_site_slot_matches": 5,
+        "cross_site_slot_pairs": 5,
+        "cross_site_slot_agreement": 1.0,
+        "slot_null_mean": 0.304,
+        "slot_z": 2.67,
+        "slot_p_raw": 0.026973,
+        "commodities_by_site": {
+          "Haghia Triada": [
+            "VIR"
+          ]
+        },
+        "unique_commodities": [
+          "VIR"
+        ],
+        "switches_commodity_across_sites": false,
+        "cross_site_commodity_matches": 0,
+        "cross_site_commodity_pairs": 0,
+        "structural_class": "CROSS_SITE_BODY_ENTITY",
+        "slot_p_holm": 0.404595,
+        "slot_consistency_verdict": "NULL"
+      },
+      "attestations": [
+        {
+          "inscription_id": "HT3",
+          "physical_object_id": "HT3",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 12,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 2.0,
+          "line_words": [
+            "MA-DI"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT69",
+          "physical_object_id": "HT69",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 4.0,
+          "line_words": [
+            "MA-DI"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT85b",
+          "physical_object_id": "HT85",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 10,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "MA-DI"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT97a",
+          "physical_object_id": "HT97",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 6,
+          "slot": "BODY_ENTRY",
+          "commodity": "VIR",
+          "quantity_float": 5.0,
+          "line_words": [
+            "MA-DI"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "HT118",
+          "physical_object_id": "HT118",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "line_idx": 1,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 15.0,
+          "line_words": [
+            "MA-DI"
+          ],
+          "line_ideograms": []
+        },
+        {
+          "inscription_id": "PH(?)31a",
+          "physical_object_id": "PH(?)31",
+          "site": "Phaistos",
+          "support_type": "Tablet",
+          "line_idx": 3,
+          "slot": "BODY_ENTRY",
+          "commodity": null,
+          "quantity_float": 1.0,
+          "line_words": [
+            "MA-DI"
+          ],
+          "line_ideograms": []
+        }
+      ]
+    }
+  }
+}

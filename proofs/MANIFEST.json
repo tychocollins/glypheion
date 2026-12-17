@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-16T18:29:26Z",
+  "generated_utc": "2026-12-17T03:01:59Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 34,
-  "total_bytes": 1950028,
+  "total_proof_files": 36,
+  "total_bytes": 2036268,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -657,6 +657,41 @@
       "reproduce_command": "glypheion audit-non-ht",
       "figure": null,
       "test_suite": "tests/test_non_ht_subcorpus_audit.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 6A (Cross-Site Bridges)",
+      "file": "20_cross_site_bridges_audit.json",
+      "source_path": "data/processed/cross_site_bridges_audit.json",
+      "title": "Step 6A Cross-Site Word Bridge Role & Commodity Consistency Audit Across Cretan Palaces",
+      "status": "AUDITED",
+      "bytes": 77072,
+      "sha256": "8b6b3ffe36456ab08dc97595f532742c2d547abe1cf6dfd338eca6c1ca97865a",
+      "reproduce_command": "glypheion audit-cross-site-bridges",
+      "figure": null,
+      "test_suite": "tests/test_cross_site_bridges.py",
+      "headline_metrics": {
+        "config_sha256": "b420f06b02ba8da1",
+        "multi_site_clay_words": 43,
+        "slot_agree_all_verdict": "SUGGESTIVE",
+        "slot_agree_all_z": 2.28,
+        "slot_agree_18_rec_verdict": "CONFIRMED",
+        "slot_agree_excl_kuro_kiro_verdict": "SUGGESTIVE",
+        "commodity_preservation_verdict": "NULL",
+        "mixed_support_bridges": 5
+      }
+    },
+    {
+      "phase": "Step 6A (Cross-Site Bridges TXT)",
+      "file": "20_cross_site_bridges_audit.txt",
+      "source_path": "outputs/cross_site_bridges_audit.txt",
+      "title": "Plain-Text Step 6A Cross-Site Word Bridge Role & Commodity Consistency Report",
+      "status": "AUDITED",
+      "bytes": 9168,
+      "sha256": "c631ac482299d6ac294613d87627909e19e9491ede6a3b5eb13c661b9f6737c1",
+      "reproduce_command": "glypheion audit-cross-site-bridges",
+      "figure": null,
+      "test_suite": "tests/test_cross_site_bridges.py",
       "headline_metrics": {}
     }
   ]

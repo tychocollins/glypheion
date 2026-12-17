@@ -360,6 +360,19 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "non_ht_sites_commodity_chi2_verdict": p3["non_ht_sites_only_chi2"]["verdict"],
         }
 
+    if dest_name == "20_cross_site_bridges_audit.json":
+        gt = data["global_consistency_tests"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "multi_site_clay_words": data["corpus_summary"]["total_multi_site_clay_words"],
+            "slot_agree_all_verdict": gt["slot_agreement_all_43_bridges"]["verdict"],
+            "slot_agree_all_z": gt["slot_agreement_all_43_bridges"]["z_score"],
+            "slot_agree_18_rec_verdict": gt["slot_agreement_18_recurring_bridges"]["verdict"],
+            "slot_agree_excl_kuro_kiro_verdict": gt["slot_agreement_excluding_kuro_kiro"]["verdict"],
+            "commodity_preservation_verdict": gt["commodity_preservation_across_sites"]["verdict"],
+            "mixed_support_bridges": data["support_type_audit"]["mixed_support_bridges_count"],
+        }
+
     return {}
 
 
@@ -703,6 +716,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-non-ht",
         "figure": None,
         "test_suite": "tests/test_non_ht_subcorpus_audit.py",
+    },
+    {
+        "phase": "Step 6A (Cross-Site Bridges)",
+        "source": "data/processed/cross_site_bridges_audit.json",
+        "dest": "20_cross_site_bridges_audit.json",
+        "title": "Step 6A Cross-Site Word Bridge Role & Commodity Consistency Audit Across Cretan Palaces",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-cross-site-bridges",
+        "figure": None,
+        "test_suite": "tests/test_cross_site_bridges.py",
+    },
+    {
+        "phase": "Step 6A (Cross-Site Bridges TXT)",
+        "source": "outputs/cross_site_bridges_audit.txt",
+        "dest": "20_cross_site_bridges_audit.txt",
+        "title": "Plain-Text Step 6A Cross-Site Word Bridge Role & Commodity Consistency Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-cross-site-bridges",
+        "figure": None,
+        "test_suite": "tests/test_cross_site_bridges.py",
     },
 ]
 

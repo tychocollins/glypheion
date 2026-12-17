@@ -42,6 +42,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 5B (Boundary Stress Test TXT) | [`18_boundary_stress_test.txt`](./18_boundary_stress_test.txt) — Plain-Text Step 5B Adversarial Boundary Stress-Test Audit Report | `AUDITED` | `76211748795d` | 7.9 KB | `glypheion stress-test` |
 | Step 5C (Non-HT Subcorpus) | [`19_non_ht_subcorpus_audit.json`](./19_non_ht_subcorpus_audit.json) — Step 5C Non-Hagia Triada Subcorpus Audit (Zakros, Khania, Phaistos, Commodity Specialization & Bridges) | `AUDITED` | `ae7c1e41b7ce` | 35.9 KB | `glypheion audit-non-ht` |
 | Step 5C (Non-HT Subcorpus TXT) | [`19_non_ht_subcorpus_audit.txt`](./19_non_ht_subcorpus_audit.txt) — Plain-Text Step 5C Non-Hagia Triada Subcorpus Audit Report | `AUDITED` | `a79d487e7586` | 6.5 KB | `glypheion audit-non-ht` |
+| Step 6A (Cross-Site Bridges) | [`20_cross_site_bridges_audit.json`](./20_cross_site_bridges_audit.json) — Step 6A Cross-Site Word Bridge Role & Commodity Consistency Audit Across Cretan Palaces | `AUDITED` | `8b6b3ffe3645` | 75.3 KB | `glypheion audit-cross-site-bridges` |
+| Step 6A (Cross-Site Bridges TXT) | [`20_cross_site_bridges_audit.txt`](./20_cross_site_bridges_audit.txt) — Plain-Text Step 6A Cross-Site Word Bridge Role & Commodity Consistency Report | `AUDITED` | `c631ac482299` | 9.0 KB | `glypheion audit-cross-site-bridges` |
 
 ## How to Verify Integrity
 
