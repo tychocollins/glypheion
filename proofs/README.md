@@ -60,6 +60,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 7D (Sacred vs Clay Bridge TXT) | [`27_step7d_sacred_clay_bridge.txt`](./27_step7d_sacred_clay_bridge.txt) — Plain-Text Step 7D Sacred Stone & Non-Clay <-> Administrative Clay Bridge Report | `AUDITED` | `2ca6a8aa9217` | 8.6 KB | `glypheion audit-sacred-clay-bridge` |
 | Step 8A (Paradigm Clustering) | [`28_step8a_paradigm_clustering.json`](./28_step8a_paradigm_clustering.json) — Step 8A Deep Morphological Paradigm Clustering (Blind Linear B Calibration + Combined LA 2x2 Boxes & Kober Swaps) | `AUDITED` | `1cc22864104d` | 133.9 KB | `glypheion audit-paradigms` |
 | Step 8A (Paradigm Clustering TXT) | [`28_step8a_paradigm_clustering.txt`](./28_step8a_paradigm_clustering.txt) — Plain-Text Step 8A Deep Morphological Paradigm Clustering Report | `AUDITED` | `dacaf28a92be` | 7.5 KB | `glypheion audit-paradigms` |
+| Step 8B (LA <-> LB Alignment) | [`29_step8b_la_lb_alignment.json`](./29_step8b_la_lb_alignment.json) — Step 8B Null-Calibrated Linear A <-> Linear B Phonetic, Geographic (Crete vs. Mainland) & Structural Alignment | `AUDITED` | `eaca9ce39bb6` | 25.8 KB | `glypheion audit-la-lb-alignment` |
+| Step 8B (LA <-> LB Alignment TXT) | [`29_step8b_la_lb_alignment.txt`](./29_step8b_la_lb_alignment.txt) — Plain-Text Step 8B Null-Calibrated Linear A <-> Linear B Alignment Report | `AUDITED` | `80a5cb222dc6` | 5.9 KB | `glypheion audit-la-lb-alignment` |
 
 ## How to Verify Integrity
 

@@ -988,6 +988,21 @@ def audit_paradigms_cmd(
     console.print(format_paradigm_clustering_report(report), markup=False)
 
 
+@app.command("audit-la-lb-alignment")
+def audit_la_lb_alignment_cmd(
+    n_permutations: int = typer.Option(2000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20262600, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 8B Null-Calibrated Linear A <-> Linear B Phonetic, Geographic & Structural Alignment."""
+    from glypheion.la_lb_alignment import (
+        format_la_lb_alignment_report,
+        run_la_lb_alignment_audit,
+    )
+
+    report = run_la_lb_alignment_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_la_lb_alignment_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

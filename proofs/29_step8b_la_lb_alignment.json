@@ -1,0 +1,1197 @@
+{
+  "schema_version": "step8b_la_lb_alignment_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "22bf712cefc3923a81fe3e96200380161b522f93f4963cbee8283eed9bb709fb",
+  "n_permutations": 2000,
+  "n_global_holm_tests": 12,
+  "corpus_summary": {
+    "la_clean_words_total": 886,
+    "la_len2": 329,
+    "la_len3p": 557,
+    "la_len4p": 232,
+    "lb_clean_words_total": 5122,
+    "lb_len3p": 4118,
+    "lb_len3p_crete_only": 1617,
+    "lb_len3p_mainland_only": 2239,
+    "lb_len3p_crete_and_mainland": 262
+  },
+  "pillar_1_exact_and_geographic_overlap": {
+    "exact_len3p_vs_null": {
+      "observed": 13,
+      "null_mean": 2.56,
+      "null_std": 1.62,
+      "z_score": 6.45,
+      "p_raw": 0.0005,
+      "p_holm": 0.006,
+      "verdict": "CONFIRMED"
+    },
+    "exact_len4p_vs_null": {
+      "observed": 3,
+      "null_mean": 0.02,
+      "null_std": 0.15,
+      "z_score": 20.3,
+      "p_raw": 0.0005,
+      "p_holm": 0.006,
+      "verdict": "CONFIRMED"
+    },
+    "crete_specificity_exact_len3p": {
+      "n_exclusive_matches": 13,
+      "crete_only": 8,
+      "mainland_only": 5,
+      "crete_and_mainland": 0,
+      "observed_crete_share": 0.6154,
+      "baseline_lb_crete_share": 0.4227,
+      "z_score": 1.4,
+      "p_raw": 0.138431,
+      "p_holm": 0.830586,
+      "verdict": "NULL"
+    },
+    "exact_len2_collision_baseline": {
+      "observed": 86,
+      "null_mean": 76.98,
+      "null_std": 6.83,
+      "z_score": 1.32,
+      "p_raw": 0.09945,
+      "p_holm": 0.69615,
+      "verdict": "NULL"
+    }
+  },
+  "pillar_2_hellenized_stem_and_vowel_alignment": {
+    "stem_extension_len3p_vs_null": {
+      "observed": 5,
+      "null_mean": 2.91,
+      "null_std": 1.67,
+      "z_score": 1.26,
+      "p_raw": 0.166417,
+      "p_holm": 0.832085,
+      "verdict": "NULL"
+    },
+    "final_vowel_adaptation_len3p_vs_null": {
+      "observed": 25,
+      "null_mean": 10.48,
+      "null_std": 3.19,
+      "z_score": 4.55,
+      "p_raw": 0.0005,
+      "p_holm": 0.006,
+      "verdict": "CONFIRMED",
+      "non_o_to_o_hellenized_count": 17,
+      "non_o_to_o_hellenized_share": 0.68
+    },
+    "crete_specificity_adapted_len3p": {
+      "n_exclusive_matches": 39,
+      "crete_only": 25,
+      "mainland_only": 14,
+      "crete_and_mainland": 2,
+      "observed_crete_share": 0.641,
+      "baseline_lb_crete_share": 0.4177,
+      "z_score": 2.85,
+      "p_raw": 0.003998,
+      "p_holm": 0.031984,
+      "verdict": "SUGGESTIVE"
+    }
+  },
+  "pillar_3_role_stratification_and_syntax": {
+    "clay_tablets_vs_za_stone_match_rate": {
+      "n_a": 392,
+      "hits_a": 8,
+      "rate_a": 0.0204,
+      "n_b": 68,
+      "hits_b": 2,
+      "rate_b": 0.0294,
+      "observed_diff": -0.009,
+      "null_mean_diff": -0.0001,
+      "z_score": -0.47,
+      "p_raw": 0.827086,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "body_vs_l0_header_crete_match_rate": {
+      "n_a": 302,
+      "hits_a": 5,
+      "rate_a": 0.0166,
+      "n_b": 90,
+      "hits_b": 1,
+      "rate_b": 0.0111,
+      "observed_diff": 0.0054,
+      "null_mean_diff": -0.0006,
+      "z_score": 0.4,
+      "p_raw": 0.571714,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "multisite_vs_singlesite_la_match_rate": {
+      "n_a": 13,
+      "hits_a": 0,
+      "rate_a": 0.0,
+      "n_b": 544,
+      "hits_b": 13,
+      "rate_b": 0.0239,
+      "observed_diff": -0.0239,
+      "null_mean_diff": -0.0001,
+      "z_score": -0.56,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "cross_script_l0_rate_spearman": {
+      "n_shared_3p_tablet_words": 8,
+      "observed_rho": 0.135,
+      "null_mean_rho": -0.0059,
+      "z_score": 0.37,
+      "p_raw": 0.456772,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "two_sign_ending_freq_spearman": {
+      "n_2sign_endings_tested": 91,
+      "observed_rho": -0.7711,
+      "null_mean_rho": -0.0023,
+      "z_score": -7.31,
+      "p_raw": 0.0005,
+      "direction": "DISJOINT_ANTI_CORRELATED",
+      "top_la_2sign_endings_in_lb": [
+        {
+          "ending": "-NA-SI",
+          "la_stems": 6,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-MI-NA",
+          "la_stems": 4,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-PU2-RE",
+          "la_stems": 3,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-NA-TE",
+          "la_stems": 3,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-I-SE",
+          "la_stems": 3,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-SA-RA",
+          "la_stems": 3,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-RA-ME",
+          "la_stems": 3,
+          "lb_stems": 0
+        },
+        {
+          "ending": "-DA-RA",
+          "la_stems": 3,
+          "lb_stems": 2
+        },
+        {
+          "ending": "-RI-JA",
+          "la_stems": 2,
+          "lb_stems": 28
+        },
+        {
+          "ending": "-TO-I",
+          "la_stems": 2,
+          "lb_stems": 1
+        }
+      ],
+      "p_holm": 0.006,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "pillar_4_auditable_match_ledger": {
+    "exact_len3p_matches": [
+      {
+        "word": "DA-I-PI-TA",
+        "n_signs": 4,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_ids": [
+          "ZA10a",
+          "ZA8"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Knossos": 1
+        }
+      },
+      {
+        "word": "SE-TO-I-JA",
+        "n_signs": 4,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Za"
+        ],
+        "la_sites": [
+          "Prassa"
+        ],
+        "la_ids": [
+          "PRZa1"
+        ],
+        "lb_count": 17,
+        "lb_sites": {
+          "Knossos": 17
+        }
+      },
+      {
+        "word": "SU-KI-RI-TA",
+        "n_signs": 4,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Wa"
+        ],
+        "la_sites": [
+          "Phaistos"
+        ],
+        "la_ids": [
+          "PHWa32"
+        ],
+        "lb_count": 6,
+        "lb_sites": {
+          "Knossos": 6
+        }
+      },
+      {
+        "word": "I-TA-JA",
+        "n_signs": 3,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_ids": [
+          "HT28a"
+        ],
+        "lb_count": 2,
+        "lb_sites": {
+          "Knossos": 2
+        }
+      },
+      {
+        "word": "KI-DA-RO",
+        "n_signs": 3,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_ids": [
+          "HT117a",
+          "HT47a"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Knossos": 1
+        }
+      },
+      {
+        "word": "PA-I-TO",
+        "n_signs": 3,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_ids": [
+          "HT120",
+          "HT97a"
+        ],
+        "lb_count": 47,
+        "lb_sites": {
+          "Knossos": 47
+        }
+      },
+      {
+        "word": "PA-RA-NE",
+        "n_signs": 3,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_ids": [
+          "HT115a",
+          "HT115b"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Knossos": 1
+        }
+      },
+      {
+        "word": "TA-NA-TI",
+        "n_signs": 3,
+        "lb_region": "CRETE_ONLY",
+        "la_count": 4,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_ids": [
+          "HT10b",
+          "HT49a",
+          "HT7a",
+          "HT98a"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Knossos": 1
+        }
+      },
+      {
+        "word": "A-KA-TA",
+        "n_signs": 3,
+        "lb_region": "MAINLAND_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Knossos"
+        ],
+        "la_ids": [
+          "KN32a"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Pylos": 1
+        }
+      },
+      {
+        "word": "A-RO-TE",
+        "n_signs": 3,
+        "lb_region": "MAINLAND_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Zg"
+        ],
+        "la_sites": [
+          "Crete"
+        ],
+        "la_ids": [
+          "CRZg4"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Pylos": 1
+        }
+      },
+      {
+        "word": "DA-MA-TE",
+        "n_signs": 3,
+        "lb_region": "MAINLAND_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Za"
+        ],
+        "la_sites": [
+          "Kythera"
+        ],
+        "la_ids": [
+          "KYZa2"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Pylos": 1
+        }
+      },
+      {
+        "word": "I-JA-TE",
+        "n_signs": 3,
+        "lb_region": "MAINLAND_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Zb"
+        ],
+        "la_sites": [
+          "Phaistos"
+        ],
+        "la_ids": [
+          "PHZb4"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Pylos": 1
+        }
+      },
+      {
+        "word": "MA-TE-RE",
+        "n_signs": 3,
+        "lb_region": "MAINLAND_ONLY",
+        "la_count": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Phaistos"
+        ],
+        "la_ids": [
+          "PH15a"
+        ],
+        "lb_count": 1,
+        "lb_sites": {
+          "Pylos": 1
+        }
+      }
+    ],
+    "stem_extension_candidates": [
+      {
+        "la_word": "A-DA-RA",
+        "la_sites": [
+          "Knossos"
+        ],
+        "la_supports": [
+          "Zf"
+        ],
+        "lb_extended_forms": [
+          {
+            "lb_word": "A-DA-RA-KO",
+            "suffix_added": "-KO",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "A-DA-RA-RO",
+            "suffix_added": "-RO",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "A-DA-RA-TE-JA",
+            "suffix_added": "-TE-JA",
+            "lb_region": "MAINLAND_ONLY"
+          },
+          {
+            "lb_word": "A-DA-RA-TI-JO",
+            "suffix_added": "-TI-JO",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "A-RI-JA",
+        "la_sites": [
+          "Phaistos"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_extended_forms": [
+          {
+            "lb_word": "A-RI-JA-WO",
+            "suffix_added": "-WO",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "A-RI-JA-WO-NE",
+            "suffix_added": "-WO-NE",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "A-RI-JA-TO",
+            "suffix_added": "-TO",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "DA-TA-RA",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_extended_forms": [
+          {
+            "lb_word": "DA-TA-RA-MO",
+            "suffix_added": "-MO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KU-PA-RI",
+        "la_sites": [
+          "Petras"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_extended_forms": [
+          {
+            "lb_word": "KU-PA-RI-SE-JA",
+            "suffix_added": "-SE-JA",
+            "lb_region": "MAINLAND_ONLY"
+          },
+          {
+            "lb_word": "KU-PA-RI-SI-JO",
+            "suffix_added": "-SI-JO",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "SA-MA-TI",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_extended_forms": [
+          {
+            "lb_word": "SA-MA-TI-JA",
+            "suffix_added": "-JA",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      }
+    ],
+    "final_vowel_candidates": [
+      {
+        "la_word": "A-RA-NA-RE",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "A-RA-NA-RO",
+            "swap": "RE->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "A-KI-RO",
+        "la_sites": [
+          "Arkhalkhori"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "A-KI-RI",
+            "swap": "RO->RI",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "A-SA-RA2",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "A-SA-RO",
+            "swap": "RA2->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "A-TA-NA",
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "A-TA-NO",
+            "swap": "NA->NO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "A-TA-RE",
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "A-TA-RA",
+            "swap": "RE->RA",
+            "lb_region": "MAINLAND_ONLY"
+          },
+          {
+            "lb_word": "A-TA-RO",
+            "swap": "RE->RO",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "A-TI-RU",
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "A-TI-RO",
+            "swap": "RU->RO",
+            "lb_region": "CRETE_AND_MAINLAND"
+          }
+        ]
+      },
+      {
+        "la_word": "DI-DE-RU",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "DI-DE-RO",
+            "swap": "RU->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "DU-RU-WI",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "DU-RU-WO",
+            "swap": "WI->WO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "I-KU-TA",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "I-KU-TO",
+            "swap": "TA->TO",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KA-SA-RU",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "KA-SA-RO",
+            "swap": "RU->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KA-TA-RE",
+        "la_sites": [
+          "Khania"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "KA-TA-RO",
+            "swap": "RE->RO",
+            "lb_region": "CRETE_AND_MAINLAND"
+          },
+          {
+            "lb_word": "KA-TA-RA",
+            "swap": "RE->RA",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KI-MA-RU",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "KI-MA-RA",
+            "swap": "RU->RA",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KI-RI-TA2",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "KI-RI-TA",
+            "swap": "TA2->TA",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KU-PA-RI",
+        "la_sites": [
+          "Petras"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "KU-PA-RO",
+            "swap": "RI->RO",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "KU-PA-RO2",
+            "swap": "RI->RO2",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "KU-RU-KU",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "KU-RU-KA",
+            "swap": "KU->KA",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "PA-JA-RE",
+        "la_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "PA-JA-RO",
+            "swap": "RE->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "QA-QA-RU",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "QA-QA-RO",
+            "swap": "RU->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "QA-RA2-WA",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "QA-RA2-WO",
+            "swap": "WA->WO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "QA-TI-JU",
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "QA-TI-JA",
+            "swap": "JU->JA",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "SA-MA-RO",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "SA-MA-RU",
+            "swap": "RO->RU",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "SA-MA-RA",
+            "swap": "RO->RA",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "SA-SA-ME",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "SA-SA-MA",
+            "swap": "ME->MA",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "SI-KI-RA",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "SI-KI-RO",
+            "swap": "RA->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "TA-NA-TE",
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "TA-NA-TI",
+            "swap": "TE->TI",
+            "lb_region": "CRETE_ONLY"
+          },
+          {
+            "lb_word": "TA-NA-TO",
+            "swap": "TE->TO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "TE-JA-RE",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "TE-JA-RO",
+            "swap": "RE->RO",
+            "lb_region": "CRETE_ONLY"
+          }
+        ]
+      },
+      {
+        "la_word": "U-RE-WI",
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_supports": [
+          "Tablet"
+        ],
+        "lb_vowel_adapted_forms": [
+          {
+            "lb_word": "U-RE-WE",
+            "swap": "WI->WE",
+            "lb_region": "MAINLAND_ONLY"
+          }
+        ]
+      }
+    ],
+    "flagship_la_word_audit": [
+      {
+        "word": "KU-RO",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "KI-RO",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 3,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "A-DU",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 3,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "RE-ZA",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "MAINLAND_ONLY",
+        "lb_count": 1,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "DA-RE",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "KU-PA",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 2,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "KU-PA3-NU",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "SA-RA2",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "SA-RU",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "MA-DI",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_AND_MAINLAND",
+        "lb_count": 5,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "PA-DE",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 5,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "TA-NA-TI",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 1,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": [
+          "TA-NA-TO"
+        ]
+      },
+      {
+        "word": "PA-TA-NE",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "DI-NA-U",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "KA-PA",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_AND_MAINLAND",
+        "lb_count": 12,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "PA-I-TO",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 47,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "SU-KI-RI-TA",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 6,
+        "lb_stem_extensions": [
+          "SU-KI-RI-TA-JO",
+          "SU-KI-RI-TA-PI"
+        ],
+        "lb_final_vowel_matches": [
+          "SU-KI-RI-TO"
+        ]
+      },
+      {
+        "word": "SE-TO-I-JA",
+        "in_la_corpus": true,
+        "exact_in_lb": true,
+        "lb_region": "CRETE_ONLY",
+        "lb_count": 17,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": [
+          "SE-TO-I-JO"
+        ]
+      },
+      {
+        "word": "JA-SA-SA-RA-ME",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      },
+      {
+        "word": "DA-SI-*118",
+        "in_la_corpus": true,
+        "exact_in_lb": false,
+        "lb_region": "NONE",
+        "lb_count": 0,
+        "lb_stem_extensions": [],
+        "lb_final_vowel_matches": []
+      }
+    ]
+  }
+}

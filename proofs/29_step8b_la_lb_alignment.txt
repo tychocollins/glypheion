@@ -1,0 +1,74 @@
+================================================================================================
+GLYPHEION STEP 8B: NULL-CALIBRATED LINEAR A <-> LINEAR B PHONETIC & STRUCTURAL ALIGNMENT
+Config SHA-256: 22bf712cefc3923a81fe3e96200380161b522f93f4963cbee8283eed9bb709fb | N=2000 | Holm M=12
+LA=886 words (len>=3: 557, len>=4: 232) | LB=5122 (len>=3: Crete-Only=1617, Mainland-Only=2239, Both=262)
+================================================================================================
+
+1. PILLAR 1: EXACT OVERLAP & CRETE-VS.-MAINLAND NEGATIVE CONTROL
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] Exact len>=3 Matches vs Null    : obs= 13 vs null  2.56 (z= +6.45, p_h=0.0060)
+  [CONFIRMED ] Exact len>=4 Matches vs Null    : obs=  3 vs null  0.02 (z=+20.30, p_h=0.0060)
+  [NULL      ] Exact len==2 Baseline vs Null   : obs= 86 vs null 76.98 (z= +1.32, p_h=0.6962)
+  [NULL      ] Crete-Only Share (Exact len>=3) : 8/13 (61.5%) vs LB baseline 42.3% (Both=0; z=+1.40, p_h=0.8306)
+
+2. PILLAR 2: HELLENIZED STEM-EXTENSION & FINAL-VOWEL ADAPTATION (len>=3)
+------------------------------------------------------------------------------------------------
+  [NULL      ] Stem-Extension LA->LB vs Null   : obs=  5 vs null  2.91 (z= +1.26, p_h=0.8321)
+  [CONFIRMED ] Final-Vowel Swap LA->LB vs Null : obs= 25 vs null 10.48 (z= +4.55, p_h=0.0060; non-O->-O=17/25)
+  [SUGGESTIVE] Crete-Only Share (Adapted >=3)  : 25/39 (64.1%) vs LB baseline 41.8% (Both=2; z=+2.85, p_h=0.0320)
+
+3. PILLAR 3: FUNCTIONAL ROLE STRATIFICATION & CROSS-SCRIPT SYNTAX
+------------------------------------------------------------------------------------------------
+  [NULL      ] Clay Tablets vs Za Stone -> LB  : Clay=8/392 (2.0%) vs Za=2/68 (2.9%) (z=-0.47, p_h=1.0000)
+  [NULL      ] Body vs L0-Header -> Crete LB   : Body=5/302 (1.7%) vs Header=1/90 (1.1%) (z=+0.40, p_h=1.0000)
+  [NULL      ] Multi-Site vs Single-Site LA->LB: Multi=0/13 (0.0%) vs Single=13/544 (2.4%) (z=-0.56, p_h=1.0000)
+  [NULL      ] Cross-Script L0-Rate Spearman   : n=8 | rho=+0.1350 vs null -0.0059 (z=+0.37, p_h=1.0000)
+  [CONFIRMED ] 2-Sign Ending Freq LA<->LB      : n=91 | rho=-0.7711 vs null -0.0023 (z=-7.31, p_h=0.0060)
+
+4. PILLAR 4: AUDITABLE MATCH LEDGER (ZERO FABRICATED GLOSSES)
+------------------------------------------------------------------------------------------------
+  Exact len>=3 Matches (13 total; showing len>=4 + top Crete-Only/Shared):
+    DA-I-PI-TA       (4s) | CRETE_ONLY         | LA=['Zakros'] ['Tablet'] | LB={'Knossos': 1}
+    SE-TO-I-JA       (4s) | CRETE_ONLY         | LA=['Prassa'] ['Za'] | LB={'Knossos': 17}
+    SU-KI-RI-TA      (4s) | CRETE_ONLY         | LA=['Phaistos'] ['Wa'] | LB={'Knossos': 6}
+    I-TA-JA          (3s) | CRETE_ONLY         | LA=['Haghia Triada'] ['Tablet'] | LB={'Knossos': 2}
+    KI-DA-RO         (3s) | CRETE_ONLY         | LA=['Haghia Triada'] ['Tablet'] | LB={'Knossos': 1}
+    PA-I-TO          (3s) | CRETE_ONLY         | LA=['Haghia Triada'] ['Tablet'] | LB={'Knossos': 47}
+    PA-RA-NE         (3s) | CRETE_ONLY         | LA=['Haghia Triada'] ['Tablet'] | LB={'Knossos': 1}
+    TA-NA-TI         (3s) | CRETE_ONLY         | LA=['Haghia Triada'] ['Tablet'] | LB={'Knossos': 1}
+    A-KA-TA          (3s) | MAINLAND_ONLY      | LA=['Knossos'] ['Tablet'] | LB={'Pylos': 1}
+    A-RO-TE          (3s) | MAINLAND_ONLY      | LA=['Crete'] ['Zg'] | LB={'Pylos': 1}
+    DA-MA-TE         (3s) | MAINLAND_ONLY      | LA=['Kythera'] ['Za'] | LB={'Pylos': 1}
+    I-JA-TE          (3s) | MAINLAND_ONLY      | LA=['Phaistos'] ['Zb'] | LB={'Pylos': 1}
+    MA-TE-RE         (3s) | MAINLAND_ONLY      | LA=['Phaistos'] ['Tablet'] | LB={'Pylos': 1}
+  Top Hellenized Stem-Extension Candidates (LA 3+ -> LB 4+):
+    A-DA-RA        (['Knossos']) -> A-DA-RA-KO[CRETE_ONLY], A-DA-RA-RO[CRETE_ONLY], A-DA-RA-TE-JA[MAINLAND_ONLY]
+    A-RI-JA        (['Phaistos']) -> A-RI-JA-WO[CRETE_ONLY], A-RI-JA-WO-NE[CRETE_ONLY], A-RI-JA-TO[MAINLAND_ONLY]
+    DA-TA-RA       (['Haghia Triada']) -> DA-TA-RA-MO[CRETE_ONLY]
+    KU-PA-RI       (['Petras']) -> KU-PA-RI-SE-JA[MAINLAND_ONLY], KU-PA-RI-SI-JO[MAINLAND_ONLY]
+    SA-MA-TI       (['Haghia Triada']) -> SA-MA-TI-JA[CRETE_ONLY]
+  Top Final-Vowel Adaptation Candidates (LA 3+ <-> LB 3+ same final C-row):
+    A-RA-NA-RE     (['Haghia Triada']) <-> A-RA-NA-RO(RE->RO)[CRETE_ONLY]
+    A-KI-RO        (['Arkhalkhori']) <-> A-KI-RI(RO->RI)[MAINLAND_ONLY]
+    A-SA-RA2       (['Haghia Triada']) <-> A-SA-RO(RA2->RO)[CRETE_ONLY]
+    A-TA-NA        (['Zakros']) <-> A-TA-NO(NA->NO)[CRETE_ONLY]
+    A-TA-RE        (['Zakros']) <-> A-TA-RA(RE->RA)[MAINLAND_ONLY], A-TA-RO(RE->RO)[MAINLAND_ONLY]
+    A-TI-RU        (['Zakros']) <-> A-TI-RO(RU->RO)[CRETE_AND_MAINLAND]
+    DI-DE-RU       (['Haghia Triada']) <-> DI-DE-RO(RU->RO)[CRETE_ONLY]
+    DU-RU-WI       (['Haghia Triada']) <-> DU-RU-WO(WI->WO)[CRETE_ONLY]
+    I-KU-TA        (['Haghia Triada']) <-> I-KU-TO(TA->TO)[MAINLAND_ONLY]
+    KA-SA-RU       (['Haghia Triada']) <-> KA-SA-RO(RU->RO)[CRETE_ONLY]
+  Flagship Linear A Words in Linear B:
+    KI-RO            | exact=True (CRETE_ONLY, n=3) | ext=[] | fv=[]
+    A-DU             | exact=True (CRETE_ONLY, n=3) | ext=[] | fv=[]
+    RE-ZA            | exact=True (MAINLAND_ONLY, n=1) | ext=[] | fv=[]
+    KU-PA            | exact=True (CRETE_ONLY, n=2) | ext=[] | fv=[]
+    MA-DI            | exact=True (CRETE_AND_MAINLAND, n=5) | ext=[] | fv=[]
+    PA-DE            | exact=True (CRETE_ONLY, n=5) | ext=[] | fv=[]
+    TA-NA-TI         | exact=True (CRETE_ONLY, n=1) | ext=[] | fv=['TA-NA-TO']
+    KA-PA            | exact=True (CRETE_AND_MAINLAND, n=12) | ext=[] | fv=[]
+    PA-I-TO          | exact=True (CRETE_ONLY, n=47) | ext=[] | fv=[]
+    SU-KI-RI-TA      | exact=True (CRETE_ONLY, n=6) | ext=['SU-KI-RI-TA-JO', 'SU-KI-RI-TA-PI'] | fv=['SU-KI-RI-TO']
+    SE-TO-I-JA       | exact=True (CRETE_ONLY, n=17) | ext=[] | fv=['SE-TO-I-JO']
+
+================================================================================================

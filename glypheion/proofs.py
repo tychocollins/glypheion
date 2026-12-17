@@ -502,6 +502,25 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "jai_za_shift_verdict": p3["jai_prefix_za_stone_register_shift"]["verdict"],
         }
 
+    if dest_name == "29_step8b_la_lb_alignment.json":
+        p1 = data["pillar_1_exact_and_geographic_overlap"]
+        p2 = data["pillar_2_hellenized_stem_and_vowel_alignment"]
+        p3 = data["pillar_3_role_stratification_and_syntax"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "exact_len3p_obs": p1["exact_len3p_vs_null"]["observed"],
+            "exact_len3p_z": p1["exact_len3p_vs_null"]["z_score"],
+            "exact_len3p_verdict": p1["exact_len3p_vs_null"]["verdict"],
+            "exact_len4p_obs": p1["exact_len4p_vs_null"]["observed"],
+            "exact_len4p_verdict": p1["exact_len4p_vs_null"]["verdict"],
+            "crete_exact_3p_verdict": p1["crete_specificity_exact_len3p"]["verdict"],
+            "stem_ext_verdict": p2["stem_extension_len3p_vs_null"]["verdict"],
+            "final_vowel_verdict": p2["final_vowel_adaptation_len3p_vs_null"]["verdict"],
+            "clay_vs_za_verdict": p3["clay_tablets_vs_za_stone_match_rate"]["verdict"],
+            "ending2_rho": p3["two_sign_ending_freq_spearman"]["observed_rho"],
+            "ending2_verdict": p3["two_sign_ending_freq_spearman"]["verdict"],
+        }
+
     return {}
 
 
@@ -1025,6 +1044,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-paradigms",
         "figure": None,
         "test_suite": "tests/test_paradigm_clustering.py",
+    },
+    {
+        "phase": "Step 8B (LA <-> LB Alignment)",
+        "source": "data/processed/step8b_la_lb_alignment.json",
+        "dest": "29_step8b_la_lb_alignment.json",
+        "title": "Step 8B Null-Calibrated Linear A <-> Linear B Phonetic, Geographic (Crete vs. Mainland) & Structural Alignment",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-la-lb-alignment",
+        "figure": None,
+        "test_suite": "tests/test_la_lb_alignment.py",
+    },
+    {
+        "phase": "Step 8B (LA <-> LB Alignment TXT)",
+        "source": "outputs/step8b_la_lb_alignment.txt",
+        "dest": "29_step8b_la_lb_alignment.txt",
+        "title": "Plain-Text Step 8B Null-Calibrated Linear A <-> Linear B Alignment Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-la-lb-alignment",
+        "figure": None,
+        "test_suite": "tests/test_la_lb_alignment.py",
     },
 ]
 

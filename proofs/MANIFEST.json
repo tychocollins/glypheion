@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T05:08:25Z",
+  "generated_utc": "2026-12-17T05:16:43Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 52,
-  "total_bytes": 2516265,
+  "total_proof_files": 54,
+  "total_bytes": 2548712,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -993,6 +993,45 @@
       "reproduce_command": "glypheion audit-paradigms",
       "figure": null,
       "test_suite": "tests/test_paradigm_clustering.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 8B (LA <-> LB Alignment)",
+      "file": "29_step8b_la_lb_alignment.json",
+      "source_path": "data/processed/step8b_la_lb_alignment.json",
+      "title": "Step 8B Null-Calibrated Linear A <-> Linear B Phonetic, Geographic (Crete vs. Mainland) & Structural Alignment",
+      "status": "AUDITED",
+      "bytes": 26409,
+      "sha256": "eaca9ce39bb66ae22c228d18b21f50375e574bb8a138f0031c7d552291f0058e",
+      "reproduce_command": "glypheion audit-la-lb-alignment",
+      "figure": null,
+      "test_suite": "tests/test_la_lb_alignment.py",
+      "headline_metrics": {
+        "config_sha256": "22bf712cefc3923a",
+        "exact_len3p_obs": 13,
+        "exact_len3p_z": 6.45,
+        "exact_len3p_verdict": "CONFIRMED",
+        "exact_len4p_obs": 3,
+        "exact_len4p_verdict": "CONFIRMED",
+        "crete_exact_3p_verdict": "NULL",
+        "stem_ext_verdict": "NULL",
+        "final_vowel_verdict": "CONFIRMED",
+        "clay_vs_za_verdict": "NULL",
+        "ending2_rho": -0.7711,
+        "ending2_verdict": "CONFIRMED"
+      }
+    },
+    {
+      "phase": "Step 8B (LA <-> LB Alignment TXT)",
+      "file": "29_step8b_la_lb_alignment.txt",
+      "source_path": "outputs/step8b_la_lb_alignment.txt",
+      "title": "Plain-Text Step 8B Null-Calibrated Linear A <-> Linear B Alignment Report",
+      "status": "AUDITED",
+      "bytes": 6038,
+      "sha256": "80a5cb222dc651dc903c51b39af71c63766277e54766ae0d7109df8a0d1f7d2c",
+      "reproduce_command": "glypheion audit-la-lb-alignment",
+      "figure": null,
+      "test_suite": "tests/test_la_lb_alignment.py",
       "headline_metrics": {}
     }
   ]
