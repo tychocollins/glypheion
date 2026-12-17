@@ -1,0 +1,92 @@
+================================================================================================
+GLYPHEION STEP 8A: DEEP MORPHOLOGICAL PARADIGM CLUSTERING (COMBINED CLAY + STONE + POTTERY)
+Config SHA-256: 780e26d12956b39a60de47ac3553a0d5dc1f16c4cd864098bda008d9ef13337a | N=2000 | Holm M=13
+LA Lexicon: 886 words | LB Downsampled Control: 884 (of 5122)
+================================================================================================
+
+1. PILLAR 1: BLIND LINEAR B CALIBRATION (DOWNSAMPLED TO LINEAR A'S EXACT SIZE & LENGTH PROFILE)
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] LB Suffix Strict 2x2 Boxes      : obs=   5 vs null   0.34 (z= +7.80, p_h=0.0065)
+  [CONFIRMED ] LB Suffix Bare+1 2x2 Boxes      : obs= 133 vs null  30.43 (z= +9.90, p_h=0.0065)
+  [NULL      ] LB Prefix Strict 2x2 Boxes      : obs=   2 vs null   0.36 (z= +2.59, p_h=0.2649)
+  [SUGGESTIVE] LB Prefix Bare+1 2x2 Boxes      : obs=  67 vs null  30.38 (z= +3.49, p_h=0.0245)
+  [NULL      ] LB Kober Final-CV Vowel Boxes   : obs=   1 vs null   0.03 (z= +5.84, p_h=0.1649)
+
+2. PILLAR 2: UNSUPERVISED PARADIGM BOX DETECTION ON COMBINED LINEAR A
+------------------------------------------------------------------------------------------------
+  [NULL      ] LA Suffix Strict 2x2 Boxes      : obs=   1 vs null   0.49 (z= +0.70, p_h=1.0000)
+  [CONFIRMED ] LA Suffix Bare+1 2x2 Boxes      : obs= 155 vs null  40.97 (z= +8.59, p_h=0.0065)
+  [CONFIRMED ] LA Prefix Strict 2x2 Boxes      : obs=   6 vs null   0.50 (z= +7.43, p_h=0.0065)
+  [CONFIRMED ] LA Prefix Bare+1 2x2 Boxes      : obs= 146 vs null  40.61 (z= +8.00, p_h=0.0065)
+  [NULL      ] LA Kober Final-CV Vowel Boxes   : obs=   0 vs null   0.02 (z= -0.14, p_h=1.0000)
+  [CONFIRMED ] LA 2-Sign Ending Stem Pairs     : obs=  64 vs null  15.41 (z=+11.34, p_h=0.0065)
+
+3. PILLAR 3: SYNTACTIC SLOT & REGISTER SHIFT VALIDATION
+------------------------------------------------------------------------------------------------
+  [NULL      ] Tablet Suffix L0-Header Shift (n=68): obs=0.3395 vs null 0.3143 (z=+0.75, p_h=1.0000)
+  [NULL      ] JA-/A-/I- Prefix -> Za Stone Shift (n=21 vs 65): 9.5% vs 7.7% (z=+0.26, p_h=1.0000)
+
+4. PILLAR 4: DISCOVERED MINOAN PARADIGM TABLES (ZERO FABRICATED GLOSSES)
+------------------------------------------------------------------------------------------------
+  Top Bare+Suffix Paradigm Clusters (Ø vs -X):
+    Ø/-JA    | stems= 8 | *306-TU->*306-TU-JA, A-MA->A-MA-JA, A-RI->A-RI-JA, A-SE->A-SE-JA
+    Ø/-ME    | stems= 6 | A-RA-TU->A-RA-TU-ME, A-SA-SA-RA->A-SA-SA-RA-ME, I-JA-PA->I-JA-PA-ME, JA-SA-SA-RA->JA-SA-SA-RA-ME
+    Ø/-RE    | stems= 6 | A-DU->A-DU-RE, A-TA->A-TA-RE, DU-RA->DU-RA-RE, KI-*310->KI-*310-RE
+    Ø/-RA    | stems= 6 | A-DA->A-DA-RA, A-RU->A-RU-RA, I-KI->I-KI-RA, JA-SA-SA->JA-SA-SA-RA
+    Ø/-NA    | stems= 5 | *118-MI->*118-MI-NA, A-TA->A-TA-NA, DA-KU->DA-KU-NA, NE-MI->NE-MI-NA
+    Ø/-SE    | stems= 5 | *188-DU->*188-DU-SE, DI-KI->DI-KI-SE, DU-RE-ZA->DU-RE-ZA-SE, RU-MA-TA->RU-MA-TA-SE
+    Ø/-TI    | stems= 5 | DA-KU-SE-NE->DA-KU-SE-NE-TI, JA-KU->JA-KU-TI, QA-KI->QA-KI-TI, RI-RU-MA->RI-RU-MA-TI
+    Ø/-TE    | stems= 5 | A-DI-KI-TE->A-DI-KI-TE-TE, A-TA-NA->A-TA-NA-TE, DU-RI->DU-RI-TE, I-JA->I-JA-TE
+  Top Strict Suffix-Swap 2x2 Paradigm Boxes (-X vs -Y):
+    -KU/-MA    | stems= 2 (boxes=1) | KU-RU-KU/KU-RU-MA, TI-TI-KU/TI-TI-MA
+  Top Strict Prefix-Swap 2x2 Paradigm Boxes (P1- vs P2-):
+    A-/JA-    | stems= 3 (boxes=3) | A-SA-SA-RA/JA-SA-SA-RA, A-SA-SA-RA-ME/JA-SA-SA-RA-ME, A-WA-PI/JA-WA-PI
+    A-/DA-    | stems= 2 (boxes=1) | A-SI-*118/DA-SI-*118, A-TA-RE/DA-TA-RE
+    A-/SI-    | stems= 2 (boxes=1) | A-DA-RO/SI-DA-RO, A-MI-TA/SI-MI-TA
+    KU-/SA-    | stems= 2 (boxes=1) | KU-MA-RO/SA-MA-RO, KU-RE-JU/SA-RE-JU
+  Top Bare+Prefix Paradigm Clusters (Ø vs P-):
+    Ø/A-     | stems=11 | DA-RA->A-DA-RA, KA-RU->A-KA-RU, KI-RO->A-KI-RO, MI-TA->A-MI-TA
+    Ø/I-     | stems= 9 | DA-DA->I-DA-DA, DA-MA-TE->I-DA-MA-TE, JA-PA->I-JA-PA, KI-RA->I-KI-RA
+    Ø/SI-     | stems= 6 | *805-MI->SI-*805-MI, DA-RE->SI-DA-RE, I-SI->SI-I-SI, KI-RA->SI-KI-RA
+    Ø/KA-     | stems= 5 | I-KA->KA-I-KA, KU-PA->KA-KU-PA, NU-TI->KA-NU-TI, RE-RO->KA-RE-RO
+    Ø/KI-     | stems= 4 | MA-RU->KI-MA-RU, RE-TA₂->KI-RE-TA₂, RE-ZA->KI-RE-ZA, SA-NE->KI-SA-NE
+    Ø/PA-     | stems= 3 | I-KI->PA-I-KI, JA-RE->PA-JA-RE, TA-NE->PA-TA-NE
+    Ø/KU-     | stems= 3 | MA-JU->KU-MA-JU, PA-JA->KU-PA-JA, RU-MA->KU-RU-MA
+    Ø/MI-     | stems= 3 | DA-RA->MI-DA-RA, KI-SA-NE->MI-KI-SA-NE, NU-TE->MI-NU-TE
+  Top 2-Sign Endings Shared Across >=3 Independent Stems:
+    -NA-SI     | stems= 6 | JA-SA-U-NA-KA-NA-SI[Za], RA-KI-TA-NA-SI[Tablet], SE-KA-NA-SI[Za], U-MI-NA-SI[Tablet], U-NA-KA-NA-SI[Za]
+    -MI-NA     | stems= 4 | A-DU-KU-MI-NA[Tablet], A-KU-MI-NA[Tablet], I-PI-NA-MI-NA[Za], NA-*21F-NE-MI-NA[Tablet]
+    -DA-RA     | stems= 3 | A-RU-DA-RA[Tablet], JA-SI-DA-RA[Tablet], KU-KU-DA-RA[Tablet]
+    -I-SE      | stems= 3 | A-SA-SU-MA-I-SE[Wc], MA-KA-I-SE[Tablet], U-TA-I-SE[Tablet]
+    -NA-TE     | stems= 3 | A-TA-NA-TE[Tablet], I-KU-PA₃-NA-TU-NA-TE[Za], PI-MI-NA-TE[Za]
+    -PU₂-RE    | stems= 3 | JA-DI-KI-TE-TE-*307-PU₂-RE[Za], JA-DI-KI-TE-TE-DU-PU₂-RE[Za], PA-TA-DA-DU-PU₂-RE[Zb]
+    -RA-ME     | stems= 3 | A-SA-SA-RA-ME[Zb], JA-SA-SA-RA-ME[Za/Zf], SA-SA-RA-ME[Za/Zc]
+    -SA-RA     | stems= 3 | A-SA-SA-RA[Za], I-MI-SA-RA[Tablet], JA-SA-SA-RA[Za]
+  Top Kober Final-CV Vowel-Swap Stems (3+ or 2+ vowels on same consonant row):
+    JA-SA-SA-RA-M[V]   | v=['A', 'E'] | JA-SA-SA-RA-MA[Za], JA-SA-SA-RA-ME[Za/Zf]
+    U-TA-I-S[V]        | v=['E', 'I'] | U-TA-I-SE[Tablet], U-TA-I-SI[Tablet]
+    A-DA-R[V]          | v=['A', 'O'] | A-DA-RA[Zf], A-DA-RO[Tablet]
+    DA-TA-R[V]         | v=['A', 'E'] | DA-TA-RA[Tablet], DA-TA-RE[Tablet]
+    JA-WA-P[V]         | v=['A', 'I'] | JA-WA-PA₃[Za], JA-WA-PI[Zb]
+    SI-DA-R[V]         | v=['E', 'O'] | SI-DA-RE[Tablet], SI-DA-RO[Tablet]
+    TA-NA-T[V]         | v=['E', 'I'] | TA-NA-TE[Tablet], TA-NA-TI[Tablet]
+  Richest Multi-Suffix Stems (>=3 forms):
+    A-TA           (5 forms) | A-TA-*350[Tablet], A-TA-DE[Zf], A-TA-NA[Tablet], A-TA-RE[Tablet], A-TA[Tablet]
+    A-RI           (4 forms) | A-RI-JA[Tablet], A-RI-PA[Tablet], A-RI-SU[Tablet], A-RI[Tablet]
+    I-DA           (4 forms) | I-DA-A[Za], I-DA-DA[Zg], I-DA-MI[Za], I-DA[Tablet/Za]
+    JA-SA          (4 forms) | JA-SA-JA[Zg], JA-SA-MU[Tablet], JA-SA-SA[Za], JA-SA[Tablet/Wa/Za/Zb]
+    KU-PA          (4 forms) | KU-PA-JA[Tablet], KU-PA-RI[Tablet], KU-PA-ZU[Tablet], KU-PA[Tablet/Wa]
+    SA-RA          (4 forms) | SA-RA-DI[Tablet], SA-RA-ME[Za], SA-RA-RA[Tablet], SA-RA[Tablet/Wa]
+    JA-SA-SA-RA    (3 forms) | JA-SA-SA-RA-MA[Za], JA-SA-SA-RA-ME[Za/Zf], JA-SA-SA-RA[Za]
+    A-TA-NA        (3 forms) | A-TA-NA-JE[Zb], A-TA-NA-TE[Tablet], A-TA-NA[Tablet]
+  Richest Multi-Prefix Stems (>=3 forms):
+    TA-RE          (4 forms) | A-TA-RE[Tablet], DA-TA-RE[Tablet], KA-TA-RE[Tablet], TA₂-TA-RE[Tablet]
+    SA-SA-RA-ME    (3 forms) | A-SA-SA-RA-ME[Zb], JA-SA-SA-RA-ME[Za/Zf], SA-SA-RA-ME[Za/Zc]
+    DA-RA          (3 forms) | A-DA-RA[Zf], MI-DA-RA[Zb], DA-RA[Tablet]
+    DA-RE          (3 forms) | NA-DA-RE[Tablet], SI-DA-RE[Tablet], DA-RE[Tablet]
+    DA-RO          (3 forms) | A-DA-RO[Tablet], KI-DA-RO[Tablet], SI-DA-RO[Tablet]
+    JA-RE          (3 forms) | PA-JA-RE[Tablet], TE-JA-RE[Tablet], JA-RE[Tablet]
+    KI-RA          (3 forms) | I-KI-RA[Tablet], SI-KI-RA[Tablet], KI-RA[Tablet]
+    KU-RE          (3 forms) | QA-KU-RE[Wc], QE-KU-RE[Tablet], KU-RE[Tablet]
+
+================================================================================================

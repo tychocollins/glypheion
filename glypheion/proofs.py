@@ -481,6 +481,27 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "ja_a_stone_enrichment_verdict": p3["ja_a_initial_enrichment_za_full_vs_tablet"]["verdict"],
         }
 
+    if dest_name == "28_step8a_paradigm_clustering.json":
+        p1 = data["pillar_1_linear_b_blind_calibration"]
+        p2 = data["pillar_2_linear_a_paradigm_boxes"]
+        p3 = data["pillar_3_slot_and_register_validation"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "lb_kober_z": p1["kober_final_cv_vowel_swap_boxes"]["z_score"],
+            "lb_kober_verdict": p1["kober_final_cv_vowel_swap_boxes"]["verdict"],
+            "la_suf_strict_z": p2["suffix_strict_2x2_boxes"]["z_score"],
+            "la_suf_strict_verdict": p2["suffix_strict_2x2_boxes"]["verdict"],
+            "la_suf_bare_z": p2["suffix_bare_2x2_boxes"]["z_score"],
+            "la_suf_bare_verdict": p2["suffix_bare_2x2_boxes"]["verdict"],
+            "la_pref_bare_z": p2["prefix_bare_2x2_boxes"]["z_score"],
+            "la_pref_bare_verdict": p2["prefix_bare_2x2_boxes"]["verdict"],
+            "la_kober_z": p2["kober_final_cv_vowel_swap_boxes"]["z_score"],
+            "la_kober_verdict": p2["kober_final_cv_vowel_swap_boxes"]["verdict"],
+            "la_2sign_endings_z": p2["two_sign_ending_shared_pairs"]["z_score"],
+            "la_2sign_endings_verdict": p2["two_sign_ending_shared_pairs"]["verdict"],
+            "jai_za_shift_verdict": p3["jai_prefix_za_stone_register_shift"]["verdict"],
+        }
+
     return {}
 
 
@@ -984,6 +1005,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-sacred-clay-bridge",
         "figure": None,
         "test_suite": "tests/test_sacred_clay_bridge.py",
+    },
+    {
+        "phase": "Step 8A (Paradigm Clustering)",
+        "source": "data/processed/step8a_paradigm_clustering.json",
+        "dest": "28_step8a_paradigm_clustering.json",
+        "title": "Step 8A Deep Morphological Paradigm Clustering (Blind Linear B Calibration + Combined LA 2x2 Boxes & Kober Swaps)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-paradigms",
+        "figure": None,
+        "test_suite": "tests/test_paradigm_clustering.py",
+    },
+    {
+        "phase": "Step 8A (Paradigm Clustering TXT)",
+        "source": "outputs/step8a_paradigm_clustering.txt",
+        "dest": "28_step8a_paradigm_clustering.txt",
+        "title": "Plain-Text Step 8A Deep Morphological Paradigm Clustering Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-paradigms",
+        "figure": None,
+        "test_suite": "tests/test_paradigm_clustering.py",
     },
 ]
 

@@ -58,6 +58,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 7C (Sealing Graph TXT) | [`26_step7c_sealing_accounting_graph.txt`](./26_step7c_sealing_accounting_graph.txt) — Plain-Text Step 7C Hidden Accounting Graph Reconciliation Report | `AUDITED` | `a6c0c47a177f` | 4.7 KB | `glypheion audit-sealing-graph` |
 | Step 7D (Sacred vs Clay Bridge) | [`27_step7d_sacred_clay_bridge.json`](./27_step7d_sacred_clay_bridge.json) — Step 7D Sacred Stone & Non-Clay (Za/Zb/Zf/Zg) <-> Administrative Clay (Tablet) Stem, Affix & Phonotactic Bridge | `AUDITED` | `dbcf2287ff39` | 37.1 KB | `glypheion audit-sacred-clay-bridge` |
 | Step 7D (Sacred vs Clay Bridge TXT) | [`27_step7d_sacred_clay_bridge.txt`](./27_step7d_sacred_clay_bridge.txt) — Plain-Text Step 7D Sacred Stone & Non-Clay <-> Administrative Clay Bridge Report | `AUDITED` | `2ca6a8aa9217` | 8.6 KB | `glypheion audit-sacred-clay-bridge` |
+| Step 8A (Paradigm Clustering) | [`28_step8a_paradigm_clustering.json`](./28_step8a_paradigm_clustering.json) — Step 8A Deep Morphological Paradigm Clustering (Blind Linear B Calibration + Combined LA 2x2 Boxes & Kober Swaps) | `AUDITED` | `1cc22864104d` | 133.9 KB | `glypheion audit-paradigms` |
+| Step 8A (Paradigm Clustering TXT) | [`28_step8a_paradigm_clustering.txt`](./28_step8a_paradigm_clustering.txt) — Plain-Text Step 8A Deep Morphological Paradigm Clustering Report | `AUDITED` | `dacaf28a92be` | 7.5 KB | `glypheion audit-paradigms` |
 
 ## How to Verify Integrity
 

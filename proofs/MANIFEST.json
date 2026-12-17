@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T04:57:32Z",
+  "generated_utc": "2026-12-17T05:08:25Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 50,
-  "total_bytes": 2371531,
+  "total_proof_files": 52,
+  "total_bytes": 2516265,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -952,6 +952,47 @@
       "reproduce_command": "glypheion audit-sacred-clay-bridge",
       "figure": null,
       "test_suite": "tests/test_sacred_clay_bridge.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 8A (Paradigm Clustering)",
+      "file": "28_step8a_paradigm_clustering.json",
+      "source_path": "data/processed/step8a_paradigm_clustering.json",
+      "title": "Step 8A Deep Morphological Paradigm Clustering (Blind Linear B Calibration + Combined LA 2x2 Boxes & Kober Swaps)",
+      "status": "AUDITED",
+      "bytes": 137102,
+      "sha256": "1cc22864104d251b3a4a6c31205a0a6c9e70a2458dbea32caf2a363ca3319cb2",
+      "reproduce_command": "glypheion audit-paradigms",
+      "figure": null,
+      "test_suite": "tests/test_paradigm_clustering.py",
+      "headline_metrics": {
+        "config_sha256": "780e26d12956b39a",
+        "lb_kober_z": 5.84,
+        "lb_kober_verdict": "NULL",
+        "la_suf_strict_z": 0.7,
+        "la_suf_strict_verdict": "NULL",
+        "la_suf_bare_z": 8.59,
+        "la_suf_bare_verdict": "CONFIRMED",
+        "la_pref_bare_z": 8.0,
+        "la_pref_bare_verdict": "CONFIRMED",
+        "la_kober_z": -0.14,
+        "la_kober_verdict": "NULL",
+        "la_2sign_endings_z": 11.34,
+        "la_2sign_endings_verdict": "CONFIRMED",
+        "jai_za_shift_verdict": "NULL"
+      }
+    },
+    {
+      "phase": "Step 8A (Paradigm Clustering TXT)",
+      "file": "28_step8a_paradigm_clustering.txt",
+      "source_path": "outputs/step8a_paradigm_clustering.txt",
+      "title": "Plain-Text Step 8A Deep Morphological Paradigm Clustering Report",
+      "status": "AUDITED",
+      "bytes": 7632,
+      "sha256": "dacaf28a92bec6ae2ba27fcb9fd43afb5d3b4931dc66dcdb148079a708ecfb12",
+      "reproduce_command": "glypheion audit-paradigms",
+      "figure": null,
+      "test_suite": "tests/test_paradigm_clustering.py",
       "headline_metrics": {}
     }
   ]

@@ -1,0 +1,6371 @@
+{
+  "schema_version": "step8a_paradigm_clustering_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "780e26d12956b39a60de47ac3553a0d5dc1f16c4cd864098bda008d9ef13337a",
+  "n_permutations": 2000,
+  "n_global_holm_tests": 13,
+  "lexicon_summary": {
+    "linear_a_clean_unique_words": 886,
+    "linear_a_length_distribution": {
+      "2": 329,
+      "3": 325,
+      "4": 147,
+      "5": 50,
+      "6": 22,
+      "7": 7,
+      "8": 4,
+      "9": 1,
+      "10": 1
+    },
+    "linear_b_full_clean_unique_words": 5122,
+    "linear_b_downsampled_words": 884
+  },
+  "pillar_1_linear_b_blind_calibration": {
+    "suffix_strict_2x2_boxes": {
+      "observed": 5,
+      "null_mean": 0.34,
+      "null_std": 0.6,
+      "z_score": 7.8,
+      "p_raw": 0.0005,
+      "p_holm": 0.0065,
+      "verdict": "CONFIRMED"
+    },
+    "suffix_bare_2x2_boxes": {
+      "observed": 133,
+      "null_mean": 30.43,
+      "null_std": 10.36,
+      "z_score": 9.9,
+      "p_raw": 0.0005,
+      "p_holm": 0.0065,
+      "verdict": "CONFIRMED"
+    },
+    "kober_final_cv_vowel_swap_boxes": {
+      "observed": 1,
+      "null_mean": 0.03,
+      "null_std": 0.17,
+      "z_score": 5.84,
+      "p_raw": 0.027486,
+      "p_holm": 0.164916,
+      "verdict": "NULL"
+    },
+    "prefix_strict_2x2_boxes": {
+      "observed": 2,
+      "null_mean": 0.36,
+      "null_std": 0.63,
+      "z_score": 2.59,
+      "p_raw": 0.052974,
+      "p_holm": 0.26487,
+      "verdict": "NULL"
+    },
+    "prefix_bare_2x2_boxes": {
+      "observed": 67,
+      "null_mean": 30.38,
+      "null_std": 10.5,
+      "z_score": 3.49,
+      "p_raw": 0.003498,
+      "p_holm": 0.024486,
+      "verdict": "SUGGESTIVE"
+    }
+  },
+  "pillar_2_linear_a_paradigm_boxes": {
+    "suffix_strict_2x2_boxes": {
+      "observed": 1,
+      "null_mean": 0.49,
+      "null_std": 0.73,
+      "z_score": 0.7,
+      "p_raw": 0.375312,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "suffix_bare_2x2_boxes": {
+      "observed": 155,
+      "null_mean": 40.97,
+      "null_std": 13.28,
+      "z_score": 8.59,
+      "p_raw": 0.0005,
+      "p_holm": 0.0065,
+      "verdict": "CONFIRMED"
+    },
+    "prefix_strict_2x2_boxes": {
+      "observed": 6,
+      "null_mean": 0.5,
+      "null_std": 0.74,
+      "z_score": 7.43,
+      "p_raw": 0.0005,
+      "p_holm": 0.0065,
+      "verdict": "CONFIRMED"
+    },
+    "prefix_bare_2x2_boxes": {
+      "observed": 146,
+      "null_mean": 40.61,
+      "null_std": 13.18,
+      "z_score": 8.0,
+      "p_raw": 0.0005,
+      "p_holm": 0.0065,
+      "verdict": "CONFIRMED"
+    },
+    "kober_final_cv_vowel_swap_boxes": {
+      "observed": 0,
+      "null_mean": 0.02,
+      "null_std": 0.16,
+      "z_score": -0.14,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "two_sign_ending_shared_pairs": {
+      "observed": 64,
+      "null_mean": 15.41,
+      "null_std": 4.29,
+      "z_score": 11.34,
+      "p_raw": 0.0005,
+      "p_holm": 0.0065,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "pillar_3_slot_and_register_validation": {
+    "tablet_suffix_l0_header_shift": {
+      "n_tablet_stem_suffix_pairs": 68,
+      "observed_mean_abs_l0_shift": 0.3395,
+      "null_mean_abs_l0_shift": 0.3143,
+      "z_score": 0.75,
+      "p_raw": 0.250375,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "jai_prefix_za_stone_register_shift": {
+      "n_jai_prefixed_pairs": 21,
+      "n_other_prefixed_pairs": 65,
+      "jai_za_stone_rate": 0.0952,
+      "other_prefix_za_stone_rate": 0.0769,
+      "observed_diff": 0.0183,
+      "null_mean_diff": 0.0,
+      "z_score": 0.26,
+      "p_raw": 0.550725,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    }
+  },
+  "pillar_4_paradigm_tables": {
+    "top_suffix_bare_clusters": [
+      {
+        "affix_a": "Ø",
+        "affix_b": "JA",
+        "n_stems": 8,
+        "n_boxes": 28,
+        "stems_sample": [
+          {
+            "stem": "*306-TU",
+            "form_a": {
+              "word": "*306-TU",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT119",
+                "HT122a",
+                "HT9a",
+                "HT9b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "*306-TU-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "A-MA",
+            "form_a": {
+              "word": "A-MA",
+              "n_occ": 3,
+              "supports": [
+                "Tablet",
+                "Zg"
+              ],
+              "ids": [
+                "HSZg1",
+                "MA1b",
+                "ZA7b"
+              ],
+              "sites": [
+                "Haghios Stehanos",
+                "Malia",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "A-MA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH14"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          },
+          {
+            "stem": "A-RI",
+            "form_a": {
+              "word": "A-RI",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT141",
+                "PH6"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "A-RI-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "PH28a"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            }
+          },
+          {
+            "stem": "A-SE",
+            "form_a": {
+              "word": "A-SE",
+              "n_occ": 4,
+              "supports": [
+                "Tablet",
+                "Zb"
+              ],
+              "ids": [
+                "HT132",
+                "HT81",
+                "HT93a",
+                "ZAZb3"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "A-SE-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "JA-SA",
+            "form_a": {
+              "word": "JA-SA",
+              "n_occ": 4,
+              "supports": [
+                "Tablet",
+                "Wa",
+                "Za",
+                "Zb"
+              ],
+              "ids": [
+                "IOZa12",
+                "MAZb8",
+                "PH16b",
+                "SAMWa1"
+              ],
+              "sites": [
+                "Iouktas",
+                "Malia",
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "JA-SA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Zg"
+              ],
+              "ids": [
+                "KNZg55"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "KU-PA",
+            "form_a": {
+              "word": "KU-PA",
+              "n_occ": 5,
+              "supports": [
+                "Tablet",
+                "Wa"
+              ],
+              "ids": [
+                "HT110a",
+                "HTWa1020",
+                "KH29",
+                "ZA11a"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Khania",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "KU-PA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT116a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "PA-SE",
+            "form_a": {
+              "word": "PA-SE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT18",
+                "HT27b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "PA-SE-JA",
+              "n_occ": 3,
+              "supports": [
+                "Tablet",
+                "Wc"
+              ],
+              "ids": [
+                "HT93a",
+                "HTWc3001",
+                "HTWc3002"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "PU₂-RE",
+            "form_a": {
+              "word": "PU₂-RE",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa28"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "PU₂-RE-JA",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "ZAZb34"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "ME",
+        "n_stems": 6,
+        "n_boxes": 15,
+        "stems_sample": [
+          {
+            "stem": "A-RA-TU",
+            "form_a": {
+              "word": "A-RA-TU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA7a"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "A-RA-TU-ME",
+              "n_occ": 1,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "HTWc3024"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "A-SA-SA-RA",
+            "form_a": {
+              "word": "A-SA-SA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa4"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "A-SA-SA-RA-ME",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "IOZb10"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            }
+          },
+          {
+            "stem": "I-JA-PA",
+            "form_a": {
+              "word": "I-JA-PA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa5"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            },
+            "form_b": {
+              "word": "I-JA-PA-ME",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH7a"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          },
+          {
+            "stem": "JA-SA-SA-RA",
+            "form_a": {
+              "word": "JA-SA-SA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa16"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            },
+            "form_b": {
+              "word": "JA-SA-SA-RA-ME",
+              "n_occ": 7,
+              "supports": [
+                "Za",
+                "Zf"
+              ],
+              "ids": [
+                "IOZa2",
+                "IOZa6",
+                "IOZa9",
+                "PKZa27"
+              ],
+              "sites": [
+                "Iouktas",
+                "Palaikastro",
+                "Platanos"
+              ]
+            }
+          },
+          {
+            "stem": "MA-RU",
+            "form_a": {
+              "word": "MA-RU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "MA-RU-ME",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT24a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "SA-RA",
+            "form_a": {
+              "word": "SA-RA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet",
+                "Wa"
+              ],
+              "ids": [
+                "HT62+73",
+                "SAMWa1"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Samothrace"
+              ]
+            },
+            "form_b": {
+              "word": "SA-RA-ME",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa12"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "RE",
+        "n_stems": 6,
+        "n_boxes": 15,
+        "stems_sample": [
+          {
+            "stem": "A-DU",
+            "form_a": {
+              "word": "A-DU",
+              "n_occ": 10,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT133",
+                "HT85a",
+                "HT86a",
+                "HT88"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Khania",
+                "Tylissos"
+              ]
+            },
+            "form_b": {
+              "word": "A-DU-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH4"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          },
+          {
+            "stem": "A-TA",
+            "form_a": {
+              "word": "A-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH39"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "A-TA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA8"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "DU-RA",
+            "form_a": {
+              "word": "DU-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "MA2a"
+              ],
+              "sites": [
+                "Malia"
+              ]
+            },
+            "form_b": {
+              "word": "DU-RA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Zc"
+              ],
+              "ids": [
+                "KNZc7"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "KI-*310",
+            "form_a": {
+              "word": "KI-*310",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT27a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KI-*310-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT37"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "PA-JA",
+            "form_a": {
+              "word": "PA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT41a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "PA-JA-RE",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT29",
+                "HT88",
+                "HT8b",
+                "ZA10b"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "TE-JA",
+            "form_a": {
+              "word": "TE-JA",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "PYRZb5"
+              ],
+              "sites": [
+                "Pyrgos"
+              ]
+            },
+            "form_b": {
+              "word": "TE-JA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "RA",
+        "n_stems": 6,
+        "n_boxes": 15,
+        "stems_sample": [
+          {
+            "stem": "A-DA",
+            "form_a": {
+              "word": "A-DA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "TY3a"
+              ],
+              "sites": [
+                "Tylissos"
+              ]
+            },
+            "form_b": {
+              "word": "A-DA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Zf"
+              ],
+              "ids": [
+                "KNZf31"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "A-RU",
+            "form_a": {
+              "word": "A-RU",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT49a",
+                "HT9a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-RU-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT11a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "I-KI",
+            "form_a": {
+              "word": "I-KI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT49b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "I-KI-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT25a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "JA-SA-SA",
+            "form_a": {
+              "word": "JA-SA-SA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa14"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "JA-SA-SA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa16"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            }
+          },
+          {
+            "stem": "MI-DA",
+            "form_a": {
+              "word": "MI-DA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT27b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "MI-DA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "PKZb25"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            }
+          },
+          {
+            "stem": "SA-RA",
+            "form_a": {
+              "word": "SA-RA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet",
+                "Wa"
+              ],
+              "ids": [
+                "HT62+73",
+                "SAMWa1"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Samothrace"
+              ]
+            },
+            "form_b": {
+              "word": "SA-RA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT30"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "NA",
+        "n_stems": 5,
+        "n_boxes": 10,
+        "stems_sample": [
+          {
+            "stem": "*118-MI",
+            "form_a": {
+              "word": "*118-MI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA21a"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "*118-MI-NA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "KNZa19"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "A-TA",
+            "form_a": {
+              "word": "A-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH39"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "A-TA-NA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA9"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "DA-KU",
+            "form_a": {
+              "word": "DA-KU",
+              "n_occ": 1,
+              "supports": [
+                "Zf"
+              ],
+              "ids": [
+                "SEZf1"
+              ],
+              "sites": [
+                "Selakanos"
+              ]
+            },
+            "form_b": {
+              "word": "DA-KU-NA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT103"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "NE-MI",
+            "form_a": {
+              "word": "NE-MI",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "TRYZb1"
+              ],
+              "sites": [
+                "Trypiti"
+              ]
+            },
+            "form_b": {
+              "word": "NE-MI-NA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT135a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "U-NA-KA",
+            "form_a": {
+              "word": "U-NA-KA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa20"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "U-NA-KA-NA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "TLZa1"
+              ],
+              "sites": [
+                "Troullos"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "SE",
+        "n_stems": 5,
+        "n_boxes": 10,
+        "stems_sample": [
+          {
+            "stem": "*188-DU",
+            "form_a": {
+              "word": "*188-DU",
+              "n_occ": 3,
+              "supports": [
+                "Tablet",
+                "Wa",
+                "We"
+              ],
+              "ids": [
+                "HT123+124b",
+                "HTWa1021",
+                "HTWeWc3020"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "*188-DU-SE",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PSIZa1"
+              ],
+              "sites": [
+                "Psykhro"
+              ]
+            }
+          },
+          {
+            "stem": "DI-KI",
+            "form_a": {
+              "word": "DI-KI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA27"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "DI-KI-SE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117b",
+                "HT87"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "DU-RE-ZA",
+            "form_a": {
+              "word": "DU-RE-ZA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH20"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "DU-RE-ZA-SE",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA10a",
+                "ZA10b",
+                "ZA20"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "RU-MA-TA",
+            "form_a": {
+              "word": "RU-MA-TA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT29",
+                "HT99b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "RU-MA-TA-SE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA20"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "TU-ME",
+            "form_a": {
+              "word": "TU-ME",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa14"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "TU-ME-SE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA4a"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "TI",
+        "n_stems": 5,
+        "n_boxes": 10,
+        "stems_sample": [
+          {
+            "stem": "DA-KU-SE-NE",
+            "form_a": {
+              "word": "DA-KU-SE-NE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT103"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "DA-KU-SE-NE-TI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT104"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "JA-KU",
+            "form_a": {
+              "word": "JA-KU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "MA2b"
+              ],
+              "sites": [
+                "Malia"
+              ]
+            },
+            "form_b": {
+              "word": "JA-KU-TI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KN1a"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "QA-KI",
+            "form_a": {
+              "word": "QA-KI",
+              "n_occ": 1,
+              "supports": [
+                "Wb"
+              ],
+              "ids": [
+                "KNWb33"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            },
+            "form_b": {
+              "word": "QA-KI-TI",
+              "n_occ": 1,
+              "supports": [
+                "Zc"
+              ],
+              "ids": [
+                "SKOZc1"
+              ],
+              "sites": [
+                "Skoteino Cave"
+              ]
+            }
+          },
+          {
+            "stem": "RI-RU-MA",
+            "form_a": {
+              "word": "RI-RU-MA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT118"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "RI-RU-MA-TI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "PH(?)31b"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            }
+          },
+          {
+            "stem": "SA-MA",
+            "form_a": {
+              "word": "SA-MA",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT10a",
+                "HT52a",
+                "HT6b",
+                "ZA10b"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "SA-MA-TI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT39"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "TE",
+        "n_stems": 5,
+        "n_boxes": 10,
+        "stems_sample": [
+          {
+            "stem": "A-DI-KI-TE",
+            "form_a": {
+              "word": "A-DI-KI-TE",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa12"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "A-DI-KI-TE-TE",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa11"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            }
+          },
+          {
+            "stem": "A-TA-NA",
+            "form_a": {
+              "word": "A-TA-NA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA9"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "A-TA-NA-TE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA10a"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "DU-RI",
+            "form_a": {
+              "word": "DU-RI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "PH(?)31b"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "DU-RI-TE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT4"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "I-JA",
+            "form_a": {
+              "word": "I-JA",
+              "n_occ": 2,
+              "supports": [
+                "Za",
+                "Zf"
+              ],
+              "ids": [
+                "CR(?)Zf1",
+                "KNZa10"
+              ],
+              "sites": [
+                "Crete",
+                "Knossos"
+              ]
+            },
+            "form_b": {
+              "word": "I-JA-TE",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "PHZb4"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            }
+          },
+          {
+            "stem": "SI-RU",
+            "form_a": {
+              "word": "SI-RU",
+              "n_occ": 2,
+              "supports": [
+                "Tablet",
+                "Za"
+              ],
+              "ids": [
+                "HT55a",
+                "PKZa11"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "SI-RU-TE",
+              "n_occ": 7,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa14",
+                "IOZa15",
+                "IOZa2",
+                "KOZa1"
+              ],
+              "sites": [
+                "Iouktas",
+                "Kophinas",
+                "Syme"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "NE",
+        "n_stems": 4,
+        "n_boxes": 6,
+        "stems_sample": [
+          {
+            "stem": "*21F-TU",
+            "form_a": {
+              "word": "*21F-TU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT94b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "*21F-TU-NE",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117b",
+                "HT7b",
+                "HT87"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "PA-RA",
+            "form_a": {
+              "word": "PA-RA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT128a",
+                "PH3a"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "PA-RA-NE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115a",
+                "HT115b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "PA-TA",
+            "form_a": {
+              "word": "PA-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH79+89"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "PA-TA-NE",
+              "n_occ": 3,
+              "supports": [
+                "Tablet",
+                "Wa"
+              ],
+              "ids": [
+                "HT122a",
+                "HT94b",
+                "HTWa1019"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "QE-TU",
+            "form_a": {
+              "word": "QE-TU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT41a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "QE-TU-NE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT12"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "TA",
+        "n_stems": 4,
+        "n_boxes": 6,
+        "stems_sample": [
+          {
+            "stem": "A-MI",
+            "form_a": {
+              "word": "A-MI",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH102",
+                "PH14b"
+              ],
+              "sites": [
+                "Khania",
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "A-MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA10b"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "KI-DA",
+            "form_a": {
+              "word": "KI-DA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT27a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KI-DA-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT40"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RU-MA",
+            "form_a": {
+              "word": "RU-MA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT64"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "RU-MA-TA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT29",
+                "HT99b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "SE-SI",
+            "form_a": {
+              "word": "SE-SI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "GO2v"
+              ],
+              "sites": [
+                "Gournia"
+              ]
+            },
+            "form_b": {
+              "word": "SE-SI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "PKZb19"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "RO",
+        "n_stems": 4,
+        "n_boxes": 6,
+        "stems_sample": [
+          {
+            "stem": "A-DA",
+            "form_a": {
+              "word": "A-DA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "TY3a"
+              ],
+              "sites": [
+                "Tylissos"
+              ]
+            },
+            "form_b": {
+              "word": "A-DA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH5"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            }
+          },
+          {
+            "stem": "DI-NA",
+            "form_a": {
+              "word": "DI-NA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT3",
+                "KH59"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "DI-NA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT108"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "KI-DA",
+            "form_a": {
+              "word": "KI-DA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT27a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KI-DA-RO",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117a",
+                "HT47a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "SA-MA",
+            "form_a": {
+              "word": "SA-MA",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT10a",
+                "HT52a",
+                "HT6b",
+                "ZA10b"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "SA-MA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT88"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "MI",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "I-DA",
+            "form_a": {
+              "word": "I-DA",
+              "n_occ": 5,
+              "supports": [
+                "Tablet",
+                "Za"
+              ],
+              "ids": [
+                "NEZa1",
+                "PKZa17",
+                "PKZa18",
+                "ZA21b"
+              ],
+              "sites": [
+                "Nerokurou",
+                "Palaikastro",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "I-DA-MI",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "SYZa1"
+              ],
+              "sites": [
+                "Syme"
+              ]
+            }
+          },
+          {
+            "stem": "JA-RE",
+            "form_a": {
+              "word": "JA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH1b"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            },
+            "form_b": {
+              "word": "JA-RE-MI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT87"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "MA-I",
+            "form_a": {
+              "word": "MA-I",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa13"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            },
+            "form_b": {
+              "word": "MA-I-MI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT89"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "top_suffix_strict_clusters": [
+      {
+        "affix_a": "KU",
+        "affix_b": "MA",
+        "n_stems": 2,
+        "n_boxes": 1,
+        "stems_sample": [
+          {
+            "stem": "KU-RU",
+            "form_a": {
+              "word": "KU-RU-KU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT87"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KU-RU-MA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "TI-TI",
+            "form_a": {
+              "word": "TI-TI-KU",
+              "n_occ": 2,
+              "supports": [
+                "Tablet",
+                "Zb"
+              ],
+              "ids": [
+                "HT35",
+                "ZAZb3"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "TI-TI-MA",
+              "n_occ": 1,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "PHWc40"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "top_prefix_bare_clusters": [
+      {
+        "affix_a": "Ø",
+        "affix_b": "A",
+        "n_stems": 11,
+        "n_boxes": 55,
+        "stems_sample": [
+          {
+            "stem": "DA-RA",
+            "form_a": {
+              "word": "DA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "PH7b"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "A-DA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Zf"
+              ],
+              "ids": [
+                "KNZf31"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "KA-RU",
+            "form_a": {
+              "word": "KA-RU",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT75",
+                "HT97a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-KA-RU",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT2",
+                "HT86a",
+                "HT86b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "KI-RO",
+            "form_a": {
+              "word": "KI-RO",
+              "n_occ": 16,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT1",
+                "HT117a",
+                "HT123+124a",
+                "HT123+124b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-KI-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH4b"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            }
+          },
+          {
+            "stem": "MI-TA",
+            "form_a": {
+              "word": "MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT128a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA10b"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "PA-RA-NE",
+            "form_a": {
+              "word": "PA-RA-NE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115a",
+                "HT115b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-PA-RA-NE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT96a",
+                "HT96b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RA-NA-RE",
+            "form_a": {
+              "word": "RA-NA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT47b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-RA-NA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT1"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RI-JA",
+            "form_a": {
+              "word": "RI-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT55b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-RI-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "PH28a"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            }
+          },
+          {
+            "stem": "SA-RA₂",
+            "form_a": {
+              "word": "SA-RA₂",
+              "n_occ": 20,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT100",
+                "HT101",
+                "HT102",
+                "HT105"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "A-SA-RA₂",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT89"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "I",
+        "n_stems": 9,
+        "n_boxes": 36,
+        "stems_sample": [
+          {
+            "stem": "DA-DA",
+            "form_a": {
+              "word": "DA-DA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa11"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            },
+            "form_b": {
+              "word": "I-DA-DA",
+              "n_occ": 1,
+              "supports": [
+                "Zg"
+              ],
+              "ids": [
+                "CRZg4"
+              ],
+              "sites": [
+                "Crete"
+              ]
+            }
+          },
+          {
+            "stem": "DA-MA-TE",
+            "form_a": {
+              "word": "DA-MA-TE",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "KYZa2"
+              ],
+              "sites": [
+                "Kythera"
+              ]
+            },
+            "form_b": {
+              "word": "I-DA-MA-TE",
+              "n_occ": 2,
+              "supports": [
+                "Zf"
+              ],
+              "ids": [
+                "ARZf1",
+                "ARZf2"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            }
+          },
+          {
+            "stem": "JA-PA",
+            "form_a": {
+              "word": "JA-PA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA4a"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "I-JA-PA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa5"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            }
+          },
+          {
+            "stem": "KI-RA",
+            "form_a": {
+              "word": "KI-RA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT103",
+                "ZA8"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "I-KI-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT25a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "KU-PI",
+            "form_a": {
+              "word": "KU-PI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA14"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "I-KU-PI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH18"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          },
+          {
+            "stem": "KU-TA",
+            "form_a": {
+              "word": "KU-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "I-KU-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT35"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "QA-*118",
+            "form_a": {
+              "word": "QA-*118",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH10"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "I-QA-*118",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT131a",
+                "HT44a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RU-JA",
+            "form_a": {
+              "word": "RU-JA",
+              "n_occ": 1,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "KNWc26"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            },
+            "form_b": {
+              "word": "I-RU-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT7a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "SI",
+        "n_stems": 6,
+        "n_boxes": 15,
+        "stems_sample": [
+          {
+            "stem": "*805-MI",
+            "form_a": {
+              "word": "*805-MI",
+              "n_occ": 2,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "KHWc2054",
+                "KHWc2055"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "SI-*805-MI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH74"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          },
+          {
+            "stem": "DA-RE",
+            "form_a": {
+              "word": "DA-RE",
+              "n_occ": 7,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT10a",
+                "HT10b",
+                "HT122b",
+                "HT7a"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Khania",
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "SI-DA-RE",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT122a",
+                "HT17"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "I-SI",
+            "form_a": {
+              "word": "I-SI",
+              "n_occ": 2,
+              "supports": [
+                "Tablet",
+                "Wc"
+              ],
+              "ids": [
+                "KH9",
+                "PYRWc4"
+              ],
+              "sites": [
+                "Khania",
+                "Pyrgos"
+              ]
+            },
+            "form_b": {
+              "word": "SI-I-SI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH51"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          },
+          {
+            "stem": "KI-RA",
+            "form_a": {
+              "word": "KI-RA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT103",
+                "ZA8"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "SI-KI-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT8a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "MI-TA",
+            "form_a": {
+              "word": "MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT128a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "SI-MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT96a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "TE-TU",
+            "form_a": {
+              "word": "TE-TU",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT13",
+                "HT7a",
+                "HT85b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "SI-TE-TU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA20"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "KA",
+        "n_stems": 5,
+        "n_boxes": 10,
+        "stems_sample": [
+          {
+            "stem": "I-KA",
+            "form_a": {
+              "word": "I-KA",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT102",
+                "HT91"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KA-I-KA",
+              "n_occ": 1,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "KNWc3"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            }
+          },
+          {
+            "stem": "KU-PA",
+            "form_a": {
+              "word": "KU-PA",
+              "n_occ": 5,
+              "supports": [
+                "Tablet",
+                "Wa"
+              ],
+              "ids": [
+                "HT110a",
+                "HTWa1020",
+                "KH29",
+                "ZA11a"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Khania",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "KA-KU-PA",
+              "n_occ": 3,
+              "supports": [
+                "Tablet",
+                "Wc"
+              ],
+              "ids": [
+                "HT16",
+                "HTWc3015",
+                "HTWc3016"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "NU-TI",
+            "form_a": {
+              "word": "NU-TI",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT84",
+                "ZA9"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "KA-NU-TI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT97a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RE-RO",
+            "form_a": {
+              "word": "RE-RO",
+              "n_occ": 1,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "HTWc3012"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KA-RE-RO",
+              "n_occ": 1,
+              "supports": [
+                "Wc"
+              ],
+              "ids": [
+                "HTWc3003"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "SA-RU",
+            "form_a": {
+              "word": "SA-RU",
+              "n_occ": 6,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT123+124a",
+                "HT86a",
+                "HT86b",
+                "HT94b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KA-SA-RU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT10b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "KI",
+        "n_stems": 4,
+        "n_boxes": 6,
+        "stems_sample": [
+          {
+            "stem": "MA-RU",
+            "form_a": {
+              "word": "MA-RU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KI-MA-RU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT24a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RE-TA₂",
+            "form_a": {
+              "word": "RE-TA₂",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT125b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KI-RE-TA₂",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT129",
+                "HT85b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RE-ZA",
+            "form_a": {
+              "word": "RE-ZA",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT13",
+                "HT88",
+                "KH86"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "KI-RE-ZA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA1a"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "SA-NE",
+            "form_a": {
+              "word": "SA-NE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT53a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KI-SA-NE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH6"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "PA",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "I-KI",
+            "form_a": {
+              "word": "I-KI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT49b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "PA-I-KI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT62+73"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "JA-RE",
+            "form_a": {
+              "word": "JA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH1b"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            },
+            "form_b": {
+              "word": "PA-JA-RE",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT29",
+                "HT88",
+                "HT8b",
+                "ZA10b"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            }
+          },
+          {
+            "stem": "TA-NE",
+            "form_a": {
+              "word": "TA-NE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT135b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "PA-TA-NE",
+              "n_occ": 3,
+              "supports": [
+                "Tablet",
+                "Wa"
+              ],
+              "ids": [
+                "HT122a",
+                "HT94b",
+                "HTWa1019"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "KU",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "MA-JU",
+            "form_a": {
+              "word": "MA-JU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA9"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "KU-MA-JU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT20"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "PA-JA",
+            "form_a": {
+              "word": "PA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT41a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KU-PA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT116a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RU-MA",
+            "form_a": {
+              "word": "RU-MA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT64"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "KU-RU-MA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT115b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "MI",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "DA-RA",
+            "form_a": {
+              "word": "DA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "PH7b"
+              ],
+              "sites": [
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "MI-DA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "PKZb25"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            }
+          },
+          {
+            "stem": "KI-SA-NE",
+            "form_a": {
+              "word": "KI-SA-NE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH6"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "MI-KI-SA-NE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH1a"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            }
+          },
+          {
+            "stem": "NU-TE",
+            "form_a": {
+              "word": "NU-TE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT154ja"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "MI-NU-TE",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT106",
+                "HT86a",
+                "HT95a",
+                "HT95b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "DA",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "NA-SI",
+            "form_a": {
+              "word": "NA-SI",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "APZa2"
+              ],
+              "sites": [
+                "Apodoulou"
+              ]
+            },
+            "form_b": {
+              "word": "DA-NA-SI",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT126a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "TA-RA",
+            "form_a": {
+              "word": "TA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT89"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "DA-TA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT6a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "U-*49",
+            "form_a": {
+              "word": "U-*49",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT126a",
+                "ZA10b"
+              ],
+              "sites": [
+                "Haghia Triada",
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "DA-U-*49",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT120"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "Ø",
+        "affix_b": "PI",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "TA-JA",
+            "form_a": {
+              "word": "TA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Zd"
+              ],
+              "ids": [
+                "HTZd157+156"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "PI-TA-JA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT6a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "TA-RA",
+            "form_a": {
+              "word": "TA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT89"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "PI-TA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT96a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "TE-RI",
+            "form_a": {
+              "word": "TE-RI",
+              "n_occ": 3,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH6",
+                "HT91",
+                "PH(?)31b"
+              ],
+              "sites": [
+                "Arkhalkhori",
+                "Haghia Triada",
+                "Phaistos"
+              ]
+            },
+            "form_b": {
+              "word": "PI-TE-RI",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa11"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "top_prefix_strict_clusters": [
+      {
+        "affix_a": "A",
+        "affix_b": "JA",
+        "n_stems": 3,
+        "n_boxes": 3,
+        "stems_sample": [
+          {
+            "stem": "SA-SA-RA",
+            "form_a": {
+              "word": "A-SA-SA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "PKZa4"
+              ],
+              "sites": [
+                "Palaikastro"
+              ]
+            },
+            "form_b": {
+              "word": "JA-SA-SA-RA",
+              "n_occ": 1,
+              "supports": [
+                "Za"
+              ],
+              "ids": [
+                "IOZa16"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            }
+          },
+          {
+            "stem": "SA-SA-RA-ME",
+            "form_a": {
+              "word": "A-SA-SA-RA-ME",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "IOZb10"
+              ],
+              "sites": [
+                "Iouktas"
+              ]
+            },
+            "form_b": {
+              "word": "JA-SA-SA-RA-ME",
+              "n_occ": 7,
+              "supports": [
+                "Za",
+                "Zf"
+              ],
+              "ids": [
+                "IOZa2",
+                "IOZa6",
+                "IOZa9",
+                "PKZa27"
+              ],
+              "sites": [
+                "Iouktas",
+                "Palaikastro",
+                "Platanos"
+              ]
+            }
+          },
+          {
+            "stem": "WA-PI",
+            "form_a": {
+              "word": "A-WA-PI",
+              "n_occ": 1,
+              "supports": [
+                "Zf"
+              ],
+              "ids": [
+                "KNZf31"
+              ],
+              "sites": [
+                "Knossos"
+              ]
+            },
+            "form_b": {
+              "word": "JA-WA-PI",
+              "n_occ": 1,
+              "supports": [
+                "Zb"
+              ],
+              "ids": [
+                "PEZb7"
+              ],
+              "sites": [
+                "Petras"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "A",
+        "affix_b": "DA",
+        "n_stems": 2,
+        "n_boxes": 1,
+        "stems_sample": [
+          {
+            "stem": "SI-*118",
+            "form_a": {
+              "word": "A-SI-*118",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "KH99"
+              ],
+              "sites": [
+                "Khania"
+              ]
+            },
+            "form_b": {
+              "word": "DA-SI-*118",
+              "n_occ": 4,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT122a",
+                "HT13",
+                "HT85a",
+                "HT99b"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "TA-RE",
+            "form_a": {
+              "word": "A-TA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA8"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "DA-TA-RE",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT88"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "A",
+        "affix_b": "SI",
+        "n_stems": 2,
+        "n_boxes": 1,
+        "stems_sample": [
+          {
+            "stem": "DA-RO",
+            "form_a": {
+              "word": "A-DA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ARKH5"
+              ],
+              "sites": [
+                "Arkhalkhori"
+              ]
+            },
+            "form_b": {
+              "word": "SI-DA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "GO2r"
+              ],
+              "sites": [
+                "Gournia"
+              ]
+            }
+          },
+          {
+            "stem": "MI-TA",
+            "form_a": {
+              "word": "A-MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "ZA10b"
+              ],
+              "sites": [
+                "Zakros"
+              ]
+            },
+            "form_b": {
+              "word": "SI-MI-TA",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT96a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "affix_a": "KU",
+        "affix_b": "SA",
+        "n_stems": 2,
+        "n_boxes": 1,
+        "stems_sample": [
+          {
+            "stem": "MA-RO",
+            "form_a": {
+              "word": "KU-MA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT96a"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "SA-MA-RO",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT88"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          },
+          {
+            "stem": "RE-JU",
+            "form_a": {
+              "word": "KU-RE-JU",
+              "n_occ": 2,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT117b",
+                "HT39"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            },
+            "form_b": {
+              "word": "SA-RE-JU",
+              "n_occ": 1,
+              "supports": [
+                "Tablet"
+              ],
+              "ids": [
+                "HT20"
+              ],
+              "sites": [
+                "Haghia Triada"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "top_2sign_endings": [
+      {
+        "ending": "-NA-SI",
+        "n_stems": 6,
+        "forms": [
+          {
+            "word": "JA-SA-U-NA-KA-NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "PKZa8"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "RA-KI-TA-NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH60"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "SE-KA-NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "SYZa3"
+            ],
+            "sites": [
+              "Syme"
+            ]
+          },
+          {
+            "word": "U-MI-NA-SI",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT117a",
+              "HT28b"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "U-NA-KA-NA-SI",
+            "n_occ": 4,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "IOZa2",
+              "IOZa9",
+              "KOZa1",
+              "PKZa27"
+            ],
+            "sites": [
+              "Iouktas",
+              "Kophinas",
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "U-NA-RU-KA-NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "IOZa16"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-MI-NA",
+        "n_stems": 4,
+        "forms": [
+          {
+            "word": "A-DU-KU-MI-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA10a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "A-KU-MI-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA10a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "I-PI-NA-MI-NA",
+            "n_occ": 2,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "PKZa10",
+              "PKZa11"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "NA-*21F-NE-MI-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT115a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-DA-RA",
+        "n_stems": 3,
+        "forms": [
+          {
+            "word": "A-RU-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT28a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "JA-SI-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PH7a"
+            ],
+            "sites": [
+              "Phaistos"
+            ]
+          },
+          {
+            "word": "KU-KU-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT117a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-I-SE",
+        "n_stems": 3,
+        "forms": [
+          {
+            "word": "A-SA-SU-MA-I-SE",
+            "n_occ": 1,
+            "supports": [
+              "Wc"
+            ],
+            "ids": [
+              "GOWc1a"
+            ],
+            "sites": [
+              "Gournia"
+            ]
+          },
+          {
+            "word": "MA-KA-I-SE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA8"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "U-TA-I-SE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH7b"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-NA-TE",
+        "n_stems": 3,
+        "forms": [
+          {
+            "word": "A-TA-NA-TE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA10a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "I-KU-PA₃-NA-TU-NA-TE",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "APZa2"
+            ],
+            "sites": [
+              "Apodoulou"
+            ]
+          },
+          {
+            "word": "PI-MI-NA-TE",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "APZa2"
+            ],
+            "sites": [
+              "Apodoulou"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-PU₂-RE",
+        "n_stems": 3,
+        "forms": [
+          {
+            "word": "JA-DI-KI-TE-TE-*307-PU₂-RE",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "PKZa8"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "JA-DI-KI-TE-TE-DU-PU₂-RE",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "PKZa15"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "PA-TA-DA-DU-PU₂-RE",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "HTZb160"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-RA-ME",
+        "n_stems": 3,
+        "forms": [
+          {
+            "word": "A-SA-SA-RA-ME",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "IOZb10"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          },
+          {
+            "word": "JA-SA-SA-RA-ME",
+            "n_occ": 7,
+            "supports": [
+              "Za",
+              "Zf"
+            ],
+            "ids": [
+              "IOZa2",
+              "IOZa6",
+              "IOZa9",
+              "PKZa27"
+            ],
+            "sites": [
+              "Iouktas",
+              "Palaikastro",
+              "Platanos"
+            ]
+          },
+          {
+            "word": "SA-SA-RA-ME",
+            "n_occ": 2,
+            "supports": [
+              "Za",
+              "Zc"
+            ],
+            "ids": [
+              "KHZc106",
+              "PKZa11"
+            ],
+            "sites": [
+              "Knossos",
+              "Palaikastro"
+            ]
+          }
+        ]
+      },
+      {
+        "ending": "-SA-RA",
+        "n_stems": 3,
+        "forms": [
+          {
+            "word": "A-SA-SA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "PKZa4"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "I-MI-SA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT27a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "JA-SA-SA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "IOZa16"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          }
+        ]
+      }
+    ],
+    "top_kober_vowel_pairs": [],
+    "kober_rich_stems": [
+      {
+        "stem_plus_cons": "JA-SA-SA-RA-M[V]",
+        "consonant_row": "M",
+        "n_vowels": 2,
+        "vowels": [
+          "A",
+          "E"
+        ],
+        "forms": [
+          {
+            "word": "JA-SA-SA-RA-MA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "KNZa10"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "JA-SA-SA-RA-ME",
+            "n_occ": 7,
+            "supports": [
+              "Za",
+              "Zf"
+            ],
+            "ids": [
+              "IOZa2",
+              "IOZa6",
+              "IOZa9",
+              "PKZa27"
+            ],
+            "sites": [
+              "Iouktas",
+              "Palaikastro",
+              "Platanos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem_plus_cons": "U-TA-I-S[V]",
+        "consonant_row": "S",
+        "n_vowels": 2,
+        "vowels": [
+          "E",
+          "I"
+        ],
+        "forms": [
+          {
+            "word": "U-TA-I-SE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH7b"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "U-TA-I-SI",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH16"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "stem_plus_cons": "A-DA-R[V]",
+        "consonant_row": "R",
+        "n_vowels": 2,
+        "vowels": [
+          "A",
+          "O"
+        ],
+        "forms": [
+          {
+            "word": "A-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Zf"
+            ],
+            "ids": [
+              "KNZf31"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "A-DA-RO",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ARKH5"
+            ],
+            "sites": [
+              "Arkhalkhori"
+            ]
+          }
+        ]
+      },
+      {
+        "stem_plus_cons": "DA-TA-R[V]",
+        "consonant_row": "R",
+        "n_vowels": 2,
+        "vowels": [
+          "A",
+          "E"
+        ],
+        "forms": [
+          {
+            "word": "DA-TA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT6a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "DA-TA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT88"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "stem_plus_cons": "JA-WA-P[V]",
+        "consonant_row": "P",
+        "n_vowels": 2,
+        "vowels": [
+          "A",
+          "I"
+        ],
+        "forms": [
+          {
+            "word": "JA-WA-PA₃",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "SYZa5"
+            ],
+            "sites": [
+              "Syme"
+            ]
+          },
+          {
+            "word": "JA-WA-PI",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "PEZb7"
+            ],
+            "sites": [
+              "Petras"
+            ]
+          }
+        ]
+      },
+      {
+        "stem_plus_cons": "SI-DA-R[V]",
+        "consonant_row": "R",
+        "n_vowels": 2,
+        "vowels": [
+          "E",
+          "O"
+        ],
+        "forms": [
+          {
+            "word": "SI-DA-RE",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT122a",
+              "HT17"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "SI-DA-RO",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "GO2r"
+            ],
+            "sites": [
+              "Gournia"
+            ]
+          }
+        ]
+      },
+      {
+        "stem_plus_cons": "TA-NA-T[V]",
+        "consonant_row": "T",
+        "n_vowels": 2,
+        "vowels": [
+          "E",
+          "I"
+        ],
+        "forms": [
+          {
+            "word": "TA-NA-TE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA10a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "TA-NA-TI",
+            "n_occ": 4,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT10b",
+              "HT49a",
+              "HT7a",
+              "HT98a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      }
+    ],
+    "richest_suffix_stems": [
+      {
+        "stem": "A-TA",
+        "n_forms": 5,
+        "affixes": [
+          "*350",
+          "DE",
+          "NA",
+          "RE",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-TA-*350",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH11"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "A-TA-DE",
+            "n_occ": 1,
+            "supports": [
+              "Zf"
+            ],
+            "ids": [
+              "CR(?)Zf1"
+            ],
+            "sites": [
+              "Crete"
+            ]
+          },
+          {
+            "word": "A-TA-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA9"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "A-TA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA8"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "A-TA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH39"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "A-RI",
+        "n_forms": 4,
+        "affixes": [
+          "JA",
+          "PA",
+          "SU",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-RI-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PH28a"
+            ],
+            "sites": [
+              "Phaistos"
+            ]
+          },
+          {
+            "word": "A-RI-PA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PE2"
+            ],
+            "sites": [
+              "Petras"
+            ]
+          },
+          {
+            "word": "A-RI-SU",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT118"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "A-RI",
+            "n_occ": 3,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT141",
+              "PH6"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Phaistos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "I-DA",
+        "n_forms": 4,
+        "affixes": [
+          "A",
+          "DA",
+          "MI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "I-DA-A",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "KOZa1"
+            ],
+            "sites": [
+              "Kophinas"
+            ]
+          },
+          {
+            "word": "I-DA-DA",
+            "n_occ": 1,
+            "supports": [
+              "Zg"
+            ],
+            "ids": [
+              "CRZg4"
+            ],
+            "sites": [
+              "Crete"
+            ]
+          },
+          {
+            "word": "I-DA-MI",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "SYZa1"
+            ],
+            "sites": [
+              "Syme"
+            ]
+          },
+          {
+            "word": "I-DA",
+            "n_occ": 5,
+            "supports": [
+              "Tablet",
+              "Za"
+            ],
+            "ids": [
+              "NEZa1",
+              "PKZa17",
+              "PKZa18",
+              "ZA21b"
+            ],
+            "sites": [
+              "Nerokurou",
+              "Palaikastro",
+              "Zakros"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "JA-SA",
+        "n_forms": 4,
+        "affixes": [
+          "JA",
+          "MU",
+          "SA",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "JA-SA-JA",
+            "n_occ": 1,
+            "supports": [
+              "Zg"
+            ],
+            "ids": [
+              "KNZg55"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "JA-SA-MU",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA15a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "JA-SA-SA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "PKZa14"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "JA-SA",
+            "n_occ": 4,
+            "supports": [
+              "Tablet",
+              "Wa",
+              "Za",
+              "Zb"
+            ],
+            "ids": [
+              "IOZa12",
+              "MAZb8",
+              "PH16b",
+              "SAMWa1"
+            ],
+            "sites": [
+              "Iouktas",
+              "Malia",
+              "Phaistos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "KU-PA",
+        "n_forms": 4,
+        "affixes": [
+          "JA",
+          "RI",
+          "ZU",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "KU-PA-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT116a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "KU-PA-RI",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PE1"
+            ],
+            "sites": [
+              "Petras"
+            ]
+          },
+          {
+            "word": "KU-PA-ZU",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH5"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "KU-PA",
+            "n_occ": 5,
+            "supports": [
+              "Tablet",
+              "Wa"
+            ],
+            "ids": [
+              "HT110a",
+              "HTWa1020",
+              "KH29",
+              "ZA11a"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Khania",
+              "Zakros"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "SA-RA",
+        "n_forms": 4,
+        "affixes": [
+          "DI",
+          "ME",
+          "RA",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "SA-RA-DI",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT27a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "SA-RA-ME",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "IOZa12"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          },
+          {
+            "word": "SA-RA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT30"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "SA-RA",
+            "n_occ": 2,
+            "supports": [
+              "Tablet",
+              "Wa"
+            ],
+            "ids": [
+              "HT62+73",
+              "SAMWa1"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Samothrace"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "JA-SA-SA-RA",
+        "n_forms": 3,
+        "affixes": [
+          "MA",
+          "ME",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "JA-SA-SA-RA-MA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "KNZa10"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "JA-SA-SA-RA-ME",
+            "n_occ": 7,
+            "supports": [
+              "Za",
+              "Zf"
+            ],
+            "ids": [
+              "IOZa2",
+              "IOZa6",
+              "IOZa9",
+              "PKZa27"
+            ],
+            "sites": [
+              "Iouktas",
+              "Palaikastro",
+              "Platanos"
+            ]
+          },
+          {
+            "word": "JA-SA-SA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "IOZa16"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "A-TA-NA",
+        "n_forms": 3,
+        "affixes": [
+          "JE",
+          "TE",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-TA-NA-JE",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "THEZb6"
+            ],
+            "sites": [
+              "Thera"
+            ]
+          },
+          {
+            "word": "A-TA-NA-TE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA10a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "A-TA-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA9"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "A-DA",
+        "n_forms": 3,
+        "affixes": [
+          "RA",
+          "RO",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Zf"
+            ],
+            "ids": [
+              "KNZf31"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "A-DA-RO",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ARKH5"
+            ],
+            "sites": [
+              "Arkhalkhori"
+            ]
+          },
+          {
+            "word": "A-DA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "TY3a"
+            ],
+            "sites": [
+              "Tylissos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "A-DU",
+        "n_forms": 3,
+        "affixes": [
+          "RE",
+          "ZA",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-DU-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH4"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "A-DU-ZA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PK1"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "A-DU",
+            "n_occ": 10,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT133",
+              "HT85a",
+              "HT86a",
+              "HT88"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Khania",
+              "Tylissos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "A-RA",
+        "n_forms": 3,
+        "affixes": [
+          "JU",
+          "TU",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-RA-JU",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT109"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "A-RA-TU",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA7a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "A-RA",
+            "n_occ": 3,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ARKH1a",
+              "HT87",
+              "KH79+89"
+            ],
+            "sites": [
+              "Arkhalkhori",
+              "Haghia Triada",
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "DI-NA",
+        "n_forms": 3,
+        "affixes": [
+          "RO",
+          "U",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "DI-NA-RO",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT108"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "DI-NA-U",
+            "n_occ": 6,
+            "supports": [
+              "Tablet",
+              "Zb"
+            ],
+            "ids": [
+              "HT16",
+              "HT25a",
+              "HT9a",
+              "HT9b"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Knossos"
+            ]
+          },
+          {
+            "word": "DI-NA",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT3",
+              "KH59"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "I-JA",
+        "n_forms": 3,
+        "affixes": [
+          "PA",
+          "TE",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "I-JA-PA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "IOZa5"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          },
+          {
+            "word": "I-JA-TE",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "PHZb4"
+            ],
+            "sites": [
+              "Phaistos"
+            ]
+          },
+          {
+            "word": "I-JA",
+            "n_occ": 2,
+            "supports": [
+              "Za",
+              "Zf"
+            ],
+            "ids": [
+              "CR(?)Zf1",
+              "KNZa10"
+            ],
+            "sites": [
+              "Crete",
+              "Knossos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "JA-WA",
+        "n_forms": 3,
+        "affixes": [
+          "PA₃",
+          "PI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "JA-WA-PA₃",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "SYZa5"
+            ],
+            "sites": [
+              "Syme"
+            ]
+          },
+          {
+            "word": "JA-WA-PI",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "PEZb7"
+            ],
+            "sites": [
+              "Petras"
+            ]
+          },
+          {
+            "word": "JA-WA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "KNZa18"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "KI-DA",
+        "n_forms": 3,
+        "affixes": [
+          "RO",
+          "TA",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "KI-DA-RO",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT117a",
+              "HT47a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "KI-DA-TA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT40"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "KI-DA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT27a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      }
+    ],
+    "richest_prefix_stems": [
+      {
+        "stem": "TA-RE",
+        "n_forms": 4,
+        "affixes": [
+          "A",
+          "DA",
+          "KA",
+          "TA₂"
+        ],
+        "forms": [
+          {
+            "word": "A-TA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA8"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "DA-TA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT88"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "KA-TA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH41"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "TA₂-TA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PK1"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "SA-SA-RA-ME",
+        "n_forms": 3,
+        "affixes": [
+          "A",
+          "JA",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-SA-SA-RA-ME",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "IOZb10"
+            ],
+            "sites": [
+              "Iouktas"
+            ]
+          },
+          {
+            "word": "JA-SA-SA-RA-ME",
+            "n_occ": 7,
+            "supports": [
+              "Za",
+              "Zf"
+            ],
+            "ids": [
+              "IOZa2",
+              "IOZa6",
+              "IOZa9",
+              "PKZa27"
+            ],
+            "sites": [
+              "Iouktas",
+              "Palaikastro",
+              "Platanos"
+            ]
+          },
+          {
+            "word": "SA-SA-RA-ME",
+            "n_occ": 2,
+            "supports": [
+              "Za",
+              "Zc"
+            ],
+            "ids": [
+              "KHZc106",
+              "PKZa11"
+            ],
+            "sites": [
+              "Knossos",
+              "Palaikastro"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "DA-RA",
+        "n_forms": 3,
+        "affixes": [
+          "A",
+          "MI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Zf"
+            ],
+            "ids": [
+              "KNZf31"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "MI-DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Zb"
+            ],
+            "ids": [
+              "PKZb25"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "DA-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PH7b"
+            ],
+            "sites": [
+              "Phaistos"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "DA-RE",
+        "n_forms": 3,
+        "affixes": [
+          "NA",
+          "SI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "NA-DA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT117a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "SI-DA-RE",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT122a",
+              "HT17"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "DA-RE",
+            "n_occ": 7,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT10a",
+              "HT10b",
+              "HT122b",
+              "HT7a"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Khania",
+              "Palaikastro"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "DA-RO",
+        "n_forms": 3,
+        "affixes": [
+          "A",
+          "KI",
+          "SI"
+        ],
+        "forms": [
+          {
+            "word": "A-DA-RO",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ARKH5"
+            ],
+            "sites": [
+              "Arkhalkhori"
+            ]
+          },
+          {
+            "word": "KI-DA-RO",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT117a",
+              "HT47a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "SI-DA-RO",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "GO2r"
+            ],
+            "sites": [
+              "Gournia"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "JA-RE",
+        "n_forms": 3,
+        "affixes": [
+          "PA",
+          "TE",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "PA-JA-RE",
+            "n_occ": 4,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT29",
+              "HT88",
+              "HT8b",
+              "ZA10b"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Zakros"
+            ]
+          },
+          {
+            "word": "TE-JA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT117a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "JA-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ARKH1b"
+            ],
+            "sites": [
+              "Arkhalkhori"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "KI-RA",
+        "n_forms": 3,
+        "affixes": [
+          "I",
+          "SI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "I-KI-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT25a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "SI-KI-RA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT8a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "KI-RA",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT103",
+              "ZA8"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Zakros"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "KU-RE",
+        "n_forms": 3,
+        "affixes": [
+          "QA",
+          "QE",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "QA-KU-RE",
+            "n_occ": 1,
+            "supports": [
+              "Wc"
+            ],
+            "ids": [
+              "HTWc3017"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "QE-KU-RE",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT20"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "KU-RE",
+            "n_occ": 2,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT39",
+              "HT53b"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "MI-NA",
+        "n_forms": 3,
+        "affixes": [
+          "*118",
+          "NE",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "*118-MI-NA",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "KNZa19"
+            ],
+            "sites": [
+              "Knossos"
+            ]
+          },
+          {
+            "word": "NE-MI-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT135a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "MI-NA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH79+89"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "MI-TA",
+        "n_forms": 3,
+        "affixes": [
+          "A",
+          "SI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-MI-TA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA10b"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "SI-MI-TA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT96a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "MI-TA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT128a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "NA-SI",
+        "n_forms": 3,
+        "affixes": [
+          "DA",
+          "E",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "DA-NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT126a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "E-NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH7a"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "NA-SI",
+            "n_occ": 1,
+            "supports": [
+              "Za"
+            ],
+            "ids": [
+              "APZa2"
+            ],
+            "sites": [
+              "Apodoulou"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "PA-JA",
+        "n_forms": 3,
+        "affixes": [
+          "DI",
+          "KU",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "DI-PA-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PH7a"
+            ],
+            "sites": [
+              "Phaistos"
+            ]
+          },
+          {
+            "word": "KU-PA-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT116a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "PA-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT41a"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "RE-ZA",
+        "n_forms": 3,
+        "affixes": [
+          "DU",
+          "KI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "DU-RE-ZA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "KH20"
+            ],
+            "sites": [
+              "Khania"
+            ]
+          },
+          {
+            "word": "KI-RE-ZA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "ZA1a"
+            ],
+            "sites": [
+              "Zakros"
+            ]
+          },
+          {
+            "word": "RE-ZA",
+            "n_occ": 3,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT13",
+              "HT88",
+              "KH86"
+            ],
+            "sites": [
+              "Haghia Triada",
+              "Khania"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "RI-JA",
+        "n_forms": 3,
+        "affixes": [
+          "A",
+          "NU",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "A-RI-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "PH28a"
+            ],
+            "sites": [
+              "Phaistos"
+            ]
+          },
+          {
+            "word": "NU-RI-JA",
+            "n_occ": 1,
+            "supports": [
+              "Zc"
+            ],
+            "ids": [
+              "PKZc13"
+            ],
+            "sites": [
+              "Palaikastro"
+            ]
+          },
+          {
+            "word": "RI-JA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT55b"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      },
+      {
+        "stem": "RU-MA",
+        "n_forms": 3,
+        "affixes": [
+          "KU",
+          "RI",
+          "Ø"
+        ],
+        "forms": [
+          {
+            "word": "KU-RU-MA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT115b"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "RI-RU-MA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT118"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          },
+          {
+            "word": "RU-MA",
+            "n_occ": 1,
+            "supports": [
+              "Tablet"
+            ],
+            "ids": [
+              "HT64"
+            ],
+            "sites": [
+              "Haghia Triada"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
