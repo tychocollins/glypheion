@@ -1,0 +1,442 @@
+{
+  "schema_version": "step9a_all_surface_joint_model_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "1dc6ac3160c08566df73c06be624f947d4c440e74e4960e337938a14bdb01f5c",
+  "n_permutations": 2000,
+  "n_global_holm_tests": 10,
+  "pillar_1_hagia_triada_room_archives": {
+    "room_by_support_counts": {
+      "Casa Room 7": {
+        "Tablet": 42
+      },
+      "Casa Room 9": {
+        "Tablet": 16
+      },
+      "Casa del Lebete": {
+        "Tablet": 38
+      },
+      "Portico 11 and Room 13": {
+        "Tablet": 5,
+        "Wa": 858
+      },
+      "Villa Magazine": {
+        "Tablet": 96
+      }
+    },
+    "room_by_commodity_counts": {
+      "Casa Room 7": {
+        "VIR": 10,
+        "GRA": 13,
+        "NI": 14,
+        "CYP": 7,
+        "VIN": 5,
+        "OLE": 5,
+        "OLIV": 2
+      },
+      "Casa Room 9": {
+        "GRA": 9,
+        "NI": 6,
+        "OLE": 6,
+        "VIN": 4,
+        "OLIV": 2,
+        "VIR": 1,
+        "CYP": 1
+      },
+      "Casa del Lebete": {
+        "VIR": 3,
+        "OLIV": 2,
+        "GRA": 9,
+        "OLE": 4,
+        "NI": 3
+      },
+      "Portico 11 and Room 13": {
+        "OLE": 1
+      },
+      "Villa Magazine": {
+        "NI": 12,
+        "VIR": 11,
+        "OLE": 20,
+        "VIN": 15,
+        "CYP": 6,
+        "GRA": 17,
+        "OLIV": 5
+      }
+    },
+    "room_support_chi2": {
+      "n_objects": 1055,
+      "observed_chi2": 1022.27,
+      "null_mean_chi2": 3.96,
+      "z_score": 355.59,
+      "p_raw": 0.0005,
+      "p_holm": 0.005,
+      "verdict": "CONFIRMED"
+    },
+    "room_commodity_chi2": {
+      "n_tablet_commodity_votes": 193,
+      "observed_chi2": 28.27,
+      "null_mean_chi2": 24.01,
+      "z_score": 0.62,
+      "p_raw": 0.24088,
+      "p_holm": 0.96352,
+      "verdict": "NULL"
+    },
+    "room_vocabulary_purity": {
+      "n_recurring_ht_words": 71,
+      "observed_mean_room_purity": 0.6364,
+      "null_mean_room_purity": 0.6258,
+      "z_score": 0.33,
+      "p_raw": 0.367316,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "top_room_bridge_words": [
+      {
+        "word": "KI-RO",
+        "n_tablets": 12,
+        "rooms": {
+          "Villa Magazine": 5,
+          "Casa Room 7": 3,
+          "Casa del Lebete": 2,
+          "Portico 11 and Room 13": 1,
+          "Casa Room 9": 1
+        }
+      },
+      {
+        "word": "KU-PA3-NU",
+        "n_tablets": 6,
+        "rooms": {
+          "Portico 11 and Room 13": 2,
+          "Villa Magazine": 1,
+          "Casa Room 7": 1,
+          "Casa Room 9": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "KU-RO",
+        "n_tablets": 32,
+        "rooms": {
+          "Villa Magazine": 12,
+          "Casa Room 7": 10,
+          "Casa Room 9": 5,
+          "Casa del Lebete": 5
+        }
+      },
+      {
+        "word": "SA-RA2",
+        "n_tablets": 20,
+        "rooms": {
+          "Casa Room 7": 9,
+          "Villa Magazine": 7,
+          "Casa Room 9": 3,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "MA-DI",
+        "n_tablets": 5,
+        "rooms": {
+          "Casa Room 7": 2,
+          "Portico 11 and Room 13": 1,
+          "Villa Magazine": 1,
+          "Casa Room 9": 1
+        }
+      },
+      {
+        "word": "KI-RE-TA-NA",
+        "n_tablets": 4,
+        "rooms": {
+          "Portico 11 and Room 13": 1,
+          "Villa Magazine": 1,
+          "Casa Room 7": 1,
+          "Casa Room 9": 1
+        }
+      },
+      {
+        "word": "KA-PA",
+        "n_tablets": 6,
+        "rooms": {
+          "Casa Room 7": 3,
+          "Villa Magazine": 2,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "DA-RE",
+        "n_tablets": 5,
+        "rooms": {
+          "Villa Magazine": 3,
+          "Casa Room 7": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "*306-TU",
+        "n_tablets": 4,
+        "rooms": {
+          "Villa Magazine": 2,
+          "Casa Room 9": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "DA-RI-DA",
+        "n_tablets": 4,
+        "rooms": {
+          "Casa Room 7": 2,
+          "Villa Magazine": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "DA-SI-*118",
+        "n_tablets": 4,
+        "rooms": {
+          "Casa Room 7": 2,
+          "Villa Magazine": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "QA-*310-I",
+        "n_tablets": 4,
+        "rooms": {
+          "Villa Magazine": 2,
+          "Casa Room 7": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "*21F-TU-NE",
+        "n_tablets": 3,
+        "rooms": {
+          "Villa Magazine": 1,
+          "Casa Room 7": 1,
+          "Casa Room 9": 1
+        }
+      },
+      {
+        "word": "A-SE",
+        "n_tablets": 3,
+        "rooms": {
+          "Villa Magazine": 1,
+          "Casa Room 7": 1,
+          "Casa del Lebete": 1
+        }
+      },
+      {
+        "word": "QA-QA-RU",
+        "n_tablets": 3,
+        "rooms": {
+          "Casa Room 7": 1,
+          "Casa Room 9": 1,
+          "Casa del Lebete": 1
+        }
+      }
+    ],
+    "top_room_locked_words": [
+      {
+        "word": "DI-NA-U",
+        "n_tablets": 4,
+        "room": "Villa Magazine"
+      },
+      {
+        "word": "MI-NU-TE",
+        "n_tablets": 4,
+        "room": "Casa Room 7"
+      },
+      {
+        "word": "SA-RO",
+        "n_tablets": 4,
+        "room": "Villa Magazine"
+      },
+      {
+        "word": "DI-DE-RU",
+        "n_tablets": 3,
+        "room": "Casa Room 7"
+      },
+      {
+        "word": "SA-MA",
+        "n_tablets": 3,
+        "room": "Villa Magazine"
+      }
+    ]
+  },
+  "pillar_2_physical_glyph_geometry": {
+    "n_surfaces_analyzed": 736,
+    "n_glyphs_measured": 12524,
+    "commodity_ideogram_vs_phonetic_height": {
+      "n_a": 1433,
+      "n_b": 6681,
+      "mean_a": 1.1045,
+      "mean_b": 1.0177,
+      "median_a": 1.0889,
+      "median_b": 1.0066,
+      "observed_diff": 0.0868,
+      "null_mean_diff": -0.0,
+      "z_score": 18.09,
+      "p_raw": 0.0005,
+      "p_holm": 0.005,
+      "verdict": "CONFIRMED"
+    },
+    "opening_header_vs_body_height": {
+      "n_a": 1598,
+      "n_b": 5083,
+      "mean_a": 1.0126,
+      "mean_b": 1.0193,
+      "median_a": 1.0,
+      "median_b": 1.0101,
+      "observed_diff": -0.0068,
+      "null_mean_diff": 0.0001,
+      "z_score": -1.5,
+      "p_raw": 0.935032,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "whole_numeral_vs_fraction_height": {
+      "n_a": 2984,
+      "n_b": 741,
+      "mean_a": 0.8871,
+      "mean_b": 0.8319,
+      "median_a": 0.9032,
+      "median_b": 0.8308,
+      "observed_diff": 0.0552,
+      "null_mean_diff": 0.0002,
+      "z_score": 5.51,
+      "p_raw": 0.0005,
+      "p_holm": 0.005,
+      "verdict": "CONFIRMED"
+    },
+    "kuro_kiro_operator_vs_body_height": {
+      "n_a": 224,
+      "n_b": 5083,
+      "mean_a": 1.0234,
+      "mean_b": 1.0193,
+      "median_a": 1.0184,
+      "median_b": 1.0101,
+      "observed_diff": 0.004,
+      "null_mean_diff": 0.0,
+      "z_score": 0.36,
+      "p_raw": 0.713143,
+      "p_holm": 1.0,
+      "verdict": "NULL"
+    },
+    "unsolved_logogram_physical_heights": {
+      "*304": {
+        "n_boxes": 52,
+        "mean_rel_h": 1.0614,
+        "median_rel_h": 1.057
+      },
+      "*305": {
+        "n_boxes": 36,
+        "mean_rel_h": 1.1013,
+        "median_rel_h": 1.0618
+      },
+      "*307": {
+        "n_boxes": 11,
+        "mean_rel_h": 0.9831,
+        "median_rel_h": 1.0
+      },
+      "*308": {
+        "n_boxes": 24,
+        "mean_rel_h": 1.0483,
+        "median_rel_h": 1.0696
+      },
+      "*301": {
+        "n_boxes": 62,
+        "mean_rel_h": 1.0675,
+        "median_rel_h": 1.0393
+      }
+    }
+  },
+  "pillar_3_chronological_stratigraphy": {
+    "era_by_support_counts": {
+      "NEO_PALATIAL_LM": {
+        "Tablet": 296,
+        "Wa": 871,
+        "NonClay_Other": 65,
+        "Wc": 108
+      },
+      "OLD_PALACE_MM": {
+        "Tablet": 13,
+        "Wc": 13,
+        "NonClay_Other": 15,
+        "Wa": 3
+      }
+    },
+    "era_support_chi2": {
+      "n_dated_objects": 1384,
+      "observed_chi2": 109.4,
+      "null_mean_chi2": 3.04,
+      "z_score": 41.82,
+      "p_raw": 0.0005,
+      "p_holm": 0.005,
+      "verdict": "CONFIRMED"
+    },
+    "cross_era_sign_continuity_spearman": {
+      "n_vocab_signs": 100,
+      "observed_rho": 0.5623,
+      "null_mean_rho": 0.002,
+      "z_score": 5.58,
+      "p_raw": 0.0005,
+      "p_holm": 0.005,
+      "verdict": "CONFIRMED"
+    },
+    "mm_unique_words": 27,
+    "lm_unique_words": 538,
+    "chronological_survivor_words_mm_to_lm": [
+      "A-RI",
+      "A-TA-I-*301-WA-JA",
+      "DI-NA-U",
+      "JA-SA",
+      "SA-RA"
+    ]
+  },
+  "pillar_4_multiscript_surface_graph": {
+    "archival_clay_vs_seal_ritual_numeric_rate": {
+      "n_a": 6434,
+      "n_b": 252,
+      "mean_a": 0.5664,
+      "mean_b": 0.004,
+      "median_a": 1.0,
+      "median_b": 0.0,
+      "observed_diff": 0.5624,
+      "null_mean_diff": 0.0,
+      "z_score": 17.64,
+      "p_raw": 0.0005,
+      "p_holm": 0.005,
+      "verdict": "CONFIRMED"
+    },
+    "corpus_surface_profiles": {
+      "CHIC_Archives": {
+        "n_records": 138,
+        "numeric_rate": 0.2826,
+        "fraction_rate": 0.0
+      },
+      "CHIC_Seals": {
+        "n_records": 193,
+        "numeric_rate": 0.0,
+        "fraction_rate": 0.0
+      },
+      "LinearA_Tablets": {
+        "n_records": 464,
+        "numeric_rate": 0.7694,
+        "fraction_rate": 0.2909
+      },
+      "LinearA_Stone_Za": {
+        "n_records": 59,
+        "numeric_rate": 0.0169,
+        "fraction_rate": 0.0
+      },
+      "LinearB_Tablets": {
+        "n_records": 5832,
+        "numeric_rate": 0.5569,
+        "fraction_rate": 0.0043
+      },
+      "CyproMinoan_Lexicon": {
+        "n_lexicon_words": 379,
+        "mean_word_signs": 3.137
+      }
+    }
+  }
+}

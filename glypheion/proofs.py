@@ -537,6 +537,25 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "b3_prefix_slot_verdict": ab["b3_tablet_body_numeric_slot_agreement"]["verdict"],
         }
 
+    if dest_name == "31_step9a_all_surface_joint_model.json":
+        p1 = data["pillar_1_hagia_triada_room_archives"]
+        p2 = data["pillar_2_physical_glyph_geometry"]
+        p3 = data["pillar_3_chronological_stratigraphy"]
+        p4 = data["pillar_4_multiscript_surface_graph"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "ht_room_support_verdict": p1["room_support_chi2"]["verdict"],
+            "ht_room_commodity_verdict": p1["room_commodity_chi2"]["verdict"],
+            "ht_room_vocab_purity_verdict": p1["room_vocabulary_purity"]["verdict"],
+            "glyph_comm_vs_phon_verdict": p2["commodity_ideogram_vs_phonetic_height"]["verdict"],
+            "glyph_hdr_vs_body_verdict": p2["opening_header_vs_body_height"]["verdict"],
+            "glyph_num_vs_frac_verdict": p2["whole_numeral_vs_fraction_height"]["verdict"],
+            "glyph_op_vs_body_verdict": p2["kuro_kiro_operator_vs_body_height"]["verdict"],
+            "era_support_verdict": p3["era_support_chi2"]["verdict"],
+            "era_sign_continuity_verdict": p3["cross_era_sign_continuity_spearman"]["verdict"],
+            "multiscript_archival_verdict": p4["archival_clay_vs_seal_ritual_numeric_rate"]["verdict"],
+        }
+
     return {}
 
 
@@ -1100,6 +1119,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-targeted-contexts",
         "figure": None,
         "test_suite": "tests/test_targeted_context_audit.py",
+    },
+    {
+        "phase": "Step 9A (All-Surface Joint Model)",
+        "source": "data/processed/step9a_all_surface_joint_model.json",
+        "dest": "31_step9a_all_surface_joint_model.json",
+        "title": "Step 9A All-Surface Joint Model (Hagia Triada Room Archives, 3,086 Carved Glyph Surfaces, MM/LM Chronology & 4-Script Graph)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-all-surface",
+        "figure": None,
+        "test_suite": "tests/test_all_surface_joint_model.py",
+    },
+    {
+        "phase": "Step 9A (All-Surface Joint Model TXT)",
+        "source": "outputs/step9a_all_surface_joint_model.txt",
+        "dest": "31_step9a_all_surface_joint_model.txt",
+        "title": "Plain-Text Step 9A All-Surface Joint Model Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-all-surface",
+        "figure": None,
+        "test_suite": "tests/test_all_surface_joint_model.py",
     },
 ]
 

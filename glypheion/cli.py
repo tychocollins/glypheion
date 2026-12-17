@@ -1018,6 +1018,21 @@ def audit_targeted_contexts_cmd(
     console.print(format_targeted_context_report(report), markup=False)
 
 
+@app.command("audit-all-surface")
+def audit_all_surface_cmd(
+    n_permutations: int = typer.Option(2000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20262800, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 9A Unsupervised All-Surface Joint Model (Rooms + Carved Glyph Geometry + Chronology + 4 Scripts)."""
+    from glypheion.all_surface_joint_model import (
+        format_all_surface_report,
+        run_all_surface_joint_model,
+    )
+
+    report = run_all_surface_joint_model(n_permutations=n_permutations, seed=seed)
+    console.print(format_all_surface_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

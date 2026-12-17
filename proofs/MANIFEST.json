@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T05:32:53Z",
+  "generated_utc": "2026-12-17T05:39:57Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 56,
-  "total_bytes": 2592353,
+  "total_proof_files": 58,
+  "total_bytes": 2607504,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -1069,6 +1069,44 @@
       "reproduce_command": "glypheion audit-targeted-contexts",
       "figure": null,
       "test_suite": "tests/test_targeted_context_audit.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 9A (All-Surface Joint Model)",
+      "file": "31_step9a_all_surface_joint_model.json",
+      "source_path": "data/processed/step9a_all_surface_joint_model.json",
+      "title": "Step 9A All-Surface Joint Model (Hagia Triada Room Archives, 3,086 Carved Glyph Surfaces, MM/LM Chronology & 4-Script Graph)",
+      "status": "AUDITED",
+      "bytes": 9882,
+      "sha256": "cfc690916204d9501028144787bce5aa339fe725a89da2ebdc20f5c64ad57d82",
+      "reproduce_command": "glypheion audit-all-surface",
+      "figure": null,
+      "test_suite": "tests/test_all_surface_joint_model.py",
+      "headline_metrics": {
+        "config_sha256": "1dc6ac3160c08566",
+        "ht_room_support_verdict": "CONFIRMED",
+        "ht_room_commodity_verdict": "NULL",
+        "ht_room_vocab_purity_verdict": "NULL",
+        "glyph_comm_vs_phon_verdict": "CONFIRMED",
+        "glyph_hdr_vs_body_verdict": "NULL",
+        "glyph_num_vs_frac_verdict": "CONFIRMED",
+        "glyph_op_vs_body_verdict": "NULL",
+        "era_support_verdict": "CONFIRMED",
+        "era_sign_continuity_verdict": "CONFIRMED",
+        "multiscript_archival_verdict": "CONFIRMED"
+      }
+    },
+    {
+      "phase": "Step 9A (All-Surface Joint Model TXT)",
+      "file": "31_step9a_all_surface_joint_model.txt",
+      "source_path": "outputs/step9a_all_surface_joint_model.txt",
+      "title": "Plain-Text Step 9A All-Surface Joint Model Report",
+      "status": "AUDITED",
+      "bytes": 5269,
+      "sha256": "1342e0d58ac9d422edf0a437b362bf5b027ad68043b47462f312a96621affccd",
+      "reproduce_command": "glypheion audit-all-surface",
+      "figure": null,
+      "test_suite": "tests/test_all_surface_joint_model.py",
       "headline_metrics": {}
     }
   ]

@@ -64,6 +64,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 8B (LA <-> LB Alignment TXT) | [`29_step8b_la_lb_alignment.txt`](./29_step8b_la_lb_alignment.txt) — Plain-Text Step 8B Null-Calibrated Linear A <-> Linear B Alignment Report | `AUDITED` | `80a5cb222dc6` | 5.9 KB | `glypheion audit-la-lb-alignment` |
 | Step 8C (Targeted Context Audit) | [`30_step8c_targeted_context_audit.json`](./30_step8c_targeted_context_audit.json) — Step 8C Targeted Audit of Knossos CRETE_ONLY Matches & Step 8A Strict Prefix-Swap Pairs | `AUDITED` | `41131cf0f20c` | 37.1 KB | `glypheion audit-targeted-contexts` |
 | Step 8C (Targeted Context Audit TXT) | [`30_step8c_targeted_context_audit.txt`](./30_step8c_targeted_context_audit.txt) — Plain-Text Step 8C Targeted Context & Prefix-Swap Audit Report | `AUDITED` | `9e823945c5e7` | 5.5 KB | `glypheion audit-targeted-contexts` |
+| Step 9A (All-Surface Joint Model) | [`31_step9a_all_surface_joint_model.json`](./31_step9a_all_surface_joint_model.json) — Step 9A All-Surface Joint Model (Hagia Triada Room Archives, 3,086 Carved Glyph Surfaces, MM/LM Chronology & 4-Script Graph) | `AUDITED` | `cfc690916204` | 9.7 KB | `glypheion audit-all-surface` |
+| Step 9A (All-Surface Joint Model TXT) | [`31_step9a_all_surface_joint_model.txt`](./31_step9a_all_surface_joint_model.txt) — Plain-Text Step 9A All-Surface Joint Model Report | `AUDITED` | `1342e0d58ac9` | 5.1 KB | `glypheion audit-all-surface` |
 
 ## How to Verify Integrity
 

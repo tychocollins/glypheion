@@ -1,0 +1,63 @@
+================================================================================================
+GLYPHEION STEP 9A: ALL-SURFACE JOINT MODEL (ROOMS + CARVED GLYPH GEOMETRY + CHRONOLOGY + 4 SCRIPTS)
+Config SHA-256: 1dc6ac3160c08566df73c06be624f947d4c440e74e4960e337938a14bdb01f5c | N=2000 | Holm M=10
+================================================================================================
+
+1. PILLAR 1: INTRA-PALACE ROOM ARCHIVES INSIDE HAGIA TRIADA (5 EXCAVATED ROOMS)
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] Room x Support (n=1055): chi2=1022.27 vs null 3.96 (z=+355.59, p_h=0.0050)
+  [NULL      ] Room x Commodity (n=193): chi2=28.27 vs null 24.01 (z=+0.62, p_h=0.9635)
+  [NULL      ] Room x Recurring Vocab Purity (n=71 words): obs=0.6364 vs null 0.6258 (z=+0.33, p_h=1.0000)
+    Casa Room 7              | sups={'Tablet': 42} | tab_comms={'VIR': 10, 'GRA': 13, 'NI': 14, 'CYP': 7, 'VIN': 5, 'OLE': 5, 'OLIV': 2}
+    Casa Room 9              | sups={'Tablet': 16} | tab_comms={'GRA': 9, 'NI': 6, 'OLE': 6, 'VIN': 4, 'OLIV': 2, 'VIR': 1, 'CYP': 1}
+    Casa del Lebete          | sups={'Tablet': 38} | tab_comms={'VIR': 3, 'OLIV': 2, 'GRA': 9, 'OLE': 4, 'NI': 3}
+    Portico 11 and Room 13   | sups={'Tablet': 5, 'Wa': 858} | tab_comms={'OLE': 1}
+    Villa Magazine           | sups={'Tablet': 96} | tab_comms={'NI': 12, 'VIR': 11, 'OLE': 20, 'VIN': 15, 'CYP': 6, 'GRA': 17, 'OLIV': 5}
+  Top Room-Locked HT Words (>=3 tablets in 1 room):
+    DI-NA-U        | 4 tablets -> Villa Magazine
+    MI-NU-TE       | 4 tablets -> Casa Room 7
+    SA-RO          | 4 tablets -> Villa Magazine
+    DI-DE-RU       | 3 tablets -> Casa Room 7
+    SA-MA          | 3 tablets -> Villa Magazine
+  Top Multi-Room HT Bridge Words:
+    KI-RO          | 12 tablets -> {'Villa Magazine': 5, 'Casa Room 7': 3, 'Casa del Lebete': 2, 'Portico 11 and Room 13': 1, 'Casa Room 9': 1}
+    KU-PA3-NU      | 6 tablets -> {'Portico 11 and Room 13': 2, 'Villa Magazine': 1, 'Casa Room 7': 1, 'Casa Room 9': 1, 'Casa del Lebete': 1}
+    KU-RO          | 32 tablets -> {'Villa Magazine': 12, 'Casa Room 7': 10, 'Casa Room 9': 5, 'Casa del Lebete': 5}
+    SA-RA2         | 20 tablets -> {'Casa Room 7': 9, 'Villa Magazine': 7, 'Casa Room 9': 3, 'Casa del Lebete': 1}
+    MA-DI          | 5 tablets -> {'Casa Room 7': 2, 'Portico 11 and Room 13': 1, 'Villa Magazine': 1, 'Casa Room 9': 1}
+    KI-RE-TA-NA    | 4 tablets -> {'Portico 11 and Room 13': 1, 'Villa Magazine': 1, 'Casa Room 7': 1, 'Casa Room 9': 1}
+    KA-PA          | 6 tablets -> {'Casa Room 7': 3, 'Villa Magazine': 2, 'Casa del Lebete': 1}
+    DA-RE          | 5 tablets -> {'Villa Magazine': 3, 'Casa Room 7': 1, 'Casa del Lebete': 1}
+
+2. PILLAR 2: PHYSICAL CARVED GLYPH GEOMETRY (736 SURFACES, 12524 GLYPHS)
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] Commodity Ideogram vs Phonetic rel_h  : 1.105 (n=1433) vs 1.018 (n=6681) (z=+18.09, p_h=0.0050)
+  [NULL      ] Opening Header (w0) vs Body rel_h     : 1.013 (n=1598) vs 1.019 (n=5083) (z= -1.50, p_h=1.0000)
+  [CONFIRMED ] Whole Numeral vs Fraction rel_h       : 0.887 (n=2984) vs 0.832 (n=741) (z= +5.51, p_h=0.0050)
+  [NULL      ] KU-RO/KI-RO Operator vs Body rel_h    : 1.023 (n=224) vs 1.019 (n=5083) (z= +0.36, p_h=1.0000)
+  Unsolved Step-7B Logograms Physical Height (rel_h, tablet median = 1.000):
+    *304   | n= 52 | mean_rel_h=1.0614 | med_rel_h=1.057
+    *305   | n= 36 | mean_rel_h=1.1013 | med_rel_h=1.0618
+    *307   | n= 11 | mean_rel_h=0.9831 | med_rel_h=1.0
+    *308   | n= 24 | mean_rel_h=1.0483 | med_rel_h=1.0696
+    *301   | n= 62 | mean_rel_h=1.0675 | med_rel_h=1.0393
+
+3. PILLAR 3: CHRONOLOGICAL STRATIGRAPHY (OLD PALACE MM vs NEO-PALATIAL LM)
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] Era x Support (n=1384): chi2=109.4 vs null 3.04 (z=+41.82, p_h=0.0050)
+  [CONFIRMED ] Cross-Era Sign Continuity (n=100 signs): rho=+0.5623 vs null +0.0020 (z=+5.58, p_h=0.0050)
+    NEO_PALATIAL_LM   : {'Tablet': 296, 'Wa': 871, 'NonClay_Other': 65, 'Wc': 108}
+    OLD_PALACE_MM     : {'Tablet': 13, 'Wc': 13, 'NonClay_Other': 15, 'Wa': 3}
+  MM -> LM Survivor Words (5): ['A-RI', 'A-TA-I-*301-WA-JA', 'DI-NA-U', 'JA-SA', 'SA-RA']
+
+4. PILLAR 4: MULTI-SCRIPT ALL-SURFACE OPERATOR GRAPH (CHIC + LA + LB + CM)
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] Archival Clay vs Seals/Ritual Numeric Rate: 56.6% (n=6434) vs 0.4% (n=252) (z=+17.64, p_h=0.0050)
+    CHIC_Archives         : {'n_records': 138, 'numeric_rate': 0.2826, 'fraction_rate': 0.0}
+    CHIC_Seals            : {'n_records': 193, 'numeric_rate': 0.0, 'fraction_rate': 0.0}
+    LinearA_Tablets       : {'n_records': 464, 'numeric_rate': 0.7694, 'fraction_rate': 0.2909}
+    LinearA_Stone_Za      : {'n_records': 59, 'numeric_rate': 0.0169, 'fraction_rate': 0.0}
+    LinearB_Tablets       : {'n_records': 5832, 'numeric_rate': 0.5569, 'fraction_rate': 0.0043}
+    CyproMinoan_Lexicon   : {'n_lexicon_words': 379, 'mean_word_signs': 3.137}
+
+================================================================================================
