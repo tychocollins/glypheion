@@ -48,6 +48,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 6B (Morphological Splits TXT) | [`21_morphological_splits_audit.txt`](./21_morphological_splits_audit.txt) — Plain-Text Step 6B Systematic Morphological Split & Affix Audit Report | `AUDITED` | `e8877e4b3b0a` | 8.9 KB | `glypheion audit-morphological-splits` |
 | Step 6C (Rosters, Titles & Windows) | [`22_step6c_rosters_titles_windows.json`](./22_step6c_rosters_titles_windows.json) — Step 6C Roster Names vs. Admin Titles, Borderline Context-Window & Corpus-Wide RA2 Audit | `AUDITED` | `ce4296ee3fb4` | 56.2 KB | `glypheion audit-rosters-and-windows` |
 | Step 6C (Rosters, Titles & Windows TXT) | [`22_step6c_rosters_titles_windows.txt`](./22_step6c_rosters_titles_windows.txt) — Plain-Text Step 6C Roster Names vs. Admin Titles & Context-Window Audit Report | `AUDITED` | `239c6e7d0d00` | 5.0 KB | `glypheion audit-rosters-and-windows` |
+| Step 6D (Neighborhood Frames) | [`23_step6d_neighborhood_frames.json`](./23_step6d_neighborhood_frames.json) — Step 6D Compound/Bridge Ordered Bigram Frames, Header->Body Locks & Local-vs-Cross-Palace Body Audit | `AUDITED` | `3aafa230919a` | 32.0 KB | `glypheion audit-neighborhood-frames` |
+| Step 6D (Neighborhood Frames TXT) | [`23_step6d_neighborhood_frames.txt`](./23_step6d_neighborhood_frames.txt) — Plain-Text Step 6D Compound/Bridge Neighborhood Frames & Quantity Audit Report | `AUDITED` | `f55068a9be8c` | 6.4 KB | `glypheion audit-neighborhood-frames` |
 
 ## How to Verify Integrity
 

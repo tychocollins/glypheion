@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T04:02:46Z",
+  "generated_utc": "2026-12-17T04:08:38Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 40,
-  "total_bytes": 2138993,
+  "total_proof_files": 42,
+  "total_bytes": 2178388,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -772,6 +772,40 @@
       "reproduce_command": "glypheion audit-rosters-and-windows",
       "figure": null,
       "test_suite": "tests/test_roster_titles_and_windows.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 6D (Neighborhood Frames)",
+      "file": "23_step6d_neighborhood_frames.json",
+      "source_path": "data/processed/step6d_neighborhood_frames.json",
+      "title": "Step 6D Compound/Bridge Ordered Bigram Frames, Header->Body Locks & Local-vs-Cross-Palace Body Audit",
+      "status": "AUDITED",
+      "bytes": 32791,
+      "sha256": "3aafa230919aacc4064c1ad70054aa6b02dc98e4351200c5ef1fbf9814d6dbac",
+      "reproduce_command": "glypheion audit-neighborhood-frames",
+      "figure": null,
+      "test_suite": "tests/test_neighborhood_frames.py",
+      "headline_metrics": {
+        "config_sha256": "cd1fc866664e6cc1",
+        "ordered_bigrams_obs": 11,
+        "ordered_bigrams_z": 2.18,
+        "ordered_bigrams_verdict": "NULL",
+        "header_body_obs": 3,
+        "header_body_z": 0.33,
+        "header_body_verdict": "NULL"
+      }
+    },
+    {
+      "phase": "Step 6D (Neighborhood Frames TXT)",
+      "file": "23_step6d_neighborhood_frames.txt",
+      "source_path": "outputs/step6d_neighborhood_frames.txt",
+      "title": "Plain-Text Step 6D Compound/Bridge Neighborhood Frames & Quantity Audit Report",
+      "status": "AUDITED",
+      "bytes": 6604,
+      "sha256": "f55068a9be8c17295d30c9eb9e685795eeb7c1eef202debd5654c76f98a2c08a",
+      "reproduce_command": "glypheion audit-neighborhood-frames",
+      "figure": null,
+      "test_suite": "tests/test_neighborhood_frames.py",
       "headline_metrics": {}
     }
   ]

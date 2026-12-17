@@ -404,6 +404,19 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "ra2_type_ht_z": ra2["type_level_ht_test"]["z_score"],
         }
 
+    if dest_name == "23_step6d_neighborhood_frames.json":
+        p1 = data["pillar_1_ordered_bigram_frames"]
+        p3 = data["pillar_3_header_to_body_frames"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "ordered_bigrams_obs": p1["ordered_bigram_types_test"]["observed_recurring_bigrams"],
+            "ordered_bigrams_z": p1["ordered_bigram_types_test"]["z_score"],
+            "ordered_bigrams_verdict": p1["ordered_bigram_types_test"]["verdict"],
+            "header_body_obs": p3["observed_recurring_pairs"],
+            "header_body_z": p3["z_score"],
+            "header_body_verdict": p3["verdict"],
+        }
+
     return {}
 
 
@@ -807,6 +820,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-rosters-and-windows",
         "figure": None,
         "test_suite": "tests/test_roster_titles_and_windows.py",
+    },
+    {
+        "phase": "Step 6D (Neighborhood Frames)",
+        "source": "data/processed/step6d_neighborhood_frames.json",
+        "dest": "23_step6d_neighborhood_frames.json",
+        "title": "Step 6D Compound/Bridge Ordered Bigram Frames, Header->Body Locks & Local-vs-Cross-Palace Body Audit",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-neighborhood-frames",
+        "figure": None,
+        "test_suite": "tests/test_neighborhood_frames.py",
+    },
+    {
+        "phase": "Step 6D (Neighborhood Frames TXT)",
+        "source": "outputs/step6d_neighborhood_frames.txt",
+        "dest": "23_step6d_neighborhood_frames.txt",
+        "title": "Plain-Text Step 6D Compound/Bridge Neighborhood Frames & Quantity Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-neighborhood-frames",
+        "figure": None,
+        "test_suite": "tests/test_neighborhood_frames.py",
     },
 ]
 

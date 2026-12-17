@@ -1,0 +1,59 @@
+==============================================================================================
+GLYPHEION STEP 6D: COMPOUND/BRIDGE NEIGHBORHOOD FRAMES & LOCAL VS. CROSS-PALACE AUDIT
+Config SHA-256: cd1fc866664e6cc181bdd6fbd60af13928195230228ce1861017ce413bd20ede | N=1000 shuffles
+==============================================================================================
+
+1. PILLAR 1: ORDERED WORD-TO-WORD BIGRAM FRAMES (WITHIN-TABLET ORDER SHUFFLE NULL)
+----------------------------------------------------------------------------------------------
+  [NULL      ] Recurring Ordered Bigrams (217 tabs): obs=11 vs null 6.4 +/- 2.11 (z=+2.18, p_h=0.0579)
+  [SUGGESTIVE] Ordered Bigram Total Weight: obs=24 vs null 13.27 +/- 4.36 (z=+2.46, p_h=0.0480)
+  Top Recurring Ordered Frames (`W1 -> W2`):
+    DA-ME -> MI-NU-TE            faces=3 obj=2 | [LOCAL_ROSTER_ENTITY -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 3}
+    *28B-NU-MA-RE -> SI-PI-KI    faces=3 obj=3 | [UNRESOLVED_OR_MIXED -> UNRESOLVED_OR_MIXED] | sites={'Zakros': 3}
+    KU-RO -> SA-RA₂              faces=2 obj=2 | [ADMIN_OPERATOR -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+    KA-PA -> SA-RA₂              faces=2 obj=2 | [ADMIN_HEADER_OR_TITLE -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+    KI-RI-TA₂ -> SA-RA₂          faces=2 obj=2 | [SPARSE -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+    DA-RE -> KU-RO               faces=2 obj=2 | [LOCAL_ROSTER_ENTITY -> ADMIN_OPERATOR] | sites={'Haghia Triada': 2}
+    KU-RO -> KI-RO               faces=2 obj=1 | [ADMIN_OPERATOR -> ADMIN_OPERATOR] | sites={'Haghia Triada': 2}
+    KU-NI-SU -> SA-RU            faces=2 obj=1 | [LOCAL_ROSTER_ENTITY -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+    A-KA-RU -> KU-NI-SU          faces=2 obj=1 | [ADMIN_HEADER_OR_TITLE -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+    KU-NI-SU -> DI-DE-RU         faces=2 obj=1 | [LOCAL_ROSTER_ENTITY -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+    DI-DE-RU -> QE-RA₂-U         faces=2 obj=1 | [LOCAL_ROSTER_ENTITY -> LOCAL_ROSTER_ENTITY] | sites={'Haghia Triada': 2}
+  Spotlight Compound & Bridge Neighborhoods:
+    A-SE-RE-ZA       ( 1x, SPARSE) | rec_frames=none | headers={} | prev={} | next={'DA-I': 1}
+    KU-PA₃-RI-JA     ( 1x, SPARSE) | rec_frames=none | headers={'KI-MA-RU': 1} | prev={} | next={'KI-MA-RU': 1}
+    A-RA-JU-U-DE-ZA  ( 1x, SPARSE) | rec_frames=none | headers={'JE-DI': 1} | prev={'*306-KI-TA₂': 1} | next={'QA-QA-RU': 1}
+    RE-ZA            ( 3x, CROSS_PALACE_BODY_ENTITY) | rec_frames=none | headers={'KA-U-DE-TA': 1, 'A-DU': 1} | prev={'KA-U-DE-TA': 1, 'A-DU': 1} | next={'TE-TU': 1, 'KI-KI-NA': 1, 'PI-NU': 1}
+    DA-RE            ( 7x, LOCAL_ROSTER_ENTITY) | rec_frames=['DA-RE -> KU-RO'] | headers={'KU-NI-SU': 1, 'U-TI': 1, 'JE-DI': 1, 'QE-TI': 1, 'A-DU': 1} | prev={'SA-MA': 1, 'U-TI': 1, 'QA-QA-RU': 1, 'TA-NA-TI': 1, 'TE-KE': 1} | next={'KU-RO': 2, 'U-*325-ZA': 1, 'TA-RI-NA': 1, 'TE-TU': 1}
+    A-SE             ( 4x, CROSS_PALACE_BODY_ENTITY) | rec_frames=none | headers={'GRA-PA₃': 1, 'PA₃-NI-NA': 1} | prev={'KI-DI-NI': 1, 'A-SA-MU-NE': 1} | next={'QA-RE-TO': 1, 'RI-SU-MA': 1, 'SA-RA₂': 1, 'A-TA-I-*301-DE-KA': 1}
+    PA-JA-RE         ( 4x, CROSS_PALACE_BODY_ENTITY) | rec_frames=none | headers={'RU-MA-TA': 1, 'A-DU': 1, 'SU-PU₂-*188': 1, 'WA-*362': 1} | prev={'RU-MA-TA': 1, 'KU-PA₃-NU': 1, 'KA-PA': 1, 'RA₂-RO-RE': 1} | next={'DI-JA-I': 1, 'SA-MA-RO': 1, 'KA-KU-NE-TE': 1}
+    SA-MA            ( 4x, CROSS_PALACE_BODY_ENTITY) | rec_frames=none | headers={'KU-NI-SU': 1, 'WA-DU-NI-MI': 1, 'WA-*362': 1} | prev={'KU-NI-SU': 1, 'DA-KI': 1, 'MA-KI-DE-TE': 1} | next={'DA-RE': 1, 'DI-KA-KI': 1, 'PA₃-NI-NA': 1, 'A-DE': 1}
+    A-DU             (10x, UNRESOLVED_OR_MIXED) | rec_frames=none | headers={'A-KA-RU': 1, 'ZA-*321': 1} | prev={'QA-RA₂-WA': 1, 'NE-KI': 1} | next={'DA-RI-DA': 1, 'DA-ME': 1, 'RE-ZA': 1, 'SA-RU': 1, 'SA-RA₂': 1}
+    KU-PA            ( 5x, UNRESOLVED_OR_MIXED) | rec_frames=none | headers={'SI-DU-*34-KU-MI': 1, 'DI-DI-KO-RA-ME-TA₂': 1, 'E-TO-RI': 1} | prev={'SI-DU-*34-KU-MI': 1, 'E-KU-RU': 1, 'I-DE': 1} | next={'KU-RO': 1, 'JE-TA-NA': 1, 'PI-*310-A': 1}
+    *21F-*118        ( 3x, ADMIN_HEADER_OR_TITLE) | rec_frames=none | headers={'QA-NU-MA': 1, 'ME-KI-DI': 1, 'VIN-SU': 1} | prev={'QA-NU-MA': 1, 'ME-KI-DI': 1} | next={'PU-DE': 1, 'PU-NI-KA-*363': 1, 'VIN-SU': 1}
+
+2. PILLAR 2: LOCAL ROSTER VS. CROSS-PALACE BODY QUANTITY & COMMODITY AUDIT
+----------------------------------------------------------------------------------------------
+  >> Step6C_LOCAL_ROSTER_ENTITY (18 words)  vs.  Step6C_CROSS_PALACE_BODY_ENTITY (4 words)
+     Raw quantities: A(n=87, med=6.0, mean=24.52) vs. B(n=12, med=4.5, mean=7.71)
+     [NULL      ] occurrence_log10_quantity   : A=0.7553 (med 0.7782) vs B=0.5053 (med 0.6505) | z=+1.32, p_h=0.5485
+     [NULL      ] word_mean_log10_quantity    : A=0.7406 (med 0.7642) vs B=0.5613 (med 0.6043) | z=+1.01, p_h=0.6773
+     [NULL      ] word_commodity_breadth      : A=1.5556 (med 1.0) vs B=1.0 (med 0.5) | z=+0.93, p_h=0.6773
+     [NULL      ] word_mean_line_index        : A=4.7104 (med 4.3333) vs B=2.6042 (med 1.875) | z=+1.71, p_h=0.3836
+     [NULL      ] word_numeral_line_rate      : A=0.9393 (med 1.0) vs B=0.7917 (med 0.75) | z=+2.05, p_h=0.1948
+  >> Strict_Single_Site_Body (14 words)  vs.  Strict_Multi_Site_Body (8 words)
+     Raw quantities: A(n=62, med=10.0, mean=30.06) vs. B(n=37, med=2.0, mean=9.79)
+     [CONFIRMED ] occurrence_log10_quantity   : A=0.8808 (med 1.0) vs B=0.464 (med 0.301) | z=+3.11, p_h=0.0100
+     [NULL      ] word_mean_log10_quantity    : A=0.8239 (med 0.8823) vs B=0.5052 (med 0.4562) | z=+2.12, p_h=0.1479
+     [NULL      ] word_commodity_breadth      : A=1.6429 (med 1.0) vs B=1.125 (med 1.0) | z=+1.17, p_h=0.6613
+     [NULL      ] word_mean_line_index        : A=4.5107 (med 4.3333) vs B=4.0067 (med 3.4643) | z=+0.58, p_h=0.6613
+     [NULL      ] word_numeral_line_rate      : A=0.944 (med 1.0) vs B=0.8571 (med 0.8452) | z=+1.53, p_h=0.4226
+
+3. PILLAR 3: `HEADER -> BODY` HIERARCHICAL FRAME LOCKING (TABLET-HEADER SHUFFLE NULL)
+----------------------------------------------------------------------------------------------
+  [NULL      ] Recurring Header->Body Frames (12 tabs): obs=3 pairs (wt=7) vs null 2.43 +/- 1.75 (z=+0.33, p_h=0.3796)
+    KA-PA -> SA-RA₂              shared_tablets=3
+    A-KA-RU -> KU-NI-SU          shared_tablets=2
+    A-KA-RU -> SA-RU             shared_tablets=2
+
+==============================================================================================
