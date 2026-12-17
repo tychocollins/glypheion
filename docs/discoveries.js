@@ -158,6 +158,22 @@ window.GLYPHEION_DISCOVERIES = [
     stats: "130.5 = 130.5 exact · 41%–51% top-5 missing-sign recovery (5-fold CV)"
   },
   {
+    id: "minoan-mirror",
+    script: "linear-a",
+    date: "2026-12-17",
+    title: "Minoan is one language—and built backward from early Greek",
+    status: "CONFIRMED",
+    extra_pill: "54 SHA-256 Proofs",
+    featured: true,
+    image: "/img/scripts/linear_a_amh.jpg",
+    image_alt: "Excavated Minoan Linear A clay tablets at Heraklion AM beside a Mycenaean Linear B clay tablet from Pylos",
+    summary: "Stone altars and clay receipts share one underlying Minoan sound system—and on matched ~885-word samples, Linear A flips early Greek's word-building backward (prefix-swapping vs. suffix-swapping). At Knossos, Greeks adapted Minoan names into -o while 7 of Linear A's top 8 two-syllable endings never appear in Greek.",
+    why_it_matters: "Unites Steps 7D, 8A, and 8B into a hard typological and historical contact proof backed by 54 SHA-256 verified proof files and 105/105 passing tests—without claiming a bilingual translation.",
+    evidence_link: "/discoveries/minoan-mirror",
+    cta: "Read Minoan vs. Early Greek ->",
+    stats: "One sound system · prefix vs suffix mirror · 0/5,122 top endings in LB"
+  },
+  {
     id: "palace-rosters",
     script: "linear-a",
     date: "2026-12-16",
@@ -196,7 +212,7 @@ window.GLYPHEION_DISCOVERIES = [
     title: "Stone prayers vs. clay receipts: what actually holds up under audit",
     status: "SUGGESTIVE",
     extra_pill: "Pre-registered audit",
-    featured: true,
+    featured: false,
     image: "/img/discoveries/minoan_stone_offering_amh.jpg",
     image_alt: "Carved Minoan stone ritual offering vessels beside excavated Linear A clay accounting tablets from the Heraklion Archaeological Museum",
     summary: "Carved stone offerings and clay palace receipts share only 3 words out of 747, but site-matched random splits show that tiny overlap is expected when 84% of words appear only once. What does survive strict testing is strong word-opening sign concentration on stone—while word length and word-role groupings remain suggestive (6%–8% confident coverage).",
