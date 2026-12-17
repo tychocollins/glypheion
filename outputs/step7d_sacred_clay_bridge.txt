@@ -1,0 +1,115 @@
+================================================================================================
+GLYPHEION STEP 7D: SACRED STONE & NON-CLAY (Za/Zb/Zf/Zg) <-> ADMINISTRATIVE CLAY (TABLET) BRIDGE
+Config SHA-256: 1c3ce2fbb1a986793bc8407c5c45797bea4c41d0f9d39602fc93b14b1caf4369 | N=3000 | Holm M=22
+================================================================================================
+Subcorpora (clean phonetic >=2-sign word types):
+  Tablet                  : records=464 | unique_words=652
+  Za_Stone_Full           : records= 59 | unique_words= 94
+  Za_Stone_DeFormulaized  : records= 59 | unique_words= 72
+  Zb_Pottery              : records= 79 | unique_words= 59
+  Zf_Metal                : records= 23 | unique_words= 25
+  Zg_Stone_Other          : records= 26 | unique_words= 15
+
+1. PILLAR 1: EXACT WORD & CROSS-REGISTER STEM/AFFIX BRIDGES (COLLISION-NULL)
+------------------------------------------------------------------------------------------------
+  Za Full <-> Tablet     | Exact [NULL      ]  5 vs 3.36 (z=+0.98, p_h=0.8570)
+                         | 1-Affix [NULL      ] 20 vs 13.90 (z=+1.58, p_h=0.5575; pref=7, suf=13)
+                         | 3-Stem  [NULL      ]  3 vs 1.25 (z=+1.54, p_h=0.6798)
+  Za De-Form <-> Tablet  | Exact [NULL      ]  5 vs 3.26 (z=+1.06, p_h=0.8570)
+                         | 1-Affix [NULL      ] 18 vs 12.41 (z=+1.50, p_h=0.5618; pref=7, suf=11)
+  Zb Pottery <-> Tablet  | Exact [NULL      ]  7 vs 3.73 (z=+1.90, p_h=0.5145)
+                         | 1-Affix [NULL      ] 15 vs 11.84 (z=+0.88, p_h=0.8570; pref=5, suf=10)
+  Zf Metal <-> Za Stone  | Exact [SUGGESTIVE]  2 vs 0.11 (z=+6.03, p_h=0.0233)
+                         | 3-Stem  [CONFIRMED ]  4 vs 0.09 (z=+12.56, p_h=0.0073)
+  Zf Metal <-> Tablet    | Exact [NULL      ]  0 vs 0.56 (z=-0.80, p_h=1.0000)
+
+2. PILLAR 2: SHARED PHONOTACTICS & SIGN ARCHITECTURE (ONE LANGUAGE VS TWO REGISTERS)
+------------------------------------------------------------------------------------------------
+  Za Full <-> Tablet (vocab=108 signs):
+    [CONFIRMED ] Overall Sign Freq Spearman : rho=+0.7842 vs null +0.0005 (z=+8.09, p_h=0.0073)
+    [CONFIRMED ] Word-Initial Sign Spearman : rho=+0.5242 vs null +0.0001 (z=+5.36, p_h=0.0073)
+    [CONFIRMED ] Word-Final Sign Spearman   : rho=+0.6934 vs null +0.0002 (z=+7.09, p_h=0.0073)
+    [CONFIRMED ] Bigram Transition Cosine   : cos=+0.2385 vs null +0.0201 (z=+17.99, p_h=0.0073)
+  Za De-Form <-> Tablet (vocab=107 signs):
+    [CONFIRMED ] Overall Sign Freq Spearman : rho=+0.7897 vs null -0.0008 (z=+8.17, p_h=0.0073)
+    [CONFIRMED ] Word-Initial Sign Spearman : rho=+0.5159 vs null +0.0011 (z=+5.30, p_h=0.0073)
+    [CONFIRMED ] Word-Final Sign Spearman   : rho=+0.6426 vs null -0.0009 (z=+6.63, p_h=0.0073)
+    [CONFIRMED ] Bigram Transition Cosine   : cos=+0.2251 vs null +0.0209 (z=+16.46, p_h=0.0073)
+  Zb Pottery <-> Tablet (vocab=106 signs):
+    [CONFIRMED ] Overall Sign Freq Spearman : rho=+0.7967 vs null -0.0033 (z=+8.27, p_h=0.0073)
+    [CONFIRMED ] Bigram Transition Cosine   : cos=+0.1995 vs null +0.0211 (z=+14.69, p_h=0.0073)
+
+3. PILLAR 3: REGISTER AFFIX DIVERGENCE (JA-/A- INITIAL ON STONE VS CLAY)
+------------------------------------------------------------------------------------------------
+  [CONFIRMED ] JA-/A- Initial (Za Full vs Tablet)   : 33.0% vs 14.0% (z=+4.59, p_h=0.0073)
+  [SUGGESTIVE] JA-/A- Initial (Za DeForm vs Tablet) : 26.4% vs 14.0% (z=+2.73, p_h=0.0690)
+    Za_Stone_Full          INIT: JA(20.2%), I(17.0%), A(12.8%), U(7.4%), TA(5.3%), DA(4.3%)
+                           FIN : JA(10.6%), TE(7.4%), ME(6.4%), SI(6.4%), SA(5.3%), RE(5.3%)
+    Za_Stone_DeFormulaized INIT: I(20.8%), JA(16.7%), A(9.7%), TA(4.2%), DA(4.2%), TU(4.2%)
+                           FIN : JA(11.1%), SA(6.9%), DA(5.6%), ME(5.6%), TI(4.2%), QA(4.2%)
+    Tablet                 INIT: A(10.6%), KU(4.5%), DA(4.3%), I(4.3%), KA(4.0%), SA(3.5%)
+                           FIN : NA(5.4%), RE(5.2%), TI(4.5%), JA(4.5%), RA(4.1%), TE(3.8%)
+
+4. PILLAR 4: CONCRETE CROSS-REGISTER BRIDGE CATALOG
+------------------------------------------------------------------------------------------------
+  Za Stone <-> Tablet: exact=5 | 1-sign affix=20 | 3-sign stems=3
+    [EXACT] A-JA             | ZA=['SYZa2'] <-> TABLET=['MA4b']
+    [EXACT] I-DA             | ZA=['NEZa1', 'PKZa17', 'PKZa18'] <-> TABLET=['ZA21b', 'ZA24a']
+    [EXACT] I-TI             | ZA=['IOZa12'] <-> TABLET=['HT25b']
+    [EXACT] JA-SA            | ZA=['IOZa12'] <-> TABLET=['PH16b']
+    [EXACT] SI-RU            | ZA=['PKZa11'] <-> TABLET=['HT55a']
+    [AFFIX] I-JA-PA-ME (TABLET ['KH7a']) = -ME + I-JA-PA (ZA ['IOZa5'])
+    [AFFIX] *118-MI-NA (ZA ['KNZa19']) = *118- + MI-NA (TABLET ['KH79+89'])
+    [AFFIX] *118-MI-NA (ZA ['KNZa19']) = -NA + *118-MI (TABLET ['ZA21a'])
+    [AFFIX] *188-DU-SE (ZA ['PSIZa1']) = -SE + *188-DU (TABLET ['HT123+124b'])
+    [AFFIX] DA-NA-SI (TABLET ['HT126a']) = DA- + NA-SI (ZA ['APZa2'])
+    [AFFIX] E-NA-SI (TABLET ['KH7a']) = E- + NA-SI (ZA ['APZa2'])
+    [AFFIX] I-DA-A (ZA ['KOZa1']) = -A + I-DA (TABLET ['ZA21b', 'ZA24a'])
+    [AFFIX] I-DA-MI (ZA ['SYZa1']) = -MI + I-DA (TABLET ['ZA21b', 'ZA24a'])
+    [AFFIX] I-JA-PA (ZA ['IOZa5']) = I- + JA-PA (TABLET ['ZA4a'])
+    [AFFIX] JA-PA-QA (ZA ['PKZa12']) = -QA + JA-PA (TABLET ['ZA4a'])
+    [3STEM] stem=I-JA-PA | ZA:I-JA-PA (['IOZa5']) <-> TABLET:I-JA-PA-ME (['KH7a'])
+    [3STEM] stem=KU-PA₃-NA | ZA:I-KU-PA₃-NA-TU-NA-TE (['APZa2']) <-> TABLET:KU-PA₃-NA-TU (['HT119', 'HT47a'])
+    [3STEM] stem=PA₃-NA-TU | ZA:I-KU-PA₃-NA-TU-NA-TE (['APZa2']) <-> TABLET:KU-PA₃-NA-TU (['HT119', 'HT47a'])
+  Zb Pottery <-> Tablet: exact=7 | 1-sign affix=15 | 3-sign stems=3
+    [EXACT] A-SE             | ZB=['ZAZb3'] <-> TABLET=['HT132', 'HT81', 'HT93a']
+    [EXACT] DI-NA-U          | ZB=['KNZb<27>'] <-> TABLET=['HT16', 'HT25a', 'HT9a', 'HT9b']
+    [EXACT] JA-SA            | ZB=['MAZb8'] <-> TABLET=['PH16b']
+    [EXACT] RE-TI            | ZB=['MIZb3'] <-> TABLET=['MA2b']
+    [EXACT] RU-DI            | ZB=['ZAZb34'] <-> TABLET=['HT141']
+    [EXACT] SI-TE            | ZB=['MILZb3'] <-> TABLET=['ZA26a']
+    [EXACT] TI-TI-KU         | ZB=['ZAZb3'] <-> TABLET=['HT35']
+    [AFFIX] A-TA-NA-JE (ZB ['THEZb6']) = -JE + A-TA-NA (TABLET ['ZA9'])
+    [AFFIX] A-PA-KI (ZB ['KNZb40']) = -KI + A-PA (TABLET ['ARKH1a', 'KN32a'])
+    [AFFIX] A-PA₃-DI (ZB ['PKZb?']) = -DI + A-PA₃ (TABLET ['PH28a'])
+    [AFFIX] A-SE-JA (TABLET ['HT115a']) = -JA + A-SE (ZB ['ZAZb3'])
+    [AFFIX] DU-NE-MI (TABLET ['HT127a']) = DU- + NE-MI (ZB ['TRYZb1'])
+    [AFFIX] JA-SA-MU (TABLET ['ZA15a']) = -MU + JA-SA (ZB ['MAZb8'])
+    [AFFIX] KE-KI-RU (TABLET ['HT94b']) = KE- + KI-RU (ZB ['MIZb1'])
+    [AFFIX] MI-DA-RA (ZB ['PKZb25']) = MI- + DA-RA (TABLET ['PH7b'])
+    [AFFIX] MI-DA-RA (ZB ['PKZb25']) = -RA + MI-DA (TABLET ['HT27b'])
+    [AFFIX] NA-A-PA₃ (ZB ['KNZb20']) = NA- + A-PA₃ (TABLET ['PH28a'])
+    [3STEM] stem=A-TA-NA | ZB:A-TA-NA-JE (['THEZb6']) <-> TABLET:A-TA-NA (['ZA9'])
+    [3STEM] stem=A-TA-NA | ZB:A-TA-NA-JE (['THEZb6']) <-> TABLET:A-TA-NA-TE (['ZA10a'])
+    [3STEM] stem=PA-TA-DA | ZB:PA-TA-DA-DU-PU₂-RE (['HTZb160']) <-> TABLET:PA-TA-DA (['PH(?)31a'])
+  Zf Metal <-> Za Stone: exact=2 | 1-sign affix=2 | 3-sign stems=10
+    [EXACT] I-JA             | ZF=['CR(?)Zf1'] <-> ZA=['KNZa10']
+    [EXACT] JA-SA-SA-RA-ME   | ZF=['PLZf1'] <-> ZA=['IOZa2', 'IOZa6', 'IOZa9', 'PKZa27', 'PSZa2', 'TLZa1']
+    [AFFIX] I-DA-MA-TE (ZF ['ARZf1', 'ARZf2']) = I- + DA-MA-TE (ZA ['KYZa2'])
+    [AFFIX] I-JA-PA (ZA ['IOZa5']) = -PA + I-JA (ZF ['CR(?)Zf1'])
+    [3STEM] stem=DA-MA-TE | ZF:I-DA-MA-TE (['ARZf1', 'ARZf2']) <-> ZA:DA-MA-TE (['KYZa2'])
+    [3STEM] stem=SA-SA-RA | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:A-SA-SA-RA (['PKZa4'])
+    [3STEM] stem=JA-SA-SA | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:JA-SA-SA (['PKZa14'])
+    [3STEM] stem=JA-SA-SA | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:JA-SA-SA-RA (['IOZa16'])
+    [3STEM] stem=SA-SA-RA | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:JA-SA-SA-RA (['IOZa16'])
+    [3STEM] stem=JA-SA-SA | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:JA-SA-SA-RA-MA (['KNZa10'])
+    [3STEM] stem=SA-SA-RA | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:JA-SA-SA-RA-MA (['KNZa10'])
+    [3STEM] stem=SA-RA-ME | ZF:JA-SA-SA-RA-ME (['PLZf1']) <-> ZA:SA-RA-ME (['IOZa12'])
+  Zf Metal <-> Tablet: exact=0 | 1-sign affix=5 | 3-sign stems=0
+    [AFFIX] A-DA-RA (ZF ['KNZf31']) = A- + DA-RA (TABLET ['PH7b'])
+    [AFFIX] A-DA-RA (ZF ['KNZf31']) = -RA + A-DA (TABLET ['TY3a'])
+    [AFFIX] A-TA-DE (ZF ['CR(?)Zf1']) = -DE + A-TA (TABLET ['KH39'])
+    [AFFIX] DA-KU-NA (TABLET ['HT103']) = -NA + DA-KU (ZF ['SEZf1'])
+    [AFFIX] U-QE-TI (ZF ['PLZf1']) = U- + QE-TI (TABLET ['HT7a'])
+
+================================================================================================

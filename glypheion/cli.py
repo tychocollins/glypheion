@@ -958,6 +958,21 @@ def audit_sealing_graph_cmd(
     console.print(format_sealing_graph_report(report), markup=False)
 
 
+@app.command("audit-sacred-clay-bridge")
+def audit_sacred_clay_bridge_cmd(
+    n_permutations: int = typer.Option(3000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20262400, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 7D Sacred Stone & Non-Clay (Za/Zb/Zf/Zg) <-> Administrative Clay (Tablet) Bridge."""
+    from glypheion.sacred_clay_bridge import (
+        format_sacred_clay_report,
+        run_sacred_clay_bridge_audit,
+    )
+
+    report = run_sacred_clay_bridge_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_sacred_clay_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

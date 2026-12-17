@@ -464,6 +464,23 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "same_site_ligature_bridges": p3["n_same_site_ligature_bridges"],
         }
 
+    if dest_name == "27_step7d_sacred_clay_bridge.json":
+        p1 = data["pillar_1_cross_register_stem_bridges"]
+        p2 = data["pillar_2_shared_phonotactics"]
+        p3 = data["pillar_3_register_affix_divergence"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "za_full_overall_rho": p2["za_full_vs_tablet"]["overall_sign_freq_spearman"]["observed_rho"],
+            "za_full_overall_verdict": p2["za_full_vs_tablet"]["overall_sign_freq_spearman"]["verdict"],
+            "za_deform_overall_rho": p2["za_deform_vs_tablet"]["overall_sign_freq_spearman"]["observed_rho"],
+            "za_deform_overall_verdict": p2["za_deform_vs_tablet"]["overall_sign_freq_spearman"]["verdict"],
+            "za_full_bigram_verdict": p2["za_full_vs_tablet"]["bigram_transition_cosine"]["verdict"],
+            "za_exact_words_verdict": p1["za_full_vs_tablet"]["exact_words"]["verdict"],
+            "zb_exact_words_verdict": p1["zb_pottery_vs_tablet"]["exact_words"]["verdict"],
+            "zf_vs_za_3stem_verdict": p1["zf_metal_vs_za_stone"]["shared_nonidentical_3sign_stems"]["verdict"],
+            "ja_a_stone_enrichment_verdict": p3["ja_a_initial_enrichment_za_full_vs_tablet"]["verdict"],
+        }
+
     return {}
 
 
@@ -947,6 +964,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-sealing-graph",
         "figure": None,
         "test_suite": "tests/test_sealing_accounting_graph.py",
+    },
+    {
+        "phase": "Step 7D (Sacred vs Clay Bridge)",
+        "source": "data/processed/step7d_sacred_clay_bridge.json",
+        "dest": "27_step7d_sacred_clay_bridge.json",
+        "title": "Step 7D Sacred Stone & Non-Clay (Za/Zb/Zf/Zg) <-> Administrative Clay (Tablet) Stem, Affix & Phonotactic Bridge",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-sacred-clay-bridge",
+        "figure": None,
+        "test_suite": "tests/test_sacred_clay_bridge.py",
+    },
+    {
+        "phase": "Step 7D (Sacred vs Clay Bridge TXT)",
+        "source": "outputs/step7d_sacred_clay_bridge.txt",
+        "dest": "27_step7d_sacred_clay_bridge.txt",
+        "title": "Plain-Text Step 7D Sacred Stone & Non-Clay <-> Administrative Clay Bridge Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-sacred-clay-bridge",
+        "figure": None,
+        "test_suite": "tests/test_sacred_clay_bridge.py",
     },
 ]
 

@@ -56,6 +56,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 7B (Logogram Metrology TXT) | [`25_step7b_logogram_metrology.txt`](./25_step7b_logogram_metrology.txt) — Plain-Text Step 7B Blind-Calibrated Unsolved Logogram Metrology Report | `AUDITED` | `c59c692f881c` | 6.7 KB | `glypheion audit-logograms` |
 | Step 7C (Sealing Graph) | [`26_step7c_sealing_accounting_graph.json`](./26_step7c_sealing_accounting_graph.json) — Step 7C Hidden Accounting Graph (Wa/Wb/Wc Clay Sealings <-> Ledger Tablets Reconciliation) | `AUDITED` | `5bf8d17e9d86` | 16.6 KB | `glypheion audit-sealing-graph` |
 | Step 7C (Sealing Graph TXT) | [`26_step7c_sealing_accounting_graph.txt`](./26_step7c_sealing_accounting_graph.txt) — Plain-Text Step 7C Hidden Accounting Graph Reconciliation Report | `AUDITED` | `a6c0c47a177f` | 4.7 KB | `glypheion audit-sealing-graph` |
+| Step 7D (Sacred vs Clay Bridge) | [`27_step7d_sacred_clay_bridge.json`](./27_step7d_sacred_clay_bridge.json) — Step 7D Sacred Stone & Non-Clay (Za/Zb/Zf/Zg) <-> Administrative Clay (Tablet) Stem, Affix & Phonotactic Bridge | `AUDITED` | `dbcf2287ff39` | 37.1 KB | `glypheion audit-sacred-clay-bridge` |
+| Step 7D (Sacred vs Clay Bridge TXT) | [`27_step7d_sacred_clay_bridge.txt`](./27_step7d_sacred_clay_bridge.txt) — Plain-Text Step 7D Sacred Stone & Non-Clay <-> Administrative Clay Bridge Report | `AUDITED` | `2ca6a8aa9217` | 8.6 KB | `glypheion audit-sacred-clay-bridge` |
 
 ## How to Verify Integrity
 

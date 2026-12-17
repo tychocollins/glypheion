@@ -1,0 +1,1723 @@
+{
+  "schema_version": "step7d_sacred_clay_bridge_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "1c3ce2fbb1a986793bc8407c5c45797bea4c41d0f9d39602fc93b14b1caf4369",
+  "n_permutations": 3000,
+  "n_global_holm_tests": 22,
+  "subcorpus_summary": {
+    "Tablet": {
+      "records": 464,
+      "clean_unique_words": 652
+    },
+    "Za_Stone_Full": {
+      "records": 59,
+      "clean_unique_words": 94
+    },
+    "Za_Stone_DeFormulaized": {
+      "records": 59,
+      "clean_unique_words": 72
+    },
+    "Zb_Pottery": {
+      "records": 79,
+      "clean_unique_words": 59
+    },
+    "Zf_Metal": {
+      "records": 23,
+      "clean_unique_words": 25
+    },
+    "Zg_Stone_Other": {
+      "records": 26,
+      "clean_unique_words": 15
+    }
+  },
+  "pillar_1_cross_register_stem_bridges": {
+    "za_full_vs_tablet": {
+      "n_src_words": 94,
+      "n_tgt_words": 652,
+      "exact_words": {
+        "observed": 5,
+        "null_mean": 3.36,
+        "z_score": 0.98,
+        "p_raw": 0.23892,
+        "p_holm": 0.857048,
+        "verdict": "NULL"
+      },
+      "one_sign_affix_bridges": {
+        "observed": 20,
+        "prefix_count": 7,
+        "suffix_count": 13,
+        "null_mean": 13.9,
+        "z_score": 1.58,
+        "p_raw": 0.07964,
+        "p_holm": 0.55748,
+        "verdict": "NULL"
+      },
+      "shared_nonidentical_3sign_stems": {
+        "observed": 3,
+        "null_mean": 1.25,
+        "z_score": 1.54,
+        "p_raw": 0.135955,
+        "p_holm": 0.679775,
+        "verdict": "NULL"
+      }
+    },
+    "za_deform_vs_tablet": {
+      "n_src_words": 72,
+      "n_tgt_words": 652,
+      "exact_words": {
+        "observed": 5,
+        "null_mean": 3.26,
+        "z_score": 1.06,
+        "p_raw": 0.214262,
+        "p_holm": 0.857048,
+        "verdict": "NULL"
+      },
+      "one_sign_affix_bridges": {
+        "observed": 18,
+        "prefix_count": 7,
+        "suffix_count": 11,
+        "null_mean": 12.41,
+        "z_score": 1.5,
+        "p_raw": 0.093635,
+        "p_holm": 0.56181,
+        "verdict": "NULL"
+      },
+      "shared_nonidentical_3sign_stems": {
+        "observed": 3,
+        "null_mean": 0.67,
+        "z_score": 2.87,
+        "p_raw": 0.032989
+      }
+    },
+    "zb_pottery_vs_tablet": {
+      "n_src_words": 59,
+      "n_tgt_words": 652,
+      "exact_words": {
+        "observed": 7,
+        "null_mean": 3.73,
+        "z_score": 1.9,
+        "p_raw": 0.064312,
+        "p_holm": 0.514496,
+        "verdict": "NULL"
+      },
+      "one_sign_affix_bridges": {
+        "observed": 15,
+        "prefix_count": 5,
+        "suffix_count": 10,
+        "null_mean": 11.84,
+        "z_score": 0.88,
+        "p_raw": 0.22126,
+        "p_holm": 0.857048,
+        "verdict": "NULL"
+      },
+      "shared_nonidentical_3sign_stems": {
+        "observed": 2,
+        "null_mean": 0.44,
+        "z_score": 2.3,
+        "p_raw": 0.073642
+      }
+    },
+    "zf_metal_vs_za_stone": {
+      "n_src_words": 25,
+      "n_tgt_words": 94,
+      "exact_words": {
+        "observed": 2,
+        "null_mean": 0.11,
+        "z_score": 6.03,
+        "p_raw": 0.002333,
+        "p_holm": 0.02333,
+        "verdict": "SUGGESTIVE"
+      },
+      "one_sign_affix_bridges": {
+        "observed": 2,
+        "prefix_count": 1,
+        "suffix_count": 1,
+        "null_mean": 0.47,
+        "z_score": 2.16,
+        "p_raw": 0.083972
+      },
+      "shared_nonidentical_3sign_stems": {
+        "observed": 4,
+        "null_mean": 0.09,
+        "z_score": 12.56,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "zf_metal_vs_tablet": {
+      "n_src_words": 25,
+      "n_tgt_words": 652,
+      "exact_words": {
+        "observed": 0,
+        "null_mean": 0.56,
+        "z_score": -0.8,
+        "p_raw": 1.0,
+        "p_holm": 1.0,
+        "verdict": "NULL"
+      },
+      "one_sign_affix_bridges": {
+        "observed": 5,
+        "prefix_count": 2,
+        "suffix_count": 3,
+        "null_mean": 2.93,
+        "z_score": 1.19,
+        "p_raw": 0.176275
+      },
+      "shared_nonidentical_3sign_stems": {
+        "observed": 0,
+        "null_mean": 0.42,
+        "z_score": -0.63,
+        "p_raw": 1.0
+      }
+    }
+  },
+  "pillar_2_shared_phonotactics": {
+    "za_full_vs_tablet": {
+      "n_vocab_signs": 108,
+      "overall_sign_freq_spearman": {
+        "observed_rho": 0.7842,
+        "null_mean_rho": 0.0005,
+        "z_score": 8.09,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "word_initial_sign_spearman": {
+        "observed_rho": 0.5242,
+        "null_mean_rho": 0.0001,
+        "z_score": 5.36,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "word_final_sign_spearman": {
+        "observed_rho": 0.6934,
+        "null_mean_rho": 0.0002,
+        "z_score": 7.09,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "bigram_transition_cosine": {
+        "observed_cos": 0.2385,
+        "null_mean_cos": 0.0201,
+        "z_score": 17.99,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "za_deform_vs_tablet": {
+      "n_vocab_signs": 107,
+      "overall_sign_freq_spearman": {
+        "observed_rho": 0.7897,
+        "null_mean_rho": -0.0008,
+        "z_score": 8.17,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "word_initial_sign_spearman": {
+        "observed_rho": 0.5159,
+        "null_mean_rho": 0.0011,
+        "z_score": 5.3,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "word_final_sign_spearman": {
+        "observed_rho": 0.6426,
+        "null_mean_rho": -0.0009,
+        "z_score": 6.63,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "bigram_transition_cosine": {
+        "observed_cos": 0.2251,
+        "null_mean_cos": 0.0209,
+        "z_score": 16.46,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      }
+    },
+    "zb_pottery_vs_tablet": {
+      "n_vocab_signs": 106,
+      "overall_sign_freq_spearman": {
+        "observed_rho": 0.7967,
+        "null_mean_rho": -0.0033,
+        "z_score": 8.27,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      },
+      "word_initial_sign_spearman": {
+        "observed_rho": 0.5147,
+        "null_mean_rho": -0.002,
+        "z_score": 5.34,
+        "p_raw": 0.000333
+      },
+      "word_final_sign_spearman": {
+        "observed_rho": 0.6267,
+        "null_mean_rho": -0.0024,
+        "z_score": 6.44,
+        "p_raw": 0.000333
+      },
+      "bigram_transition_cosine": {
+        "observed_cos": 0.1995,
+        "null_mean_cos": 0.0211,
+        "z_score": 14.69,
+        "p_raw": 0.000333,
+        "p_holm": 0.007326,
+        "verdict": "CONFIRMED"
+      }
+    }
+  },
+  "pillar_3_register_affix_divergence": {
+    "ja_a_initial_enrichment_za_full_vs_tablet": {
+      "za_rate": 0.3298,
+      "tablet_rate": 0.1396,
+      "observed_diff": 0.1902,
+      "null_mean_diff": -0.0002,
+      "z_score": 4.59,
+      "p_raw": 0.000333,
+      "p_holm": 0.007326,
+      "verdict": "CONFIRMED"
+    },
+    "ja_a_initial_enrichment_za_deform_vs_tablet": {
+      "za_deform_rate": 0.2639,
+      "tablet_rate": 0.1396,
+      "observed_diff": 0.1243,
+      "null_mean_diff": 0.0012,
+      "z_score": 2.73,
+      "p_raw": 0.007664,
+      "p_holm": 0.068976,
+      "verdict": "SUGGESTIVE"
+    },
+    "top_affixes_by_register": {
+      "Tablet": {
+        "top_initial": [
+          [
+            "A",
+            69,
+            0.1058
+          ],
+          [
+            "KU",
+            29,
+            0.0445
+          ],
+          [
+            "DA",
+            28,
+            0.0429
+          ],
+          [
+            "I",
+            28,
+            0.0429
+          ],
+          [
+            "KA",
+            26,
+            0.0399
+          ],
+          [
+            "SA",
+            23,
+            0.0353
+          ],
+          [
+            "MA",
+            23,
+            0.0353
+          ],
+          [
+            "PA",
+            22,
+            0.0337
+          ]
+        ],
+        "top_final": [
+          [
+            "NA",
+            35,
+            0.0537
+          ],
+          [
+            "RE",
+            34,
+            0.0521
+          ],
+          [
+            "TI",
+            29,
+            0.0445
+          ],
+          [
+            "JA",
+            29,
+            0.0445
+          ],
+          [
+            "RA",
+            27,
+            0.0414
+          ],
+          [
+            "TE",
+            25,
+            0.0383
+          ],
+          [
+            "TA",
+            24,
+            0.0368
+          ],
+          [
+            "RU",
+            19,
+            0.0291
+          ]
+        ]
+      },
+      "Za_Stone_Full": {
+        "top_initial": [
+          [
+            "JA",
+            19,
+            0.2021
+          ],
+          [
+            "I",
+            16,
+            0.1702
+          ],
+          [
+            "A",
+            12,
+            0.1277
+          ],
+          [
+            "U",
+            7,
+            0.0745
+          ],
+          [
+            "TA",
+            5,
+            0.0532
+          ],
+          [
+            "DA",
+            4,
+            0.0426
+          ],
+          [
+            "TU",
+            3,
+            0.0319
+          ],
+          [
+            "SE",
+            3,
+            0.0319
+          ]
+        ],
+        "top_final": [
+          [
+            "JA",
+            10,
+            0.1064
+          ],
+          [
+            "TE",
+            7,
+            0.0745
+          ],
+          [
+            "ME",
+            6,
+            0.0638
+          ],
+          [
+            "SI",
+            6,
+            0.0638
+          ],
+          [
+            "SA",
+            5,
+            0.0532
+          ],
+          [
+            "RE",
+            5,
+            0.0532
+          ],
+          [
+            "TI",
+            4,
+            0.0426
+          ],
+          [
+            "DA",
+            4,
+            0.0426
+          ]
+        ]
+      },
+      "Za_Stone_DeFormulaized": {
+        "top_initial": [
+          [
+            "I",
+            15,
+            0.2083
+          ],
+          [
+            "JA",
+            12,
+            0.1667
+          ],
+          [
+            "A",
+            7,
+            0.0972
+          ],
+          [
+            "TA",
+            3,
+            0.0417
+          ],
+          [
+            "DA",
+            3,
+            0.0417
+          ],
+          [
+            "TU",
+            3,
+            0.0417
+          ],
+          [
+            "U",
+            3,
+            0.0417
+          ],
+          [
+            "SE",
+            3,
+            0.0417
+          ]
+        ],
+        "top_final": [
+          [
+            "JA",
+            8,
+            0.1111
+          ],
+          [
+            "SA",
+            5,
+            0.0694
+          ],
+          [
+            "DA",
+            4,
+            0.0556
+          ],
+          [
+            "ME",
+            4,
+            0.0556
+          ],
+          [
+            "TI",
+            3,
+            0.0417
+          ],
+          [
+            "QA",
+            3,
+            0.0417
+          ],
+          [
+            "WA",
+            3,
+            0.0417
+          ],
+          [
+            "TE",
+            3,
+            0.0417
+          ]
+        ]
+      },
+      "Zb_Pottery": {
+        "top_initial": [
+          [
+            "A",
+            17,
+            0.2881
+          ],
+          [
+            "JA",
+            6,
+            0.1017
+          ],
+          [
+            "RE",
+            4,
+            0.0678
+          ],
+          [
+            "SI",
+            3,
+            0.0508
+          ],
+          [
+            "MI",
+            2,
+            0.0339
+          ],
+          [
+            "PA₃",
+            2,
+            0.0339
+          ],
+          [
+            "DI",
+            2,
+            0.0339
+          ],
+          [
+            "WA",
+            2,
+            0.0339
+          ]
+        ],
+        "top_final": [
+          [
+            "TE",
+            5,
+            0.0847
+          ],
+          [
+            "NE",
+            4,
+            0.0678
+          ],
+          [
+            "JA",
+            4,
+            0.0678
+          ],
+          [
+            "SA",
+            3,
+            0.0508
+          ],
+          [
+            "DI",
+            3,
+            0.0508
+          ],
+          [
+            "SE",
+            3,
+            0.0508
+          ],
+          [
+            "KU",
+            2,
+            0.0339
+          ],
+          [
+            "SI",
+            2,
+            0.0339
+          ]
+        ]
+      }
+    }
+  },
+  "pillar_4_bridge_catalog": {
+    "za_stone_vs_tablet": {
+      "exact_word_bridges": [
+        {
+          "word": "A-JA",
+          "n_signs": 2,
+          "za_count": 1,
+          "za_ids": [
+            "SYZa2"
+          ],
+          "za_sites": [
+            "Syme"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "MA4b"
+          ],
+          "tablet_sites": [
+            "Malia"
+          ]
+        },
+        {
+          "word": "I-DA",
+          "n_signs": 2,
+          "za_count": 3,
+          "za_ids": [
+            "NEZa1",
+            "PKZa17",
+            "PKZa18"
+          ],
+          "za_sites": [
+            "Nerokurou",
+            "Palaikastro"
+          ],
+          "tablet_count": 2,
+          "tablet_ids": [
+            "ZA21b",
+            "ZA24a"
+          ],
+          "tablet_sites": [
+            "Zakros"
+          ]
+        },
+        {
+          "word": "I-TI",
+          "n_signs": 2,
+          "za_count": 1,
+          "za_ids": [
+            "IOZa12"
+          ],
+          "za_sites": [
+            "Iouktas"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "HT25b"
+          ],
+          "tablet_sites": [
+            "Haghia Triada"
+          ]
+        },
+        {
+          "word": "JA-SA",
+          "n_signs": 2,
+          "za_count": 1,
+          "za_ids": [
+            "IOZa12"
+          ],
+          "za_sites": [
+            "Iouktas"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "PH16b"
+          ],
+          "tablet_sites": [
+            "Phaistos"
+          ]
+        },
+        {
+          "word": "SI-RU",
+          "n_signs": 2,
+          "za_count": 1,
+          "za_ids": [
+            "PKZa11"
+          ],
+          "za_sites": [
+            "Palaikastro"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "HT55a"
+          ],
+          "tablet_sites": [
+            "Haghia Triada"
+          ]
+        }
+      ],
+      "one_sign_affix_bridges": [
+        {
+          "longer_word": "I-JA-PA-ME",
+          "longer_corpus": "tablet",
+          "shorter_word": "I-JA-PA",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign suffix",
+          "affix": "-ME",
+          "longer_ids": [
+            "KH7a"
+          ],
+          "shorter_ids": [
+            "IOZa5"
+          ]
+        },
+        {
+          "longer_word": "*118-MI-NA",
+          "longer_corpus": "za",
+          "shorter_word": "MI-NA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "*118-",
+          "longer_ids": [
+            "KNZa19"
+          ],
+          "shorter_ids": [
+            "KH79+89"
+          ]
+        },
+        {
+          "longer_word": "*118-MI-NA",
+          "longer_corpus": "za",
+          "shorter_word": "*118-MI",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-NA",
+          "longer_ids": [
+            "KNZa19"
+          ],
+          "shorter_ids": [
+            "ZA21a"
+          ]
+        },
+        {
+          "longer_word": "*188-DU-SE",
+          "longer_corpus": "za",
+          "shorter_word": "*188-DU",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-SE",
+          "longer_ids": [
+            "PSIZa1"
+          ],
+          "shorter_ids": [
+            "HT123+124b"
+          ]
+        },
+        {
+          "longer_word": "DA-NA-SI",
+          "longer_corpus": "tablet",
+          "shorter_word": "NA-SI",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign prefix",
+          "affix": "DA-",
+          "longer_ids": [
+            "HT126a"
+          ],
+          "shorter_ids": [
+            "APZa2"
+          ]
+        },
+        {
+          "longer_word": "E-NA-SI",
+          "longer_corpus": "tablet",
+          "shorter_word": "NA-SI",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign prefix",
+          "affix": "E-",
+          "longer_ids": [
+            "KH7a"
+          ],
+          "shorter_ids": [
+            "APZa2"
+          ]
+        },
+        {
+          "longer_word": "I-DA-A",
+          "longer_corpus": "za",
+          "shorter_word": "I-DA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-A",
+          "longer_ids": [
+            "KOZa1"
+          ],
+          "shorter_ids": [
+            "ZA21b",
+            "ZA24a"
+          ]
+        },
+        {
+          "longer_word": "I-DA-MI",
+          "longer_corpus": "za",
+          "shorter_word": "I-DA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-MI",
+          "longer_ids": [
+            "SYZa1"
+          ],
+          "shorter_ids": [
+            "ZA21b",
+            "ZA24a"
+          ]
+        },
+        {
+          "longer_word": "I-JA-PA",
+          "longer_corpus": "za",
+          "shorter_word": "JA-PA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "I-",
+          "longer_ids": [
+            "IOZa5"
+          ],
+          "shorter_ids": [
+            "ZA4a"
+          ]
+        },
+        {
+          "longer_word": "JA-PA-QA",
+          "longer_corpus": "za",
+          "shorter_word": "JA-PA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-QA",
+          "longer_ids": [
+            "PKZa12"
+          ],
+          "shorter_ids": [
+            "ZA4a"
+          ]
+        },
+        {
+          "longer_word": "JA-SA-MU",
+          "longer_corpus": "tablet",
+          "shorter_word": "JA-SA",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign suffix",
+          "affix": "-MU",
+          "longer_ids": [
+            "ZA15a"
+          ],
+          "shorter_ids": [
+            "IOZa12"
+          ]
+        },
+        {
+          "longer_word": "JA-SA-SA",
+          "longer_corpus": "za",
+          "shorter_word": "JA-SA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-SA",
+          "longer_ids": [
+            "PKZa14"
+          ],
+          "shorter_ids": [
+            "PH16b"
+          ]
+        },
+        {
+          "longer_word": "MA-I-MI",
+          "longer_corpus": "tablet",
+          "shorter_word": "MA-I",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign suffix",
+          "affix": "-MI",
+          "longer_ids": [
+            "HT89"
+          ],
+          "shorter_ids": [
+            "IOZa13"
+          ]
+        },
+        {
+          "longer_word": "PI-TE-RI",
+          "longer_corpus": "za",
+          "shorter_word": "TE-RI",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "PI-",
+          "longer_ids": [
+            "PKZa11"
+          ],
+          "shorter_ids": [
+            "ARKH6",
+            "HT91",
+            "PH(?)31b"
+          ]
+        },
+        {
+          "longer_word": "RE-A-JA",
+          "longer_corpus": "tablet",
+          "shorter_word": "A-JA",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign prefix",
+          "affix": "RE-",
+          "longer_ids": [
+            "KH97a"
+          ],
+          "shorter_ids": [
+            "SYZa2"
+          ]
+        },
+        {
+          "longer_word": "SA-RA-ME",
+          "longer_corpus": "za",
+          "shorter_word": "SA-RA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-ME",
+          "longer_ids": [
+            "IOZa12"
+          ],
+          "shorter_ids": [
+            "HT62+73"
+          ]
+        },
+        {
+          "longer_word": "SI-RU-TE",
+          "longer_corpus": "za",
+          "shorter_word": "SI-RU",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-TE",
+          "longer_ids": [
+            "IOZa14",
+            "IOZa15",
+            "IOZa2",
+            "KOZa1"
+          ],
+          "shorter_ids": [
+            "HT55a"
+          ]
+        },
+        {
+          "longer_word": "TU-ME-SE",
+          "longer_corpus": "tablet",
+          "shorter_word": "TU-ME",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign suffix",
+          "affix": "-SE",
+          "longer_ids": [
+            "ZA4a"
+          ],
+          "shorter_ids": [
+            "PKZa14"
+          ]
+        },
+        {
+          "longer_word": "TU-RU-SA",
+          "longer_corpus": "za",
+          "shorter_word": "RU-SA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "TU-",
+          "longer_ids": [
+            "KOZa1"
+          ],
+          "shorter_ids": [
+            "HT96a"
+          ]
+        },
+        {
+          "longer_word": "U-TI-NU",
+          "longer_corpus": "za",
+          "shorter_word": "U-TI",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-NU",
+          "longer_ids": [
+            "IOZa11"
+          ],
+          "shorter_ids": [
+            "HT10b"
+          ]
+        }
+      ],
+      "shared_3sign_stem_pairs": [
+        {
+          "shared_stem": "I-JA-PA",
+          "za_word": "I-JA-PA",
+          "za_ids": [
+            "IOZa5"
+          ],
+          "tablet_word": "I-JA-PA-ME",
+          "tablet_ids": [
+            "KH7a"
+          ]
+        },
+        {
+          "shared_stem": "KU-PA₃-NA",
+          "za_word": "I-KU-PA₃-NA-TU-NA-TE",
+          "za_ids": [
+            "APZa2"
+          ],
+          "tablet_word": "KU-PA₃-NA-TU",
+          "tablet_ids": [
+            "HT119",
+            "HT47a"
+          ]
+        },
+        {
+          "shared_stem": "PA₃-NA-TU",
+          "za_word": "I-KU-PA₃-NA-TU-NA-TE",
+          "za_ids": [
+            "APZa2"
+          ],
+          "tablet_word": "KU-PA₃-NA-TU",
+          "tablet_ids": [
+            "HT119",
+            "HT47a"
+          ]
+        }
+      ]
+    },
+    "zb_pottery_vs_tablet": {
+      "exact_word_bridges": [
+        {
+          "word": "A-SE",
+          "n_signs": 2,
+          "zb_count": 1,
+          "zb_ids": [
+            "ZAZb3"
+          ],
+          "zb_sites": [
+            "Zakros"
+          ],
+          "tablet_count": 3,
+          "tablet_ids": [
+            "HT132",
+            "HT81",
+            "HT93a"
+          ],
+          "tablet_sites": [
+            "Haghia Triada"
+          ]
+        },
+        {
+          "word": "DI-NA-U",
+          "n_signs": 3,
+          "zb_count": 1,
+          "zb_ids": [
+            "KNZb<27>"
+          ],
+          "zb_sites": [
+            "Knossos"
+          ],
+          "tablet_count": 5,
+          "tablet_ids": [
+            "HT16",
+            "HT25a",
+            "HT9a",
+            "HT9b"
+          ],
+          "tablet_sites": [
+            "Haghia Triada"
+          ]
+        },
+        {
+          "word": "JA-SA",
+          "n_signs": 2,
+          "zb_count": 1,
+          "zb_ids": [
+            "MAZb8"
+          ],
+          "zb_sites": [
+            "Malia"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "PH16b"
+          ],
+          "tablet_sites": [
+            "Phaistos"
+          ]
+        },
+        {
+          "word": "RE-TI",
+          "n_signs": 2,
+          "zb_count": 1,
+          "zb_ids": [
+            "MIZb3"
+          ],
+          "zb_sites": [
+            "Milos"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "MA2b"
+          ],
+          "tablet_sites": [
+            "Malia"
+          ]
+        },
+        {
+          "word": "RU-DI",
+          "n_signs": 2,
+          "zb_count": 1,
+          "zb_ids": [
+            "ZAZb34"
+          ],
+          "zb_sites": [
+            "Zakros"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "HT141"
+          ],
+          "tablet_sites": [
+            "Haghia Triada"
+          ]
+        },
+        {
+          "word": "SI-TE",
+          "n_signs": 2,
+          "zb_count": 1,
+          "zb_ids": [
+            "MILZb3"
+          ],
+          "zb_sites": [
+            "Miletos"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "ZA26a"
+          ],
+          "tablet_sites": [
+            "Zakros"
+          ]
+        },
+        {
+          "word": "TI-TI-KU",
+          "n_signs": 3,
+          "zb_count": 1,
+          "zb_ids": [
+            "ZAZb3"
+          ],
+          "zb_sites": [
+            "Zakros"
+          ],
+          "tablet_count": 1,
+          "tablet_ids": [
+            "HT35"
+          ],
+          "tablet_sites": [
+            "Haghia Triada"
+          ]
+        }
+      ],
+      "one_sign_affix_bridges": [
+        {
+          "longer_word": "A-TA-NA-JE",
+          "longer_corpus": "zb",
+          "shorter_word": "A-TA-NA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-JE",
+          "longer_ids": [
+            "THEZb6"
+          ],
+          "shorter_ids": [
+            "ZA9"
+          ]
+        },
+        {
+          "longer_word": "A-PA-KI",
+          "longer_corpus": "zb",
+          "shorter_word": "A-PA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-KI",
+          "longer_ids": [
+            "KNZb40"
+          ],
+          "shorter_ids": [
+            "ARKH1a",
+            "KN32a"
+          ]
+        },
+        {
+          "longer_word": "A-PA₃-DI",
+          "longer_corpus": "zb",
+          "shorter_word": "A-PA₃",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-DI",
+          "longer_ids": [
+            "PKZb?"
+          ],
+          "shorter_ids": [
+            "PH28a"
+          ]
+        },
+        {
+          "longer_word": "A-SE-JA",
+          "longer_corpus": "tablet",
+          "shorter_word": "A-SE",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign suffix",
+          "affix": "-JA",
+          "longer_ids": [
+            "HT115a"
+          ],
+          "shorter_ids": [
+            "ZAZb3"
+          ]
+        },
+        {
+          "longer_word": "DU-NE-MI",
+          "longer_corpus": "tablet",
+          "shorter_word": "NE-MI",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign prefix",
+          "affix": "DU-",
+          "longer_ids": [
+            "HT127a"
+          ],
+          "shorter_ids": [
+            "TRYZb1"
+          ]
+        },
+        {
+          "longer_word": "JA-SA-MU",
+          "longer_corpus": "tablet",
+          "shorter_word": "JA-SA",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign suffix",
+          "affix": "-MU",
+          "longer_ids": [
+            "ZA15a"
+          ],
+          "shorter_ids": [
+            "MAZb8"
+          ]
+        },
+        {
+          "longer_word": "KE-KI-RU",
+          "longer_corpus": "tablet",
+          "shorter_word": "KI-RU",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign prefix",
+          "affix": "KE-",
+          "longer_ids": [
+            "HT94b"
+          ],
+          "shorter_ids": [
+            "MIZb1"
+          ]
+        },
+        {
+          "longer_word": "MI-DA-RA",
+          "longer_corpus": "zb",
+          "shorter_word": "DA-RA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "MI-",
+          "longer_ids": [
+            "PKZb25"
+          ],
+          "shorter_ids": [
+            "PH7b"
+          ]
+        },
+        {
+          "longer_word": "MI-DA-RA",
+          "longer_corpus": "zb",
+          "shorter_word": "MI-DA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-RA",
+          "longer_ids": [
+            "PKZb25"
+          ],
+          "shorter_ids": [
+            "HT27b"
+          ]
+        },
+        {
+          "longer_word": "NA-A-PA₃",
+          "longer_corpus": "zb",
+          "shorter_word": "A-PA₃",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "NA-",
+          "longer_ids": [
+            "KNZb20"
+          ],
+          "shorter_ids": [
+            "PH28a"
+          ]
+        },
+        {
+          "longer_word": "NE-MI-NA",
+          "longer_corpus": "tablet",
+          "shorter_word": "NE-MI",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign suffix",
+          "affix": "-NA",
+          "longer_ids": [
+            "HT135a"
+          ],
+          "shorter_ids": [
+            "TRYZb1"
+          ]
+        },
+        {
+          "longer_word": "O-TE-JA",
+          "longer_corpus": "tablet",
+          "shorter_word": "TE-JA",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign prefix",
+          "affix": "O-",
+          "longer_ids": [
+            "PK1"
+          ],
+          "shorter_ids": [
+            "PYRZb5"
+          ]
+        },
+        {
+          "longer_word": "SE-SI-TA",
+          "longer_corpus": "zb",
+          "shorter_word": "SE-SI",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-TA",
+          "longer_ids": [
+            "PKZb19"
+          ],
+          "shorter_ids": [
+            "GO2v"
+          ]
+        },
+        {
+          "longer_word": "SI-TE-TU",
+          "longer_corpus": "tablet",
+          "shorter_word": "SI-TE",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign suffix",
+          "affix": "-TU",
+          "longer_ids": [
+            "ZA20"
+          ],
+          "shorter_ids": [
+            "MILZb3"
+          ]
+        },
+        {
+          "longer_word": "TE-JA-RE",
+          "longer_corpus": "tablet",
+          "shorter_word": "TE-JA",
+          "shorter_corpus": "zb",
+          "affix_type": "1-sign suffix",
+          "affix": "-RE",
+          "longer_ids": [
+            "HT117a"
+          ],
+          "shorter_ids": [
+            "PYRZb5"
+          ]
+        }
+      ],
+      "shared_3sign_stem_pairs": [
+        {
+          "shared_stem": "A-TA-NA",
+          "zb_word": "A-TA-NA-JE",
+          "zb_ids": [
+            "THEZb6"
+          ],
+          "tablet_word": "A-TA-NA",
+          "tablet_ids": [
+            "ZA9"
+          ]
+        },
+        {
+          "shared_stem": "A-TA-NA",
+          "zb_word": "A-TA-NA-JE",
+          "zb_ids": [
+            "THEZb6"
+          ],
+          "tablet_word": "A-TA-NA-TE",
+          "tablet_ids": [
+            "ZA10a"
+          ]
+        },
+        {
+          "shared_stem": "PA-TA-DA",
+          "zb_word": "PA-TA-DA-DU-PU₂-RE",
+          "zb_ids": [
+            "HTZb160"
+          ],
+          "tablet_word": "PA-TA-DA",
+          "tablet_ids": [
+            "PH(?)31a"
+          ]
+        }
+      ]
+    },
+    "zf_metal_vs_za_stone": {
+      "exact_word_bridges": [
+        {
+          "word": "I-JA",
+          "n_signs": 2,
+          "zf_count": 1,
+          "zf_ids": [
+            "CR(?)Zf1"
+          ],
+          "zf_sites": [
+            "Crete"
+          ],
+          "za_count": 1,
+          "za_ids": [
+            "KNZa10"
+          ],
+          "za_sites": [
+            "Knossos"
+          ]
+        },
+        {
+          "word": "JA-SA-SA-RA-ME",
+          "n_signs": 5,
+          "zf_count": 1,
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "zf_sites": [
+            "Platanos"
+          ],
+          "za_count": 6,
+          "za_ids": [
+            "IOZa2",
+            "IOZa6",
+            "IOZa9",
+            "PKZa27",
+            "PSZa2",
+            "TLZa1"
+          ],
+          "za_sites": [
+            "Iouktas",
+            "Palaikastro",
+            "Psykhro",
+            "Troullos"
+          ]
+        }
+      ],
+      "one_sign_affix_bridges": [
+        {
+          "longer_word": "I-DA-MA-TE",
+          "longer_corpus": "zf",
+          "shorter_word": "DA-MA-TE",
+          "shorter_corpus": "za",
+          "affix_type": "1-sign prefix",
+          "affix": "I-",
+          "longer_ids": [
+            "ARZf1",
+            "ARZf2"
+          ],
+          "shorter_ids": [
+            "KYZa2"
+          ]
+        },
+        {
+          "longer_word": "I-JA-PA",
+          "longer_corpus": "za",
+          "shorter_word": "I-JA",
+          "shorter_corpus": "zf",
+          "affix_type": "1-sign suffix",
+          "affix": "-PA",
+          "longer_ids": [
+            "IOZa5"
+          ],
+          "shorter_ids": [
+            "CR(?)Zf1"
+          ]
+        }
+      ],
+      "shared_3sign_stem_pairs": [
+        {
+          "shared_stem": "DA-MA-TE",
+          "zf_word": "I-DA-MA-TE",
+          "zf_ids": [
+            "ARZf1",
+            "ARZf2"
+          ],
+          "za_word": "DA-MA-TE",
+          "za_ids": [
+            "KYZa2"
+          ]
+        },
+        {
+          "shared_stem": "SA-SA-RA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "A-SA-SA-RA",
+          "za_ids": [
+            "PKZa4"
+          ]
+        },
+        {
+          "shared_stem": "JA-SA-SA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "JA-SA-SA",
+          "za_ids": [
+            "PKZa14"
+          ]
+        },
+        {
+          "shared_stem": "JA-SA-SA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "JA-SA-SA-RA",
+          "za_ids": [
+            "IOZa16"
+          ]
+        },
+        {
+          "shared_stem": "SA-SA-RA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "JA-SA-SA-RA",
+          "za_ids": [
+            "IOZa16"
+          ]
+        },
+        {
+          "shared_stem": "JA-SA-SA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "JA-SA-SA-RA-MA",
+          "za_ids": [
+            "KNZa10"
+          ]
+        },
+        {
+          "shared_stem": "SA-SA-RA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "JA-SA-SA-RA-MA",
+          "za_ids": [
+            "KNZa10"
+          ]
+        },
+        {
+          "shared_stem": "SA-RA-ME",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "SA-RA-ME",
+          "za_ids": [
+            "IOZa12"
+          ]
+        },
+        {
+          "shared_stem": "SA-RA-ME",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "SA-SA-RA-ME",
+          "za_ids": [
+            "PKZa11"
+          ]
+        },
+        {
+          "shared_stem": "SA-SA-RA",
+          "zf_word": "JA-SA-SA-RA-ME",
+          "zf_ids": [
+            "PLZf1"
+          ],
+          "za_word": "SA-SA-RA-ME",
+          "za_ids": [
+            "PKZa11"
+          ]
+        }
+      ]
+    },
+    "zf_metal_vs_tablet": {
+      "exact_word_bridges": [],
+      "one_sign_affix_bridges": [
+        {
+          "longer_word": "A-DA-RA",
+          "longer_corpus": "zf",
+          "shorter_word": "DA-RA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "A-",
+          "longer_ids": [
+            "KNZf31"
+          ],
+          "shorter_ids": [
+            "PH7b"
+          ]
+        },
+        {
+          "longer_word": "A-DA-RA",
+          "longer_corpus": "zf",
+          "shorter_word": "A-DA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-RA",
+          "longer_ids": [
+            "KNZf31"
+          ],
+          "shorter_ids": [
+            "TY3a"
+          ]
+        },
+        {
+          "longer_word": "A-TA-DE",
+          "longer_corpus": "zf",
+          "shorter_word": "A-TA",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign suffix",
+          "affix": "-DE",
+          "longer_ids": [
+            "CR(?)Zf1"
+          ],
+          "shorter_ids": [
+            "KH39"
+          ]
+        },
+        {
+          "longer_word": "DA-KU-NA",
+          "longer_corpus": "tablet",
+          "shorter_word": "DA-KU",
+          "shorter_corpus": "zf",
+          "affix_type": "1-sign suffix",
+          "affix": "-NA",
+          "longer_ids": [
+            "HT103"
+          ],
+          "shorter_ids": [
+            "SEZf1"
+          ]
+        },
+        {
+          "longer_word": "U-QE-TI",
+          "longer_corpus": "zf",
+          "shorter_word": "QE-TI",
+          "shorter_corpus": "tablet",
+          "affix_type": "1-sign prefix",
+          "affix": "U-",
+          "longer_ids": [
+            "PLZf1"
+          ],
+          "shorter_ids": [
+            "HT7a"
+          ]
+        }
+      ],
+      "shared_3sign_stem_pairs": []
+    }
+  }
+}

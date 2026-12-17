@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T04:50:40Z",
+  "generated_utc": "2026-12-17T04:57:32Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 48,
-  "total_bytes": 2324819,
+  "total_proof_files": 50,
+  "total_bytes": 2371531,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -915,6 +915,43 @@
       "reproduce_command": "glypheion audit-sealing-graph",
       "figure": null,
       "test_suite": "tests/test_sealing_accounting_graph.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 7D (Sacred vs Clay Bridge)",
+      "file": "27_step7d_sacred_clay_bridge.json",
+      "source_path": "data/processed/step7d_sacred_clay_bridge.json",
+      "title": "Step 7D Sacred Stone & Non-Clay (Za/Zb/Zf/Zg) <-> Administrative Clay (Tablet) Stem, Affix & Phonotactic Bridge",
+      "status": "AUDITED",
+      "bytes": 37946,
+      "sha256": "dbcf2287ff39589facd8c562fc3780e0f057551e0d5c5c009f08826d4abd3c9d",
+      "reproduce_command": "glypheion audit-sacred-clay-bridge",
+      "figure": null,
+      "test_suite": "tests/test_sacred_clay_bridge.py",
+      "headline_metrics": {
+        "config_sha256": "1c3ce2fbb1a98679",
+        "za_full_overall_rho": 0.7842,
+        "za_full_overall_verdict": "CONFIRMED",
+        "za_deform_overall_rho": 0.7897,
+        "za_deform_overall_verdict": "CONFIRMED",
+        "za_full_bigram_verdict": "CONFIRMED",
+        "za_exact_words_verdict": "NULL",
+        "zb_exact_words_verdict": "NULL",
+        "zf_vs_za_3stem_verdict": "CONFIRMED",
+        "ja_a_stone_enrichment_verdict": "CONFIRMED"
+      }
+    },
+    {
+      "phase": "Step 7D (Sacred vs Clay Bridge TXT)",
+      "file": "27_step7d_sacred_clay_bridge.txt",
+      "source_path": "outputs/step7d_sacred_clay_bridge.txt",
+      "title": "Plain-Text Step 7D Sacred Stone & Non-Clay <-> Administrative Clay Bridge Report",
+      "status": "AUDITED",
+      "bytes": 8766,
+      "sha256": "2ca6a8aa9217a9c8e5e5b793f9a52c5f7c16fb5b1a2e2ef604201c039b3da9e8",
+      "reproduce_command": "glypheion audit-sacred-clay-bridge",
+      "figure": null,
+      "test_suite": "tests/test_sacred_clay_bridge.py",
       "headline_metrics": {}
     }
   ]
