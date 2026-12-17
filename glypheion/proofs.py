@@ -391,6 +391,19 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "suffix_same_site_verdict": p2["suffix_1sign"]["tests"]["same_site_overlap_rate"]["verdict"],
         }
 
+    if dest_name == "22_step6c_rosters_titles_windows.json":
+        p1 = data["pillar_1_roster_vs_title_classifier"]
+        ra2 = data["pillar_3_bipartite_compounds_and_ra2_audit"]["corpus_wide_ra2_vs_ra_audit"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "recurring_words_classified": p1["n_recurring_words_classified"],
+            "bucket_counts": p1["bucket_counts"],
+            "ra2_token_ht_verdict": ra2["token_level_ht_test"]["verdict"],
+            "ra2_token_ht_z": ra2["token_level_ht_test"]["z_score"],
+            "ra2_type_ht_verdict": ra2["type_level_ht_test"]["verdict"],
+            "ra2_type_ht_z": ra2["type_level_ht_test"]["z_score"],
+        }
+
     return {}
 
 
@@ -774,6 +787,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-morphological-splits",
         "figure": None,
         "test_suite": "tests/test_morphological_splits.py",
+    },
+    {
+        "phase": "Step 6C (Rosters, Titles & Windows)",
+        "source": "data/processed/step6c_rosters_titles_windows.json",
+        "dest": "22_step6c_rosters_titles_windows.json",
+        "title": "Step 6C Roster Names vs. Admin Titles, Borderline Context-Window & Corpus-Wide RA2 Audit",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-rosters-and-windows",
+        "figure": None,
+        "test_suite": "tests/test_roster_titles_and_windows.py",
+    },
+    {
+        "phase": "Step 6C (Rosters, Titles & Windows TXT)",
+        "source": "outputs/step6c_rosters_titles_windows.txt",
+        "dest": "22_step6c_rosters_titles_windows.txt",
+        "title": "Plain-Text Step 6C Roster Names vs. Admin Titles & Context-Window Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-rosters-and-windows",
+        "figure": None,
+        "test_suite": "tests/test_roster_titles_and_windows.py",
     },
 ]
 

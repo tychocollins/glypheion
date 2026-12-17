@@ -883,6 +883,21 @@ def audit_morphological_splits_cmd(
     console.print(format_morphological_splits_report(report), markup=False)
 
 
+@app.command("audit-rosters-and-windows")
+def audit_rosters_and_windows_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261900, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 6C roster vs. admin title classifier, borderline context-window & RA2 audit."""
+    from glypheion.roster_titles_and_windows import (
+        format_rosters_titles_windows_report,
+        run_rosters_titles_and_windows_audit,
+    )
+
+    report = run_rosters_titles_and_windows_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_rosters_titles_windows_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

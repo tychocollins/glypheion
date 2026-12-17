@@ -46,6 +46,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 6A (Cross-Site Bridges TXT) | [`20_cross_site_bridges_audit.txt`](./20_cross_site_bridges_audit.txt) — Plain-Text Step 6A Cross-Site Word Bridge Role & Commodity Consistency Report | `AUDITED` | `c631ac482299` | 9.0 KB | `glypheion audit-cross-site-bridges` |
 | Step 6B (Morphological Splits) | [`21_morphological_splits_audit.json`](./21_morphological_splits_audit.json) — Step 6B Systematic Morphological Split, Affix-Flip, Subscript-Variant & Compound Audit | `AUDITED` | `2f1ed1186446` | 30.2 KB | `glypheion audit-morphological-splits` |
 | Step 6B (Morphological Splits TXT) | [`21_morphological_splits_audit.txt`](./21_morphological_splits_audit.txt) — Plain-Text Step 6B Systematic Morphological Split & Affix Audit Report | `AUDITED` | `e8877e4b3b0a` | 8.9 KB | `glypheion audit-morphological-splits` |
+| Step 6C (Rosters, Titles & Windows) | [`22_step6c_rosters_titles_windows.json`](./22_step6c_rosters_titles_windows.json) — Step 6C Roster Names vs. Admin Titles, Borderline Context-Window & Corpus-Wide RA2 Audit | `AUDITED` | `ce4296ee3fb4` | 56.2 KB | `glypheion audit-rosters-and-windows` |
+| Step 6C (Rosters, Titles & Windows TXT) | [`22_step6c_rosters_titles_windows.txt`](./22_step6c_rosters_titles_windows.txt) — Plain-Text Step 6C Roster Names vs. Admin Titles & Context-Window Audit Report | `AUDITED` | `239c6e7d0d00` | 5.0 KB | `glypheion audit-rosters-and-windows` |
 
 ## How to Verify Integrity
 

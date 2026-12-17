@@ -1,0 +1,48 @@
+==============================================================================================
+GLYPHEION STEP 6C: ROSTER NAMES VS. ADMIN TITLES, CONTEXT WINDOWS & COMPOUND AUDIT
+Config SHA-256: 7b22c09b4acb9b5adbdac283dc60654a0efc1cf707602da9d17977973ecfba46 | N=1000
+==============================================================================================
+
+1. PILLAR 1: ROSTER ENTITIES VS. ADMIN HEADERS / OPERATORS CLASSIFIER
+----------------------------------------------------------------------------------------------
+  Classified 56 recurring clay words: {'LOCAL_ROSTER_ENTITY': 18, 'UNRESOLVED_OR_MIXED': 16, 'ADMIN_HEADER_OR_TITLE': 12, 'SEALING_NODULE_TAG': 4, 'CROSS_PALACE_BODY_ENTITY': 4, 'ADMIN_OPERATOR': 2}
+  [CONFIRMED ] numeral_rate       (higher_in_roster): roster=0.939 vs admin=0.394 (z=+4.32, p_h=0.0030)
+  [NULL      ] site_exclusivity   (higher_in_roster): roster=0.959 vs admin=0.873 (z=+1.37, p_h=0.2178)
+  [NULL      ] n_commodities      (higher_in_admin): roster=1.556 vs admin=1.357 (z=-0.44, p_h=0.6913)
+  ADMIN_OPERATOR             ( 2): KU-RO, KI-RO
+  ADMIN_HEADER_OR_TITLE      (12): KA-PA, JE-DI, *188-DU, *21F-*118, *21F-TU-NE, A-KA-RU, A-MA, DA-QE-RA, JA-SA, KA-KU-PA, PA-SE-JA, U-*34-SI
+  LOCAL_ROSTER_ENTITY        (18): SA-RA₂, KU-PA₃-NU, DA-RE, DI-NA-U, MA-DI, SA-RU, KU-NI-SU, *306-TU, DA-ME, DA-RI-DA, DA-SI-*118, MI-NU-TE, *324-DI-RA, DI-DE-RU, PA-DE
+  CROSS_PALACE_BODY_ENTITY   ( 4): A-SE, PA-JA-RE, SA-MA, RE-ZA
+  SEALING_NODULE_TAG         ( 4): I-RA₂, SI-KA, DA-KA, *86-RO
+
+2. PILLAR 2: EXACT `(n-1, n+1)` CONTEXT-WINDOW & SUPPORT-TYPE AUDIT
+----------------------------------------------------------------------------------------------
+  2A. Hagia Triada 5-6 Tablet Cliff (vs. I-RA₂ & KA-PA):
+    I-RA₂      occs= 8 obj= 8 sup={'Wa_nodule': 8} | num_rate=0.00 (z=-3.36 [NULL      ]) | L={'LINE_EDGE': 8} R={'LINE_EDGE': 8} | qtys=[]
+    KA-PA      occs= 6 obj= 6 sup={'Tablet': 6} | num_rate=0.50 (z=-0.35 [NULL      ]) | L={'LINE_EDGE': 6} R={'LINE_EDGE': 3, 'NUMERAL': 2, 'OTHER_TOKEN': 1} | qtys=[0.5, 62.0, 0.5]
+    SA-RU      occs= 6 obj= 4 sup={'Tablet': 6} | num_rate=1.00 (z=+2.16 [NULL      ]) | L={'LINE_EDGE': 6} R={'NUMERAL': 5, 'COMMODITY_IDEOGRAM': 1} | qtys=[20.0, 20.0, 1.0, 20.0, 10.0, 16.0]
+    SI-KA      occs= 6 obj= 6 sup={'Wa_nodule': 6} | num_rate=0.00 (z=-2.78 [NULL      ]) | L={'LINE_EDGE': 6} R={'LINE_EDGE': 6} | qtys=[]
+    DA-KA      occs= 5 obj= 5 sup={'Wa_nodule': 5} | num_rate=0.00 (z=-2.61 [NULL      ]) | L={'LINE_EDGE': 5} R={'LINE_EDGE': 5} | qtys=[]
+    KU-NI-SU   occs= 5 obj= 3 sup={'Tablet': 5} | num_rate=0.80 (z=+1.03 [NULL      ]) | L={'LINE_EDGE': 5} R={'OTHER_TOKEN': 2, 'NUMERAL': 2, 'LINE_EDGE': 1} | qtys=[20.0, 20.0, 10.0, 10.0]
+  2B. Marginal Zakros Words (DU-RE-ZA-SE, SI-PI-KI, *28B-NU-MA-RE, QE-SI-ZU-E):
+    DU-RE-ZA-SE    occs= 3 obj= 2 sup={'Tablet': 3} | num_rate=0.67 (z=+0.35 [NULL      ]) | L={'LINE_EDGE': 3} R={'NUMERAL': 1, 'UNREAD_OR_IDEOGRAM': 1, 'OTHER_TOKEN': 1} | qtys=[2.0, 5.0]
+    SI-PI-KI       occs= 3 obj= 3 sup={'Tablet': 3} | num_rate=1.00 (z=+1.46 [NULL      ]) | L={'LINE_EDGE': 3} R={'NUMERAL': 3} | qtys=[5.0, 1.5, 2.5]
+    *28B-NU-MA-RE  occs= 3 obj= 3 sup={'Tablet': 3} | num_rate=1.00 (z=+1.52 [NULL      ]) | L={'LINE_EDGE': 3} R={'NUMERAL': 3} | qtys=[13.0, 20.0, 6.0]
+    QE-SI-ZU-E     occs= 2 obj= 2 sup={'Tablet': 2} | num_rate=1.00 (z=+1.27 [NULL      ]) | L={'LINE_EDGE': 2} R={'NUMERAL': 2} | qtys=[4.0, 57.0]
+
+3. PILLAR 3: BIPARTITE COMPOUND CONTEXTS & CORPUS-WIDE `RA₂` (*76) VS. `RA` TEST
+----------------------------------------------------------------------------------------------
+  >> Compound A-SE-RE-ZA (1 occs):
+       KH13 (Khania Tablet) L2 [OTHER] comm=None qty=None words=['A-SE-RE-ZA']
+       Raw tokens (KH13): left=¹⁄₂ | [A-SE-RE-ZA] | right=𐝫𐝃𐝉 | full=['[DAMAGED]', '2', '¹⁄₂', 'A-SE-RE-ZA', '\U0001076b𐝃𐝉', '*304-CYP', '¹⁄₃', '[DAMAGED]', 'DA-I', '3', '[DAMAGED]']
+  >> Compound KU-PA₃-RI-JA (1 occs):
+       HT24a (Haghia Triada Tablet) L0 [HEADER] comm=None qty=None words=['KU-PA₃-RI-JA', 'KI-MA-RU']
+       Raw tokens (HT24a): left=None | [KU-PA₃-RI-JA] | right=KI-MA-RU | full=['KU-PA₃-RI-JA', 'KI-MA-RU', '6', 'MA-RU-ME', '10', '9', '¹⁄₂', 'MA-RU-ME', '6', 'PA-SA-RI-JA', 'MA-RU-ME', 'RU-I-KO', '*560']
+  >> Compound A-RA-JU-U-DE-ZA (1 occs):
+       HT122b (Haghia Triada Tablet) L2 [BODY_ENTRY] comm=VIR qty=2.0 words=['A-RA-JU-U-DE-ZA']
+       Raw tokens (HT122b): left=7 | [A-RA-JU-U-DE-ZA] | right=2 | full=['JE-DI', '*346', 'VIR+[?]', '*306-KI-TA₂', '7', 'A-RA-JU-U-DE-ZA', '2', 'QA-QA-RU', '2', 'DI', '2', 'DA-RE', '2', 'KU-RO']
+  Corpus-Wide `RA₂` vs. bare `RA` Hagia Triada Lock (RA₂: 49 tokens / 20 types, sites={'Haghia Triada': 43, 'Troy': 2, 'Zakros': 2, 'Phaistos': 1, 'Arkhalkhori': 1}):
+    [CONFIRMED ] Token-level HT rate: RA₂=0.878 vs RA=0.568 (z=+3.70, p_h=0.0020)
+    [NULL      ] Type-level  HT rate: RA₂=0.700 vs RA=0.573 (z=+1.04, p_h=0.2068)
+
+==============================================================================================

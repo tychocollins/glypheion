@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T03:56:38Z",
+  "generated_utc": "2026-12-17T04:02:46Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 38,
-  "total_bytes": 2076306,
+  "total_proof_files": 40,
+  "total_bytes": 2138993,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -731,6 +731,47 @@
       "reproduce_command": "glypheion audit-morphological-splits",
       "figure": null,
       "test_suite": "tests/test_morphological_splits.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 6C (Rosters, Titles & Windows)",
+      "file": "22_step6c_rosters_titles_windows.json",
+      "source_path": "data/processed/step6c_rosters_titles_windows.json",
+      "title": "Step 6C Roster Names vs. Admin Titles, Borderline Context-Window & Corpus-Wide RA2 Audit",
+      "status": "AUDITED",
+      "bytes": 57587,
+      "sha256": "ce4296ee3fb4de247b7f8956a7d8dd2246fdfa98fcea53c1ab65aa9ca00fc153",
+      "reproduce_command": "glypheion audit-rosters-and-windows",
+      "figure": null,
+      "test_suite": "tests/test_roster_titles_and_windows.py",
+      "headline_metrics": {
+        "config_sha256": "7b22c09b4acb9b5a",
+        "recurring_words_classified": 56,
+        "bucket_counts": {
+          "LOCAL_ROSTER_ENTITY": 18,
+          "UNRESOLVED_OR_MIXED": 16,
+          "ADMIN_HEADER_OR_TITLE": 12,
+          "SEALING_NODULE_TAG": 4,
+          "CROSS_PALACE_BODY_ENTITY": 4,
+          "ADMIN_OPERATOR": 2
+        },
+        "ra2_token_ht_verdict": "CONFIRMED",
+        "ra2_token_ht_z": 3.7,
+        "ra2_type_ht_verdict": "NULL",
+        "ra2_type_ht_z": 1.04
+      }
+    },
+    {
+      "phase": "Step 6C (Rosters, Titles & Windows TXT)",
+      "file": "22_step6c_rosters_titles_windows.txt",
+      "source_path": "outputs/step6c_rosters_titles_windows.txt",
+      "title": "Plain-Text Step 6C Roster Names vs. Admin Titles & Context-Window Audit Report",
+      "status": "AUDITED",
+      "bytes": 5100,
+      "sha256": "239c6e7d0d004e8405469c8e542df2ff285a225c4061300075a3b09ca5c32a86",
+      "reproduce_command": "glypheion audit-rosters-and-windows",
+      "figure": null,
+      "test_suite": "tests/test_roster_titles_and_windows.py",
       "headline_metrics": {}
     }
   ]
