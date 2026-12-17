@@ -1,0 +1,1158 @@
+{
+  "schema_version": "step6b_morphological_splits_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "3216a1f560bc8751deda2bf342cbc47d5eaa830f28f411705621b5fffb5932fe",
+  "n_permutations": 1000,
+  "clay_vocab_size": 862,
+  "pillar_1_syllabary_collision_null": {
+    "prefix_1sign": {
+      "observed_pairs": 77,
+      "null_mean_pairs": 45.53,
+      "null_sd_pairs": 6.26,
+      "z_score": 5.03,
+      "p_raw": 0.000999,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    },
+    "suffix_1sign": {
+      "observed_pairs": 93,
+      "null_mean_pairs": 58.52,
+      "null_sd_pairs": 7.08,
+      "z_score": 4.87,
+      "p_raw": 0.000999,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    },
+    "prefix_2sign": {
+      "observed_pairs": 35,
+      "null_mean_pairs": 19.67,
+      "null_sd_pairs": 4.22,
+      "z_score": 3.63,
+      "p_raw": 0.001998,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    },
+    "suffix_2sign": {
+      "observed_pairs": 47,
+      "null_mean_pairs": 25.76,
+      "null_sd_pairs": 4.63,
+      "z_score": 4.59,
+      "p_raw": 0.000999,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    },
+    "bipartite_compounds": {
+      "observed_pairs": 10,
+      "null_mean_pairs": 3.5,
+      "null_sd_pairs": 1.89,
+      "z_score": 3.43,
+      "p_raw": 0.003996,
+      "p_holm": 0.004995,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "pillar_2_global_affix_proximity_and_shifts": {
+    "prefix_1sign": {
+      "label": "1-sign Prefix Pairs (X-STEM ~ STEM)",
+      "n_pairs": 77,
+      "tests": {
+        "same_site_overlap_rate": {
+          "observed": 0.5065,
+          "null_mean": 0.39,
+          "z_score": 2.5,
+          "p_raw": 0.010989,
+          "p_holm": 0.076923,
+          "verdict": "NULL"
+        },
+        "same_tablet_cooccurrence_rate": {
+          "observed": 0.013,
+          "null_mean": 0.0068,
+          "z_score": 0.68,
+          "p_raw": 0.415584,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "same_dominant_slot_rate": {
+          "observed": 0.5455,
+          "null_mean": 0.4677,
+          "z_score": 1.43,
+          "p_raw": 0.104895,
+          "p_holm": 0.629371,
+          "verdict": "NULL"
+        },
+        "same_commodity_overlap_rate": {
+          "observed": 0.4615,
+          "null_mean": 0.2848,
+          "z_score": 1.12,
+          "p_raw": 0.126873,
+          "p_holm": 0.634366,
+          "verdict": "NULL"
+        },
+        "delta_header_rate_affixed_minus_stem": {
+          "observed": 0.0141,
+          "null_mean": 0.0146,
+          "z_score": -0.02,
+          "p_raw": 0.994006,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "delta_body_rate_affixed_minus_stem": {
+          "observed": 0.0793,
+          "null_mean": 0.1217,
+          "z_score": -0.79,
+          "p_raw": 0.432567,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "delta_n_sites_affixed_minus_stem": {
+          "observed": -0.2078,
+          "null_mean": -0.2028,
+          "z_score": -0.33,
+          "p_raw": 1.0,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      }
+    },
+    "suffix_1sign": {
+      "label": "1-sign Suffix Pairs (STEM-X ~ STEM)",
+      "n_pairs": 93,
+      "tests": {
+        "same_site_overlap_rate": {
+          "observed": 0.5054,
+          "null_mean": 0.3693,
+          "z_score": 3.25,
+          "p_raw": 0.001998,
+          "p_holm": 0.013986,
+          "verdict": "SUGGESTIVE"
+        },
+        "same_tablet_cooccurrence_rate": {
+          "observed": 0.0215,
+          "null_mean": 0.0082,
+          "z_score": 1.43,
+          "p_raw": 0.170829,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "same_dominant_slot_rate": {
+          "observed": 0.4409,
+          "null_mean": 0.4349,
+          "z_score": 0.13,
+          "p_raw": 0.498501,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "same_commodity_overlap_rate": {
+          "observed": 0.1667,
+          "null_mean": 0.2924,
+          "z_score": -0.74,
+          "p_raw": 0.779221,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "delta_header_rate_affixed_minus_stem": {
+          "observed": 0.0152,
+          "null_mean": 0.0045,
+          "z_score": 0.42,
+          "p_raw": 0.683317,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "delta_body_rate_affixed_minus_stem": {
+          "observed": 0.179,
+          "null_mean": 0.1424,
+          "z_score": 0.73,
+          "p_raw": 0.460539,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        },
+        "delta_n_sites_affixed_minus_stem": {
+          "observed": -0.3763,
+          "null_mean": -0.3907,
+          "z_score": 1.02,
+          "p_raw": 0.424575,
+          "p_holm": 1.0,
+          "verdict": "NULL"
+        }
+      }
+    }
+  },
+  "pillar_3_per_affix_and_subscript_audits": {
+    "prefixes": [
+      {
+        "affix": "A-",
+        "kind": "prefix",
+        "n_pairs": 10,
+        "same_site_rate": 0.5,
+        "same_site_null": 0.387,
+        "same_site_z": 0.76,
+        "same_site_p_raw": 0.334665,
+        "same_tablet_rate": 0.1,
+        "role_flip_count": 5,
+        "delta_header_rate": 0.162,
+        "delta_body_rate": -0.192,
+        "delta_body_z": -0.82,
+        "delta_body_p_raw": 0.501499,
+        "delta_commodity_rate": -0.247,
+        "delta_n_sites": 0.0,
+        "examples": [
+          "DA-RA -> A-DA-RA",
+          "KA-RU -> A-KA-RU",
+          "MI-TA -> A-MI-TA",
+          "PA-RA-NE -> A-PA-RA-NE",
+          "RA-NA-RE -> A-RA-NA-RE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "I-",
+        "kind": "prefix",
+        "n_pairs": 6,
+        "same_site_rate": 0.5,
+        "same_site_null": 0.331,
+        "same_site_z": 1.02,
+        "same_site_p_raw": 0.297702,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 4,
+        "delta_header_rate": 0.0,
+        "delta_body_rate": 0.333,
+        "delta_body_z": 0.58,
+        "delta_body_p_raw": 0.655345,
+        "delta_commodity_rate": 0.583,
+        "delta_n_sites": -0.167,
+        "examples": [
+          "KI-RA -> I-KI-RA",
+          "KU-PI -> I-KU-PI",
+          "KU-TA -> I-KU-TA",
+          "QA-*118 -> I-QA-*118",
+          "RU-JA -> I-RU-JA"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "SI-",
+        "kind": "prefix",
+        "n_pairs": 6,
+        "same_site_rate": 0.833,
+        "same_site_null": 0.449,
+        "same_site_z": 2.32,
+        "same_site_p_raw": 0.021978,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 0,
+        "delta_header_rate": -0.083,
+        "delta_body_rate": 0.19,
+        "delta_body_z": 1.02,
+        "delta_body_p_raw": 0.416583,
+        "delta_commodity_rate": -0.123,
+        "delta_n_sites": -0.667,
+        "examples": [
+          "*805-MI -> SI-*805-MI",
+          "DA-RE -> SI-DA-RE",
+          "I-SI -> SI-I-SI",
+          "KI-RA -> SI-KI-RA",
+          "MI-TA -> SI-MI-TA"
+        ],
+        "same_site_p_holm": 0.175824,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "KA-",
+        "kind": "prefix",
+        "n_pairs": 5,
+        "same_site_rate": 0.8,
+        "same_site_null": 0.617,
+        "same_site_z": 0.84,
+        "same_site_p_raw": 0.360639,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 3,
+        "delta_header_rate": -0.073,
+        "delta_body_rate": -0.12,
+        "delta_body_z": -1.1,
+        "delta_body_p_raw": 0.352647,
+        "delta_commodity_rate": -0.22,
+        "delta_n_sites": -0.6,
+        "examples": [
+          "I-KA -> KA-I-KA",
+          "KU-PA -> KA-KU-PA",
+          "NU-TI -> KA-NU-TI",
+          "RE-RO -> KA-RE-RO",
+          "SA-RU -> KA-SA-RU"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "KI-",
+        "kind": "prefix",
+        "n_pairs": 4,
+        "same_site_rate": 0.5,
+        "same_site_null": 0.597,
+        "same_site_z": -0.4,
+        "same_site_p_raw": 0.813187,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 2,
+        "delta_header_rate": 0.167,
+        "delta_body_rate": 0.083,
+        "delta_body_z": 0.48,
+        "delta_body_p_raw": 0.936064,
+        "delta_commodity_rate": 0.125,
+        "delta_n_sites": -0.25,
+        "examples": [
+          "MA-RU -> KI-MA-RU",
+          "RE-TA₂ -> KI-RE-TA₂",
+          "RE-ZA -> KI-RE-ZA",
+          "SA-NE -> KI-SA-NE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "KU-",
+        "kind": "prefix",
+        "n_pairs": 3,
+        "same_site_rate": 0.667,
+        "same_site_null": 0.409,
+        "same_site_z": 1.04,
+        "same_site_p_raw": 0.36963,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 1,
+        "delta_header_rate": 0.0,
+        "delta_body_rate": 0.333,
+        "delta_body_z": 1.31,
+        "delta_body_p_raw": 0.294705,
+        "delta_commodity_rate": 0.667,
+        "delta_n_sites": 0.0,
+        "examples": [
+          "MA-JU -> KU-MA-JU",
+          "PA-JA -> KU-PA-JA",
+          "RU-MA -> KU-RU-MA"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "MI-",
+        "kind": "prefix",
+        "n_pairs": 3,
+        "same_site_rate": 0.333,
+        "same_site_null": 0.233,
+        "same_site_z": 0.5,
+        "same_site_p_raw": 0.63037,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 2,
+        "delta_header_rate": 0.0,
+        "delta_body_rate": 0.0,
+        "delta_body_z": -0.93,
+        "delta_body_p_raw": 0.561439,
+        "delta_commodity_rate": -0.083,
+        "delta_n_sites": 0.0,
+        "examples": [
+          "DA-RA -> MI-DA-RA",
+          "KI-SA-NE -> MI-KI-SA-NE",
+          "NU-TE -> MI-NU-TE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "PA-",
+        "kind": "prefix",
+        "n_pairs": 3,
+        "same_site_rate": 0.667,
+        "same_site_null": 0.381,
+        "same_site_z": 1.2,
+        "same_site_p_raw": 0.326673,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 1,
+        "delta_header_rate": 0.0,
+        "delta_body_rate": 0.222,
+        "delta_body_z": -0.26,
+        "delta_body_p_raw": 0.622378,
+        "delta_commodity_rate": 0.083,
+        "delta_n_sites": 0.333,
+        "examples": [
+          "I-KI -> PA-I-KI",
+          "JA-RE -> PA-JA-RE",
+          "TA-NE -> PA-TA-NE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      }
+    ],
+    "suffixes": [
+      {
+        "affix": "-JA",
+        "kind": "suffix",
+        "n_pairs": 7,
+        "same_site_rate": 0.714,
+        "same_site_null": 0.476,
+        "same_site_z": 1.46,
+        "same_site_p_raw": 0.147852,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 2,
+        "delta_header_rate": -0.076,
+        "delta_body_rate": 0.045,
+        "delta_body_z": -0.63,
+        "delta_body_p_raw": 0.488511,
+        "delta_commodity_rate": 0.176,
+        "delta_n_sites": -1.143,
+        "examples": [
+          "*306-TU -> *306-TU-JA",
+          "A-MA -> A-MA-JA",
+          "A-RI -> A-RI-JA",
+          "A-SE -> A-SE-JA",
+          "JA-SA -> JA-SA-JA"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-RE",
+        "kind": "suffix",
+        "n_pairs": 6,
+        "same_site_rate": 0.5,
+        "same_site_null": 0.324,
+        "same_site_z": 1.17,
+        "same_site_p_raw": 0.280719,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 5,
+        "delta_header_rate": 0.117,
+        "delta_body_rate": 0.25,
+        "delta_body_z": 0.17,
+        "delta_body_p_raw": 0.968032,
+        "delta_commodity_rate": 0.108,
+        "delta_n_sites": -0.167,
+        "examples": [
+          "A-DU -> A-DU-RE",
+          "A-TA -> A-TA-RE",
+          "DU-RA -> DU-RA-RE",
+          "KI-*310 -> KI-*310-RE",
+          "PA-JA -> PA-JA-RE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-RA",
+        "kind": "suffix",
+        "n_pairs": 5,
+        "same_site_rate": 0.6,
+        "same_site_null": 0.456,
+        "same_site_z": 0.7,
+        "same_site_p_raw": 0.436563,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 4,
+        "delta_header_rate": -0.1,
+        "delta_body_rate": -0.1,
+        "delta_body_z": -0.15,
+        "delta_body_p_raw": 1.0,
+        "delta_commodity_rate": -0.4,
+        "delta_n_sites": -0.2,
+        "examples": [
+          "A-DA -> A-DA-RA",
+          "A-RU -> A-RU-RA",
+          "I-KI -> I-KI-RA",
+          "MI-DA -> MI-DA-RA",
+          "SA-RA -> SA-RA-RA"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-TA",
+        "kind": "suffix",
+        "n_pairs": 5,
+        "same_site_rate": 0.6,
+        "same_site_null": 0.367,
+        "same_site_z": 1.29,
+        "same_site_p_raw": 0.21978,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 5,
+        "delta_header_rate": 0.2,
+        "delta_body_rate": 0.4,
+        "delta_body_z": -0.13,
+        "delta_body_p_raw": 0.998002,
+        "delta_commodity_rate": 0.2,
+        "delta_n_sites": -0.2,
+        "examples": [
+          "A-MI -> A-MI-TA",
+          "KI-DA -> KI-DA-TA",
+          "RU-MA -> RU-MA-TA",
+          "SE-SI -> SE-SI-TA",
+          "TI-NI -> TI-NI-TA"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-TI",
+        "kind": "suffix",
+        "n_pairs": 5,
+        "same_site_rate": 0.4,
+        "same_site_null": 0.282,
+        "same_site_z": 0.73,
+        "same_site_p_raw": 0.455544,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 1,
+        "delta_header_rate": -0.05,
+        "delta_body_rate": -0.15,
+        "delta_body_z": 0.15,
+        "delta_body_p_raw": 0.993007,
+        "delta_commodity_rate": -0.2,
+        "delta_n_sites": -0.2,
+        "examples": [
+          "DA-KU-SE-NE -> DA-KU-SE-NE-TI",
+          "JA-KU -> JA-KU-TI",
+          "QA-KI -> QA-KI-TI",
+          "RI-RU-MA -> RI-RU-MA-TI",
+          "SA-MA -> SA-MA-TI"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-NA",
+        "kind": "suffix",
+        "n_pairs": 4,
+        "same_site_rate": 0.25,
+        "same_site_null": 0.16,
+        "same_site_z": 0.62,
+        "same_site_p_raw": 0.591409,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 3,
+        "delta_header_rate": 0.083,
+        "delta_body_rate": 0.583,
+        "delta_body_z": 0.84,
+        "delta_body_p_raw": 0.316683,
+        "delta_commodity_rate": 0.0,
+        "delta_n_sites": 0.0,
+        "examples": [
+          "A-TA -> A-TA-NA",
+          "DA-KU -> DA-KU-NA",
+          "NE-MI -> NE-MI-NA",
+          "PA₃-NI -> PA₃-NI-NA"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-NE",
+        "kind": "suffix",
+        "n_pairs": 4,
+        "same_site_rate": 0.75,
+        "same_site_null": 0.456,
+        "same_site_z": 1.33,
+        "same_site_p_raw": 0.238761,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 3,
+        "delta_header_rate": 0.167,
+        "delta_body_rate": 0.25,
+        "delta_body_z": 0.51,
+        "delta_body_p_raw": 0.923077,
+        "delta_commodity_rate": 0.375,
+        "delta_n_sites": -0.25,
+        "examples": [
+          "*21F-TU -> *21F-TU-NE",
+          "PA-RA -> PA-RA-NE",
+          "PA-TA -> PA-TA-NE",
+          "QE-TU -> QE-TU-NE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-RO",
+        "kind": "suffix",
+        "n_pairs": 4,
+        "same_site_rate": 0.75,
+        "same_site_null": 0.476,
+        "same_site_z": 1.27,
+        "same_site_p_raw": 0.25974,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 0,
+        "delta_header_rate": -0.062,
+        "delta_body_rate": 0.188,
+        "delta_body_z": 1.03,
+        "delta_body_p_raw": 0.312687,
+        "delta_commodity_rate": 0.5,
+        "delta_n_sites": -0.5,
+        "examples": [
+          "A-DA -> A-DA-RO",
+          "DI-NA -> DI-NA-RO",
+          "KI-DA -> KI-DA-RO",
+          "SA-MA -> SA-MA-RO"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-TE",
+        "kind": "suffix",
+        "n_pairs": 4,
+        "same_site_rate": 0.25,
+        "same_site_null": 0.192,
+        "same_site_z": 0.35,
+        "same_site_p_raw": 0.642358,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 1,
+        "delta_header_rate": 0.0,
+        "delta_body_rate": 0.25,
+        "delta_body_z": 0.64,
+        "delta_body_p_raw": 0.64036,
+        "delta_commodity_rate": 0.0,
+        "delta_n_sites": 0.0,
+        "examples": [
+          "A-TA-NA -> A-TA-NA-TE",
+          "DU-RI -> DU-RI-TE",
+          "I-JA -> I-JA-TE",
+          "KU-NI -> KU-NI-TE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      },
+      {
+        "affix": "-SE",
+        "kind": "suffix",
+        "n_pairs": 3,
+        "same_site_rate": 0.0,
+        "same_site_null": 0.195,
+        "same_site_z": -0.91,
+        "same_site_p_raw": 1.0,
+        "same_tablet_rate": 0.0,
+        "role_flip_count": 0,
+        "delta_header_rate": 0.0,
+        "delta_body_rate": -0.111,
+        "delta_body_z": 1.15,
+        "delta_body_p_raw": 0.275724,
+        "delta_commodity_rate": -0.333,
+        "delta_n_sites": 0.0,
+        "examples": [
+          "DI-KI -> DI-KI-SE",
+          "DU-RE-ZA -> DU-RE-ZA-SE",
+          "RU-MA-TA -> RU-MA-TA-SE"
+        ],
+        "same_site_p_holm": 1.0,
+        "same_site_verdict": "NULL",
+        "delta_body_p_holm": 1.0,
+        "delta_body_verdict": "NULL"
+      }
+    ],
+    "subscript_variants": [
+      {
+        "subscript_form": "*312-TA₂",
+        "bare_form": "*312-TA",
+        "sub_occs": 1,
+        "sub_tablets": 1,
+        "sub_sites": {
+          "Zakros": 1
+        },
+        "sub_dominant_slot": "BODY_ENTRY",
+        "sub_commodities": [
+          "GRA"
+        ],
+        "bare_occs": 1,
+        "bare_tablets": 1,
+        "bare_sites": {
+          "Haghia Triada": 1
+        },
+        "bare_dominant_slot": "BODY_ENTRY",
+        "bare_commodities": [],
+        "shared_sites": [],
+        "role_flipped": false
+      },
+      {
+        "subscript_form": "A-PA₃",
+        "bare_form": "A-PA",
+        "sub_occs": 1,
+        "sub_tablets": 1,
+        "sub_sites": {
+          "Phaistos": 1
+        },
+        "sub_dominant_slot": "OTHER",
+        "sub_commodities": [],
+        "bare_occs": 2,
+        "bare_tablets": 2,
+        "bare_sites": {
+          "Knossos": 1,
+          "Arkhalkhori": 1
+        },
+        "bare_dominant_slot": "OTHER",
+        "bare_commodities": [],
+        "shared_sites": [],
+        "role_flipped": false
+      },
+      {
+        "subscript_form": "KU-PA₃",
+        "bare_form": "KU-PA",
+        "sub_occs": 1,
+        "sub_tablets": 1,
+        "sub_sites": {
+          "Haghia Triada": 1
+        },
+        "sub_dominant_slot": "BODY_ENTRY",
+        "sub_commodities": [
+          "OLE"
+        ],
+        "bare_occs": 5,
+        "bare_tablets": 5,
+        "bare_sites": {
+          "Haghia Triada": 2,
+          "Zakros": 2,
+          "Khania": 1
+        },
+        "bare_dominant_slot": "BODY_ENTRY",
+        "bare_commodities": [
+          "CYP",
+          "GRA"
+        ],
+        "shared_sites": [
+          "Haghia Triada"
+        ],
+        "role_flipped": false
+      },
+      {
+        "subscript_form": "PU-RA₂",
+        "bare_form": "PU-RA",
+        "sub_occs": 2,
+        "sub_tablets": 2,
+        "sub_sites": {
+          "Haghia Triada": 2
+        },
+        "sub_dominant_slot": "BODY_ENTRY",
+        "sub_commodities": [
+          "GRA",
+          "NI"
+        ],
+        "bare_occs": 1,
+        "bare_tablets": 1,
+        "bare_sites": {
+          "Knossos": 1
+        },
+        "bare_dominant_slot": "OTHER",
+        "bare_commodities": [],
+        "shared_sites": [],
+        "role_flipped": true
+      },
+      {
+        "subscript_form": "PU₂-RA₂",
+        "bare_form": "PU-RA",
+        "sub_occs": 1,
+        "sub_tablets": 1,
+        "sub_sites": {
+          "Zakros": 1
+        },
+        "sub_dominant_slot": "OTHER",
+        "sub_commodities": [
+          "GRA"
+        ],
+        "bare_occs": 1,
+        "bare_tablets": 1,
+        "bare_sites": {
+          "Knossos": 1
+        },
+        "bare_dominant_slot": "OTHER",
+        "bare_commodities": [],
+        "shared_sites": [],
+        "role_flipped": false
+      },
+      {
+        "subscript_form": "SA-RA₂",
+        "bare_form": "SA-RA",
+        "sub_occs": 20,
+        "sub_tablets": 20,
+        "sub_sites": {
+          "Haghia Triada": 20
+        },
+        "sub_dominant_slot": "BODY_ENTRY",
+        "sub_commodities": [
+          "CYP",
+          "GRA",
+          "OLE",
+          "VESSEL",
+          "VIR"
+        ],
+        "bare_occs": 2,
+        "bare_tablets": 2,
+        "bare_sites": {
+          "Haghia Triada": 1,
+          "Samothrace": 1
+        },
+        "bare_dominant_slot": "HEADER",
+        "bare_commodities": [
+          "VIN"
+        ],
+        "shared_sites": [
+          "Haghia Triada"
+        ],
+        "role_flipped": true
+      }
+    ]
+  },
+  "pillar_4_spotlight_and_bipartite_compounds": {
+    "spotlight_splits": [
+      {
+        "note": "Total vs. 2-sign prefixed grand total",
+        "word_a": {
+          "word": "KU-RO",
+          "occs": 37,
+          "tablets": 34,
+          "sites": {
+            "Haghia Triada": 35,
+            "Phaistos": 1,
+            "Zakros": 1
+          },
+          "dominant_slot": "TOTAL_OR_DEFICIT",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "NI",
+            "OLIV",
+            "VESSEL",
+            "VIN",
+            "VIR"
+          ],
+          "supports": {
+            "Tablet": 37
+          }
+        },
+        "word_b": {
+          "word": "PO-TO-KU-RO",
+          "occs": 2,
+          "tablets": 2,
+          "sites": {
+            "Haghia Triada": 2
+          },
+          "dominant_slot": "TOTAL_OR_DEFICIT",
+          "commodities": [
+            "VIN",
+            "VIR"
+          ],
+          "supports": {
+            "Tablet": 2
+          }
+        }
+      },
+      {
+        "note": "Minimal-pair total vs. deficit operator",
+        "word_a": {
+          "word": "KU-RO",
+          "occs": 37,
+          "tablets": 34,
+          "sites": {
+            "Haghia Triada": 35,
+            "Phaistos": 1,
+            "Zakros": 1
+          },
+          "dominant_slot": "TOTAL_OR_DEFICIT",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "NI",
+            "OLIV",
+            "VESSEL",
+            "VIN",
+            "VIR"
+          ],
+          "supports": {
+            "Tablet": 37
+          }
+        },
+        "word_b": {
+          "word": "KI-RO",
+          "occs": 17,
+          "tablets": 13,
+          "sites": {
+            "Haghia Triada": 16,
+            "Arkhalkhori": 1
+          },
+          "dominant_slot": "TOTAL_OR_DEFICIT",
+          "commodities": [
+            "CYP",
+            "GRA"
+          ],
+          "supports": {
+            "Tablet": 17
+          }
+        }
+      },
+      {
+        "note": "Subscript RA₂ Hagia Triada anchor vs. bare SA-RA (incl. Samothrace Wa)",
+        "word_a": {
+          "word": "SA-RA₂",
+          "occs": 20,
+          "tablets": 20,
+          "sites": {
+            "Haghia Triada": 20
+          },
+          "dominant_slot": "BODY_ENTRY",
+          "commodities": [
+            "CYP",
+            "GRA",
+            "OLE",
+            "VESSEL",
+            "VIR"
+          ],
+          "supports": {
+            "Tablet": 20
+          }
+        },
+        "word_b": {
+          "word": "SA-RA",
+          "occs": 2,
+          "tablets": 2,
+          "sites": {
+            "Haghia Triada": 1,
+            "Samothrace": 1
+          },
+          "dominant_slot": "HEADER",
+          "commodities": [
+            "VIN"
+          ],
+          "supports": {
+            "Tablet": 1,
+            "Wa_nodule": 1
+          }
+        }
+      },
+      {
+        "note": "Subscript RA₂ Hagia Triada anchor vs. bare I-RA",
+        "word_a": {
+          "word": "I-RA₂",
+          "occs": 8,
+          "tablets": 8,
+          "sites": {
+            "Haghia Triada": 8
+          },
+          "dominant_slot": "OTHER",
+          "commodities": [],
+          "supports": {
+            "Wa_nodule": 8
+          }
+        },
+        "word_b": {
+          "word": "I-RA",
+          "occs": 0,
+          "tablets": 0,
+          "sites": {},
+          "dominant_slot": null,
+          "commodities": [],
+          "supports": {}
+        }
+      },
+      {
+        "note": "Cross-site bridge RE-ZA vs. exact bipartite compound A-SE + RE-ZA",
+        "word_a": {
+          "word": "RE-ZA",
+          "occs": 3,
+          "tablets": 3,
+          "sites": {
+            "Haghia Triada": 2,
+            "Khania": 1
+          },
+          "dominant_slot": "BODY_ENTRY",
+          "commodities": [
+            "CYP",
+            "VIN",
+            "VIR"
+          ],
+          "supports": {
+            "Tablet": 3
+          }
+        },
+        "word_b": {
+          "word": "A-SE-RE-ZA",
+          "occs": 1,
+          "tablets": 1,
+          "sites": {
+            "Khania": 1
+          },
+          "dominant_slot": "OTHER",
+          "commodities": [],
+          "supports": {
+            "Tablet": 1
+          }
+        }
+      }
+    ],
+    "n_bipartite_compounds": 10,
+    "bipartite_compounds": [
+      {
+        "compound": "A-RA-JU-U-DE-ZA",
+        "word1": "A-RA-JU",
+        "word2": "U-DE-ZA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Haghia Triada": 1
+        },
+        "compound_slot": "BODY_ENTRY",
+        "word1_occs": 1,
+        "word2_occs": 1,
+        "shares_site_with_word1": true,
+        "shares_site_with_word2": true
+      },
+      {
+        "compound": "KU-PA₃-RI-JA",
+        "word1": "KU-PA₃",
+        "word2": "RI-JA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Haghia Triada": 1
+        },
+        "compound_slot": "HEADER",
+        "word1_occs": 1,
+        "word2_occs": 1,
+        "shares_site_with_word1": true,
+        "shares_site_with_word2": true
+      },
+      {
+        "compound": "A-SE-RE-ZA",
+        "word1": "A-SE",
+        "word2": "RE-ZA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Khania": 1
+        },
+        "compound_slot": "OTHER",
+        "word1_occs": 4,
+        "word2_occs": 3,
+        "shares_site_with_word1": false,
+        "shares_site_with_word2": true
+      },
+      {
+        "compound": "A-RI-NI-TA",
+        "word1": "A-RI",
+        "word2": "NI-TA",
+        "compound_occs": 2,
+        "compound_sites": {
+          "Haghia Triada": 1,
+          "Zakros": 1
+        },
+        "compound_slot": "BODY_ENTRY",
+        "word1_occs": 3,
+        "word2_occs": 1,
+        "shares_site_with_word1": true,
+        "shares_site_with_word2": false
+      },
+      {
+        "compound": "A-RE-DA-I",
+        "word1": "A-RE",
+        "word2": "DA-I",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Haghia Triada": 1
+        },
+        "compound_slot": "BODY_ENTRY",
+        "word1_occs": 1,
+        "word2_occs": 2,
+        "shares_site_with_word1": false,
+        "shares_site_with_word2": true
+      },
+      {
+        "compound": "A-RU-DA-RA",
+        "word1": "A-RU",
+        "word2": "DA-RA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Haghia Triada": 1
+        },
+        "compound_slot": "BODY_ENTRY",
+        "word1_occs": 2,
+        "word2_occs": 1,
+        "shares_site_with_word1": true,
+        "shares_site_with_word2": false
+      },
+      {
+        "compound": "JA-SI-DA-RA",
+        "word1": "JA-SI",
+        "word2": "DA-RA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Phaistos": 1
+        },
+        "compound_slot": "OTHER",
+        "word1_occs": 2,
+        "word2_occs": 1,
+        "shares_site_with_word1": false,
+        "shares_site_with_word2": true
+      },
+      {
+        "compound": "NA-*21F-NE-MI-NA",
+        "word1": "NA-*21F-NE",
+        "word2": "MI-NA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Haghia Triada": 1
+        },
+        "compound_slot": "BODY_ENTRY",
+        "word1_occs": 1,
+        "word2_occs": 1,
+        "shares_site_with_word1": true,
+        "shares_site_with_word2": false
+      },
+      {
+        "compound": "A-SI-KI-RA",
+        "word1": "A-SI",
+        "word2": "KI-RA",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Khania": 1
+        },
+        "compound_slot": "OTHER",
+        "word1_occs": 1,
+        "word2_occs": 2,
+        "shares_site_with_word1": false,
+        "shares_site_with_word2": false
+      },
+      {
+        "compound": "WI-SA-SA-NE",
+        "word1": "WI-SA",
+        "word2": "SA-NE",
+        "compound_occs": 1,
+        "compound_sites": {
+          "Khania": 1
+        },
+        "compound_slot": "BODY_ENTRY",
+        "word1_occs": 1,
+        "word2_occs": 1,
+        "shares_site_with_word1": false,
+        "shares_site_with_word2": false
+      }
+    ]
+  }
+}

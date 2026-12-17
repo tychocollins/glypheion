@@ -44,6 +44,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 5C (Non-HT Subcorpus TXT) | [`19_non_ht_subcorpus_audit.txt`](./19_non_ht_subcorpus_audit.txt) — Plain-Text Step 5C Non-Hagia Triada Subcorpus Audit Report | `AUDITED` | `a79d487e7586` | 6.5 KB | `glypheion audit-non-ht` |
 | Step 6A (Cross-Site Bridges) | [`20_cross_site_bridges_audit.json`](./20_cross_site_bridges_audit.json) — Step 6A Cross-Site Word Bridge Role & Commodity Consistency Audit Across Cretan Palaces | `AUDITED` | `8b6b3ffe3645` | 75.3 KB | `glypheion audit-cross-site-bridges` |
 | Step 6A (Cross-Site Bridges TXT) | [`20_cross_site_bridges_audit.txt`](./20_cross_site_bridges_audit.txt) — Plain-Text Step 6A Cross-Site Word Bridge Role & Commodity Consistency Report | `AUDITED` | `c631ac482299` | 9.0 KB | `glypheion audit-cross-site-bridges` |
+| Step 6B (Morphological Splits) | [`21_morphological_splits_audit.json`](./21_morphological_splits_audit.json) — Step 6B Systematic Morphological Split, Affix-Flip, Subscript-Variant & Compound Audit | `AUDITED` | `2f1ed1186446` | 30.2 KB | `glypheion audit-morphological-splits` |
+| Step 6B (Morphological Splits TXT) | [`21_morphological_splits_audit.txt`](./21_morphological_splits_audit.txt) — Plain-Text Step 6B Systematic Morphological Split & Affix Audit Report | `AUDITED` | `e8877e4b3b0a` | 8.9 KB | `glypheion audit-morphological-splits` |
 
 ## How to Verify Integrity
 

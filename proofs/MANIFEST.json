@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T03:01:59Z",
+  "generated_utc": "2026-12-17T03:56:38Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 36,
-  "total_bytes": 2036268,
+  "total_proof_files": 38,
+  "total_bytes": 2076306,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -692,6 +692,45 @@
       "reproduce_command": "glypheion audit-cross-site-bridges",
       "figure": null,
       "test_suite": "tests/test_cross_site_bridges.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 6B (Morphological Splits)",
+      "file": "21_morphological_splits_audit.json",
+      "source_path": "data/processed/morphological_splits_audit.json",
+      "title": "Step 6B Systematic Morphological Split, Affix-Flip, Subscript-Variant & Compound Audit",
+      "status": "AUDITED",
+      "bytes": 30874,
+      "sha256": "2f1ed118644601e58803ac6b526df0a3f7bba19bbf758580ae8844543aa1eb42",
+      "reproduce_command": "glypheion audit-morphological-splits",
+      "figure": null,
+      "test_suite": "tests/test_morphological_splits.py",
+      "headline_metrics": {
+        "config_sha256": "3216a1f560bc8751",
+        "clay_vocab_size": 862,
+        "prefix_1sign_pairs": 77,
+        "prefix_1sign_z": 5.03,
+        "prefix_1sign_verdict": "CONFIRMED",
+        "suffix_1sign_pairs": 93,
+        "suffix_1sign_z": 4.87,
+        "suffix_1sign_verdict": "CONFIRMED",
+        "bipartite_compounds": 10,
+        "bipartite_verdict": "CONFIRMED",
+        "prefix_same_site_verdict": "NULL",
+        "suffix_same_site_verdict": "SUGGESTIVE"
+      }
+    },
+    {
+      "phase": "Step 6B (Morphological Splits TXT)",
+      "file": "21_morphological_splits_audit.txt",
+      "source_path": "outputs/morphological_splits_audit.txt",
+      "title": "Plain-Text Step 6B Systematic Morphological Split & Affix Audit Report",
+      "status": "AUDITED",
+      "bytes": 9164,
+      "sha256": "e8877e4b3b0a119136112b217e4beca7f2e4d415358278e147d220484f6d7a0e",
+      "reproduce_command": "glypheion audit-morphological-splits",
+      "figure": null,
+      "test_suite": "tests/test_morphological_splits.py",
       "headline_metrics": {}
     }
   ]

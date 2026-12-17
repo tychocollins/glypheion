@@ -373,6 +373,24 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "mixed_support_bridges": data["support_type_audit"]["mixed_support_bridges_count"],
         }
 
+    if dest_name == "21_morphological_splits_audit.json":
+        p1 = data["pillar_1_syllabary_collision_null"]
+        p2 = data["pillar_2_global_affix_proximity_and_shifts"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "clay_vocab_size": data["clay_vocab_size"],
+            "prefix_1sign_pairs": p1["prefix_1sign"]["observed_pairs"],
+            "prefix_1sign_z": p1["prefix_1sign"]["z_score"],
+            "prefix_1sign_verdict": p1["prefix_1sign"]["verdict"],
+            "suffix_1sign_pairs": p1["suffix_1sign"]["observed_pairs"],
+            "suffix_1sign_z": p1["suffix_1sign"]["z_score"],
+            "suffix_1sign_verdict": p1["suffix_1sign"]["verdict"],
+            "bipartite_compounds": p1["bipartite_compounds"]["observed_pairs"],
+            "bipartite_verdict": p1["bipartite_compounds"]["verdict"],
+            "prefix_same_site_verdict": p2["prefix_1sign"]["tests"]["same_site_overlap_rate"]["verdict"],
+            "suffix_same_site_verdict": p2["suffix_1sign"]["tests"]["same_site_overlap_rate"]["verdict"],
+        }
+
     return {}
 
 
@@ -736,6 +754,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-cross-site-bridges",
         "figure": None,
         "test_suite": "tests/test_cross_site_bridges.py",
+    },
+    {
+        "phase": "Step 6B (Morphological Splits)",
+        "source": "data/processed/morphological_splits_audit.json",
+        "dest": "21_morphological_splits_audit.json",
+        "title": "Step 6B Systematic Morphological Split, Affix-Flip, Subscript-Variant & Compound Audit",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-morphological-splits",
+        "figure": None,
+        "test_suite": "tests/test_morphological_splits.py",
+    },
+    {
+        "phase": "Step 6B (Morphological Splits TXT)",
+        "source": "outputs/morphological_splits_audit.txt",
+        "dest": "21_morphological_splits_audit.txt",
+        "title": "Plain-Text Step 6B Systematic Morphological Split & Affix Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-morphological-splits",
+        "figure": None,
+        "test_suite": "tests/test_morphological_splits.py",
     },
 ]
 

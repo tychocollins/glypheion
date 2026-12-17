@@ -868,6 +868,21 @@ def audit_cross_site_bridges_cmd(
     console.print(format_cross_site_bridges_report(report), markup=False)
 
 
+@app.command("audit-morphological-splits")
+def audit_morphological_splits_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20261800, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 6B systematic morphological split, affix-flip, subscript-variant & compound audit."""
+    from glypheion.morphological_splits import (
+        format_morphological_splits_report,
+        run_morphological_splits_audit,
+    )
+
+    report = run_morphological_splits_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_morphological_splits_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""
