@@ -1,0 +1,50 @@
+================================================================================================
+GLYPHEION STEP 8C: TARGETED AUDIT — KNOSSOS CRETE_ONLY MATCHES & STRICT PREFIX-SWAP PAIRS
+Config SHA-256: fcc3fd18563e40667925002e0a255e469c8cbe0537ebacd8b8d213839ea71eee | N=2000 | Holm M=6
+================================================================================================
+
+1. AUDIT A: 21 KNOSSOS CRETE_ONLY MATCHES (8 EXACT + 13 NON-O -> -O ADAPTATIONS)
+------------------------------------------------------------------------------------------------
+  [NULL      ] A1 LA Body-Numeric Slot (n=19): target=79.0% vs base 61.4% (z=+1.60, p_h=0.3248)
+  [SUGGESTIVE] A2 Central-South Crete HT+PH (n=21): target=76.2% vs base 47.2% (z=+2.61, p_h=0.0510)
+  [NULL      ] A3 Knossos Roster Series D/As/B/V (n=21): target=53.5% vs base 39.3% (z=+1.44, p_h=0.3248)
+  Forensic Dossier (21 CRETE_ONLY words):
+    DA-I-PI-TA   -> DA-I-PI-TA   | LA=['Zakros'] ['Tablet'] bodyNum=1.00 (ZA8: ['DA-I-PI-TA', '2', '¹⁄₂']) | KN={'Bk': 1}
+    SE-TO-I-JA   -> SE-TO-I-JA   | LA=['Prassa'] ['Za'] bodyNum=0.00 (PRZa1: ['SE-TO-I-JA']) | KN={'As': 3, 'Do': 2, 'X': 2, 'Dq': 2, 'Ws': 1, 'Lc': 1}
+    SU-KI-RI-TA  -> SU-KI-RI-TA  | LA=['Phaistos'] ['Wa'] bodyNum=0.00 (PHWa32: ['SU-KI-RI-TA']) | KN={'Db': 2, 'Dv': 1, 'Df': 1, 'Da': 1, 'Dn': 1}
+    PA-I-TO      -> PA-I-TO      | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT97a: ['PA-I-TO', '6']) | KN={'Da': 11, 'Dd': 5, 'Db': 5, 'X': 4, 'Dv': 3, 'Od': 2}
+    I-TA-JA      -> I-TA-JA      | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT28a: ['I-TA-JA', 'OLE+DI', '10']) | KN={'Ap': 1, 'Od': 1}
+    KI-DA-RO     -> KI-DA-RO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=0.50 (HT47a: ['KI-DA-RO']) | KN={'E': 1}
+    PA-RA-NE     -> PA-RA-NE     | LA=['Haghia Triada'] ['Tablet'] bodyNum=0.50 (HT115a: ['PA-RA-NE', '1']) | KN={'Vc': 1}
+    TA-NA-TI     -> TA-NA-TI     | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT7a: ['TA-NA-TI', '1']) | KN={'Uf': 1}
+    DI-DE-RU     -> DI-DE-RO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT86a: ['DI-DE-RU', '20']) | KN={'Dl': 1, 'Dv': 1}
+    PA-JA-RE     -> PA-JA-RO     | LA=['Haghia Triada', 'Zakros'] ['Tablet'] bodyNum=1.00 (HT8b: ['PA-JA-RE', '1', '¹⁄₈']) | KN={'As': 1}
+    QA-QA-RU     -> QA-QA-RO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT93a: ['QA-QA-RU', 'I-GRA+PA', '5']) | KN={'As': 1}
+    KA-SA-RU     -> KA-SA-RO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT10b: ['KA-SA-RU', '6']) | KN={'C': 1, 'Dv': 1}
+    A-RA-NA-RE   -> A-RA-NA-RO   | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT1: ['A-RA-NA-RE', '105']) | KN={'As': 1}
+    TE-JA-RE     -> TE-JA-RO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT117a: ['TE-JA-RE', '1']) | KN={'X': 2, 'V': 1}
+    SI-KI-RA     -> SI-KI-RO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT8a: ['SI-KI-RA', '¹⁄₄']) | KN={'U': 1}
+    A-SA-RA2     -> A-SA-RO      | LA=['Haghia Triada'] ['Tablet'] bodyNum=0.00 (HT89: ['A-SA-RA₂', '*307', '*305', '23']) | KN={'As': 1}
+    A-TA-NA      -> A-TA-NO      | LA=['Zakros'] ['Tablet'] bodyNum=1.00 (ZA9: ['A-TA-NA', '[DAMAGED]', 'QI+SI', '2']) | KN={'As': 2, 'Ve': 1}
+    DU-RU-WI     -> DU-RU-WO     | LA=['Haghia Triada'] ['Tablet'] bodyNum=0.00 (HT25a: ['DU-RU-WI']) | KN={'Co': 1}
+    QA-RA2-WA    -> QA-RA2-WO    | LA=['Haghia Triada'] ['Tablet'] bodyNum=1.00 (HT86a: ['QA-RA₂-WA', '10']) | KN={'Ce': 2}
+    TA-NA-TE     -> TA-NA-TO     | LA=['Zakros'] ['Tablet'] bodyNum=0.00 (ZA10a: ['TA-NA-TE', '2']) | KN={'De': 1}
+    KU-PA-RI     -> KU-PA-RO     | LA=['Petras'] ['Tablet'] bodyNum=1.00 (PE1: ['KU-PA-RI', 'VIR+[?]', '50']) | KN={'Ga': 3}
+
+2. AUDIT B: 9 STEP-8A STRICT PREFIX-SWAP PAIRS (A-/JA-, A-/DA-, A-/SI-, KU-/SA-)
+------------------------------------------------------------------------------------------------
+  [NULL      ] B1 Same-Support/Register Jaccard (n=9): obs=0.778 vs null 0.567 (z=+1.34, p_h=0.3418)
+  [NULL      ] B2 Same-Site Co-Locality Jaccard (n=9): obs=0.244 vs null 0.246 (z=-0.01, p_h=0.4148)
+  [NULL      ] B3 Tablet Body-Numeric Slot Agreement (n=6): obs=0.833 vs null 0.540 (z=+1.49, p_h=0.3418)
+  Pair-by-Pair Line Inspection:
+    [A-/JA- ] A-SA-SA-RA     (['Za'] ['Palaikastro'] bNum=0.00) <-> JA-SA-SA-RA    (['Za'] ['Iouktas'] bNum=0.00) | supJ=1.00 siteJ=0.00
+    [A-/JA- ] A-SA-SA-RA-ME  (['Zb'] ['Iouktas'] bNum=0.00) <-> JA-SA-SA-RA-ME (['Za', 'Zf'] ['Iouktas', 'Palaikastro', 'Platanos', 'Psykhro', 'Troullos'] bNum=0.00) | supJ=0.00 siteJ=0.20
+    [A-/JA- ] A-WA-PI        (['Zf'] ['Knossos'] bNum=0.00) <-> JA-WA-PI       (['Zb'] ['Petras'] bNum=0.00) | supJ=0.00 siteJ=0.00
+    [A-/DA- ] A-SI-*118      (['Tablet'] ['Khania'] bNum=0.00) <-> DA-SI-*118     (['Tablet'] ['Haghia Triada'] bNum=1.00) | supJ=1.00 siteJ=0.00
+    [A-/DA- ] A-TA-RE        (['Tablet'] ['Zakros'] bNum=1.00) <-> DA-TA-RE       (['Tablet'] ['Haghia Triada'] bNum=1.00) | supJ=1.00 siteJ=0.00
+    [A-/SI- ] A-DA-RO        (['Tablet'] ['Arkhalkhori'] bNum=1.00) <-> SI-DA-RO       (['Tablet'] ['Gournia'] bNum=1.00) | supJ=1.00 siteJ=0.00
+    [A-/SI- ] A-MI-TA        (['Tablet'] ['Zakros'] bNum=1.00) <-> SI-MI-TA       (['Tablet'] ['Haghia Triada'] bNum=1.00) | supJ=1.00 siteJ=0.00
+    [KU-/SA-] KU-MA-RO       (['Tablet'] ['Haghia Triada'] bNum=1.00) <-> SA-MA-RO       (['Tablet'] ['Haghia Triada'] bNum=1.00) | supJ=1.00 siteJ=1.00
+    [KU-/SA-] KU-RE-JU       (['Tablet'] ['Haghia Triada'] bNum=1.00) <-> SA-RE-JU       (['Tablet'] ['Haghia Triada'] bNum=1.00) | supJ=1.00 siteJ=1.00
+
+================================================================================================

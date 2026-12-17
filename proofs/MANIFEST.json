@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T05:16:43Z",
+  "generated_utc": "2026-12-17T05:32:53Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 54,
-  "total_bytes": 2548712,
+  "total_proof_files": 56,
+  "total_bytes": 2592353,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -1032,6 +1032,43 @@
       "reproduce_command": "glypheion audit-la-lb-alignment",
       "figure": null,
       "test_suite": "tests/test_la_lb_alignment.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 8C (Targeted Context Audit)",
+      "file": "30_step8c_targeted_context_audit.json",
+      "source_path": "data/processed/step8c_targeted_context_audit.json",
+      "title": "Step 8C Targeted Audit of Knossos CRETE_ONLY Matches & Step 8A Strict Prefix-Swap Pairs",
+      "status": "AUDITED",
+      "bytes": 37986,
+      "sha256": "41131cf0f20cdbb44ee53f423fa21f34de3391c79d3bde13b9e76807e290924c",
+      "reproduce_command": "glypheion audit-targeted-contexts",
+      "figure": null,
+      "test_suite": "tests/test_targeted_context_audit.py",
+      "headline_metrics": {
+        "config_sha256": "fcc3fd18563e4066",
+        "a1_la_body_numeric_verdict": "NULL",
+        "a1_la_body_numeric_z": 1.6,
+        "a2_central_south_crete_verdict": "SUGGESTIVE",
+        "a2_central_south_crete_z": 2.61,
+        "a3_knossos_roster_series_verdict": "NULL",
+        "a3_knossos_roster_series_z": 1.44,
+        "b1_prefix_support_verdict": "NULL",
+        "b2_prefix_site_verdict": "NULL",
+        "b3_prefix_slot_verdict": "NULL"
+      }
+    },
+    {
+      "phase": "Step 8C (Targeted Context Audit TXT)",
+      "file": "30_step8c_targeted_context_audit.txt",
+      "source_path": "outputs/step8c_targeted_context_audit.txt",
+      "title": "Plain-Text Step 8C Targeted Context & Prefix-Swap Audit Report",
+      "status": "AUDITED",
+      "bytes": 5655,
+      "sha256": "9e823945c5e7a11de8d655e791fea60008f335e80f0fcb885254c87eee6ae430",
+      "reproduce_command": "glypheion audit-targeted-contexts",
+      "figure": null,
+      "test_suite": "tests/test_targeted_context_audit.py",
       "headline_metrics": {}
     }
   ]

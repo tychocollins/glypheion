@@ -521,6 +521,22 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "ending2_verdict": p3["two_sign_ending_freq_spearman"]["verdict"],
         }
 
+    if dest_name == "30_step8c_targeted_context_audit.json":
+        aa = data["audit_a_knossos_crete_only_context"]
+        ab = data["audit_b_strict_prefix_swap_pairs"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "a1_la_body_numeric_verdict": aa["a1_la_body_numeric_enrichment"]["verdict"],
+            "a1_la_body_numeric_z": aa["a1_la_body_numeric_enrichment"]["z_score"],
+            "a2_central_south_crete_verdict": aa["a2_central_south_crete_provenance"]["verdict"],
+            "a2_central_south_crete_z": aa["a2_central_south_crete_provenance"]["z_score"],
+            "a3_knossos_roster_series_verdict": aa["a3_knossos_roster_series_enrichment"]["verdict"],
+            "a3_knossos_roster_series_z": aa["a3_knossos_roster_series_enrichment"]["z_score"],
+            "b1_prefix_support_verdict": ab["b1_same_support_register_agreement"]["verdict"],
+            "b2_prefix_site_verdict": ab["b2_same_site_colocality"]["verdict"],
+            "b3_prefix_slot_verdict": ab["b3_tablet_body_numeric_slot_agreement"]["verdict"],
+        }
+
     return {}
 
 
@@ -1064,6 +1080,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-la-lb-alignment",
         "figure": None,
         "test_suite": "tests/test_la_lb_alignment.py",
+    },
+    {
+        "phase": "Step 8C (Targeted Context Audit)",
+        "source": "data/processed/step8c_targeted_context_audit.json",
+        "dest": "30_step8c_targeted_context_audit.json",
+        "title": "Step 8C Targeted Audit of Knossos CRETE_ONLY Matches & Step 8A Strict Prefix-Swap Pairs",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-targeted-contexts",
+        "figure": None,
+        "test_suite": "tests/test_targeted_context_audit.py",
+    },
+    {
+        "phase": "Step 8C (Targeted Context Audit TXT)",
+        "source": "outputs/step8c_targeted_context_audit.txt",
+        "dest": "30_step8c_targeted_context_audit.txt",
+        "title": "Plain-Text Step 8C Targeted Context & Prefix-Swap Audit Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-targeted-contexts",
+        "figure": None,
+        "test_suite": "tests/test_targeted_context_audit.py",
     },
 ]
 

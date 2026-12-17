@@ -1003,6 +1003,21 @@ def audit_la_lb_alignment_cmd(
     console.print(format_la_lb_alignment_report(report), markup=False)
 
 
+@app.command("audit-targeted-contexts")
+def audit_targeted_contexts_cmd(
+    n_permutations: int = typer.Option(2000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20262700, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 8C Targeted Context Audit of Knossos CRETE_ONLY matches & Step 8A prefix-swap pairs."""
+    from glypheion.targeted_context_audit import (
+        format_targeted_context_report,
+        run_targeted_context_audit,
+    )
+
+    report = run_targeted_context_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_targeted_context_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

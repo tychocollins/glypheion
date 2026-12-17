@@ -62,6 +62,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 8A (Paradigm Clustering TXT) | [`28_step8a_paradigm_clustering.txt`](./28_step8a_paradigm_clustering.txt) — Plain-Text Step 8A Deep Morphological Paradigm Clustering Report | `AUDITED` | `dacaf28a92be` | 7.5 KB | `glypheion audit-paradigms` |
 | Step 8B (LA <-> LB Alignment) | [`29_step8b_la_lb_alignment.json`](./29_step8b_la_lb_alignment.json) — Step 8B Null-Calibrated Linear A <-> Linear B Phonetic, Geographic (Crete vs. Mainland) & Structural Alignment | `AUDITED` | `eaca9ce39bb6` | 25.8 KB | `glypheion audit-la-lb-alignment` |
 | Step 8B (LA <-> LB Alignment TXT) | [`29_step8b_la_lb_alignment.txt`](./29_step8b_la_lb_alignment.txt) — Plain-Text Step 8B Null-Calibrated Linear A <-> Linear B Alignment Report | `AUDITED` | `80a5cb222dc6` | 5.9 KB | `glypheion audit-la-lb-alignment` |
+| Step 8C (Targeted Context Audit) | [`30_step8c_targeted_context_audit.json`](./30_step8c_targeted_context_audit.json) — Step 8C Targeted Audit of Knossos CRETE_ONLY Matches & Step 8A Strict Prefix-Swap Pairs | `AUDITED` | `41131cf0f20c` | 37.1 KB | `glypheion audit-targeted-contexts` |
+| Step 8C (Targeted Context Audit TXT) | [`30_step8c_targeted_context_audit.txt`](./30_step8c_targeted_context_audit.txt) — Plain-Text Step 8C Targeted Context & Prefix-Swap Audit Report | `AUDITED` | `9e823945c5e7` | 5.5 KB | `glypheion audit-targeted-contexts` |
 
 ## How to Verify Integrity
 

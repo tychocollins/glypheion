@@ -1,0 +1,1604 @@
+{
+  "schema_version": "step8c_targeted_context_audit_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "fcc3fd18563e40667925002e0a255e469c8cbe0537ebacd8b8d213839ea71eee",
+  "n_permutations": 2000,
+  "n_global_holm_tests": 6,
+  "audit_a_knossos_crete_only_context": {
+    "a1_la_body_numeric_enrichment": {
+      "n_target_tablet_words": 19,
+      "target_mean_body_numeric_rate": 0.7895,
+      "baseline_mean_body_numeric_rate": 0.6139,
+      "observed_diff": 0.1756,
+      "null_mean_diff": -0.0024,
+      "z_score": 1.6,
+      "p_raw": 0.064968,
+      "p_holm": 0.32484,
+      "verdict": "NULL"
+    },
+    "a2_central_south_crete_provenance": {
+      "n_target_words": 21,
+      "target_central_south_crete_rate": 0.7619,
+      "baseline_central_south_crete_rate": 0.472,
+      "observed_diff": 0.2899,
+      "null_mean_diff": -0.0012,
+      "z_score": 2.61,
+      "p_raw": 0.008496,
+      "p_holm": 0.050976,
+      "verdict": "SUGGESTIVE"
+    },
+    "a3_knossos_roster_series_enrichment": {
+      "n_target_kn_words": 21,
+      "target_kn_roster_series_rate": 0.5346,
+      "baseline_kn_roster_series_rate": 0.3926,
+      "observed_diff": 0.142,
+      "null_mean_diff": -0.0027,
+      "z_score": 1.44,
+      "p_raw": 0.07996,
+      "p_holm": 0.32484,
+      "verdict": "NULL"
+    },
+    "dossier_21_words": [
+      {
+        "la_word": "DA-I-PI-TA",
+        "lb_knossos_word": "DA-I-PI-TA",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "ZA8",
+            "site": "Zakros",
+            "support": "Tablet",
+            "line_idx": 6,
+            "has_num": true,
+            "line": [
+              "DA-I-PI-TA",
+              "2",
+              "¹⁄₂"
+            ],
+            "tablet_commodities": [
+              "NI"
+            ]
+          },
+          {
+            "iid": "ZA10a",
+            "site": "Zakros",
+            "support": "Tablet",
+            "line_idx": 6,
+            "has_num": true,
+            "line": [
+              "DA-I-PI-TA",
+              "1"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "Bk": 1
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN Bk 799 + 8306"
+        ]
+      },
+      {
+        "la_word": "SE-TO-I-JA",
+        "lb_knossos_word": "SE-TO-I-JA",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Za"
+        ],
+        "la_sites": [
+          "Prassa"
+        ],
+        "la_body_numeric_rate": 0.0,
+        "la_attestations": [
+          {
+            "iid": "PRZa1",
+            "site": "Prassa",
+            "support": "Za",
+            "line_idx": 1,
+            "has_num": false,
+            "line": [
+              "SE-TO-I-JA"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 17,
+        "kn_lb_series": {
+          "As": 3,
+          "Do": 2,
+          "X": 2,
+          "Dq": 2,
+          "Ws": 1,
+          "Lc": 1
+        },
+        "kn_lb_roster_series_rate": 0.588,
+        "kn_lb_sample_labels": [
+          "KN Ws(1) 8493",
+          "KN Do 7740",
+          "KN Lc(1) 525",
+          "KN Da 1392 + 1619 + 7112 + fr."
+        ]
+      },
+      {
+        "la_word": "SU-KI-RI-TA",
+        "lb_knossos_word": "SU-KI-RI-TA",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Wa"
+        ],
+        "la_sites": [
+          "Phaistos"
+        ],
+        "la_body_numeric_rate": 0.0,
+        "la_attestations": [
+          {
+            "iid": "PHWa32",
+            "site": "Phaistos",
+            "support": "Wa",
+            "line_idx": 0,
+            "has_num": false,
+            "line": [
+              "SU-KI-RI-TA"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 6,
+        "kn_lb_series": {
+          "Db": 2,
+          "Dv": 1,
+          "Df": 1,
+          "Da": 1,
+          "Dn": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN Db 1327 + 1345 + 7681 + 7992 + fr.",
+          "KN Dv 5232 + 5686 + 8386 + fr.",
+          "KN Df 1325 + 1494 + 5191 + 5267",
+          "KN Da 1091 + 1413"
+        ]
+      },
+      {
+        "la_word": "PA-I-TO",
+        "lb_knossos_word": "PA-I-TO",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT97a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 3,
+            "has_num": true,
+            "line": [
+              "PA-I-TO",
+              "6"
+            ],
+            "tablet_commodities": [
+              "*307+*387",
+              "VIR+KA"
+            ]
+          },
+          {
+            "iid": "HT120",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 6,
+            "has_num": true,
+            "line": [
+              "PA-I-TO",
+              "3",
+              "¹⁄₅"
+            ],
+            "tablet_commodities": [
+              "GRA+B",
+              "GRA+K+L",
+              "GRA+PA",
+              "I-GRA+PA"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 47,
+        "kn_lb_series": {
+          "Da": 11,
+          "Dd": 5,
+          "Db": 5,
+          "X": 4,
+          "Dv": 3,
+          "Od": 2
+        },
+        "kn_lb_roster_series_rate": 0.638,
+        "kn_lb_sample_labels": [
+          "KN Sd 4413",
+          "KN Dd 1429 + 5264 + 5327",
+          "KN E 36",
+          "KN Db 1464 + 7070"
+        ]
+      },
+      {
+        "la_word": "I-TA-JA",
+        "lb_knossos_word": "I-TA-JA",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT28a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 13,
+            "has_num": true,
+            "line": [
+              "I-TA-JA",
+              "OLE+DI",
+              "10"
+            ],
+            "tablet_commodities": [
+              "GRA",
+              "GRA+QE",
+              "NI",
+              "OLE+DI",
+              "OLE+KI"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 2,
+        "kn_lb_series": {
+          "Ap": 1,
+          "Od": 1
+        },
+        "kn_lb_roster_series_rate": 0.5,
+        "kn_lb_sample_labels": [
+          "KN Ap 769",
+          "KN Od(1) 537"
+        ]
+      },
+      {
+        "la_word": "KI-DA-RO",
+        "lb_knossos_word": "KI-DA-RO",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 0.5,
+        "la_attestations": [
+          {
+            "iid": "HT47a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": false,
+            "line": [
+              "KI-DA-RO"
+            ],
+            "tablet_commodities": [
+              "]TU+RO"
+            ]
+          },
+          {
+            "iid": "HT117a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 18,
+            "has_num": true,
+            "line": [
+              "KI-DA-RO",
+              "1"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "E": 1
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN E 842"
+        ]
+      },
+      {
+        "la_word": "PA-RA-NE",
+        "lb_knossos_word": "PA-RA-NE",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 2,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 0.5,
+        "la_attestations": [
+          {
+            "iid": "HT115a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "PA-RA-NE",
+              "1"
+            ],
+            "tablet_commodities": [
+              "GRA+BOSm"
+            ]
+          },
+          {
+            "iid": "HT115b",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 0,
+            "has_num": true,
+            "line": [
+              "RU",
+              "PA-RA-NE",
+              "¹⁄₂"
+            ],
+            "tablet_commodities": [
+              "*306+MI",
+              "GRA"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "Vc": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN Vc(5) 7616 + 7839 (124-S)"
+        ]
+      },
+      {
+        "la_word": "TA-NA-TI",
+        "lb_knossos_word": "TA-NA-TI",
+        "match_kind": "EXACT_CRETE_ONLY",
+        "la_n_occ": 4,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT7a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 3,
+            "has_num": true,
+            "line": [
+              "TA-NA-TI",
+              "1"
+            ],
+            "tablet_commodities": [
+              "VIR+[?]"
+            ]
+          },
+          {
+            "iid": "HT10b",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "TA-NA-TI",
+              "9",
+              "¹⁄₄"
+            ],
+            "tablet_commodities": []
+          },
+          {
+            "iid": "HT49a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 2,
+            "has_num": true,
+            "line": [
+              "TA-NA-TI",
+              "1"
+            ],
+            "tablet_commodities": []
+          },
+          {
+            "iid": "HT98a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 3,
+            "has_num": true,
+            "line": [
+              "TA-NA-TI",
+              "³⁄₄"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "Uf": 1
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN Uf(1) <311>"
+        ]
+      },
+      {
+        "la_word": "DI-DE-RU",
+        "lb_knossos_word": "DI-DE-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 3,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT86a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 3,
+            "has_num": true,
+            "line": [
+              "DI-DE-RU",
+              "20"
+            ],
+            "tablet_commodities": [
+              "GRA+B",
+              "GRA+K+L"
+            ]
+          },
+          {
+            "iid": "HT95a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "DI-DE-RU",
+              "10"
+            ],
+            "tablet_commodities": [
+              "GRA"
+            ]
+          },
+          {
+            "iid": "HT95b",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 6,
+            "has_num": true,
+            "line": [
+              "DI-DE-RU",
+              "10"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 2,
+        "kn_lb_series": {
+          "Dl": 1,
+          "Dv": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN Dl 9016 + 9428 + frr.(4)",
+          "KN Dv 1504 + fr."
+        ]
+      },
+      {
+        "la_word": "PA-JA-RE",
+        "lb_knossos_word": "PA-JA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 4,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada",
+          "Zakros"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT8b",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 6,
+            "has_num": true,
+            "line": [
+              "PA-JA-RE",
+              "1",
+              "¹⁄₈"
+            ],
+            "tablet_commodities": [
+              "*86+'*188'"
+            ]
+          },
+          {
+            "iid": "HT29",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 2,
+            "has_num": true,
+            "line": [
+              "PA-JA-RE",
+              "2"
+            ],
+            "tablet_commodities": []
+          },
+          {
+            "iid": "HT88",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 7,
+            "has_num": true,
+            "line": [
+              "PA-JA-RE",
+              "1"
+            ],
+            "tablet_commodities": [
+              "NI",
+              "VIR+KA"
+            ]
+          },
+          {
+            "iid": "ZA10b",
+            "site": "Zakros",
+            "support": "Tablet",
+            "line_idx": 9,
+            "has_num": true,
+            "line": [
+              "PA-JA-RE",
+              "1"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "As": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN As(2) 1519 + fr."
+        ]
+      },
+      {
+        "la_word": "QA-QA-RU",
+        "lb_knossos_word": "QA-QA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 3,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT93a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "QA-QA-RU",
+              "I-GRA+PA",
+              "5"
+            ],
+            "tablet_commodities": [
+              "DA+RE+SE",
+              "I-GRA+PA",
+              "RE+SE",
+              "VIR+[?]",
+              "VIR+[?]-I"
+            ]
+          },
+          {
+            "iid": "HT118",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 3,
+            "has_num": true,
+            "line": [
+              "QA-QA-RU",
+              "6"
+            ],
+            "tablet_commodities": []
+          },
+          {
+            "iid": "HT122b",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 3,
+            "has_num": true,
+            "line": [
+              "QA-QA-RU",
+              "2"
+            ],
+            "tablet_commodities": [
+              "VIR+[?]"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "As": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN As(1) 604 + 606 + 5863 + fr."
+        ]
+      },
+      {
+        "la_word": "KA-SA-RU",
+        "lb_knossos_word": "KA-SA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT10b",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 4,
+            "has_num": true,
+            "line": [
+              "KA-SA-RU",
+              "6"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 2,
+        "kn_lb_series": {
+          "C": 1,
+          "Dv": 1
+        },
+        "kn_lb_roster_series_rate": 0.5,
+        "kn_lb_sample_labels": [
+          "KN C(2) 912 + 5027",
+          "KN Dv 1450 + 7270 + frr."
+        ]
+      },
+      {
+        "la_word": "A-RA-NA-RE",
+        "lb_knossos_word": "A-RA-NA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT1",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "A-RA-NA-RE",
+              "105"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "As": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN As(2) 1516"
+        ]
+      },
+      {
+        "la_word": "TE-JA-RE",
+        "lb_knossos_word": "TE-JA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT117a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 9,
+            "has_num": true,
+            "line": [
+              "TE-JA-RE",
+              "1"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 3,
+        "kn_lb_series": {
+          "X": 2,
+          "V": 1
+        },
+        "kn_lb_roster_series_rate": 0.333,
+        "kn_lb_sample_labels": [
+          "KN X 8661",
+          "KN X 5525",
+          "KN V(3) 479"
+        ]
+      },
+      {
+        "la_word": "SI-KI-RA",
+        "lb_knossos_word": "SI-KI-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT8a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "SI-KI-RA",
+              "¹⁄₄"
+            ],
+            "tablet_commodities": [
+              "OLE+KI"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "U": 1
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN U 8210"
+        ]
+      },
+      {
+        "la_word": "A-SA-RA2",
+        "lb_knossos_word": "A-SA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 0.0,
+        "la_attestations": [
+          {
+            "iid": "HT89",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 0,
+            "has_num": true,
+            "line": [
+              "A-SA-RA₂",
+              "*307",
+              "*305",
+              "23"
+            ],
+            "tablet_commodities": [
+              "CYP",
+              "JU+*317+QE",
+              "NI",
+              "VIN",
+              "VIR+*313a"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "As": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN As 40 + 5093"
+        ]
+      },
+      {
+        "la_word": "A-TA-NA",
+        "lb_knossos_word": "A-TA-NO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "ZA9",
+            "site": "Zakros",
+            "support": "Tablet",
+            "line_idx": 5,
+            "has_num": true,
+            "line": [
+              "A-TA-NA",
+              "[DAMAGED]",
+              "QI+SI",
+              "2"
+            ],
+            "tablet_commodities": [
+              "QI+SI"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 3,
+        "kn_lb_series": {
+          "As": 2,
+          "Ve": 1
+        },
+        "kn_lb_roster_series_rate": 0.667,
+        "kn_lb_sample_labels": [
+          "KN As(1) 603 + 8157 + fr.",
+          "KN Ve 569",
+          "KN As(3) 1520 [+] 1526"
+        ]
+      },
+      {
+        "la_word": "DU-RU-WI",
+        "lb_knossos_word": "DU-RU-WO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 0.0,
+        "la_attestations": [
+          {
+            "iid": "HT25a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 9,
+            "has_num": false,
+            "line": [
+              "DU-RU-WI"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "Co": 1
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN Co 910"
+        ]
+      },
+      {
+        "la_word": "QA-RA2-WA",
+        "lb_knossos_word": "QA-RA2-WO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Haghia Triada"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "HT86a",
+            "site": "Haghia Triada",
+            "support": "Tablet",
+            "line_idx": 4,
+            "has_num": true,
+            "line": [
+              "QA-RA₂-WA",
+              "10"
+            ],
+            "tablet_commodities": [
+              "GRA+B",
+              "GRA+K+L"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 2,
+        "kn_lb_series": {
+          "Ce": 2
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN Ce 50 (124-B)",
+          "KN Ce 50 (124-B)"
+        ]
+      },
+      {
+        "la_word": "TA-NA-TE",
+        "lb_knossos_word": "TA-NA-TO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Zakros"
+        ],
+        "la_body_numeric_rate": 0.0,
+        "la_attestations": [
+          {
+            "iid": "ZA10a",
+            "site": "Zakros",
+            "support": "Tablet",
+            "line_idx": 0,
+            "has_num": true,
+            "line": [
+              "TA-NA-TE",
+              "2"
+            ],
+            "tablet_commodities": []
+          }
+        ],
+        "kn_lb_n_occ": 1,
+        "kn_lb_series": {
+          "De": 1
+        },
+        "kn_lb_roster_series_rate": 1.0,
+        "kn_lb_sample_labels": [
+          "KN De 1618 + 7171 + 7174 + fr."
+        ]
+      },
+      {
+        "la_word": "KU-PA-RI",
+        "lb_knossos_word": "KU-PA-RO",
+        "match_kind": "NON_O_TO_O_CRETE_ONLY",
+        "la_n_occ": 1,
+        "la_supports": [
+          "Tablet"
+        ],
+        "la_sites": [
+          "Petras"
+        ],
+        "la_body_numeric_rate": 1.0,
+        "la_attestations": [
+          {
+            "iid": "PE1",
+            "site": "Petras",
+            "support": "Tablet",
+            "line_idx": 1,
+            "has_num": true,
+            "line": [
+              "KU-PA-RI",
+              "VIR+[?]",
+              "50"
+            ],
+            "tablet_commodities": [
+              "GRA+PA",
+              "VIR+[?]"
+            ]
+          }
+        ],
+        "kn_lb_n_occ": 3,
+        "kn_lb_series": {
+          "Ga": 3
+        },
+        "kn_lb_roster_series_rate": 0.0,
+        "kn_lb_sample_labels": [
+          "KN Ga(3) 465",
+          "KN Ga(1) 519",
+          "KN Ga(1) 517"
+        ]
+      }
+    ]
+  },
+  "audit_b_strict_prefix_swap_pairs": {
+    "b1_same_support_register_agreement": {
+      "n_pairs": 9,
+      "observed_mean_support_jaccard": 0.7778,
+      "null_mean_support_jaccard": 0.5668,
+      "z_score": 1.34,
+      "p_raw": 0.13993,
+      "p_holm": 0.341829,
+      "verdict": "NULL"
+    },
+    "b2_same_site_colocality": {
+      "n_pairs": 9,
+      "observed_mean_site_jaccard": 0.2444,
+      "null_mean_site_jaccard": 0.2459,
+      "z_score": -0.01,
+      "p_raw": 0.414793,
+      "p_holm": 0.414793,
+      "verdict": "NULL"
+    },
+    "b3_tablet_body_numeric_slot_agreement": {
+      "n_both_tablet_pairs": 6,
+      "observed_mean_slot_agreement": 0.8333,
+      "null_mean_slot_agreement": 0.5398,
+      "z_score": 1.49,
+      "p_raw": 0.113943,
+      "p_holm": 0.341829,
+      "verdict": "NULL"
+    },
+    "dossier_9_pairs": [
+      {
+        "box": "A-/JA-",
+        "word_a": {
+          "word": "A-SA-SA-RA",
+          "n_occ": 1,
+          "supports": [
+            "Za"
+          ],
+          "sites": [
+            "Palaikastro"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "PKZa4",
+              "site": "Palaikastro",
+              "line_idx": 0,
+              "line": [
+                "A-SA-SA-RA"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "JA-SA-SA-RA",
+          "n_occ": 1,
+          "supports": [
+            "Za"
+          ],
+          "sites": [
+            "Iouktas"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "IOZa16",
+              "site": "Iouktas",
+              "line_idx": 0,
+              "line": [
+                "AROM",
+                "JA-SA-SA-RA"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 0.0,
+        "both_tablet": false,
+        "slot_agreement": null
+      },
+      {
+        "box": "A-/JA-",
+        "word_a": {
+          "word": "A-SA-SA-RA-ME",
+          "n_occ": 1,
+          "supports": [
+            "Zb"
+          ],
+          "sites": [
+            "Iouktas"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "IOZb10",
+              "site": "Iouktas",
+              "line_idx": 0,
+              "line": [
+                "A-SA-SA-RA-ME"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "JA-SA-SA-RA-ME",
+          "n_occ": 7,
+          "supports": [
+            "Za",
+            "Zf"
+          ],
+          "sites": [
+            "Iouktas",
+            "Palaikastro",
+            "Platanos",
+            "Psykhro",
+            "Troullos"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "IOZa2",
+              "site": "Iouktas",
+              "line_idx": 0,
+              "line": [
+                "A-TA-I-*301-WA-JA",
+                "JA-DI-KI-TU",
+                "JA-SA-SA-RA-ME",
+                "U-NA-KA-NA-SI",
+                "I-PI-NA-MA"
+              ]
+            },
+            {
+              "iid": "IOZa6",
+              "site": "Iouktas",
+              "line_idx": 0,
+              "line": [
+                "TA-NA-I-*301-U-TI-NU",
+                "I-NA-TA-I-ZU-DI-SI-KA",
+                "JA-SA-SA-RA-ME"
+              ]
+            },
+            {
+              "iid": "IOZa9",
+              "site": "Iouktas",
+              "line_idx": 0,
+              "line": [
+                "JA-SA-SA-RA-ME"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 0.0,
+        "site_jaccard": 0.2,
+        "both_tablet": false,
+        "slot_agreement": null
+      },
+      {
+        "box": "A-/JA-",
+        "word_a": {
+          "word": "A-WA-PI",
+          "n_occ": 1,
+          "supports": [
+            "Zf"
+          ],
+          "sites": [
+            "Knossos"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "KNZf31",
+              "site": "Knossos",
+              "line_idx": 0,
+              "line": [
+                "SI-SI-ZA-NE-*310",
+                "DA-DU-MI-NE",
+                "QA-MI-*47-NA-RA",
+                "A-WA-PI",
+                "TE-SU-DE-SE-KE-I",
+                "A-DA-RA",
+                "TI-DI-TE-QA-TI",
+                "TA-SA-ZA",
+                "TA-TE-I-KE-ZA-RE"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "JA-WA-PI",
+          "n_occ": 1,
+          "supports": [
+            "Zb"
+          ],
+          "sites": [
+            "Petras"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "PEZb7",
+              "site": "Petras",
+              "line_idx": 1,
+              "line": [
+                "JA-WA-PI",
+                "1"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 0.0,
+        "site_jaccard": 0.0,
+        "both_tablet": false,
+        "slot_agreement": null
+      },
+      {
+        "box": "A-/DA-",
+        "word_a": {
+          "word": "A-SI-*118",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Khania"
+          ],
+          "body_numeric_rate": 0.0,
+          "lines": [
+            {
+              "iid": "KH99",
+              "site": "Khania",
+              "line_idx": 1,
+              "line": [
+                "A-SI-*118"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "DA-SI-*118",
+          "n_occ": 4,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT13",
+              "site": "Haghia Triada",
+              "line_idx": 5,
+              "line": [
+                "DA-SI-*118",
+                "19"
+              ]
+            },
+            {
+              "iid": "HT85a",
+              "site": "Haghia Triada",
+              "line_idx": 4,
+              "line": [
+                "DA-SI-*118",
+                "24"
+              ]
+            },
+            {
+              "iid": "HT99b",
+              "site": "Haghia Triada",
+              "line_idx": 1,
+              "line": [
+                "DA-SI-*118",
+                "2"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 0.0,
+        "both_tablet": true,
+        "slot_agreement": 0.0
+      },
+      {
+        "box": "A-/DA-",
+        "word_a": {
+          "word": "A-TA-RE",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Zakros"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "ZA8",
+              "site": "Zakros",
+              "line_idx": 1,
+              "line": [
+                "A-TA-RE",
+                "NI",
+                "¹⁄₂"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "DA-TA-RE",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT88",
+              "site": "Haghia Triada",
+              "line_idx": 9,
+              "line": [
+                "DA-TA-RE",
+                "1"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 0.0,
+        "both_tablet": true,
+        "slot_agreement": 1.0
+      },
+      {
+        "box": "A-/SI-",
+        "word_a": {
+          "word": "A-DA-RO",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Arkhalkhori"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "ARKH5",
+              "site": "Arkhalkhori",
+              "line_idx": 2,
+              "line": [
+                "A-DA-RO",
+                "GRA",
+                "40"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "SI-DA-RO",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Gournia"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "GO2r",
+              "site": "Gournia",
+              "line_idx": 5,
+              "line": [
+                "SI-DA-RO",
+                "¹⁄₄"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 0.0,
+        "both_tablet": true,
+        "slot_agreement": 1.0
+      },
+      {
+        "box": "A-/SI-",
+        "word_a": {
+          "word": "A-MI-TA",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Zakros"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "ZA10b",
+              "site": "Zakros",
+              "line_idx": 7,
+              "line": [
+                "A-MI-TA",
+                "3"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "SI-MI-TA",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT96a",
+              "site": "Haghia Triada",
+              "line_idx": 1,
+              "line": [
+                "SI-MI-TA",
+                "GRA",
+                "5"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 0.0,
+        "both_tablet": true,
+        "slot_agreement": 1.0
+      },
+      {
+        "box": "KU-/SA-",
+        "word_a": {
+          "word": "KU-MA-RO",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT96a",
+              "site": "Haghia Triada",
+              "line_idx": 7,
+              "line": [
+                "KU-MA-RO",
+                "TE-NI",
+                "20"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "SA-MA-RO",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT88",
+              "site": "Haghia Triada",
+              "line_idx": 8,
+              "line": [
+                "SA-MA-RO",
+                "1"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 1.0,
+        "both_tablet": true,
+        "slot_agreement": 1.0
+      },
+      {
+        "box": "KU-/SA-",
+        "word_a": {
+          "word": "KU-RE-JU",
+          "n_occ": 2,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT39",
+              "site": "Haghia Triada",
+              "line_idx": 1,
+              "line": [
+                "KU-RE-JU",
+                "8"
+              ]
+            },
+            {
+              "iid": "HT117b",
+              "site": "Haghia Triada",
+              "line_idx": 1,
+              "line": [
+                "KU-RE-JU",
+                "1"
+              ]
+            }
+          ]
+        },
+        "word_b": {
+          "word": "SA-RE-JU",
+          "n_occ": 1,
+          "supports": [
+            "Tablet"
+          ],
+          "sites": [
+            "Haghia Triada"
+          ],
+          "body_numeric_rate": 1.0,
+          "lines": [
+            {
+              "iid": "HT20",
+              "site": "Haghia Triada",
+              "line_idx": 4,
+              "line": [
+                "SA-RE-JU",
+                "¹⁄₈"
+              ]
+            }
+          ]
+        },
+        "support_jaccard": 1.0,
+        "site_jaccard": 1.0,
+        "both_tablet": true,
+        "slot_agreement": 1.0
+      }
+    ]
+  }
+}
