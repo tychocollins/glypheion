@@ -432,6 +432,21 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "dry_vs_liquid_chi2_verdict": p3["dry_vs_liquid_fraction_chi2"]["verdict"],
         }
 
+    if dest_name == "25_step7b_logogram_metrology.json":
+        p1 = data["pillar_1_blind_calibration"]
+        p2 = data["pillar_2_unsolved_logograms"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "cal_3regime_bal_acc": p1["three_regime_calibration"]["balanced_accuracy"],
+            "cal_3regime_z": p1["three_regime_calibration"]["z_score"],
+            "cal_3regime_verdict": p1["three_regime_calibration"]["verdict"],
+            "cal_dry_liquid_verdict": p1["dry_vs_liquid_calibration"]["verdict"],
+            "dry_liquid_enabled": p1["dry_vs_liquid_axis_enabled"],
+            "unsolved_profiled": p2["n_unsolved_profiled"],
+            "unsolved_confirmed": p2["n_confirmed"],
+            "unsolved_suggestive": p2["n_suggestive"],
+        }
+
     return {}
 
 
@@ -875,6 +890,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-metrology",
         "figure": None,
         "test_suite": "tests/test_metrology_audit.py",
+    },
+    {
+        "phase": "Step 7B (Logogram Metrology)",
+        "source": "data/processed/step7b_logogram_metrology.json",
+        "dest": "25_step7b_logogram_metrology.json",
+        "title": "Step 7B Blind-Calibrated Unsolved Logogram Metrology Classifier (*304, *305, *308, *307 & Peers)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-logograms",
+        "figure": None,
+        "test_suite": "tests/test_logogram_metrology.py",
+    },
+    {
+        "phase": "Step 7B (Logogram Metrology TXT)",
+        "source": "outputs/step7b_logogram_metrology.txt",
+        "dest": "25_step7b_logogram_metrology.txt",
+        "title": "Plain-Text Step 7B Blind-Calibrated Unsolved Logogram Metrology Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-logograms",
+        "figure": None,
+        "test_suite": "tests/test_logogram_metrology.py",
     },
 ]
 

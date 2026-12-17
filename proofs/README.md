@@ -52,6 +52,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 6D (Neighborhood Frames TXT) | [`23_step6d_neighborhood_frames.txt`](./23_step6d_neighborhood_frames.txt) — Plain-Text Step 6D Compound/Bridge Neighborhood Frames & Quantity Audit Report | `AUDITED` | `f55068a9be8c` | 6.4 KB | `glypheion audit-neighborhood-frames` |
 | Step 7A (Metrology & Fractions) | [`24_step7a_metrology_audit.json`](./24_step7a_metrology_audit.json) — Step 7A Exact Rational Fractional Arithmetic, KU-RO/PO-TO-KU-RO/KI-RO & Commodity Metrology Audit | `AUDITED` | `2bc2bac8ee48` | 19.7 KB | `glypheion audit-metrology` |
 | Step 7A (Metrology & Fractions TXT) | [`24_step7a_metrology_audit.txt`](./24_step7a_metrology_audit.txt) — Plain-Text Step 7A Exact Rational Fractional Arithmetic & Commodity Metrology Report | `AUDITED` | `f20b6ff0bfa1` | 5.8 KB | `glypheion audit-metrology` |
+| Step 7B (Logogram Metrology) | [`25_step7b_logogram_metrology.json`](./25_step7b_logogram_metrology.json) — Step 7B Blind-Calibrated Unsolved Logogram Metrology Classifier (*304, *305, *308, *307 & Peers) | `AUDITED` | `f5ca34d2ae05` | 89.5 KB | `glypheion audit-logograms` |
+| Step 7B (Logogram Metrology TXT) | [`25_step7b_logogram_metrology.txt`](./25_step7b_logogram_metrology.txt) — Plain-Text Step 7B Blind-Calibrated Unsolved Logogram Metrology Report | `AUDITED` | `c59c692f881c` | 6.7 KB | `glypheion audit-logograms` |
 
 ## How to Verify Integrity
 

@@ -1,0 +1,3423 @@
+{
+  "schema_version": "step7b_logogram_metrology_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "cae566379a53b5ec4f0b3367e94316f552aa0ffc7cea16a7ee096313abfef67b",
+  "n_permutations": 1000,
+  "pillar_1_blind_calibration": {
+    "three_regime_calibration": {
+      "n_entries": 410,
+      "n_tablets": 157,
+      "raw_accuracy": 0.5171,
+      "balanced_accuracy": 0.595,
+      "null_mean_balanced_accuracy": 0.3327,
+      "null_sd": 0.0452,
+      "z_score": 5.8,
+      "p_raw": 0.000999,
+      "p_holm": 0.001998,
+      "verdict": "CONFIRMED"
+    },
+    "dry_vs_liquid_calibration": {
+      "n_entries": 312,
+      "n_tablets": 126,
+      "raw_accuracy": 0.5833,
+      "balanced_accuracy": 0.589,
+      "null_mean_balanced_accuracy": 0.5024,
+      "null_sd": 0.0372,
+      "z_score": 2.33,
+      "p_raw": 0.002997,
+      "p_holm": 0.002997,
+      "verdict": "SUGGESTIVE"
+    },
+    "dry_vs_liquid_axis_enabled": false,
+    "known_logogram_reference_profiles": {
+      "GRA": {
+        "regime": "MEASURED_BULK",
+        "total_lines": 108,
+        "numeric_lines": 91,
+        "distinct_tablets": 59,
+        "fraction_rate": 0.154,
+        "sub_unit_rate": 0.055,
+        "median_qty": 15.25
+      },
+      "VIN": {
+        "regime": "MEASURED_BULK",
+        "total_lines": 63,
+        "numeric_lines": 40,
+        "distinct_tablets": 29,
+        "fraction_rate": 0.3,
+        "sub_unit_rate": 0.2,
+        "median_qty": 3.0
+      },
+      "OLE": {
+        "regime": "MEASURED_BULK",
+        "total_lines": 128,
+        "numeric_lines": 106,
+        "distinct_tablets": 43,
+        "fraction_rate": 0.321,
+        "sub_unit_rate": 0.189,
+        "median_qty": 3.0
+      },
+      "NI": {
+        "regime": "MEASURED_BULK",
+        "total_lines": 75,
+        "numeric_lines": 53,
+        "distinct_tablets": 48,
+        "fraction_rate": 0.377,
+        "sub_unit_rate": 0.17,
+        "median_qty": 2.0
+      },
+      "CYP": {
+        "regime": "FINE_FRACTIONAL",
+        "total_lines": 89,
+        "numeric_lines": 62,
+        "distinct_tablets": 40,
+        "fraction_rate": 0.645,
+        "sub_unit_rate": 0.532,
+        "median_qty": 0.5
+      },
+      "OLIV": {
+        "regime": "MEASURED_BULK",
+        "total_lines": 24,
+        "numeric_lines": 22,
+        "distinct_tablets": 15,
+        "fraction_rate": 0.318,
+        "sub_unit_rate": 0.091,
+        "median_qty": 7.0
+      },
+      "VIR": {
+        "regime": "DISCRETE_INTEGER",
+        "total_lines": 54,
+        "numeric_lines": 36,
+        "distinct_tablets": 26,
+        "fraction_rate": 0.056,
+        "sub_unit_rate": 0.0,
+        "median_qty": 19.0
+      }
+    },
+    "livestock_external_sanity_controls": [
+      {
+        "sign": "*21M",
+        "total_lines": 8,
+        "all_distinct_tablets": 6,
+        "numeric_lines": 5,
+        "numeric_distinct_tablets": 4,
+        "supports": {
+          "Tablet": 7,
+          "Wc_roundel": 1
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Phaistos": 4,
+          "Haghia Triada": 2,
+          "Khania": 1,
+          "Knossos": 1
+        },
+        "top_ligatures": {
+          "*21M": 8
+        },
+        "fraction_rate": 0.2,
+        "corpus_null_fraction_rate": 0.312,
+        "fraction_z": -0.55,
+        "fraction_p_raw": 0.674326,
+        "sub_unit_rate": 0.2,
+        "sub_unit_z": 0.1,
+        "sub_unit_p_raw": 0.642358,
+        "median_qty": 1.0,
+        "mean_log10_qty": 0.115,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 2.182,
+          "MEASURED_BULK": 0.986,
+          "FINE_FRACTIONAL": 1.294
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.308,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.21,
+            "z": 1.74,
+            "p_raw": 0.188811,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT20",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*21M",
+            "qty": 0.125,
+            "has_frac": true,
+            "line_tokens": [
+              "*21M",
+              "¹⁄₈"
+            ]
+          },
+          {
+            "inscription_id": "HT64",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*21M",
+            "qty": 6.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*21M",
+              "6"
+            ]
+          },
+          {
+            "inscription_id": "KH6",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*21M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*21M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "PH(?)31a",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*21M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "MA-DI",
+              "*21M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "PH(?)31a",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*21M",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*21M",
+              "5"
+            ]
+          }
+        ]
+      },
+      {
+        "sign": "*22F",
+        "total_lines": 14,
+        "all_distinct_tablets": 10,
+        "numeric_lines": 11,
+        "numeric_distinct_tablets": 8,
+        "supports": {
+          "Tablet": 13,
+          "Wc_roundel": 1
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Zakros": 7,
+          "Haghia Triada": 3,
+          "Phaistos": 3,
+          "Knossos": 1
+        },
+        "top_ligatures": {
+          "*22F": 14
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.31,
+        "fraction_z": -2.34,
+        "fraction_p_raw": 0.02997,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -1.68,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 5.0,
+        "mean_log10_qty": 0.743,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 0.996,
+          "MEASURED_BULK": 0.717,
+          "FINE_FRACTIONAL": 2.259
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.279,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 1,
+            "null_mean": 0.44,
+            "z": 0.86,
+            "p_raw": 0.360639,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT132",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 27.0,
+            "has_frac": false,
+            "line_tokens": [
+              "QA-RE-TO",
+              "*22F",
+              "27"
+            ]
+          },
+          {
+            "inscription_id": "HT136a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 30.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*22F",
+              "30"
+            ]
+          },
+          {
+            "inscription_id": "KN28a",
+            "site": "Knossos",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*22F",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "PH(?)31b",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*22F",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "PH(?)31b",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*22F",
+              "5"
+            ]
+          },
+          {
+            "inscription_id": "ZA9",
+            "site": "Zakros",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "MA-JU",
+              "*22F",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "ZA9",
+            "site": "Zakros",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "WI-RA-RE-MI-TE",
+              "*22F",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "ZA22",
+            "site": "Zakros",
+            "support_type": "Tablet",
+            "raw_token": "*22F",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "RA",
+              "[DAMAGED]",
+              "*22F",
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "sign": "*22M",
+        "total_lines": 3,
+        "all_distinct_tablets": 2,
+        "numeric_lines": 3,
+        "numeric_distinct_tablets": 2,
+        "supports": {
+          "Tablet": 3
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Phaistos": 2,
+          "Zakros": 1
+        },
+        "top_ligatures": {
+          "*22M": 3
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.305,
+        "fraction_z": -1.13,
+        "fraction_p_raw": 0.574426,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -0.81,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 1.0,
+        "mean_log10_qty": 0.0,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 2.203,
+          "MEASURED_BULK": 1.276,
+          "FINE_FRACTIONAL": 1.949
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.673,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {},
+        "sample_lines": [
+          {
+            "inscription_id": "PH(?)31b",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*22M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "DU-RI",
+              "*22M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "PH(?)31b",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*22M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "A-MI-DA-O",
+              "*22M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "ZA22",
+            "site": "Zakros",
+            "support_type": "Tablet",
+            "raw_token": "*22M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*22M",
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "sign": "*23M",
+        "total_lines": 7,
+        "all_distinct_tablets": 6,
+        "numeric_lines": 6,
+        "numeric_distinct_tablets": 5,
+        "supports": {
+          "Tablet": 5,
+          "Wc_roundel": 2
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 4,
+          "Khania": 2,
+          "Gournia": 1
+        },
+        "top_ligatures": {
+          "*23M": 7
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.317,
+        "fraction_z": -1.66,
+        "fraction_p_raw": 0.188811,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -1.15,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 2.0,
+        "mean_log10_qty": 0.276,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.969,
+          "MEASURED_BULK": 1.086,
+          "FINE_FRACTIONAL": 1.978
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.883,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 2,
+            "null_mean": 0.28,
+            "z": 3.39,
+            "p_raw": 0.028971,
+            "p_holm": 0.115884,
+            "verdict": "NULL"
+          },
+          "VIN": {
+            "shared_tablets": 3,
+            "null_mean": 0.18,
+            "z": 6.68,
+            "p_raw": 0.001998,
+            "p_holm": 0.013986,
+            "verdict": "SUGGESTIVE"
+          },
+          "OLE": {
+            "shared_tablets": 3,
+            "null_mean": 0.18,
+            "z": 6.48,
+            "p_raw": 0.001998,
+            "p_holm": 0.013986,
+            "verdict": "SUGGESTIVE"
+          },
+          "NI": {
+            "shared_tablets": 3,
+            "null_mean": 0.25,
+            "z": 5.65,
+            "p_raw": 0.002997,
+            "p_holm": 0.014985,
+            "verdict": "SUGGESTIVE"
+          },
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.21,
+            "z": 1.76,
+            "p_raw": 0.18981,
+            "p_holm": 0.569431,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT30",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*23M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*23M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "HT30",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*23M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*23M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "HT114a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*23M",
+            "qty": 3.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*23M",
+              "3"
+            ]
+          },
+          {
+            "inscription_id": "HT121",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*23M",
+            "qty": 3.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*23M",
+              "3"
+            ]
+          },
+          {
+            "inscription_id": "KH87",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*23M",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*23M",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "GOWc1b",
+            "site": "Gournia",
+            "support_type": "Wc_roundel",
+            "raw_token": "*23M",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*23M",
+              "5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pillar_2_unsolved_logograms": {
+    "n_unsolved_profiled": 16,
+    "n_confirmed": 0,
+    "n_suggestive": 2,
+    "n_null": 14,
+    "profiles": [
+      {
+        "sign": "*304",
+        "total_lines": 37,
+        "all_distinct_tablets": 33,
+        "numeric_lines": 30,
+        "numeric_distinct_tablets": 27,
+        "supports": {
+          "Tablet": 32,
+          "Wc_roundel": 3,
+          "Wa_nodule": 2
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 27,
+          "Khania": 6,
+          "Phaistos": 2,
+          "Pyrgos": 1
+        },
+        "top_ligatures": {
+          "*304": 25,
+          "*304+PA": 9,
+          "*304+[ ]": 3
+        },
+        "fraction_rate": 0.233,
+        "corpus_null_fraction_rate": 0.319,
+        "fraction_z": -1.04,
+        "fraction_p_raw": 0.32967,
+        "sub_unit_rate": 0.133,
+        "sub_unit_z": -0.81,
+        "sub_unit_p_raw": 0.849151,
+        "median_qty": 3.0,
+        "mean_log10_qty": 0.539,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.366,
+          "MEASURED_BULK": 0.186,
+          "FINE_FRACTIONAL": 1.604
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 1.18,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 17,
+            "null_mean": 1.44,
+            "z": 13.03,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "CONFIRMED"
+          },
+          "VIN": {
+            "shared_tablets": 3,
+            "null_mean": 1.0,
+            "z": 2.08,
+            "p_raw": 0.071928,
+            "p_holm": 0.071928,
+            "verdict": "NULL"
+          },
+          "OLE": {
+            "shared_tablets": 15,
+            "null_mean": 0.97,
+            "z": 14.67,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "CONFIRMED"
+          },
+          "NI": {
+            "shared_tablets": 11,
+            "null_mean": 1.28,
+            "z": 8.9,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "CONFIRMED"
+          },
+          "CYP": {
+            "shared_tablets": 9,
+            "null_mean": 1.14,
+            "z": 7.44,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "CONFIRMED"
+          },
+          "OLIV": {
+            "shared_tablets": 7,
+            "null_mean": 0.32,
+            "z": 11.56,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "CONFIRMED"
+          },
+          "VIR": {
+            "shared_tablets": 4,
+            "null_mean": 0.83,
+            "z": 3.54,
+            "p_raw": 0.00999,
+            "p_holm": 0.01998,
+            "verdict": "SUGGESTIVE"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT12",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*304",
+              "5"
+            ]
+          },
+          {
+            "inscription_id": "HT14",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 9.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*304",
+              "9"
+            ]
+          },
+          {
+            "inscription_id": "HT14",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 6.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*304",
+              "6"
+            ]
+          },
+          {
+            "inscription_id": "HT18",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 3.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*304",
+              "3"
+            ]
+          },
+          {
+            "inscription_id": "HT21",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 7.75,
+            "has_frac": true,
+            "line_tokens": [
+              "*304",
+              "7",
+              "³⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "HT28a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*304",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "HT41a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 10.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*305",
+              "*304",
+              "10"
+            ]
+          },
+          {
+            "inscription_id": "HT41a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*304",
+            "qty": 10.0,
+            "has_frac": false,
+            "line_tokens": [
+              "RE",
+              "*304",
+              "10"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "SUGGESTIVE",
+        "metrology_note": "Consistent with MEASURED_BULK (med=3.0, frac=23.3%, margin=1.18); capped at SUGGESTIVE without unique extreme separation."
+      },
+      {
+        "sign": "*305",
+        "total_lines": 12,
+        "all_distinct_tablets": 11,
+        "numeric_lines": 11,
+        "numeric_distinct_tablets": 10,
+        "supports": {
+          "Tablet": 12
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 12
+        },
+        "top_ligatures": {
+          "*305": 12
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.308,
+        "fraction_z": -2.25,
+        "fraction_p_raw": 0.038961,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -1.54,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 5.0,
+        "mean_log10_qty": 0.713,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.169,
+          "MEASURED_BULK": 0.708,
+          "FINE_FRACTIONAL": 2.192
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.461,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "VIN": {
+            "shared_tablets": 2,
+            "null_mean": 0.35,
+            "z": 2.83,
+            "p_raw": 0.042957,
+            "p_holm": 0.257742,
+            "verdict": "NULL"
+          },
+          "OLE": {
+            "shared_tablets": 1,
+            "null_mean": 0.34,
+            "z": 1.13,
+            "p_raw": 0.291708,
+            "p_holm": 0.875125,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 2,
+            "null_mean": 0.4,
+            "z": 2.65,
+            "p_raw": 0.057942,
+            "p_holm": 0.257742,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 2,
+            "null_mean": 0.36,
+            "z": 2.86,
+            "p_raw": 0.043956,
+            "p_holm": 0.257742,
+            "verdict": "NULL"
+          },
+          "VIR": {
+            "shared_tablets": 2,
+            "null_mean": 0.28,
+            "z": 3.35,
+            "p_raw": 0.028971,
+            "p_holm": 0.202797,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT33",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 90.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*305",
+              "90"
+            ]
+          },
+          {
+            "inscription_id": "HT41a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 10.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*305",
+              "*304",
+              "10"
+            ]
+          },
+          {
+            "inscription_id": "HT45a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*86",
+              "*305",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "HT45a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*318",
+              "*305",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "HT45b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 7.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*318",
+              "*305",
+              "7"
+            ]
+          },
+          {
+            "inscription_id": "HT57b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 8.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*305",
+              "8"
+            ]
+          },
+          {
+            "inscription_id": "HT63",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*305",
+              "TE",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "HT89",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*305",
+            "qty": 23.0,
+            "has_frac": false,
+            "line_tokens": [
+              "A-SA-RA₂",
+              "*307",
+              "*305",
+              "23"
+            ]
+          }
+        ],
+        "fraction_p_holm": 0.545454,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*308",
+        "total_lines": 12,
+        "all_distinct_tablets": 8,
+        "numeric_lines": 9,
+        "numeric_distinct_tablets": 6,
+        "supports": {
+          "Tablet": 12
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 9,
+          "Khania": 2,
+          "Arkhalkhori": 1
+        },
+        "top_ligatures": {
+          "*308": 12
+        },
+        "fraction_rate": 1.0,
+        "corpus_null_fraction_rate": 0.311,
+        "fraction_z": 4.52,
+        "fraction_p_raw": 0.000999,
+        "sub_unit_rate": 0.556,
+        "sub_unit_z": 2.94,
+        "sub_unit_p_raw": 0.011988,
+        "median_qty": 0.5,
+        "mean_log10_qty": 0.061,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 3.281,
+          "MEASURED_BULK": 2.134,
+          "FINE_FRACTIONAL": 0.777
+        },
+        "nearest_calibrated_regime": "FINE_FRACTIONAL",
+        "centroid_margin": 1.357,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "VIN": {
+            "shared_tablets": 2,
+            "null_mean": 0.28,
+            "z": 3.43,
+            "p_raw": 0.021978,
+            "p_holm": 0.10989,
+            "verdict": "NULL"
+          },
+          "OLE": {
+            "shared_tablets": 4,
+            "null_mean": 0.23,
+            "z": 8.05,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "SUGGESTIVE"
+          },
+          "CYP": {
+            "shared_tablets": 4,
+            "null_mean": 0.26,
+            "z": 7.54,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "SUGGESTIVE"
+          },
+          "OLIV": {
+            "shared_tablets": 1,
+            "null_mean": 0.06,
+            "z": 3.85,
+            "p_raw": 0.063936,
+            "p_holm": 0.255744,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT23a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 0.16666666666666666,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "≈ ¹⁄₆"
+            ]
+          },
+          {
+            "inscription_id": "HT32",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 0.5,
+            "has_frac": true,
+            "line_tokens": [
+              "SA-RA₂",
+              "*308",
+              "¹⁄₂"
+            ]
+          },
+          {
+            "inscription_id": "HT35",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 0.3333333333333333,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "¹⁄₃"
+            ]
+          },
+          {
+            "inscription_id": "HT123+124a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 8.25,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "8",
+              "¹⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "HT123+124a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 8.75,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "8",
+              "³⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "HT123+124a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 4.166666666666667,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "4",
+              "≈ ¹⁄₆"
+            ]
+          },
+          {
+            "inscription_id": "HT123+124a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 4.25,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "4",
+              "¹⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "KH12",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*308",
+            "qty": 0.5,
+            "has_frac": true,
+            "line_tokens": [
+              "*308",
+              "¹⁄₂"
+            ]
+          }
+        ],
+        "fraction_p_holm": 0.015984,
+        "metrology_verdict": "SUGGESTIVE",
+        "metrology_note": "Separates from corpus fraction rate (100.0% vs 31.1%, z=+4.52, p_h=0.0160)."
+      },
+      {
+        "sign": "*301",
+        "total_lines": 248,
+        "all_distinct_tablets": 248,
+        "numeric_lines": 6,
+        "numeric_distinct_tablets": 6,
+        "supports": {
+          "Wa_nodule": 230,
+          "Tablet": 9,
+          "Wc_roundel": 9
+        },
+        "is_mostly_sealing_nodules": true,
+        "sites": {
+          "Haghia Triada": 230,
+          "Khania": 14,
+          "Knossos": 2,
+          "Zakros": 1
+        },
+        "top_ligatures": {
+          "*301": 238,
+          "*301+*311": 10
+        },
+        "fraction_rate": 0.167,
+        "corpus_null_fraction_rate": 0.315,
+        "fraction_z": -0.77,
+        "fraction_p_raw": 0.697303,
+        "sub_unit_rate": 0.167,
+        "sub_unit_z": -0.11,
+        "sub_unit_p_raw": 0.714286,
+        "median_qty": 1.0,
+        "mean_log10_qty": 0.282,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.766,
+          "MEASURED_BULK": 0.621,
+          "FINE_FRACTIONAL": 1.458
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.837,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 1,
+            "null_mean": 10.67,
+            "z": -3.33,
+            "p_raw": 1.0,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "VIN": {
+            "shared_tablets": 1,
+            "null_mean": 7.41,
+            "z": -2.65,
+            "p_raw": 0.999001,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 2,
+            "null_mean": 10.08,
+            "z": -2.83,
+            "p_raw": 1.0,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 2,
+            "null_mean": 8.41,
+            "z": -2.43,
+            "p_raw": 0.998002,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "VIR": {
+            "shared_tablets": 1,
+            "null_mean": 6.52,
+            "z": -2.39,
+            "p_raw": 1.0,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT10a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*301",
+            "qty": 6.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*301",
+              "6"
+            ]
+          },
+          {
+            "inscription_id": "HT55a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*301",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*301",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "HT110b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*301",
+            "qty": 0.75,
+            "has_frac": true,
+            "line_tokens": [
+              "*301",
+              "³⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "HT127b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*301",
+            "qty": 11.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*301",
+              "11"
+            ]
+          },
+          {
+            "inscription_id": "KH11",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*301",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "A-TA-*350",
+              "*301",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "KH84",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*301",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*301",
+              "1"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Mostly Wa clay sealing nodules (not a commodity logogram)."
+      },
+      {
+        "sign": "*188",
+        "total_lines": 11,
+        "all_distinct_tablets": 11,
+        "numeric_lines": 5,
+        "numeric_distinct_tablets": 5,
+        "supports": {
+          "Tablet": 9,
+          "Wc_roundel": 2
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 11
+        },
+        "top_ligatures": {
+          "*188": 9,
+          "*188+KU": 2
+        },
+        "fraction_rate": 0.4,
+        "corpus_null_fraction_rate": 0.315,
+        "fraction_z": 0.41,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.4,
+        "sub_unit_z": 1.27,
+        "sub_unit_p_raw": 0.231768,
+        "median_qty": 1.0,
+        "mean_log10_qty": 0.598,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.657,
+          "MEASURED_BULK": 0.743,
+          "FINE_FRACTIONAL": 1.235
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.492,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 1,
+            "null_mean": 0.49,
+            "z": 0.77,
+            "p_raw": 0.398601,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "VIN": {
+            "shared_tablets": 1,
+            "null_mean": 0.37,
+            "z": 1.05,
+            "p_raw": 0.315684,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 1,
+            "null_mean": 0.46,
+            "z": 0.85,
+            "p_raw": 0.384615,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.37,
+            "z": 1.05,
+            "p_raw": 0.318681,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT15",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*188",
+            "qty": 400.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*188",
+              "KI-RO",
+              "400"
+            ]
+          },
+          {
+            "inscription_id": "HT16",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*188+KU",
+            "qty": 0.375,
+            "has_frac": true,
+            "line_tokens": [
+              "*188+KU",
+              "³⁄₈"
+            ]
+          },
+          {
+            "inscription_id": "HT20",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*188+KU",
+            "qty": 0.5,
+            "has_frac": true,
+            "line_tokens": [
+              "*188+KU",
+              "¹⁄₂"
+            ]
+          },
+          {
+            "inscription_id": "HT103",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*188",
+            "qty": 13.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*188",
+              "13"
+            ]
+          },
+          {
+            "inscription_id": "HT123+124b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*188",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*188",
+              "1"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*306",
+        "total_lines": 8,
+        "all_distinct_tablets": 7,
+        "numeric_lines": 5,
+        "numeric_distinct_tablets": 4,
+        "supports": {
+          "Tablet": 8
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Khania": 7,
+          "Haghia Triada": 1
+        },
+        "top_ligatures": {
+          "*306": 7,
+          "*306+MI": 1
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.304,
+        "fraction_z": -1.43,
+        "fraction_p_raw": 0.211788,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -1.04,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 1.0,
+        "mean_log10_qty": 0.241,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.997,
+          "MEASURED_BULK": 1.106,
+          "FINE_FRACTIONAL": 1.971
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.865,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 1,
+            "null_mean": 0.3,
+            "z": 1.3,
+            "p_raw": 0.270729,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "VIN": {
+            "shared_tablets": 1,
+            "null_mean": 0.21,
+            "z": 1.72,
+            "p_raw": 0.187812,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 1,
+            "null_mean": 0.28,
+            "z": 1.35,
+            "p_raw": 0.247752,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 4,
+            "null_mean": 0.24,
+            "z": 7.62,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "SUGGESTIVE"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT115b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*306+MI",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*306+MI",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "KH4",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*306",
+            "qty": 4.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*306",
+              "4"
+            ]
+          },
+          {
+            "inscription_id": "KH6",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*306",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "AU-RE-TE",
+              "*306",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "KH11",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*306",
+            "qty": 4.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*306",
+              "4"
+            ]
+          },
+          {
+            "inscription_id": "KH11",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*306",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*306",
+              "1"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*904",
+        "total_lines": 5,
+        "all_distinct_tablets": 2,
+        "numeric_lines": 5,
+        "numeric_distinct_tablets": 2,
+        "supports": {
+          "Tablet": 5
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 5
+        },
+        "top_ligatures": {
+          "*904": 5
+        },
+        "fraction_rate": 0.6,
+        "corpus_null_fraction_rate": 0.308,
+        "fraction_z": 1.38,
+        "fraction_p_raw": 0.333666,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -1.06,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 2.25,
+        "mean_log10_qty": 0.351,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 2.238,
+          "MEASURED_BULK": 1.103,
+          "FINE_FRACTIONAL": 1.437
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.334,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {},
+        "sample_lines": [
+          {
+            "inscription_id": "HT132",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*904",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "A-SE",
+              "*904",
+              "5"
+            ]
+          },
+          {
+            "inscription_id": "HTZd157+156",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*904",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "WI-JA-SU-MA-TI-TI",
+              "*904",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "HTZd157+156",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*904",
+            "qty": 1.5,
+            "has_frac": true,
+            "line_tokens": [
+              "*904",
+              "1",
+              "¹⁄₂"
+            ]
+          },
+          {
+            "inscription_id": "HTZd157+156",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*904",
+            "qty": 2.25,
+            "has_frac": true,
+            "line_tokens": [
+              "*904",
+              "2",
+              "¹⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "HTZd157+156",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*904",
+            "qty": 3.375,
+            "has_frac": true,
+            "line_tokens": [
+              "*904",
+              "3",
+              "³⁄₈"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*131B",
+        "total_lines": 4,
+        "all_distinct_tablets": 4,
+        "numeric_lines": 4,
+        "numeric_distinct_tablets": 4,
+        "supports": {
+          "Tablet": 4
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Arkhalkhori": 3,
+          "Zakros": 1
+        },
+        "top_ligatures": {
+          "*131B": 4
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.321,
+        "fraction_z": -1.35,
+        "fraction_p_raw": 0.331668,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -1.0,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 5.0,
+        "mean_log10_qty": 0.619,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.727,
+          "MEASURED_BULK": 0.975,
+          "FINE_FRACTIONAL": 2.094
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.752,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 2,
+            "null_mean": 0.15,
+            "z": 4.8,
+            "p_raw": 0.00999,
+            "p_holm": 0.06993,
+            "verdict": "SUGGESTIVE"
+          },
+          "OLIV": {
+            "shared_tablets": 1,
+            "null_mean": 0.05,
+            "z": 4.4,
+            "p_raw": 0.046953,
+            "p_holm": 0.281718,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "ZA10b",
+            "site": "Zakros",
+            "support_type": "Tablet",
+            "raw_token": "*131B",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "DU-RE-ZA-SE",
+              "*131B",
+              "5"
+            ]
+          },
+          {
+            "inscription_id": "ARKH2",
+            "site": "Arkhalkhori",
+            "support_type": "Tablet",
+            "raw_token": "*131B",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "KU-RA",
+              "*131B",
+              "5"
+            ]
+          },
+          {
+            "inscription_id": "ARKH3a",
+            "site": "Arkhalkhori",
+            "support_type": "Tablet",
+            "raw_token": "*131B",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*131B",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "ARKH5",
+            "site": "Arkhalkhori",
+            "support_type": "Tablet",
+            "raw_token": "*131B",
+            "qty": 6.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*131B",
+              "6"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*307",
+        "total_lines": 9,
+        "all_distinct_tablets": 9,
+        "numeric_lines": 4,
+        "numeric_distinct_tablets": 4,
+        "supports": {
+          "Tablet": 9
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 7,
+          "Khania": 1,
+          "Petras": 1
+        },
+        "top_ligatures": {
+          "*307": 6,
+          "*307+*387": 2,
+          "*307+*301[": 1
+        },
+        "fraction_rate": 0.25,
+        "corpus_null_fraction_rate": 0.32,
+        "fraction_z": -0.3,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -0.97,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 52.5,
+        "mean_log10_qty": 1.411,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 0.461,
+          "MEASURED_BULK": 1.38,
+          "FINE_FRACTIONAL": 2.823
+        },
+        "nearest_calibrated_regime": "DISCRETE_INTEGER",
+        "centroid_margin": 0.919,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "VIN": {
+            "shared_tablets": 2,
+            "null_mean": 0.3,
+            "z": 3.15,
+            "p_raw": 0.033966,
+            "p_holm": 0.203796,
+            "verdict": "NULL"
+          },
+          "OLE": {
+            "shared_tablets": 2,
+            "null_mean": 0.29,
+            "z": 3.19,
+            "p_raw": 0.033966,
+            "p_holm": 0.203796,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 2,
+            "null_mean": 0.39,
+            "z": 2.68,
+            "p_raw": 0.055944,
+            "p_holm": 0.203796,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 2,
+            "null_mean": 0.29,
+            "z": 3.23,
+            "p_raw": 0.034965,
+            "p_holm": 0.203796,
+            "verdict": "NULL"
+          },
+          "VIR": {
+            "shared_tablets": 5,
+            "null_mean": 0.23,
+            "z": 9.74,
+            "p_raw": 0.000999,
+            "p_holm": 0.006993,
+            "verdict": "CONFIRMED"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT89",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*307",
+            "qty": 23.0,
+            "has_frac": false,
+            "line_tokens": [
+              "A-SA-RA₂",
+              "*307",
+              "*305",
+              "23"
+            ]
+          },
+          {
+            "inscription_id": "HT97a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*307+*387",
+            "qty": 82.0,
+            "has_frac": false,
+            "line_tokens": [
+              "KA-RU",
+              "*307+*387",
+              "VIR+KA",
+              "82"
+            ]
+          },
+          {
+            "inscription_id": "HT127b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*307",
+            "qty": 156.0,
+            "has_frac": false,
+            "line_tokens": [
+              "KU-RO",
+              "*307",
+              "156"
+            ]
+          },
+          {
+            "inscription_id": "PEZg5",
+            "site": "Petras",
+            "support_type": "Tablet",
+            "raw_token": "*307",
+            "qty": 1.5,
+            "has_frac": true,
+            "line_tokens": [
+              "OLE",
+              "*307",
+              "1",
+              "¹⁄₂"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Separates from corpus fraction rate (25.0% vs 32.0%, z=-0.30, p_h=1.0000)."
+      },
+      {
+        "sign": "*312",
+        "total_lines": 4,
+        "all_distinct_tablets": 4,
+        "numeric_lines": 4,
+        "numeric_distinct_tablets": 4,
+        "supports": {
+          "Tablet": 4
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 2,
+          "Khania": 1,
+          "Arkhalkhori": 1
+        },
+        "top_ligatures": {
+          "*312": 4
+        },
+        "fraction_rate": 0.25,
+        "corpus_null_fraction_rate": 0.32,
+        "fraction_z": -0.31,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -0.97,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 1.375,
+        "mean_log10_qty": 0.136,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 2.122,
+          "MEASURED_BULK": 1.01,
+          "FINE_FRACTIONAL": 1.619
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.609,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 2,
+            "null_mean": 0.17,
+            "z": 4.35,
+            "p_raw": 0.017982,
+            "p_holm": 0.125874,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 1,
+            "null_mean": 0.17,
+            "z": 2.03,
+            "p_raw": 0.158841,
+            "p_holm": 0.574426,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.12,
+            "z": 2.49,
+            "p_raw": 0.118881,
+            "p_holm": 0.574426,
+            "verdict": "NULL"
+          },
+          "OLIV": {
+            "shared_tablets": 1,
+            "null_mean": 0.05,
+            "z": 4.18,
+            "p_raw": 0.051948,
+            "p_holm": 0.311688,
+            "verdict": "NULL"
+          },
+          "VIR": {
+            "shared_tablets": 1,
+            "null_mean": 0.12,
+            "z": 2.75,
+            "p_raw": 0.114885,
+            "p_holm": 0.574426,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT49a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*312",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*312",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "HT123+124b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*312",
+            "qty": 1.75,
+            "has_frac": true,
+            "line_tokens": [
+              "*312",
+              "1",
+              "³⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "KH8",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*312",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*312",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "ARKH3a",
+            "site": "Arkhalkhori",
+            "support_type": "Tablet",
+            "raw_token": "*312",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*312",
+              "2"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*86",
+        "total_lines": 15,
+        "all_distinct_tablets": 15,
+        "numeric_lines": 4,
+        "numeric_distinct_tablets": 4,
+        "supports": {
+          "Wc_roundel": 10,
+          "Tablet": 5
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Khania": 10,
+          "Haghia Triada": 5
+        },
+        "top_ligatures": {
+          "*86+*188": 8,
+          "*86": 4,
+          "*86+'*188'": 3
+        },
+        "fraction_rate": 0.25,
+        "corpus_null_fraction_rate": 0.314,
+        "fraction_z": -0.27,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.25,
+        "sub_unit_z": 0.36,
+        "sub_unit_p_raw": 0.571429,
+        "median_qty": 11.0,
+        "mean_log10_qty": 0.752,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.099,
+          "MEASURED_BULK": 0.512,
+          "FINE_FRACTIONAL": 1.754
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.587,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "VIN": {
+            "shared_tablets": 1,
+            "null_mean": 0.46,
+            "z": 0.82,
+            "p_raw": 0.371628,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 2,
+            "null_mean": 0.6,
+            "z": 1.89,
+            "p_raw": 0.114885,
+            "p_holm": 0.574426,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 2,
+            "null_mean": 0.5,
+            "z": 2.16,
+            "p_raw": 0.088911,
+            "p_holm": 0.533467,
+            "verdict": "NULL"
+          },
+          "VIR": {
+            "shared_tablets": 3,
+            "null_mean": 0.4,
+            "z": 4.03,
+            "p_raw": 0.011988,
+            "p_holm": 0.083916,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT8b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*86+'*188'",
+            "qty": 0.5,
+            "has_frac": true,
+            "line_tokens": [
+              "*86+'*188'",
+              "¹⁄₂"
+            ]
+          },
+          {
+            "inscription_id": "HT27a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*86",
+            "qty": 51.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*86",
+              "51"
+            ]
+          },
+          {
+            "inscription_id": "HT45a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*86",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*86",
+              "*305",
+              "2"
+            ]
+          },
+          {
+            "inscription_id": "HT94a",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*86",
+            "qty": 20.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*86",
+              "20"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*118",
+        "total_lines": 3,
+        "all_distinct_tablets": 3,
+        "numeric_lines": 3,
+        "numeric_distinct_tablets": 3,
+        "supports": {
+          "Tablet": 3
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Haghia Triada": 2,
+          "Knossos": 1
+        },
+        "top_ligatures": {
+          "*118": 3
+        },
+        "fraction_rate": 0.333,
+        "corpus_null_fraction_rate": 0.309,
+        "fraction_z": 0.09,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -0.81,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 3.0,
+        "mean_log10_qty": 0.473,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.914,
+          "MEASURED_BULK": 0.81,
+          "FINE_FRACTIONAL": 1.631
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.821,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "OLE": {
+            "shared_tablets": 1,
+            "null_mean": 0.1,
+            "z": 2.84,
+            "p_raw": 0.098901,
+            "p_holm": 0.657343,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 1,
+            "null_mean": 0.1,
+            "z": 2.77,
+            "p_raw": 0.097902,
+            "p_holm": 0.657343,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.1,
+            "z": 3.02,
+            "p_raw": 0.093906,
+            "p_holm": 0.657343,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "HT12",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*118",
+            "qty": 5.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*560",
+              "*118",
+              "5"
+            ]
+          },
+          {
+            "inscription_id": "HT24b",
+            "site": "Haghia Triada",
+            "support_type": "Tablet",
+            "raw_token": "*118",
+            "qty": 1.75,
+            "has_frac": true,
+            "line_tokens": [
+              "*118",
+              "1",
+              "³⁄₄"
+            ]
+          },
+          {
+            "inscription_id": "KN2",
+            "site": "Knossos",
+            "support_type": "Tablet",
+            "raw_token": "*118",
+            "qty": 3.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*118",
+              "3"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*316",
+        "total_lines": 6,
+        "all_distinct_tablets": 5,
+        "numeric_lines": 3,
+        "numeric_distinct_tablets": 3,
+        "supports": {
+          "Tablet": 4,
+          "Wa_nodule": 2
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Khania": 3,
+          "Phaistos": 3
+        },
+        "top_ligatures": {
+          "*316": 4,
+          "*316+KI": 2
+        },
+        "fraction_rate": 0.333,
+        "corpus_null_fraction_rate": 0.31,
+        "fraction_z": 0.09,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -0.85,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 1.0,
+        "mean_log10_qty": 0.072,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 2.218,
+          "MEASURED_BULK": 1.068,
+          "FINE_FRACTIONAL": 1.525
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.457,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 1,
+            "null_mean": 0.2,
+            "z": 1.83,
+            "p_raw": 0.191808,
+            "p_holm": 0.995005,
+            "verdict": "NULL"
+          },
+          "VIN": {
+            "shared_tablets": 1,
+            "null_mean": 0.14,
+            "z": 2.26,
+            "p_raw": 0.131868,
+            "p_holm": 0.923077,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 1,
+            "null_mean": 0.18,
+            "z": 2.03,
+            "p_raw": 0.16983,
+            "p_holm": 0.995005,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.17,
+            "z": 2.03,
+            "p_raw": 0.165834,
+            "p_holm": 0.995005,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "KH91",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*316",
+            "qty": 1.65,
+            "has_frac": true,
+            "line_tokens": [
+              "*316",
+              "1",
+              "13/20"
+            ]
+          },
+          {
+            "inscription_id": "PH1a",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*316",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "JA",
+              "*316",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "PH8b",
+            "site": "Phaistos",
+            "support_type": "Tablet",
+            "raw_token": "*316",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*316",
+              "1"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*401",
+        "total_lines": 17,
+        "all_distinct_tablets": 12,
+        "numeric_lines": 3,
+        "numeric_distinct_tablets": 3,
+        "supports": {
+          "Tablet": 17
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Khania": 13,
+          "Knossos": 2,
+          "Haghia Triada": 1,
+          "Milos": 1
+        },
+        "top_ligatures": {
+          "*401+RU": 9,
+          "*401+[ ]": 3,
+          "*401+RO": 3,
+          "*401+*304": 2
+        },
+        "fraction_rate": 1.0,
+        "corpus_null_fraction_rate": 0.301,
+        "fraction_z": 2.72,
+        "fraction_p_raw": 0.023976,
+        "sub_unit_rate": 1.0,
+        "sub_unit_z": 3.85,
+        "sub_unit_p_raw": 0.004995,
+        "median_qty": 0.0625,
+        "mean_log10_qty": -1.036,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 4.616,
+          "MEASURED_BULK": 3.487,
+          "FINE_FRACTIONAL": 1.921
+        },
+        "nearest_calibrated_regime": "FINE_FRACTIONAL",
+        "centroid_margin": 1.566,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "GRA": {
+            "shared_tablets": 1,
+            "null_mean": 0.49,
+            "z": 0.73,
+            "p_raw": 0.382617,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "VIN": {
+            "shared_tablets": 1,
+            "null_mean": 0.36,
+            "z": 1.12,
+            "p_raw": 0.310689,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "OLE": {
+            "shared_tablets": 1,
+            "null_mean": 0.35,
+            "z": 1.11,
+            "p_raw": 0.306693,
+            "p_holm": 1.0,
+            "verdict": "NULL"
+          },
+          "NI": {
+            "shared_tablets": 2,
+            "null_mean": 0.48,
+            "z": 2.2,
+            "p_raw": 0.084915,
+            "p_holm": 0.509491,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 3,
+            "null_mean": 0.42,
+            "z": 4.05,
+            "p_raw": 0.004995,
+            "p_holm": 0.034965,
+            "verdict": "SUGGESTIVE"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "KH12",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*401+*304",
+            "qty": 0.2,
+            "has_frac": true,
+            "line_tokens": [
+              "*401+*304",
+              "¹⁄₅"
+            ]
+          },
+          {
+            "inscription_id": "KH85",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*401+RU",
+            "qty": 0.0625,
+            "has_frac": true,
+            "line_tokens": [
+              "*401+RU",
+              "¹⁄₁₆"
+            ]
+          },
+          {
+            "inscription_id": "KH91",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*401+RU",
+            "qty": 0.0625,
+            "has_frac": true,
+            "line_tokens": [
+              "*401+RU",
+              "¹⁄₁₆"
+            ]
+          }
+        ],
+        "fraction_p_holm": 0.35964,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Separates from corpus fraction rate (100.0% vs 30.1%, z=+2.72, p_h=0.3596)."
+      },
+      {
+        "sign": "*412",
+        "total_lines": 3,
+        "all_distinct_tablets": 3,
+        "numeric_lines": 3,
+        "numeric_distinct_tablets": 3,
+        "supports": {
+          "Tablet": 3
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Malia": 3
+        },
+        "top_ligatures": {
+          "*412+E": 3
+        },
+        "fraction_rate": 0.0,
+        "corpus_null_fraction_rate": 0.31,
+        "fraction_z": -1.17,
+        "fraction_p_raw": 0.563437,
+        "sub_unit_rate": 0.0,
+        "sub_unit_z": -0.85,
+        "sub_unit_p_raw": 1.0,
+        "median_qty": 3.0,
+        "mean_log10_qty": 0.46,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 1.831,
+          "MEASURED_BULK": 1.006,
+          "FINE_FRACTIONAL": 2.03
+        },
+        "nearest_calibrated_regime": "MEASURED_BULK",
+        "centroid_margin": 0.825,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {},
+        "sample_lines": [
+          {
+            "inscription_id": "MA10a",
+            "site": "Malia",
+            "support_type": "Tablet",
+            "raw_token": "*412+E",
+            "qty": 4.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*412+E",
+              "4"
+            ]
+          },
+          {
+            "inscription_id": "MA10b",
+            "site": "Malia",
+            "support_type": "Tablet",
+            "raw_token": "*412+E",
+            "qty": 3.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*412+E",
+              "3"
+            ]
+          },
+          {
+            "inscription_id": "MA10c",
+            "site": "Malia",
+            "support_type": "Tablet",
+            "raw_token": "*412+E",
+            "qty": 2.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*412+E",
+              "2"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+      },
+      {
+        "sign": "*131C",
+        "total_lines": 6,
+        "all_distinct_tablets": 5,
+        "numeric_lines": 3,
+        "numeric_distinct_tablets": 2,
+        "supports": {
+          "Tablet": 6
+        },
+        "is_mostly_sealing_nodules": false,
+        "sites": {
+          "Khania": 4,
+          "Knossos": 1,
+          "Phaistos": 1
+        },
+        "top_ligatures": {
+          "*131C": 6
+        },
+        "fraction_rate": 0.333,
+        "corpus_null_fraction_rate": 0.323,
+        "fraction_z": 0.04,
+        "fraction_p_raw": 1.0,
+        "sub_unit_rate": 0.333,
+        "sub_unit_z": 0.65,
+        "sub_unit_p_raw": 0.442557,
+        "median_qty": 1.0,
+        "mean_log10_qty": -0.401,
+        "centroid_distances_3regime": {
+          "DISCRETE_INTEGER": 2.788,
+          "MEASURED_BULK": 1.569,
+          "FINE_FRACTIONAL": 0.986
+        },
+        "nearest_calibrated_regime": "FINE_FRACTIONAL",
+        "centroid_margin": 0.583,
+        "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+        "commodity_cooccurrence": {
+          "OLE": {
+            "shared_tablets": 1,
+            "null_mean": 0.17,
+            "z": 2.03,
+            "p_raw": 0.163836,
+            "p_holm": 0.983017,
+            "verdict": "NULL"
+          },
+          "CYP": {
+            "shared_tablets": 1,
+            "null_mean": 0.14,
+            "z": 2.31,
+            "p_raw": 0.137862,
+            "p_holm": 0.965035,
+            "verdict": "NULL"
+          }
+        },
+        "sample_lines": [
+          {
+            "inscription_id": "KH18",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*131C",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "*131C",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "KH18",
+            "site": "Khania",
+            "support_type": "Tablet",
+            "raw_token": "*131C",
+            "qty": 1.0,
+            "has_frac": false,
+            "line_tokens": [
+              "DA+*301",
+              "*131C",
+              "1"
+            ]
+          },
+          {
+            "inscription_id": "KN54",
+            "site": "Knossos",
+            "support_type": "Tablet",
+            "raw_token": "*131C",
+            "qty": 0.0625,
+            "has_frac": true,
+            "line_tokens": [
+              "*131C",
+              "¹⁄₁₆"
+            ]
+          }
+        ],
+        "fraction_p_holm": 1.0,
+        "metrology_verdict": "NULL",
+        "metrology_note": "Separates from corpus fraction rate (33.3% vs 32.3%, z=+0.04, p_h=1.0000)."
+      }
+    ]
+  },
+  "pillar_3_flagship_dossiers": {
+    "*304": {
+      "sign": "*304",
+      "total_lines": 37,
+      "all_distinct_tablets": 33,
+      "numeric_lines": 30,
+      "numeric_distinct_tablets": 27,
+      "supports": {
+        "Tablet": 32,
+        "Wc_roundel": 3,
+        "Wa_nodule": 2
+      },
+      "is_mostly_sealing_nodules": false,
+      "sites": {
+        "Haghia Triada": 27,
+        "Khania": 6,
+        "Phaistos": 2,
+        "Pyrgos": 1
+      },
+      "top_ligatures": {
+        "*304": 25,
+        "*304+PA": 9,
+        "*304+[ ]": 3
+      },
+      "fraction_rate": 0.233,
+      "corpus_null_fraction_rate": 0.319,
+      "fraction_z": -1.04,
+      "fraction_p_raw": 0.32967,
+      "sub_unit_rate": 0.133,
+      "sub_unit_z": -0.81,
+      "sub_unit_p_raw": 0.849151,
+      "median_qty": 3.0,
+      "mean_log10_qty": 0.539,
+      "centroid_distances_3regime": {
+        "DISCRETE_INTEGER": 1.366,
+        "MEASURED_BULK": 0.186,
+        "FINE_FRACTIONAL": 1.604
+      },
+      "nearest_calibrated_regime": "MEASURED_BULK",
+      "centroid_margin": 1.18,
+      "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+      "commodity_cooccurrence": {
+        "GRA": {
+          "shared_tablets": 17,
+          "null_mean": 1.44,
+          "z": 13.03,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "CONFIRMED"
+        },
+        "VIN": {
+          "shared_tablets": 3,
+          "null_mean": 1.0,
+          "z": 2.08,
+          "p_raw": 0.071928,
+          "p_holm": 0.071928,
+          "verdict": "NULL"
+        },
+        "OLE": {
+          "shared_tablets": 15,
+          "null_mean": 0.97,
+          "z": 14.67,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "CONFIRMED"
+        },
+        "NI": {
+          "shared_tablets": 11,
+          "null_mean": 1.28,
+          "z": 8.9,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "CONFIRMED"
+        },
+        "CYP": {
+          "shared_tablets": 9,
+          "null_mean": 1.14,
+          "z": 7.44,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "CONFIRMED"
+        },
+        "OLIV": {
+          "shared_tablets": 7,
+          "null_mean": 0.32,
+          "z": 11.56,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "CONFIRMED"
+        },
+        "VIR": {
+          "shared_tablets": 4,
+          "null_mean": 0.83,
+          "z": 3.54,
+          "p_raw": 0.00999,
+          "p_holm": 0.01998,
+          "verdict": "SUGGESTIVE"
+        }
+      },
+      "sample_lines": [
+        {
+          "inscription_id": "HT12",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 5.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*304",
+            "5"
+          ]
+        },
+        {
+          "inscription_id": "HT14",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 9.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*304",
+            "9"
+          ]
+        },
+        {
+          "inscription_id": "HT14",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 6.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*304",
+            "6"
+          ]
+        },
+        {
+          "inscription_id": "HT18",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 3.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*304",
+            "3"
+          ]
+        },
+        {
+          "inscription_id": "HT21",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 7.75,
+          "has_frac": true,
+          "line_tokens": [
+            "*304",
+            "7",
+            "³⁄₄"
+          ]
+        },
+        {
+          "inscription_id": "HT28a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 2.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*304",
+            "2"
+          ]
+        },
+        {
+          "inscription_id": "HT41a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 10.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*305",
+            "*304",
+            "10"
+          ]
+        },
+        {
+          "inscription_id": "HT41a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*304",
+          "qty": 10.0,
+          "has_frac": false,
+          "line_tokens": [
+            "RE",
+            "*304",
+            "10"
+          ]
+        }
+      ],
+      "fraction_p_holm": 1.0,
+      "metrology_verdict": "SUGGESTIVE",
+      "metrology_note": "Consistent with MEASURED_BULK (med=3.0, frac=23.3%, margin=1.18); capped at SUGGESTIVE without unique extreme separation."
+    },
+    "*305": {
+      "sign": "*305",
+      "total_lines": 12,
+      "all_distinct_tablets": 11,
+      "numeric_lines": 11,
+      "numeric_distinct_tablets": 10,
+      "supports": {
+        "Tablet": 12
+      },
+      "is_mostly_sealing_nodules": false,
+      "sites": {
+        "Haghia Triada": 12
+      },
+      "top_ligatures": {
+        "*305": 12
+      },
+      "fraction_rate": 0.0,
+      "corpus_null_fraction_rate": 0.308,
+      "fraction_z": -2.25,
+      "fraction_p_raw": 0.038961,
+      "sub_unit_rate": 0.0,
+      "sub_unit_z": -1.54,
+      "sub_unit_p_raw": 1.0,
+      "median_qty": 5.0,
+      "mean_log10_qty": 0.713,
+      "centroid_distances_3regime": {
+        "DISCRETE_INTEGER": 1.169,
+        "MEASURED_BULK": 0.708,
+        "FINE_FRACTIONAL": 2.192
+      },
+      "nearest_calibrated_regime": "MEASURED_BULK",
+      "centroid_margin": 0.461,
+      "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+      "commodity_cooccurrence": {
+        "VIN": {
+          "shared_tablets": 2,
+          "null_mean": 0.35,
+          "z": 2.83,
+          "p_raw": 0.042957,
+          "p_holm": 0.257742,
+          "verdict": "NULL"
+        },
+        "OLE": {
+          "shared_tablets": 1,
+          "null_mean": 0.34,
+          "z": 1.13,
+          "p_raw": 0.291708,
+          "p_holm": 0.875125,
+          "verdict": "NULL"
+        },
+        "NI": {
+          "shared_tablets": 2,
+          "null_mean": 0.4,
+          "z": 2.65,
+          "p_raw": 0.057942,
+          "p_holm": 0.257742,
+          "verdict": "NULL"
+        },
+        "CYP": {
+          "shared_tablets": 2,
+          "null_mean": 0.36,
+          "z": 2.86,
+          "p_raw": 0.043956,
+          "p_holm": 0.257742,
+          "verdict": "NULL"
+        },
+        "VIR": {
+          "shared_tablets": 2,
+          "null_mean": 0.28,
+          "z": 3.35,
+          "p_raw": 0.028971,
+          "p_holm": 0.202797,
+          "verdict": "NULL"
+        }
+      },
+      "sample_lines": [
+        {
+          "inscription_id": "HT33",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 90.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*305",
+            "90"
+          ]
+        },
+        {
+          "inscription_id": "HT41a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 10.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*305",
+            "*304",
+            "10"
+          ]
+        },
+        {
+          "inscription_id": "HT45a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 2.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*86",
+            "*305",
+            "2"
+          ]
+        },
+        {
+          "inscription_id": "HT45a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 2.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*318",
+            "*305",
+            "2"
+          ]
+        },
+        {
+          "inscription_id": "HT45b",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 7.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*318",
+            "*305",
+            "7"
+          ]
+        },
+        {
+          "inscription_id": "HT57b",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 8.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*305",
+            "8"
+          ]
+        },
+        {
+          "inscription_id": "HT63",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 1.0,
+          "has_frac": false,
+          "line_tokens": [
+            "*305",
+            "TE",
+            "1"
+          ]
+        },
+        {
+          "inscription_id": "HT89",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*305",
+          "qty": 23.0,
+          "has_frac": false,
+          "line_tokens": [
+            "A-SA-RA₂",
+            "*307",
+            "*305",
+            "23"
+          ]
+        }
+      ],
+      "fraction_p_holm": 0.545454,
+      "metrology_verdict": "NULL",
+      "metrology_note": "Insufficient numeric tablets or narrow centroid margin."
+    },
+    "*308": {
+      "sign": "*308",
+      "total_lines": 12,
+      "all_distinct_tablets": 8,
+      "numeric_lines": 9,
+      "numeric_distinct_tablets": 6,
+      "supports": {
+        "Tablet": 12
+      },
+      "is_mostly_sealing_nodules": false,
+      "sites": {
+        "Haghia Triada": 9,
+        "Khania": 2,
+        "Arkhalkhori": 1
+      },
+      "top_ligatures": {
+        "*308": 12
+      },
+      "fraction_rate": 1.0,
+      "corpus_null_fraction_rate": 0.311,
+      "fraction_z": 4.52,
+      "fraction_p_raw": 0.000999,
+      "sub_unit_rate": 0.556,
+      "sub_unit_z": 2.94,
+      "sub_unit_p_raw": 0.011988,
+      "median_qty": 0.5,
+      "mean_log10_qty": 0.061,
+      "centroid_distances_3regime": {
+        "DISCRETE_INTEGER": 3.281,
+        "MEASURED_BULK": 2.134,
+        "FINE_FRACTIONAL": 0.777
+      },
+      "nearest_calibrated_regime": "FINE_FRACTIONAL",
+      "centroid_margin": 1.357,
+      "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+      "commodity_cooccurrence": {
+        "VIN": {
+          "shared_tablets": 2,
+          "null_mean": 0.28,
+          "z": 3.43,
+          "p_raw": 0.021978,
+          "p_holm": 0.10989,
+          "verdict": "NULL"
+        },
+        "OLE": {
+          "shared_tablets": 4,
+          "null_mean": 0.23,
+          "z": 8.05,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "SUGGESTIVE"
+        },
+        "CYP": {
+          "shared_tablets": 4,
+          "null_mean": 0.26,
+          "z": 7.54,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "SUGGESTIVE"
+        },
+        "OLIV": {
+          "shared_tablets": 1,
+          "null_mean": 0.06,
+          "z": 3.85,
+          "p_raw": 0.063936,
+          "p_holm": 0.255744,
+          "verdict": "NULL"
+        }
+      },
+      "sample_lines": [
+        {
+          "inscription_id": "HT23a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 0.16666666666666666,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "≈ ¹⁄₆"
+          ]
+        },
+        {
+          "inscription_id": "HT32",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 0.5,
+          "has_frac": true,
+          "line_tokens": [
+            "SA-RA₂",
+            "*308",
+            "¹⁄₂"
+          ]
+        },
+        {
+          "inscription_id": "HT35",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 0.3333333333333333,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "¹⁄₃"
+          ]
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 8.25,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "8",
+            "¹⁄₄"
+          ]
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 8.75,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "8",
+            "³⁄₄"
+          ]
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 4.166666666666667,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "4",
+            "≈ ¹⁄₆"
+          ]
+        },
+        {
+          "inscription_id": "HT123+124a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 4.25,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "4",
+            "¹⁄₄"
+          ]
+        },
+        {
+          "inscription_id": "KH12",
+          "site": "Khania",
+          "support_type": "Tablet",
+          "raw_token": "*308",
+          "qty": 0.5,
+          "has_frac": true,
+          "line_tokens": [
+            "*308",
+            "¹⁄₂"
+          ]
+        }
+      ],
+      "fraction_p_holm": 0.015984,
+      "metrology_verdict": "SUGGESTIVE",
+      "metrology_note": "Separates from corpus fraction rate (100.0% vs 31.1%, z=+4.52, p_h=0.0160)."
+    },
+    "*307": {
+      "sign": "*307",
+      "total_lines": 9,
+      "all_distinct_tablets": 9,
+      "numeric_lines": 4,
+      "numeric_distinct_tablets": 4,
+      "supports": {
+        "Tablet": 9
+      },
+      "is_mostly_sealing_nodules": false,
+      "sites": {
+        "Haghia Triada": 7,
+        "Khania": 1,
+        "Petras": 1
+      },
+      "top_ligatures": {
+        "*307": 6,
+        "*307+*387": 2,
+        "*307+*301[": 1
+      },
+      "fraction_rate": 0.25,
+      "corpus_null_fraction_rate": 0.32,
+      "fraction_z": -0.3,
+      "fraction_p_raw": 1.0,
+      "sub_unit_rate": 0.0,
+      "sub_unit_z": -0.97,
+      "sub_unit_p_raw": 1.0,
+      "median_qty": 52.5,
+      "mean_log10_qty": 1.411,
+      "centroid_distances_3regime": {
+        "DISCRETE_INTEGER": 0.461,
+        "MEASURED_BULK": 1.38,
+        "FINE_FRACTIONAL": 2.823
+      },
+      "nearest_calibrated_regime": "DISCRETE_INTEGER",
+      "centroid_margin": 0.919,
+      "dry_vs_liquid_prediction": "DISABLED (blind calibration NULL)",
+      "commodity_cooccurrence": {
+        "VIN": {
+          "shared_tablets": 2,
+          "null_mean": 0.3,
+          "z": 3.15,
+          "p_raw": 0.033966,
+          "p_holm": 0.203796,
+          "verdict": "NULL"
+        },
+        "OLE": {
+          "shared_tablets": 2,
+          "null_mean": 0.29,
+          "z": 3.19,
+          "p_raw": 0.033966,
+          "p_holm": 0.203796,
+          "verdict": "NULL"
+        },
+        "NI": {
+          "shared_tablets": 2,
+          "null_mean": 0.39,
+          "z": 2.68,
+          "p_raw": 0.055944,
+          "p_holm": 0.203796,
+          "verdict": "NULL"
+        },
+        "CYP": {
+          "shared_tablets": 2,
+          "null_mean": 0.29,
+          "z": 3.23,
+          "p_raw": 0.034965,
+          "p_holm": 0.203796,
+          "verdict": "NULL"
+        },
+        "VIR": {
+          "shared_tablets": 5,
+          "null_mean": 0.23,
+          "z": 9.74,
+          "p_raw": 0.000999,
+          "p_holm": 0.006993,
+          "verdict": "CONFIRMED"
+        }
+      },
+      "sample_lines": [
+        {
+          "inscription_id": "HT89",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*307",
+          "qty": 23.0,
+          "has_frac": false,
+          "line_tokens": [
+            "A-SA-RA₂",
+            "*307",
+            "*305",
+            "23"
+          ]
+        },
+        {
+          "inscription_id": "HT97a",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*307+*387",
+          "qty": 82.0,
+          "has_frac": false,
+          "line_tokens": [
+            "KA-RU",
+            "*307+*387",
+            "VIR+KA",
+            "82"
+          ]
+        },
+        {
+          "inscription_id": "HT127b",
+          "site": "Haghia Triada",
+          "support_type": "Tablet",
+          "raw_token": "*307",
+          "qty": 156.0,
+          "has_frac": false,
+          "line_tokens": [
+            "KU-RO",
+            "*307",
+            "156"
+          ]
+        },
+        {
+          "inscription_id": "PEZg5",
+          "site": "Petras",
+          "support_type": "Tablet",
+          "raw_token": "*307",
+          "qty": 1.5,
+          "has_frac": true,
+          "line_tokens": [
+            "OLE",
+            "*307",
+            "1",
+            "¹⁄₂"
+          ]
+        }
+      ],
+      "fraction_p_holm": 1.0,
+      "metrology_verdict": "NULL",
+      "metrology_note": "Separates from corpus fraction rate (25.0% vs 32.0%, z=-0.30, p_h=1.0000)."
+    }
+  }
+}

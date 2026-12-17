@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T04:34:16Z",
+  "generated_utc": "2026-12-17T04:42:10Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 44,
-  "total_bytes": 2204457,
+  "total_proof_files": 46,
+  "total_bytes": 2302964,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -842,6 +842,42 @@
       "reproduce_command": "glypheion audit-metrology",
       "figure": null,
       "test_suite": "tests/test_metrology_audit.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 7B (Logogram Metrology)",
+      "file": "25_step7b_logogram_metrology.json",
+      "source_path": "data/processed/step7b_logogram_metrology.json",
+      "title": "Step 7B Blind-Calibrated Unsolved Logogram Metrology Classifier (*304, *305, *308, *307 & Peers)",
+      "status": "AUDITED",
+      "bytes": 91687,
+      "sha256": "f5ca34d2ae05c20c67683473a1f85bdf413a608738b629dfcd7347d91f55f9ed",
+      "reproduce_command": "glypheion audit-logograms",
+      "figure": null,
+      "test_suite": "tests/test_logogram_metrology.py",
+      "headline_metrics": {
+        "config_sha256": "cae566379a53b5ec",
+        "cal_3regime_bal_acc": 0.595,
+        "cal_3regime_z": 5.8,
+        "cal_3regime_verdict": "CONFIRMED",
+        "cal_dry_liquid_verdict": "SUGGESTIVE",
+        "dry_liquid_enabled": false,
+        "unsolved_profiled": 16,
+        "unsolved_confirmed": 0,
+        "unsolved_suggestive": 2
+      }
+    },
+    {
+      "phase": "Step 7B (Logogram Metrology TXT)",
+      "file": "25_step7b_logogram_metrology.txt",
+      "source_path": "outputs/step7b_logogram_metrology.txt",
+      "title": "Plain-Text Step 7B Blind-Calibrated Unsolved Logogram Metrology Report",
+      "status": "AUDITED",
+      "bytes": 6820,
+      "sha256": "c59c692f881c69a3dc370ef3fad99b91eb028d1fecddf4b79d276919def1e798",
+      "reproduce_command": "glypheion audit-logograms",
+      "figure": null,
+      "test_suite": "tests/test_logogram_metrology.py",
       "headline_metrics": {}
     }
   ]

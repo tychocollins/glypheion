@@ -1,0 +1,71 @@
+==============================================================================================
+GLYPHEION STEP 7B: BLIND-CALIBRATED UNSOLVED LOGOGRAM METROLOGY CLASSIFIER
+Config SHA-256: cae566379a53b5ec4f0b3367e94316f552aa0ffc7cea16a7ee096313abfef67b | N=1000 shuffles
+==============================================================================================
+
+1. PILLAR 1: BLIND CALIBRATION ON KNOWN LOGOGRAMS FIRST (5-FOLD TABLET-DISJOINT CV)
+----------------------------------------------------------------------------------------------
+  [CONFIRMED ] 3-Regime (DISCRETE vs BULK vs FINE_FRAC, n=410): bal_acc=59.5% vs null 33.3% (z=+5.80, p_h=0.0020)
+  [SUGGESTIVE] Dry vs. Liquid Only (GRA/NI/OLIV vs VIN/OLE, n=312): bal_acc=58.9% vs null 50.2% (z=+2.33, p_h=0.0030) | enabled=False
+  Known Reference Profiles:
+    GRA    [MEASURED_BULK   ] num= 91 (59t) | frac= 15.4% | sub1=  5.5% | med_qty=15.25
+    VIN    [MEASURED_BULK   ] num= 40 (29t) | frac= 30.0% | sub1= 20.0% | med_qty=3.0
+    OLE    [MEASURED_BULK   ] num=106 (43t) | frac= 32.1% | sub1= 18.9% | med_qty=3.0
+    NI     [MEASURED_BULK   ] num= 53 (48t) | frac= 37.7% | sub1= 17.0% | med_qty=2.0
+    CYP    [FINE_FRACTIONAL ] num= 62 (40t) | frac= 64.5% | sub1= 53.2% | med_qty=0.5
+    OLIV   [MEASURED_BULK   ] num= 22 (15t) | frac= 31.8% | sub1=  9.1% | med_qty=7.0
+    VIR    [DISCRETE_INTEGER] num= 36 (26t) | frac=  5.6% | sub1=  0.0% | med_qty=19.0
+  External Livestock Sanity Controls (GORILA CAPf / BOSm / OVISm):
+    *21M   -> pred=MEASURED_BULK    | num= 5 (4t) | frac= 20.0% | med_qty=1.0
+    *22F   -> pred=MEASURED_BULK    | num=11 (8t) | frac=  0.0% | med_qty=5.0
+    *22M   -> pred=MEASURED_BULK    | num= 3 (2t) | frac=  0.0% | med_qty=1.0
+    *23M   -> pred=MEASURED_BULK    | num= 6 (5t) | frac=  0.0% | med_qty=2.0
+
+2. PILLAR 2: UNSOLVED `*NNN` LOGOGRAM CLASSIFICATION
+----------------------------------------------------------------------------------------------
+  Profiled 16 opaque signs (>=3 numeric lines): 0 CONFIRMED | 2 SUGGESTIVE | 14 NULL
+  [SUGGESTIVE] *304   -> MEASURED_BULK    | num=30 (27t) | frac= 23.3% (z=-1.04, p_h=1.0000) | med=3.0    | co=['OLE(15t,z=+14.7)', 'GRA(17t,z=+13.0)']
+  [NULL      ] *305   -> MEASURED_BULK    | num=11 (10t) | frac=  0.0% (z=-2.25, p_h=0.5455) | med=5.0    | co=['VIR(2t,z=+3.4)', 'CYP(2t,z=+2.9)']
+  [SUGGESTIVE] *308   -> FINE_FRACTIONAL  | num= 9 ( 6t) | frac=100.0% (z=+4.52, p_h=0.0160) | med=0.5    | co=['OLE(4t,z=+8.1)', 'CYP(4t,z=+7.5)']
+  [NULL      ] *301   -> MEASURED_BULK    | num= 6 ( 6t) | frac= 16.7% (z=-0.77, p_h=1.0000) | med=1.0    | co=- [NODULE STAMP]
+  [NULL      ] *188   -> MEASURED_BULK    | num= 5 ( 5t) | frac= 40.0% (z=+0.41, p_h=1.0000) | med=1.0    | co=-
+  [NULL      ] *306   -> MEASURED_BULK    | num= 5 ( 4t) | frac=  0.0% (z=-1.43, p_h=1.0000) | med=1.0    | co=['CYP(4t,z=+7.6)', 'VIN(1t,z=+1.7)']
+  [NULL      ] *904   -> MEASURED_BULK    | num= 5 ( 2t) | frac= 60.0% (z=+1.38, p_h=1.0000) | med=2.25   | co=-
+  [NULL      ] *131B  -> MEASURED_BULK    | num= 4 ( 4t) | frac=  0.0% (z=-1.35, p_h=1.0000) | med=5.0    | co=['GRA(2t,z=+4.8)', 'OLIV(1t,z=+4.4)']
+  [NULL      ] *307   -> DISCRETE_INTEGER | num= 4 ( 4t) | frac= 25.0% (z=-0.30, p_h=1.0000) | med=52.5   | co=['VIR(5t,z=+9.7)', 'CYP(2t,z=+3.2)']
+  [NULL      ] *312   -> MEASURED_BULK    | num= 4 ( 4t) | frac= 25.0% (z=-0.31, p_h=1.0000) | med=1.375  | co=['GRA(2t,z=+4.3)', 'OLIV(1t,z=+4.2)']
+  [NULL      ] *86    -> MEASURED_BULK    | num= 4 ( 4t) | frac= 25.0% (z=-0.27, p_h=1.0000) | med=11.0   | co=['VIR(3t,z=+4.0)', 'CYP(2t,z=+2.2)']
+  [NULL      ] *118   -> MEASURED_BULK    | num= 3 ( 3t) | frac= 33.3% (z=+0.09, p_h=1.0000) | med=3.0    | co=['CYP(1t,z=+3.0)', 'OLE(1t,z=+2.8)']
+  [NULL      ] *316   -> MEASURED_BULK    | num= 3 ( 3t) | frac= 33.3% (z=+0.09, p_h=1.0000) | med=1.0    | co=['VIN(1t,z=+2.3)', 'NI(1t,z=+2.0)']
+  [NULL      ] *401   -> FINE_FRACTIONAL  | num= 3 ( 3t) | frac=100.0% (z=+2.72, p_h=0.3596) | med=0.0625 | co=['CYP(3t,z=+4.0)', 'NI(2t,z=+2.2)']
+  [NULL      ] *412   -> MEASURED_BULK    | num= 3 ( 3t) | frac=  0.0% (z=-1.17, p_h=1.0000) | med=3.0    | co=-
+  [NULL      ] *131C  -> FINE_FRACTIONAL  | num= 3 ( 2t) | frac= 33.3% (z=+0.04, p_h=1.0000) | med=1.0    | co=['CYP(1t,z=+2.3)', 'OLE(1t,z=+2.0)']
+
+3. PILLAR 3: FLAGSHIP DOSSIERS (`*304`, `*305`, `*308`, `*307`)
+----------------------------------------------------------------------------------------------
+  >> *304 [SUGGESTIVE -> MEASURED_BULK] (lines=37, num=30 across 27 tabs, sites={'Haghia Triada': 27, 'Khania': 6, 'Phaistos': 2, 'Pyrgos': 1}, ligs={'*304': 25, '*304+PA': 9, '*304+[ ]': 3})
+       Consistent with MEASURED_BULK (med=3.0, frac=23.3%, margin=1.18); capped at SUGGESTIVE without unique extreme separation.
+       HT12       (Haghia Triada) qty=5.0 frac=False | ['*304', '5']
+       HT14       (Haghia Triada) qty=9.0 frac=False | ['*304', '9']
+       HT14       (Haghia Triada) qty=6.0 frac=False | ['*304', '6']
+       HT18       (Haghia Triada) qty=3.0 frac=False | ['*304', '3']
+  >> *305 [NULL -> MEASURED_BULK] (lines=12, num=11 across 10 tabs, sites={'Haghia Triada': 12}, ligs={'*305': 12})
+       Insufficient numeric tablets or narrow centroid margin.
+       HT33       (Haghia Triada) qty=90.0 frac=False | ['*305', '90']
+       HT41a      (Haghia Triada) qty=10.0 frac=False | ['*305', '*304', '10']
+       HT45a      (Haghia Triada) qty=2.0 frac=False | ['*86', '*305', '2']
+       HT45a      (Haghia Triada) qty=2.0 frac=False | ['*318', '*305', '2']
+  >> *308 [SUGGESTIVE -> FINE_FRACTIONAL] (lines=12, num=9 across 6 tabs, sites={'Haghia Triada': 9, 'Khania': 2, 'Arkhalkhori': 1}, ligs={'*308': 12})
+       Separates from corpus fraction rate (100.0% vs 31.1%, z=+4.52, p_h=0.0160).
+       HT23a      (Haghia Triada) qty=0.16666666666666666 frac=True | ['*308', '≈ ¹⁄₆']
+       HT32       (Haghia Triada) qty=0.5 frac=True | ['SA-RA₂', '*308', '¹⁄₂']
+       HT35       (Haghia Triada) qty=0.3333333333333333 frac=True | ['*308', '¹⁄₃']
+       HT123+124a (Haghia Triada) qty=8.25 frac=True | ['*308', '8', '¹⁄₄']
+  >> *307 [NULL -> DISCRETE_INTEGER] (lines=9, num=4 across 4 tabs, sites={'Haghia Triada': 7, 'Khania': 1, 'Petras': 1}, ligs={'*307': 6, '*307+*387': 2, '*307+*301[': 1})
+       Separates from corpus fraction rate (25.0% vs 32.0%, z=-0.30, p_h=1.0000).
+       HT89       (Haghia Triada) qty=23.0 frac=False | ['A-SA-RA₂', '*307', '*305', '23']
+       HT97a      (Haghia Triada) qty=82.0 frac=False | ['KA-RU', '*307+*387', 'VIR+KA', '82']
+       HT127b     (Haghia Triada) qty=156.0 frac=False | ['KU-RO', '*307', '156']
+       PEZg5      (Petras       ) qty=1.5 frac=True | ['OLE', '*307', '1', '¹⁄₂']
+
+==============================================================================================

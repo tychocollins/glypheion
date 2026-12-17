@@ -928,6 +928,21 @@ def audit_metrology_cmd(
     console.print(format_metrology_audit_report(report), markup=False)
 
 
+@app.command("audit-logograms")
+def audit_logograms_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20262200, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 7B blind-calibrated unsolved logogram metrology classifier (*304, *305, *308, *307 & peers)."""
+    from glypheion.logogram_metrology import (
+        format_logogram_metrology_report,
+        run_logogram_metrology_audit,
+    )
+
+    report = run_logogram_metrology_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_logogram_metrology_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""
