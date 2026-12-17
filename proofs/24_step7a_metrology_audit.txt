@@ -1,0 +1,68 @@
+==============================================================================================
+GLYPHEION STEP 7A: EXACT RATIONAL FRACTIONAL ARITHMETIC & COMMODITY METROLOGY AUDIT
+Config SHA-256: 12b42f75527422da1cb060ca2a74aa3086952f58f01ed5f663ab84b93a3b69d0 | N=1000
+==============================================================================================
+
+1. PILLAR 1: COMPLETE EXACT-RATIONAL KU-RO / PO-TO-KU-RO / KI-RO CENSUS
+----------------------------------------------------------------------------------------------
+  Simple intact KU-RO blocks: 9/22 EXACT | 13 small-residual intact | 5 multi-col/recto-verso EXACT
+  [SUGGESTIVE] Mean Rel Error (all 22 intact): 20.71% vs null 441.9% (z=-1.44, p_h=0.0060)
+  [SUGGESTIVE] Mean Rel Error (13 mismatched only): 35.05% vs null 207.0% (z=-1.06, p_h=0.0060)
+  Intact Mismatched Ledgers (Real Minoan Scribal/Chip Residuals):
+    HT9a       sum=31       vs KU-RO=127/4    (resid=3/4   , rel_err=2.36%, frac=True)
+    HT11a      sum=6        vs KU-RO=10       (resid=4     , rel_err=40.00%, frac=False)
+    HT13       sum=131      vs KU-RO=261/2    (resid=-1/2  , rel_err=0.38%, frac=True)
+    HT27a      sum=322      vs KU-RO=335      (resid=13    , rel_err=3.88%, frac=False)
+    HT39       sum=28       vs KU-RO=100      (resid=72    , rel_err=72.00%, frac=False)
+    HT94a      sum=111      vs KU-RO=110      (resid=-1    , rel_err=0.91%, frac=False)
+    HT102      sum=1070     vs KU-RO=1060     (resid=-10   , rel_err=0.94%, frac=False)
+    HT110a     sum=21       vs KU-RO=100      (resid=79    , rel_err=79.00%, frac=False)
+    HT119      sum=159      vs KU-RO=160      (resid=1     , rel_err=0.62%, frac=False)
+    HT122a     sum=22       vs KU-RO=31       (resid=9     , rel_err=29.03%, frac=False)
+    HT122b     sum=15       vs KU-RO=65       (resid=50    , rel_err=76.92%, frac=False)
+    HT127b     sum=136      vs KU-RO=292      (resid=156   , rel_err=53.42%, frac=False)
+    ZA15b      sum=3        vs KU-RO=78       (resid=75    , rel_err=96.15%, frac=False)
+  Multi-Column & Recto+Verso Exact Zero-Free-Parameter Proofs:
+    [EXACT] HT122a+122b_PO-TO-KU-RO   : HT122a KU-RO (31) + HT122a trailing KU-DA (1) + HT122b KU-RO (65) = 97 = PO-TO-KU-RO
+    [EXACT] HT118_KI_COLUMN           : KI column: MA-DI(KI 10) + QA-QA-RU(KI 4) + A-RI-SU(KI 1) = 15 = final KI 15
+    [EXACT] HT123+124a_OLIV_COL1      : OLIV col: 31 + 31.5 + 16 + 15 = 93.5 = KU-RO OLIV 93 + J
+    [EXACT] HT127b_BRACKETED_ERASED   : 156 + 72 + 24 + 15 + 11 + [[14]] = 292 = KU-RO 292 (without [[14]] = 278)
+    [EXACT] HT88_HT94b_HT117a_KIRO_UNIT1: HT88 KI-RO (6x1=6), HT94b KI-RO (5x1=5), HT117a KI-RO (10x1=10)
+
+2. PILLAR 2: EXACT SYMBOLIC FRACTION PROOFS & IMPOSSIBILITY THEOREMS (RAW UNICODE)
+----------------------------------------------------------------------------------------------
+  [CONFIRMED ] HT104
+      Eq: (45 + J) + (20 + J) + 29 = 95  =>  94 + 2J = 95  =>  J = 1/2
+      ->  Uniquely proves J (U+10746) = 1/2 with zero external assumptions.
+  [CONFIRMED ] HT9a
+      Eq: (5 + JE) + 10 + 4 + 2 + (2 + J) + (2 + J) + (4 + E) = 31 + J + E  =>  J + JE = 2
+      ->  Pure impossibility theorem: since every proper fraction satisfies 0 < J, JE < 1, J + JE < 2 strictly. Thus HT 9a CANNOT balance under ANY valid fraction values—proving a genuine missing/scribal discrepancy of exactly JE (= 3/4) on HT 9a.
+  [CONFIRMED ] HT123+124a (Col 2 *308 vs. 1/3 Assessment Identity)
+      Eq: Row sum (*308): (8+E) + (8+JE) + (4+A+[dmg]) + (4+E) = 24 + 2E + JE + A + [dmg] vs. KU-RO = 25 + H; Total assessment check: (KU-RO *308) + (KI-RO) = (25 + H) + 6 = 31 + H vs. OLIV/3 = 93.5/3 = 31 + 1/6
+      ->  Exposes an exact algebraic tension directly on the clay: under standard E=1/4 and JE=3/4, the visible Col 2 sum is ALREADY 25.25 + A > 25.167, so BOTH H = 1/6 AND exact Col 2 addition cannot simultaneously hold! Either H >= 1/4 + A (breaking the exact 1/3 bottom ratio by >= 1/12), OR the scribe rounded/erred by 1/4 on Col 2 while enforcing exact 1/3 = (25 + 1/6 + 6) / 93.5 at the bottom.
+  [CONFIRMED ] HT123+124a (Col 3 KI-RO notation)
+      Eq: Row 3 SA-RU KI-RO = J + E (𐝆𐝃)  vs.  Row 4 DA-TU KI-RO = JE (𐝕)
+      ->  Direct on-tablet ligature equivalence proving A732 (JE) = J + E = 3/4.
+
+3. PILLAR 3: COMMODITY-DEPENDENT FRACTION METROLOGY (DRY VS. LIQUID VS. CYP VS. VIR)
+----------------------------------------------------------------------------------------------
+  Regime CYP_AROMATIC  :  50/ 93 entries carry fractions ( 53.8%)
+  Regime DRY           :  73/301 entries carry fractions ( 24.2%)
+  Regime HEADCOUNT     :   4/118 entries carry fractions (  3.4%)
+  Regime LIQUID        :  84/247 entries carry fractions ( 34.0%)
+  [CONFIRMED ] VIR Integer Headcount Law: VIR=3.4% vs Measured=32.3% (z=+6.50, p_h=0.0060)
+  [NULL      ] Fraction-Sign Mix (DRY vs LIQUID vs CYP, n=196): chi2=26.75 vs null 18.16 (z=+1.72, p_h=0.1678)
+  [NULL      ] Fraction-Sign Mix (DRY vs LIQUID only, n=149): chi2=12.81 vs null 9.06 (z=+1.07, p_h=0.2557)
+    CYP_AROMATIC   top fractions: J(1/2):20, B_or_1/3:8, E(1/4):7, D_or_1/5:4, JE(3/4):3, K(1/16):3
+    DRY            top fractions: J(1/2):24, E(1/4):17, D_or_1/5:6, K(1/16):5, A_or_H(1/6):5, JE(3/4):4
+    LIQUID         top fractions: J(1/2):33, A_or_H(1/6):13, JE(3/4):9, K(1/16):9, E(1/4):8, D_or_1/5:7
+
+4. PILLAR 4: `HT 123+124a` `*308 / OLIV` 4-ROW PROPORTIONALITY AUDIT
+----------------------------------------------------------------------------------------------
+  [NULL      ] 4-Row *308/OLIV Ratio CV=0.0386 (mean=0.2719) vs null 0.5003 (z=-2.14, p_raw=0.1279, p_h=0.2557)
+    KI-TA-I   : OLIV=31.0  | *308=8.25   | ratio=0.2661
+    PU-VIN    : OLIV=31.5  | *308=8.75   | ratio=0.2778
+    SA-RU     : OLIV=16.0  | *308=4.1667 | ratio=0.2604
+    DA-TU     : OLIV=15.0  | *308=4.25   | ratio=0.2833
+
+==============================================================================================

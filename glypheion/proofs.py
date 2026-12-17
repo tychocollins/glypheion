@@ -417,6 +417,21 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "header_body_verdict": p3["verdict"],
         }
 
+    if dest_name == "24_step7a_metrology_audit.json":
+        p1 = data["pillar_1_kuro_exact_census"]
+        p3 = data["pillar_3_commodity_fraction_metrology"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "exact_intact_simple_matches": p1["exact_intact_simple_matches"],
+            "total_intact_simple_blocks": p1["total_intact_simple_blocks"],
+            "special_exact_proofs": p1["special_exact_proofs_count"],
+            "vir_integer_law_verdict": p3["vir_integer_headcount_law"]["verdict"],
+            "vir_integer_law_z": p3["vir_integer_headcount_law"]["z_score"],
+            "regime_fraction_chi2_verdict": p3["fraction_sign_regime_specialization_chi2"]["verdict"],
+            "regime_fraction_chi2_z": p3["fraction_sign_regime_specialization_chi2"]["z_score"],
+            "dry_vs_liquid_chi2_verdict": p3["dry_vs_liquid_fraction_chi2"]["verdict"],
+        }
+
     return {}
 
 
@@ -840,6 +855,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-neighborhood-frames",
         "figure": None,
         "test_suite": "tests/test_neighborhood_frames.py",
+    },
+    {
+        "phase": "Step 7A (Metrology & Fractions)",
+        "source": "data/processed/step7a_metrology_audit.json",
+        "dest": "24_step7a_metrology_audit.json",
+        "title": "Step 7A Exact Rational Fractional Arithmetic, KU-RO/PO-TO-KU-RO/KI-RO & Commodity Metrology Audit",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-metrology",
+        "figure": None,
+        "test_suite": "tests/test_metrology_audit.py",
+    },
+    {
+        "phase": "Step 7A (Metrology & Fractions TXT)",
+        "source": "outputs/step7a_metrology_audit.txt",
+        "dest": "24_step7a_metrology_audit.txt",
+        "title": "Plain-Text Step 7A Exact Rational Fractional Arithmetic & Commodity Metrology Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-metrology",
+        "figure": None,
+        "test_suite": "tests/test_metrology_audit.py",
     },
 ]
 

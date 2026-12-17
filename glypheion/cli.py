@@ -913,6 +913,21 @@ def audit_neighborhood_frames_cmd(
     console.print(format_neighborhood_frames_report(report), markup=False)
 
 
+@app.command("audit-metrology")
+def audit_metrology_cmd(
+    n_permutations: int = typer.Option(1000, "--n-permutations", help="Permutation shuffles per null test."),
+    seed: int = typer.Option(20262100, "--seed", help="Deterministic RNG seed."),
+) -> None:
+    """Run Step 7A exact rational fractional arithmetic, KU-RO/PO-TO-KU-RO/KI-RO & commodity metrology audit."""
+    from glypheion.metrology_audit import (
+        format_metrology_audit_report,
+        run_metrology_audit,
+    )
+
+    report = run_metrology_audit(n_permutations=n_permutations, seed=seed)
+    console.print(format_metrology_audit_report(report), markup=False)
+
+
 @app.command("export-proofs")
 def export_proofs_cmd() -> None:
     """Export all canonical JSON/TXT proofs into proofs/ with SHA-256 MANIFEST.json."""

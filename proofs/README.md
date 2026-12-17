@@ -50,6 +50,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 6C (Rosters, Titles & Windows TXT) | [`22_step6c_rosters_titles_windows.txt`](./22_step6c_rosters_titles_windows.txt) — Plain-Text Step 6C Roster Names vs. Admin Titles & Context-Window Audit Report | `AUDITED` | `239c6e7d0d00` | 5.0 KB | `glypheion audit-rosters-and-windows` |
 | Step 6D (Neighborhood Frames) | [`23_step6d_neighborhood_frames.json`](./23_step6d_neighborhood_frames.json) — Step 6D Compound/Bridge Ordered Bigram Frames, Header->Body Locks & Local-vs-Cross-Palace Body Audit | `AUDITED` | `3aafa230919a` | 32.0 KB | `glypheion audit-neighborhood-frames` |
 | Step 6D (Neighborhood Frames TXT) | [`23_step6d_neighborhood_frames.txt`](./23_step6d_neighborhood_frames.txt) — Plain-Text Step 6D Compound/Bridge Neighborhood Frames & Quantity Audit Report | `AUDITED` | `f55068a9be8c` | 6.4 KB | `glypheion audit-neighborhood-frames` |
+| Step 7A (Metrology & Fractions) | [`24_step7a_metrology_audit.json`](./24_step7a_metrology_audit.json) — Step 7A Exact Rational Fractional Arithmetic, KU-RO/PO-TO-KU-RO/KI-RO & Commodity Metrology Audit | `AUDITED` | `2bc2bac8ee48` | 19.7 KB | `glypheion audit-metrology` |
+| Step 7A (Metrology & Fractions TXT) | [`24_step7a_metrology_audit.txt`](./24_step7a_metrology_audit.txt) — Plain-Text Step 7A Exact Rational Fractional Arithmetic & Commodity Metrology Report | `AUDITED` | `f20b6ff0bfa1` | 5.8 KB | `glypheion audit-metrology` |
 
 ## How to Verify Integrity
 

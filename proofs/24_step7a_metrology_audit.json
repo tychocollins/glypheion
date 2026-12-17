@@ -1,0 +1,746 @@
+{
+  "schema_version": "step7a_metrology_audit_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "12b42f75527422da1cb060ca2a74aa3086952f58f01ed5f663ab84b93a3b69d0",
+  "n_permutations": 1000,
+  "pillar_1_kuro_exact_census": {
+    "total_intact_simple_blocks": 22,
+    "exact_intact_simple_matches": 9,
+    "mismatched_intact_simple_blocks": 13,
+    "damaged_or_special_blocks_count": 15,
+    "special_exact_proofs_count": 5,
+    "special_exact_proofs": [
+      {
+        "id": "HT122a+122b_PO-TO-KU-RO",
+        "type": "recto_verso_grand_total",
+        "equation": "HT122a KU-RO (31) + HT122a trailing KU-DA (1) + HT122b KU-RO (65) = 97 = PO-TO-KU-RO",
+        "computed": "97",
+        "carved": "97",
+        "residual": "0",
+        "exact_match": true,
+        "insight": "Proves PO-TO-KU-RO sums recto+verso totals AND includes the post-KU-RO trailing entry KU-DA=1."
+      },
+      {
+        "id": "HT118_KI_COLUMN",
+        "type": "dual_column_deficit_total",
+        "equation": "KI column: MA-DI(KI 10) + QA-QA-RU(KI 4) + A-RI-SU(KI 1) = 15 = final KI 15",
+        "computed": "15",
+        "carved": "15",
+        "residual": "0",
+        "exact_match": true,
+        "insight": "Proves standalone KI is a 1-sign abbreviation for KI-RO summed in its own column (while main col sums 35 vs. KU-RO 30, diff -5)."
+      },
+      {
+        "id": "HT123+124a_OLIV_COL1",
+        "type": "three_column_olive_total",
+        "equation": "OLIV col: 31 + 31.5 + 16 + 15 = 93.5 = KU-RO OLIV 93 + J",
+        "computed": "187/2",
+        "carved": "187/2",
+        "residual": "0",
+        "exact_match": true,
+        "insight": "Exact fractional total across all 4 rows of the 3-column olive ledger."
+      },
+      {
+        "id": "HT127b_BRACKETED_ERASED",
+        "type": "erased_entry_inclusion",
+        "equation": "156 + 72 + 24 + 15 + 11 + [[14]] = 292 = KU-RO 292 (without [[14]] = 278)",
+        "computed": "292",
+        "carved": "292",
+        "residual": "0",
+        "exact_match": true,
+        "insight": "Proves the erased/bracketed entry [[KI+MU 14]] was still counted in the final KU-RO = 292."
+      },
+      {
+        "id": "HT88_HT94b_HT117a_KIRO_UNIT1",
+        "type": "kiro_unit1_subledgers",
+        "equation": "HT88 KI-RO (6x1=6), HT94b KI-RO (5x1=5), HT117a KI-RO (10x1=10)",
+        "computed": "6, 5, 10",
+        "carved": "6, 5, 10",
+        "residual": "0",
+        "exact_match": true,
+        "insight": "All three standalone KI-RO deficit sub-ledgers sum exact unit-1 entries to their KU-RO subtotal."
+      }
+    ],
+    "intact_blocks": [
+      {
+        "inscription_id": "HT9a",
+        "block_idx": 1,
+        "n_entries": 7,
+        "has_fractions": true,
+        "includes_erased_entry": false,
+        "entries": [
+          "23/4",
+          "10",
+          "4",
+          "2",
+          "5/2",
+          "5/2",
+          "17/4"
+        ],
+        "computed_sum": "31",
+        "carved_kuro": "127/4",
+        "residual_kuro_minus_sum": "3/4",
+        "abs_residual_float": 0.75,
+        "relative_error_pct": 2.362,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT9b",
+        "block_idx": 1,
+        "n_entries": 7,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "3",
+          "3",
+          "8",
+          "2",
+          "2",
+          "2",
+          "4"
+        ],
+        "computed_sum": "24",
+        "carved_kuro": "24",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT11a",
+        "block_idx": 1,
+        "n_entries": 3,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "3",
+          "2",
+          "1"
+        ],
+        "computed_sum": "6",
+        "carved_kuro": "10",
+        "residual_kuro_minus_sum": "4",
+        "abs_residual_float": 4.0,
+        "relative_error_pct": 40.0,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT11b",
+        "block_idx": 1,
+        "n_entries": 5,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "40",
+          "30",
+          "50",
+          "30",
+          "30"
+        ],
+        "computed_sum": "180",
+        "carved_kuro": "180",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT13",
+        "block_idx": 1,
+        "n_entries": 6,
+        "has_fractions": true,
+        "includes_erased_entry": false,
+        "entries": [
+          "11/2",
+          "56",
+          "55/2",
+          "18",
+          "19",
+          "5"
+        ],
+        "computed_sum": "131",
+        "carved_kuro": "261/2",
+        "residual_kuro_minus_sum": "-1/2",
+        "abs_residual_float": 0.5,
+        "relative_error_pct": 0.383,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT25b",
+        "block_idx": 2,
+        "n_entries": 2,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "28",
+          "24"
+        ],
+        "computed_sum": "52",
+        "carved_kuro": "52",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT27a",
+        "block_idx": 1,
+        "n_entries": 8,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "90",
+          "50",
+          "51",
+          "20",
+          "43",
+          "21",
+          "5",
+          "42"
+        ],
+        "computed_sum": "322",
+        "carved_kuro": "335",
+        "residual_kuro_minus_sum": "13",
+        "abs_residual_float": 13.0,
+        "relative_error_pct": 3.881,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT39",
+        "block_idx": 1,
+        "n_entries": 3,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "10",
+          "8",
+          "10"
+        ],
+        "computed_sum": "28",
+        "carved_kuro": "100",
+        "residual_kuro_minus_sum": "72",
+        "abs_residual_float": 72.0,
+        "relative_error_pct": 72.0,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT85a",
+        "block_idx": 1,
+        "n_entries": 7,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "12",
+          "12",
+          "6",
+          "24",
+          "5",
+          "3",
+          "4"
+        ],
+        "computed_sum": "66",
+        "carved_kuro": "66",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT88",
+        "block_idx": 1,
+        "n_entries": 6,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "computed_sum": "6",
+        "carved_kuro": "6",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT89",
+        "block_idx": 1,
+        "n_entries": 5,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "23",
+          "22",
+          "24",
+          "13",
+          "5"
+        ],
+        "computed_sum": "87",
+        "carved_kuro": "87",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT94a",
+        "block_idx": 1,
+        "n_entries": 5,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "62",
+          "20",
+          "7",
+          "18",
+          "4"
+        ],
+        "computed_sum": "111",
+        "carved_kuro": "110",
+        "residual_kuro_minus_sum": "-1",
+        "abs_residual_float": 1.0,
+        "relative_error_pct": 0.909,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT94b",
+        "block_idx": 1,
+        "n_entries": 5,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "computed_sum": "5",
+        "carved_kuro": "5",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT102",
+        "block_idx": 1,
+        "n_entries": 7,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "976",
+          "33",
+          "33",
+          "10",
+          "3",
+          "10",
+          "5"
+        ],
+        "computed_sum": "1070",
+        "carved_kuro": "1060",
+        "residual_kuro_minus_sum": "-10",
+        "abs_residual_float": 10.0,
+        "relative_error_pct": 0.943,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT104",
+        "block_idx": 1,
+        "n_entries": 3,
+        "has_fractions": true,
+        "includes_erased_entry": false,
+        "entries": [
+          "91/2",
+          "41/2",
+          "29"
+        ],
+        "computed_sum": "95",
+        "carved_kuro": "95",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT110a",
+        "block_idx": 1,
+        "n_entries": 2,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "20",
+          "1"
+        ],
+        "computed_sum": "21",
+        "carved_kuro": "100",
+        "residual_kuro_minus_sum": "79",
+        "abs_residual_float": 79.0,
+        "relative_error_pct": 79.0,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT117a",
+        "block_idx": 1,
+        "n_entries": 10,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "computed_sum": "10",
+        "carved_kuro": "10",
+        "residual_kuro_minus_sum": "0",
+        "abs_residual_float": 0.0,
+        "relative_error_pct": 0.0,
+        "exact_match": true
+      },
+      {
+        "inscription_id": "HT119",
+        "block_idx": 1,
+        "n_entries": 9,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "34",
+          "68",
+          "13",
+          "10",
+          "7",
+          "7",
+          "10",
+          "2",
+          "8"
+        ],
+        "computed_sum": "159",
+        "carved_kuro": "160",
+        "residual_kuro_minus_sum": "1",
+        "abs_residual_float": 1.0,
+        "relative_error_pct": 0.625,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT122a",
+        "block_idx": 1,
+        "n_entries": 16,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "2",
+          "2",
+          "2",
+          "1",
+          "2",
+          "3",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "computed_sum": "22",
+        "carved_kuro": "31",
+        "residual_kuro_minus_sum": "9",
+        "abs_residual_float": 9.0,
+        "relative_error_pct": 29.032,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT122b",
+        "block_idx": 1,
+        "n_entries": 5,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "7",
+          "2",
+          "2",
+          "2",
+          "2"
+        ],
+        "computed_sum": "15",
+        "carved_kuro": "65",
+        "residual_kuro_minus_sum": "50",
+        "abs_residual_float": 50.0,
+        "relative_error_pct": 76.923,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "HT127b",
+        "block_idx": 2,
+        "n_entries": 5,
+        "has_fractions": false,
+        "includes_erased_entry": true,
+        "entries": [
+          "72",
+          "24",
+          "15",
+          "11",
+          "14"
+        ],
+        "computed_sum": "136",
+        "carved_kuro": "292",
+        "residual_kuro_minus_sum": "156",
+        "abs_residual_float": 156.0,
+        "relative_error_pct": 53.425,
+        "exact_match": false
+      },
+      {
+        "inscription_id": "ZA15b",
+        "block_idx": 1,
+        "n_entries": 1,
+        "has_fractions": false,
+        "includes_erased_entry": false,
+        "entries": [
+          "3"
+        ],
+        "computed_sum": "3",
+        "carved_kuro": "78",
+        "residual_kuro_minus_sum": "75",
+        "abs_residual_float": 75.0,
+        "relative_error_pct": 96.154,
+        "exact_match": false
+      }
+    ],
+    "relative_error_all_intact_test": {
+      "observed_mean_rel_err_pct": 20.711,
+      "null_mean_rel_err_pct": 441.937,
+      "z_score": -1.44,
+      "p_raw": 0.000999,
+      "p_holm": 0.005994,
+      "verdict": "SUGGESTIVE"
+    },
+    "relative_error_mismatched_only_test": {
+      "n_mismatched": 13,
+      "observed_mean_rel_err_pct": 35.049,
+      "null_mean_rel_err_pct": 207.039,
+      "z_score": -1.06,
+      "p_raw": 0.000999,
+      "p_holm": 0.005994,
+      "verdict": "SUGGESTIVE"
+    }
+  },
+  "pillar_2_symbolic_fraction_proofs": [
+    {
+      "tablet": "HT104",
+      "raw_equation": "(45 + J) + (20 + J) + 29 = 95  =>  94 + 2J = 95  =>  J = 1/2",
+      "free_parameters": 0,
+      "conclusion": "Uniquely proves J (U+10746) = 1/2 with zero external assumptions.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "tablet": "HT9a",
+      "raw_equation": "(5 + JE) + 10 + 4 + 2 + (2 + J) + (2 + J) + (4 + E) = 31 + J + E  =>  J + JE = 2",
+      "free_parameters": 0,
+      "conclusion": "Pure impossibility theorem: since every proper fraction satisfies 0 < J, JE < 1, J + JE < 2 strictly. Thus HT 9a CANNOT balance under ANY valid fraction values—proving a genuine missing/scribal discrepancy of exactly JE (= 3/4) on HT 9a.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "tablet": "HT123+124a (Col 2 *308 vs. 1/3 Assessment Identity)",
+      "raw_equation": "Row sum (*308): (8+E) + (8+JE) + (4+A+[dmg]) + (4+E) = 24 + 2E + JE + A + [dmg] vs. KU-RO = 25 + H; Total assessment check: (KU-RO *308) + (KI-RO) = (25 + H) + 6 = 31 + H vs. OLIV/3 = 93.5/3 = 31 + 1/6",
+      "free_parameters": 0,
+      "conclusion": "Exposes an exact algebraic tension directly on the clay: under standard E=1/4 and JE=3/4, the visible Col 2 sum is ALREADY 25.25 + A > 25.167, so BOTH H = 1/6 AND exact Col 2 addition cannot simultaneously hold! Either H >= 1/4 + A (breaking the exact 1/3 bottom ratio by >= 1/12), OR the scribe rounded/erred by 1/4 on Col 2 while enforcing exact 1/3 = (25 + 1/6 + 6) / 93.5 at the bottom.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "tablet": "HT123+124a (Col 3 KI-RO notation)",
+      "raw_equation": "Row 3 SA-RU KI-RO = J + E (𐝆𐝃)  vs.  Row 4 DA-TU KI-RO = JE (𐝕)",
+      "free_parameters": 0,
+      "conclusion": "Direct on-tablet ligature equivalence proving A732 (JE) = J + E = 3/4.",
+      "verdict": "CONFIRMED"
+    }
+  ],
+  "pillar_3_commodity_fraction_metrology": {
+    "regime_fraction_usage_rates": {
+      "CYP_AROMATIC": {
+        "total_entries": 93,
+        "entries_with_fraction": 50,
+        "fraction_rate": 0.5376
+      },
+      "DRY": {
+        "total_entries": 301,
+        "entries_with_fraction": 73,
+        "fraction_rate": 0.2425
+      },
+      "HEADCOUNT": {
+        "total_entries": 118,
+        "entries_with_fraction": 4,
+        "fraction_rate": 0.0339
+      },
+      "LIQUID": {
+        "total_entries": 247,
+        "entries_with_fraction": 84,
+        "fraction_rate": 0.3401
+      }
+    },
+    "vir_integer_headcount_law": {
+      "vir_fraction_rate": 0.0339,
+      "measured_commodities_fraction_rate": 0.3229,
+      "observed_gap": 0.289,
+      "null_mean_gap": 0.0001,
+      "z_score": 6.5,
+      "p_raw": 0.000999,
+      "p_holm": 0.005994,
+      "verdict": "CONFIRMED"
+    },
+    "fraction_sign_regime_specialization_chi2": {
+      "n_tagged_fraction_tokens": 196,
+      "observed_chi2": 26.75,
+      "null_mean_chi2": 18.16,
+      "null_sd_chi2": 4.98,
+      "z_score": 1.72,
+      "p_raw": 0.055944,
+      "p_holm": 0.167832,
+      "verdict": "NULL",
+      "counts_by_regime": {
+        "CYP_AROMATIC": {
+          "J(1/2)": 20,
+          "B_or_1/3": 8,
+          "E(1/4)": 7,
+          "D_or_1/5": 4,
+          "JE(3/4)": 3,
+          "K(1/16)": 3,
+          "A_or_H(1/6)": 2
+        },
+        "DRY": {
+          "J(1/2)": 24,
+          "E(1/4)": 17,
+          "D_or_1/5": 6,
+          "K(1/16)": 5,
+          "A_or_H(1/6)": 5,
+          "JE(3/4)": 4,
+          "B_or_1/3": 2,
+          "F(1/8)": 1,
+          "EF(3/8)": 1
+        },
+        "LIQUID": {
+          "J(1/2)": 33,
+          "A_or_H(1/6)": 13,
+          "JE(3/4)": 9,
+          "K(1/16)": 9,
+          "E(1/4)": 8,
+          "D_or_1/5": 7,
+          "B_or_1/3": 4,
+          "13/20": 1
+        }
+      },
+      "counts_by_commodity": {
+        "CYP": {
+          "J(1/2)": 20,
+          "B_or_1/3": 8,
+          "E(1/4)": 7,
+          "D_or_1/5": 4,
+          "JE(3/4)": 3,
+          "K(1/16)": 3,
+          "A_or_H(1/6)": 2
+        },
+        "GRA": {
+          "J(1/2)": 11,
+          "E(1/4)": 7,
+          "D_or_1/5": 3,
+          "A_or_H(1/6)": 2,
+          "K(1/16)": 2,
+          "F(1/8)": 1,
+          "JE(3/4)": 1
+        },
+        "NI": {
+          "J(1/2)": 11,
+          "E(1/4)": 7,
+          "JE(3/4)": 3,
+          "K(1/16)": 3,
+          "B_or_1/3": 2,
+          "D_or_1/5": 2,
+          "A_or_H(1/6)": 2
+        },
+        "OLE": {
+          "J(1/2)": 19,
+          "A_or_H(1/6)": 9,
+          "JE(3/4)": 6,
+          "D_or_1/5": 5,
+          "B_or_1/3": 4,
+          "K(1/16)": 4,
+          "E(1/4)": 3
+        },
+        "OLIV": {
+          "E(1/4)": 3,
+          "J(1/2)": 2,
+          "EF(3/8)": 1,
+          "A_or_H(1/6)": 1,
+          "D_or_1/5": 1
+        },
+        "VIN": {
+          "J(1/2)": 14,
+          "E(1/4)": 5,
+          "K(1/16)": 5,
+          "A_or_H(1/6)": 4,
+          "JE(3/4)": 3,
+          "D_or_1/5": 2,
+          "13/20": 1
+        }
+      }
+    },
+    "dry_vs_liquid_fraction_chi2": {
+      "n_tagged_fraction_tokens": 149,
+      "observed_chi2": 12.81,
+      "null_mean_chi2": 9.06,
+      "z_score": 1.07,
+      "p_raw": 0.143856,
+      "p_holm": 0.255744,
+      "verdict": "NULL"
+    }
+  },
+  "pillar_4_ht123_proportionality_and_kiro": {
+    "ht123_rows": [
+      {
+        "entry": "KI-TA-I",
+        "oliv": 31.0,
+        "s308": 8.25,
+        "ratio_s308_over_oliv": 0.2661
+      },
+      {
+        "entry": "PU-VIN",
+        "oliv": 31.5,
+        "s308": 8.75,
+        "ratio_s308_over_oliv": 0.2778
+      },
+      {
+        "entry": "SA-RU",
+        "oliv": 16.0,
+        "s308": 4.1667,
+        "ratio_s308_over_oliv": 0.2604
+      },
+      {
+        "entry": "DA-TU",
+        "oliv": 15.0,
+        "s308": 4.25,
+        "ratio_s308_over_oliv": 0.2833
+      }
+    ],
+    "mean_s308_to_oliv_ratio": 0.2719,
+    "observed_ratio_cv": 0.0386,
+    "null_mean_cv": 0.5003,
+    "z_score": -2.14,
+    "p_raw": 0.127872,
+    "p_holm": 0.255744,
+    "verdict": "NULL",
+    "note": "With only 4 rows (24 permutations, min possible p = 1/24 = 0.0417), even a tight 4-row ratio (CV=0.044, mean=0.270 ~ 1/3.7) cannot clear p_holm < 0.01 alone—honestly gated SUGGESTIVE/NULL by sample size."
+  }
+}

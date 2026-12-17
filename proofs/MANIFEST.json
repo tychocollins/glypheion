@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T04:08:38Z",
+  "generated_utc": "2026-12-17T04:34:16Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 42,
-  "total_bytes": 2178388,
+  "total_proof_files": 44,
+  "total_bytes": 2204457,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -806,6 +806,42 @@
       "reproduce_command": "glypheion audit-neighborhood-frames",
       "figure": null,
       "test_suite": "tests/test_neighborhood_frames.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 7A (Metrology & Fractions)",
+      "file": "24_step7a_metrology_audit.json",
+      "source_path": "data/processed/step7a_metrology_audit.json",
+      "title": "Step 7A Exact Rational Fractional Arithmetic, KU-RO/PO-TO-KU-RO/KI-RO & Commodity Metrology Audit",
+      "status": "AUDITED",
+      "bytes": 20153,
+      "sha256": "2bc2bac8ee48c7e453cf79512e397d6357d29ab6c1ac607c96a8054348494667",
+      "reproduce_command": "glypheion audit-metrology",
+      "figure": null,
+      "test_suite": "tests/test_metrology_audit.py",
+      "headline_metrics": {
+        "config_sha256": "12b42f75527422da",
+        "exact_intact_simple_matches": 9,
+        "total_intact_simple_blocks": 22,
+        "special_exact_proofs": 5,
+        "vir_integer_law_verdict": "CONFIRMED",
+        "vir_integer_law_z": 6.5,
+        "regime_fraction_chi2_verdict": "NULL",
+        "regime_fraction_chi2_z": 1.72,
+        "dry_vs_liquid_chi2_verdict": "NULL"
+      }
+    },
+    {
+      "phase": "Step 7A (Metrology & Fractions TXT)",
+      "file": "24_step7a_metrology_audit.txt",
+      "source_path": "outputs/step7a_metrology_audit.txt",
+      "title": "Plain-Text Step 7A Exact Rational Fractional Arithmetic & Commodity Metrology Report",
+      "status": "AUDITED",
+      "bytes": 5916,
+      "sha256": "f20b6ff0bfa114f32e09703554abac393c03561b53905e067bd2bd7e834b53c6",
+      "reproduce_command": "glypheion audit-metrology",
+      "figure": null,
+      "test_suite": "tests/test_metrology_audit.py",
       "headline_metrics": {}
     }
   ]
