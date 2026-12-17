@@ -447,6 +447,23 @@ def _extract_metrics(dest_name: str, data: dict[str, Any]) -> dict[str, Any]:
             "unsolved_suggestive": p2["n_suggestive"],
         }
 
+    if dest_name == "26_step7c_sealing_accounting_graph.json":
+        p1 = data["pillar_1_regional_sealing_architecture"]
+        p2 = data["pillar_2_wa_countermarks_vs_tablets"]
+        p3 = data["pillar_3_sealing_to_tablet_bridges"]
+        return {
+            "config_sha256": data["preregistered_config_sha256"][:16],
+            "wa_vs_wc_chi2_z": p1["wa_vs_wc_only_chi2"]["z_score"],
+            "wa_vs_wc_chi2_verdict": p1["wa_vs_wc_only_chi2"]["verdict"],
+            "countermark_spearman_rho": p2["spearman_rank_correlation"]["observed_rho"],
+            "countermark_spearman_verdict": p2["spearman_rank_correlation"]["verdict"],
+            "countermark_top10_overlap": p2["top10_countermark_overlap"]["observed_overlap"],
+            "wc_vs_wa_richness_verdict": p3["wc_vs_wa_lexical_logogram_richness"]["verdict"],
+            "bridge_l0_enrichment_verdict": p3["bridge_word_tablet_l0_header_enrichment"]["verdict"],
+            "same_site_word_bridges": p3["n_same_site_word_bridges"],
+            "same_site_ligature_bridges": p3["n_same_site_ligature_bridges"],
+        }
+
     return {}
 
 
@@ -910,6 +927,26 @@ PROOF_SPECS: list[dict[str, str | None]] = [
         "reproduce_command": "glypheion audit-logograms",
         "figure": None,
         "test_suite": "tests/test_logogram_metrology.py",
+    },
+    {
+        "phase": "Step 7C (Sealing Graph)",
+        "source": "data/processed/step7c_sealing_accounting_graph.json",
+        "dest": "26_step7c_sealing_accounting_graph.json",
+        "title": "Step 7C Hidden Accounting Graph (Wa/Wb/Wc Clay Sealings <-> Ledger Tablets Reconciliation)",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-sealing-graph",
+        "figure": None,
+        "test_suite": "tests/test_sealing_accounting_graph.py",
+    },
+    {
+        "phase": "Step 7C (Sealing Graph TXT)",
+        "source": "outputs/step7c_sealing_accounting_graph.txt",
+        "dest": "26_step7c_sealing_accounting_graph.txt",
+        "title": "Plain-Text Step 7C Hidden Accounting Graph Reconciliation Report",
+        "status": "AUDITED",
+        "reproduce_command": "glypheion audit-sealing-graph",
+        "figure": None,
+        "test_suite": "tests/test_sealing_accounting_graph.py",
     },
 ]
 

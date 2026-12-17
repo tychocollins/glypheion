@@ -1,0 +1,64 @@
+==============================================================================================
+GLYPHEION STEP 7C: HIDDEN ACCOUNTING GRAPH (Wa/Wb/Wc SEALINGS <-> CLAY TABLETS)
+Config SHA-256: fb69a66e7a2c7a5e4f2be326272672c0b3ea466d792f2564eabc6668fcbae5b1 | N=1000 shuffles
+Support counts: {'Wa': 886, 'Tablet': 464, 'Wc': 150, 'Zb': 79, 'Za': 59, 'Zg': 26, 'Zf': 23, 'Wb': 12, 'Zc': 9, 'Ze': 6, 'Zd': 3, 'Wd': 2, 'We': 2}
+==============================================================================================
+
+1. PILLAR 1: REGIONAL ARCHIVAL SEALING-TECHNOLOGY SPLIT
+----------------------------------------------------------------------------------------------
+  [CONFIRMED ] Site x Support (Wa/Wc/Tablet, n=1462): chi2=824.16 vs null 11.83 (z=+172.11, p_h=0.0060)
+  [CONFIRMED ] Site x Sealing Type (Wa vs Wc, n=1030): chi2=676.87 vs null 6.11 (z=+172.05, p_h=0.0060)
+    Gournia        : {'Wc': 3, 'Tablet': 2}
+    Haghia Triada  : {'Wa': 858, 'Wc': 23, 'Wb': 3, 'Tablet': 205}
+    Khania         : {'Wa': 20, 'Wc': 101, 'Tablet': 104}
+    Knossos        : {'Wa': 2, 'Wc': 8, 'Wb': 3, 'Tablet': 13}
+    Malia          : {'Wc': 2, 'Tablet': 17}
+    Phaistos       : {'Wa': 2, 'Wc': 8, 'Wb': 5, 'Tablet': 47}
+    Zakros         : {'Wa': 2, 'Wc': 1, 'Wb': 1, 'Tablet': 44}
+
+2. PILLAR 2: `Wa` SINGLE-SIGN COUNTERMARKS <-> STANDALONE HAGIA TRIADA TABLET SIGNS
+----------------------------------------------------------------------------------------------
+  [NULL      ] Spearman Rank Corr (n=76 signs): rho=+0.0005 vs null +0.0002 (z=+0.00, p_h=0.6573)
+  [NULL      ] Top-10 Countermark Overlap: obs=4/10 vs null 1.29 (z=+2.66, p_h=0.0749) -> ['KA', 'KU', 'SI', 'TE']
+    *301  : HT_Wa=225 | HT_Tablet_Standalone= 4 | top10_tab=False
+    KU    : HT_Wa=151 | HT_Tablet_Standalone=11 | top10_tab=True
+    KA    : HT_Wa=149 | HT_Tablet_Standalone=14 | top10_tab=True
+    SI    : HT_Wa= 92 | HT_Tablet_Standalone= 9 | top10_tab=True
+    RO    : HT_Wa= 88 | HT_Tablet_Standalone= 1 | top10_tab=False
+    ZE    : HT_Wa= 40 | HT_Tablet_Standalone= 1 | top10_tab=False
+    TE    : HT_Wa= 25 | HT_Tablet_Standalone=20 | top10_tab=True
+    I     : HT_Wa= 25 | HT_Tablet_Standalone= 6 | top10_tab=False
+    TA    : HT_Wa= 12 | HT_Tablet_Standalone= 6 | top10_tab=False
+    A     : HT_Wa=  3 | HT_Tablet_Standalone= 4 | top10_tab=False
+
+3. PILLAR 3: SEALING <-> TABLET LEXICAL & LIGATURE BRIDGES
+----------------------------------------------------------------------------------------------
+  [CONFIRMED ] Wc vs Wa Word/Logogram Richness: Wc=60.7% vs Wa=4.3% (z=+19.96, p_h=0.0060)
+  [NULL      ] Bridge Word Tablet L0-Header Enrichment (n=10): bridge=30.0% vs other=21.9% (z=+0.65, p_h=0.6573)
+  Shared multi-sign words: 10 (6 same-site) | Shared ligatures/ideograms: 9 (4 same-site)
+
+4. PILLAR 4: SAME-SITE BIPARTITE RECONCILIATION GRAPH & NODULE BATCH ISOLATION
+----------------------------------------------------------------------------------------------
+  Famous Nodule Batches (I-RA₂, SI-KA, DA-KA, *86-RO) vs. Tablets:
+    I-RA₂   : Wa=8 | Wc=0 | Tablet=0 | isolated_from_tablets=True
+    SI-KA   : Wa=6 | Wc=0 | Tablet=0 | isolated_from_tablets=True
+    DA-KA   : Wa=5 | Wc=0 | Tablet=0 | isolated_from_tablets=True
+    *86-RO  : Wa=4 | Wc=0 | Tablet=0 | isolated_from_tablets=True
+  Same-Site Word Bridges (Sealing <-> Tablet):
+    KU-PA        | Sealings=1 {'Wa': 1} (['HTWa1020']) <-> Tablets=4 (['HT110a', 'KH29', 'ZA11a']) | L0=0.00 | qtys=[1.0, 1.0, 3.0]
+    KA-KU-PA     | Sealings=2 {'Wc': 2} (['HTWc3015', 'HTWc3016']) <-> Tablets=1 (['HT16']) | L0=1.00 | qtys=[]
+    PA-SE-JA     | Sealings=2 {'Wc': 2} (['HTWc3001', 'HTWc3002']) <-> Tablets=1 (['HT93a']) | L0=0.00 | qtys=[20.0]
+    PA-TA-NE     | Sealings=1 {'Wa': 1} (['HTWa1019']) <-> Tablets=2 (['HT122a', 'HT94b']) | L0=0.00 | qtys=[1.0, 1.0]
+    *188-DU      | Sealings=1 {'Wa': 1} (['HTWa1021']) <-> Tablets=1 (['HT123+124b']) | L0=0.00 | qtys=[10.0]
+    KU-MI-NA-QE  | Sealings=1 {'Wc': 1} (['HTWc3014']) <-> Tablets=1 (['HT54a']) | L0=0.00 | qtys=[]
+  Top Same-Site Ligature/Ideogram Bridges (Sealing <-> Tablet):
+    CYP          | Sealings=1 {'Wc': 1} <-> Tablets=51 | sites=['Haghia Triada']
+    VIN          | Sealings=3 {'Wc': 2, 'Wa': 1} <-> Tablets=43 | sites=['Phaistos']
+    *304+PA      | Sealings=4 {'Wa': 2, 'Wc': 2} <-> Tablets=4 | sites=['Haghia Triada']
+    CAP          | Sealings=2 {'Wc': 2} <-> Tablets=3 | sites=['Haghia Triada']
+  Exact Same-Site Sealing-Batch-Count == Tablet-Qty Matches: 3
+    KU-PA @ Haghia Triada: batch=1 == HT110a qty=1.0 (['KU-PA', '1'])
+    PA-TA-NE @ Haghia Triada: batch=1 == HT94b qty=1.0 (['PA-TA-NE', '1'])
+    PA-TA-NE @ Haghia Triada: batch=1 == HT122a qty=1.0 (['PA-TA-NE', '1'])
+
+==============================================================================================

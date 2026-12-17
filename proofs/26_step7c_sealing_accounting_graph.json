@@ -1,0 +1,758 @@
+{
+  "schema_version": "step7c_sealing_accounting_graph_v1",
+  "zero_llm_verified": true,
+  "preregistered_config_sha256": "fb69a66e7a2c7a5e4f2be326272672c0b3ea466d792f2564eabc6668fcbae5b1",
+  "n_permutations": 1000,
+  "corpus_support_counts": {
+    "Wa": 886,
+    "Tablet": 464,
+    "Wc": 150,
+    "Zb": 79,
+    "Za": 59,
+    "Zg": 26,
+    "Zf": 23,
+    "Wb": 12,
+    "Zc": 9,
+    "Ze": 6,
+    "Zd": 3,
+    "Wd": 2,
+    "We": 2
+  },
+  "pillar_1_regional_sealing_architecture": {
+    "site_by_support_counts": {
+      "Gournia": {
+        "Wc": 3,
+        "Tablet": 2
+      },
+      "Haghia Triada": {
+        "Wa": 858,
+        "Wc": 23,
+        "Wb": 3,
+        "Tablet": 205
+      },
+      "Khania": {
+        "Wa": 20,
+        "Wc": 101,
+        "Tablet": 104
+      },
+      "Knossos": {
+        "Wa": 2,
+        "Wc": 8,
+        "Wb": 3,
+        "Tablet": 13
+      },
+      "Malia": {
+        "Wc": 2,
+        "Tablet": 17
+      },
+      "Phaistos": {
+        "Wa": 2,
+        "Wc": 8,
+        "Wb": 5,
+        "Tablet": 47
+      },
+      "Zakros": {
+        "Wa": 2,
+        "Wc": 1,
+        "Wb": 1,
+        "Tablet": 44
+      }
+    },
+    "all_3_supports_chi2": {
+      "n_objects": 1462,
+      "observed_chi2": 824.16,
+      "null_mean_chi2": 11.83,
+      "z_score": 172.11,
+      "p_raw": 0.000999,
+      "p_holm": 0.005994,
+      "verdict": "CONFIRMED"
+    },
+    "wa_vs_wc_only_chi2": {
+      "n_objects": 1030,
+      "observed_chi2": 676.87,
+      "null_mean_chi2": 6.11,
+      "z_score": 172.05,
+      "p_raw": 0.000999,
+      "p_holm": 0.005994,
+      "verdict": "CONFIRMED"
+    }
+  },
+  "pillar_2_wa_countermarks_vs_tablets": {
+    "n_shared_single_sign_vocab_ht": 76,
+    "spearman_rank_correlation": {
+      "observed_rho": 0.0005,
+      "null_mean_rho": 0.0002,
+      "z_score": 0.0,
+      "p_raw": 0.481518,
+      "p_holm": 0.657343,
+      "verdict": "NULL"
+    },
+    "top10_countermark_overlap": {
+      "observed_overlap": 4,
+      "shared_top10_signs": [
+        "KA",
+        "KU",
+        "SI",
+        "TE"
+      ],
+      "null_mean_overlap": 1.29,
+      "z_score": 2.66,
+      "p_raw": 0.024975,
+      "p_holm": 0.074925,
+      "verdict": "NULL"
+    },
+    "top_ht_wa_countermarks": [
+      {
+        "sign": "*301",
+        "ht_wa_nodules": 225,
+        "ht_tablet_standalone": 4,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "KU",
+        "ht_wa_nodules": 151,
+        "ht_tablet_standalone": 11,
+        "in_ht_tablet_top10": true
+      },
+      {
+        "sign": "KA",
+        "ht_wa_nodules": 149,
+        "ht_tablet_standalone": 14,
+        "in_ht_tablet_top10": true
+      },
+      {
+        "sign": "SI",
+        "ht_wa_nodules": 92,
+        "ht_tablet_standalone": 9,
+        "in_ht_tablet_top10": true
+      },
+      {
+        "sign": "RO",
+        "ht_wa_nodules": 88,
+        "ht_tablet_standalone": 1,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "ZE",
+        "ht_wa_nodules": 40,
+        "ht_tablet_standalone": 1,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "TE",
+        "ht_wa_nodules": 25,
+        "ht_tablet_standalone": 20,
+        "in_ht_tablet_top10": true
+      },
+      {
+        "sign": "I",
+        "ht_wa_nodules": 25,
+        "ht_tablet_standalone": 6,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "TA",
+        "ht_wa_nodules": 12,
+        "ht_tablet_standalone": 6,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "A",
+        "ht_wa_nodules": 3,
+        "ht_tablet_standalone": 4,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "O",
+        "ht_wa_nodules": 3,
+        "ht_tablet_standalone": 2,
+        "in_ht_tablet_top10": false
+      },
+      {
+        "sign": "DA",
+        "ht_wa_nodules": 1,
+        "ht_tablet_standalone": 2,
+        "in_ht_tablet_top10": false
+      }
+    ]
+  },
+  "pillar_3_sealing_to_tablet_bridges": {
+    "wc_vs_wa_lexical_logogram_richness": {
+      "wc_rich_rate": 0.6067,
+      "wa_rich_rate": 0.0429,
+      "observed_gap": 0.5638,
+      "null_mean_gap": 0.0006,
+      "z_score": 19.96,
+      "p_raw": 0.000999,
+      "p_holm": 0.005994,
+      "verdict": "CONFIRMED"
+    },
+    "bridge_word_tablet_l0_header_enrichment": {
+      "n_bridge_words": 10,
+      "bridge_mean_l0_rate": 0.3,
+      "non_bridge_mean_l0_rate": 0.2193,
+      "observed_diff": 0.0807,
+      "null_mean_diff": -0.0003,
+      "z_score": 0.65,
+      "p_raw": 0.328671,
+      "p_holm": 0.657343,
+      "verdict": "NULL"
+    },
+    "n_shared_multi_sign_words": 10,
+    "n_same_site_word_bridges": 6,
+    "n_shared_ligatures_and_ideograms": 9,
+    "n_same_site_ligature_bridges": 4
+  },
+  "pillar_4_bipartite_reconciliation_graph": {
+    "famous_nodule_batch_isolation_check": {
+      "I-RA₂": {
+        "wa_nodule_count": 8,
+        "wc_roundel_count": 0,
+        "tablet_count": 0,
+        "completely_isolated_from_tablets": true
+      },
+      "SI-KA": {
+        "wa_nodule_count": 6,
+        "wc_roundel_count": 0,
+        "tablet_count": 0,
+        "completely_isolated_from_tablets": true
+      },
+      "DA-KA": {
+        "wa_nodule_count": 5,
+        "wc_roundel_count": 0,
+        "tablet_count": 0,
+        "completely_isolated_from_tablets": true
+      },
+      "*86-RO": {
+        "wa_nodule_count": 4,
+        "wc_roundel_count": 0,
+        "tablet_count": 0,
+        "completely_isolated_from_tablets": true
+      }
+    },
+    "exact_batch_count_matches": [
+      {
+        "term": "KU-PA",
+        "kind": "word",
+        "site": "Haghia Triada",
+        "sealing_batch_count": 1,
+        "tablet_id": "HT110a",
+        "tablet_qty": 1.0,
+        "tablet_line": [
+          "KU-PA",
+          "1"
+        ]
+      },
+      {
+        "term": "PA-TA-NE",
+        "kind": "word",
+        "site": "Haghia Triada",
+        "sealing_batch_count": 1,
+        "tablet_id": "HT94b",
+        "tablet_qty": 1.0,
+        "tablet_line": [
+          "PA-TA-NE",
+          "1"
+        ]
+      },
+      {
+        "term": "PA-TA-NE",
+        "kind": "word",
+        "site": "Haghia Triada",
+        "sealing_batch_count": 1,
+        "tablet_id": "HT122a",
+        "tablet_qty": 1.0,
+        "tablet_line": [
+          "PA-TA-NE",
+          "1"
+        ]
+      }
+    ],
+    "word_bridges": [
+      {
+        "word": "KU-PA",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "sealing_ids": [
+          "HTWa1020"
+        ],
+        "tablet_count": 4,
+        "tablet_sites": {
+          "Zakros": 2,
+          "Haghia Triada": 1,
+          "Khania": 1
+        },
+        "tablet_ids": [
+          "HT110a",
+          "KH29",
+          "ZA11a",
+          "ZA11b"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [
+          1.0,
+          1.0,
+          3.0
+        ],
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true,
+        "exact_batch_qty_matches": [
+          {
+            "site": "Haghia Triada",
+            "sealing_batch_count": 1,
+            "tablet_id": "HT110a",
+            "tablet_qty": 1.0,
+            "tablet_line": [
+              "KU-PA",
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "word": "KA-KU-PA",
+        "sealing_count": 2,
+        "sealing_supports": {
+          "Wc": 2
+        },
+        "sealing_sites": {
+          "Haghia Triada": 2
+        },
+        "sealing_ids": [
+          "HTWc3015",
+          "HTWc3016"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_ids": [
+          "HT16"
+        ],
+        "tablet_l0_rate": 1.0,
+        "tablet_quantities": [],
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "PA-SE-JA",
+        "sealing_count": 2,
+        "sealing_supports": {
+          "Wc": 2
+        },
+        "sealing_sites": {
+          "Haghia Triada": 2
+        },
+        "sealing_ids": [
+          "HTWc3001",
+          "HTWc3002"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_ids": [
+          "HT93a"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [
+          20.0
+        ],
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "PA-TA-NE",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "sealing_ids": [
+          "HTWa1019"
+        ],
+        "tablet_count": 2,
+        "tablet_sites": {
+          "Haghia Triada": 2
+        },
+        "tablet_ids": [
+          "HT122a",
+          "HT94b"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [
+          1.0,
+          1.0
+        ],
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true,
+        "exact_batch_qty_matches": [
+          {
+            "site": "Haghia Triada",
+            "sealing_batch_count": 1,
+            "tablet_id": "HT94b",
+            "tablet_qty": 1.0,
+            "tablet_line": [
+              "PA-TA-NE",
+              "1"
+            ]
+          },
+          {
+            "site": "Haghia Triada",
+            "sealing_batch_count": 1,
+            "tablet_id": "HT122a",
+            "tablet_qty": 1.0,
+            "tablet_line": [
+              "PA-TA-NE",
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "word": "*188-DU",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "sealing_ids": [
+          "HTWa1021"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_ids": [
+          "HT123+124b"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [
+          10.0
+        ],
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "KU-MI-NA-QE",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wc": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "sealing_ids": [
+          "HTWc3014"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_ids": [
+          "HT54a"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [],
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "I-SI",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wc": 1
+        },
+        "sealing_sites": {
+          "Pyrgos": 1
+        },
+        "sealing_ids": [
+          "PYRWc4"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Khania": 1
+        },
+        "tablet_ids": [
+          "KH9"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [
+          0.5
+        ],
+        "common_sites": [],
+        "same_site_reconciled": false,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "JA-SA",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Samothrace": 1
+        },
+        "sealing_ids": [
+          "SAMWa1"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Phaistos": 1
+        },
+        "tablet_ids": [
+          "PH16b"
+        ],
+        "tablet_l0_rate": 1.0,
+        "tablet_quantities": [],
+        "common_sites": [],
+        "same_site_reconciled": false,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "SA-RA",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Samothrace": 1
+        },
+        "sealing_ids": [
+          "SAMWa1"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_ids": [
+          "HT62+73"
+        ],
+        "tablet_l0_rate": 1.0,
+        "tablet_quantities": [],
+        "common_sites": [],
+        "same_site_reconciled": false,
+        "exact_batch_qty_matches": []
+      },
+      {
+        "word": "SI-TU",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "sealing_ids": [
+          "HTWa1019"
+        ],
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Zakros": 1
+        },
+        "tablet_ids": [
+          "ZA20"
+        ],
+        "tablet_l0_rate": 0.0,
+        "tablet_quantities": [
+          6.0
+        ],
+        "common_sites": [],
+        "same_site_reconciled": false,
+        "exact_batch_qty_matches": []
+      }
+    ],
+    "ligature_bridges": [
+      {
+        "ligature_or_ideogram": "CYP",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wc": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_count": 51,
+        "tablet_sites": {
+          "Khania": 36,
+          "Haghia Triada": 14,
+          "Phaistos": 1
+        },
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true
+      },
+      {
+        "ligature_or_ideogram": "VIN",
+        "sealing_count": 3,
+        "sealing_supports": {
+          "Wc": 2,
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Phaistos": 3
+        },
+        "tablet_count": 43,
+        "tablet_sites": {
+          "Haghia Triada": 28,
+          "Khania": 7,
+          "Zakros": 5,
+          "Phaistos": 2,
+          "Arkhalkhori": 1
+        },
+        "common_sites": [
+          "Phaistos"
+        ],
+        "same_site_reconciled": true
+      },
+      {
+        "ligature_or_ideogram": "*304+PA",
+        "sealing_count": 4,
+        "sealing_supports": {
+          "Wa": 2,
+          "Wc": 2
+        },
+        "sealing_sites": {
+          "Haghia Triada": 4
+        },
+        "tablet_count": 4,
+        "tablet_sites": {
+          "Haghia Triada": 2,
+          "Khania": 2
+        },
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true
+      },
+      {
+        "ligature_or_ideogram": "CAP",
+        "sealing_count": 2,
+        "sealing_supports": {
+          "Wc": 2
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1,
+          "Khania": 1
+        },
+        "tablet_count": 3,
+        "tablet_sites": {
+          "Thera": 2,
+          "Haghia Triada": 1
+        },
+        "common_sites": [
+          "Haghia Triada"
+        ],
+        "same_site_reconciled": true
+      },
+      {
+        "ligature_or_ideogram": "CYP+D",
+        "sealing_count": 5,
+        "sealing_supports": {
+          "Wc": 3,
+          "Wa": 1,
+          "Wb": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 5
+        },
+        "tablet_count": 17,
+        "tablet_sites": {
+          "Khania": 17
+        },
+        "common_sites": [],
+        "same_site_reconciled": false
+      },
+      {
+        "ligature_or_ideogram": "VIR+KA",
+        "sealing_count": 5,
+        "sealing_supports": {
+          "Wc": 5
+        },
+        "sealing_sites": {
+          "Khania": 5
+        },
+        "tablet_count": 3,
+        "tablet_sites": {
+          "Haghia Triada": 3
+        },
+        "common_sites": [],
+        "same_site_reconciled": false
+      },
+      {
+        "ligature_or_ideogram": "*409-VS",
+        "sealing_count": 4,
+        "sealing_supports": {
+          "Wc": 4
+        },
+        "sealing_sites": {
+          "Khania": 4
+        },
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Zominthos": 1
+        },
+        "common_sites": [],
+        "same_site_reconciled": false
+      },
+      {
+        "ligature_or_ideogram": "*86+'*188'",
+        "sealing_count": 2,
+        "sealing_supports": {
+          "Wc": 2
+        },
+        "sealing_sites": {
+          "Khania": 2
+        },
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Haghia Triada": 1
+        },
+        "common_sites": [],
+        "same_site_reconciled": false
+      },
+      {
+        "ligature_or_ideogram": "I+*301",
+        "sealing_count": 1,
+        "sealing_supports": {
+          "Wa": 1
+        },
+        "sealing_sites": {
+          "Haghia Triada": 1
+        },
+        "tablet_count": 1,
+        "tablet_sites": {
+          "Knossos": 1
+        },
+        "common_sites": [],
+        "same_site_reconciled": false
+      }
+    ]
+  }
+}

@@ -54,6 +54,8 @@ Every claim on [glypheion.com](https://www.glypheion.com) is backed by a determi
 | Step 7A (Metrology & Fractions TXT) | [`24_step7a_metrology_audit.txt`](./24_step7a_metrology_audit.txt) — Plain-Text Step 7A Exact Rational Fractional Arithmetic & Commodity Metrology Report | `AUDITED` | `f20b6ff0bfa1` | 5.8 KB | `glypheion audit-metrology` |
 | Step 7B (Logogram Metrology) | [`25_step7b_logogram_metrology.json`](./25_step7b_logogram_metrology.json) — Step 7B Blind-Calibrated Unsolved Logogram Metrology Classifier (*304, *305, *308, *307 & Peers) | `AUDITED` | `f5ca34d2ae05` | 89.5 KB | `glypheion audit-logograms` |
 | Step 7B (Logogram Metrology TXT) | [`25_step7b_logogram_metrology.txt`](./25_step7b_logogram_metrology.txt) — Plain-Text Step 7B Blind-Calibrated Unsolved Logogram Metrology Report | `AUDITED` | `c59c692f881c` | 6.7 KB | `glypheion audit-logograms` |
+| Step 7C (Sealing Graph) | [`26_step7c_sealing_accounting_graph.json`](./26_step7c_sealing_accounting_graph.json) — Step 7C Hidden Accounting Graph (Wa/Wb/Wc Clay Sealings <-> Ledger Tablets Reconciliation) | `AUDITED` | `5bf8d17e9d86` | 16.6 KB | `glypheion audit-sealing-graph` |
+| Step 7C (Sealing Graph TXT) | [`26_step7c_sealing_accounting_graph.txt`](./26_step7c_sealing_accounting_graph.txt) — Plain-Text Step 7C Hidden Accounting Graph Reconciliation Report | `AUDITED` | `a6c0c47a177f` | 4.7 KB | `glypheion audit-sealing-graph` |
 
 ## How to Verify Integrity
 

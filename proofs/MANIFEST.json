@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-17T04:42:10Z",
+  "generated_utc": "2026-12-17T04:50:40Z",
   "zero_llm_policy": true,
   "null_result_caveat": "A null result here means no tested lexicon matched at this data size; it does not prove Linear A is an isolate.",
-  "total_proof_files": 46,
-  "total_bytes": 2302964,
+  "total_proof_files": 48,
+  "total_bytes": 2324819,
   "proofs": [
     {
       "phase": "Phase 1",
@@ -878,6 +878,43 @@
       "reproduce_command": "glypheion audit-logograms",
       "figure": null,
       "test_suite": "tests/test_logogram_metrology.py",
+      "headline_metrics": {}
+    },
+    {
+      "phase": "Step 7C (Sealing Graph)",
+      "file": "26_step7c_sealing_accounting_graph.json",
+      "source_path": "data/processed/step7c_sealing_accounting_graph.json",
+      "title": "Step 7C Hidden Accounting Graph (Wa/Wb/Wc Clay Sealings <-> Ledger Tablets Reconciliation)",
+      "status": "AUDITED",
+      "bytes": 17049,
+      "sha256": "5bf8d17e9d869c3eb6e07a39183f322024fc301ba058d6edd1bc84ea80cca019",
+      "reproduce_command": "glypheion audit-sealing-graph",
+      "figure": null,
+      "test_suite": "tests/test_sealing_accounting_graph.py",
+      "headline_metrics": {
+        "config_sha256": "fb69a66e7a2c7a5e",
+        "wa_vs_wc_chi2_z": 172.05,
+        "wa_vs_wc_chi2_verdict": "CONFIRMED",
+        "countermark_spearman_rho": 0.0005,
+        "countermark_spearman_verdict": "NULL",
+        "countermark_top10_overlap": 4,
+        "wc_vs_wa_richness_verdict": "CONFIRMED",
+        "bridge_l0_enrichment_verdict": "NULL",
+        "same_site_word_bridges": 6,
+        "same_site_ligature_bridges": 4
+      }
+    },
+    {
+      "phase": "Step 7C (Sealing Graph TXT)",
+      "file": "26_step7c_sealing_accounting_graph.txt",
+      "source_path": "outputs/step7c_sealing_accounting_graph.txt",
+      "title": "Plain-Text Step 7C Hidden Accounting Graph Reconciliation Report",
+      "status": "AUDITED",
+      "bytes": 4806,
+      "sha256": "a6c0c47a177f989513b01b0e5f53b297a93c6a938273380ff185ab54276d57e3",
+      "reproduce_command": "glypheion audit-sealing-graph",
+      "figure": null,
+      "test_suite": "tests/test_sealing_accounting_graph.py",
       "headline_metrics": {}
     }
   ]
