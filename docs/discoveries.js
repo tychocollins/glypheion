@@ -174,6 +174,22 @@ window.GLYPHEION_DISCOVERIES = [
     stats: "5 palace rosters · regional commodity hubs · 34 SHA-256 proofs"
   },
   {
+    id: "word-anatomy",
+    script: "linear-a",
+    date: "2026-12-16",
+    title: "How Minoan words actually work—even without a Rosetta Stone",
+    status: "CONFIRMED",
+    extra_pill: "Steps 6A–6D",
+    featured: true,
+    image: "/img/discoveries/chania_linear_a.jpg",
+    image_alt: "Excavated Linear A clay tablet and roundel from Kastelli Hill, Khania alongside Linear A clay tablets from Heraklion AM",
+    summary: "Tracking all 862 clay words across Crete shows shared words keep their exact tablet slot across cities while switching crops freely, confirms real prefixes, suffixes, and 10 two-word compounds, separates sealing nodules from 93.9%-numeric roster rows, and isolates Zakros's locked 3-tablet pair.",
+    why_it_matters: "Maps how Minoan vocabulary actually operates without guessing a single English translation—backed by 42 SHA-256 verified proof files and explicit caveats on what stayed null.",
+    evidence_link: "/discoveries/word-anatomy",
+    cta: "Read How Minoan Words Work ->",
+    stats: "61% cross-site slot lock · 93.9% vs 39.4% numerals · 42 SHA-256 proofs"
+  },
+  {
     id: "two-vocabularies",
     script: "linear-a",
     date: "2026-12-16",
